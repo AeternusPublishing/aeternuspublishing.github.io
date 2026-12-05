@@ -1,0 +1,187 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "john-george-brighton",
+  "name": "John George Brighton",
+  "dates": "fl. 1866–1892",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "NLI",
+      "title": "National Library of Ireland · Brighton’s memoir of Admiral Wallis",
+      "url": "https://catalogue.nli.ie/Record/vtls000442469",
+      "note": "Author, publisher and 1892 edition.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "WALLIS",
+      "title": "John George Brighton · Admiral of the Fleet, Sir Provo W. P. Wallis",
+      "url": "https://archive.org/details/admiraloffleetsi00brig",
+      "note": "First-edition title page and narrative.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "EXAM",
+      "title": "The Examiner, 28 April 1866, p. 261",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Examiner_1866-04-28-_Iss_3039_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1866-04-28_3039%29.pdf#page=5",
+      "note": "Review of the Broke memoir. Names Brighton as rector of Kentstown and describes Wallis’s contribution.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "DCB",
+      "title": "Dictionary of Canadian Biography · Provo William Parry Wallis",
+      "url": "https://www.biographi.ca/en/bio.php?BioId=40607",
+      "note": "Wallis’s career, the Shannon and the Chesapeake.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The 1866 Broke memoir identifies the compiler as the Reverend J. G. Brighton, M.D., rector of Kentstown.",
+      "sources": [
+        "EXAM"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The Broke memoir draws on letters and journals held by Sir George Broke-Middleton.",
+      "sources": [
+        "EXAM"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Provo Wallis supplied Brighton with a description of the action between Shannon and Chesapeake for the Broke memoir.",
+      "sources": [
+        "EXAM",
+        "DCB"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Hutchinson issued John George Brighton’s biography of Admiral of the Fleet Sir Provo Wallis in London in 1892.",
+      "sources": [
+        "NLI",
+        "WALLIS"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Wallis served aboard Shannon during its action with Chesapeake in 1813.",
+      "sources": [
+        "DCB"
+      ]
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Zwei Lebensberichte aus der Segelmarine.",
+      "intro": "John George Brighton schrieb über die britischen Marineoffiziere Philip Broke und Provo Wallis. Seine Bücher verbinden die Lebensgeschichte beider Männer mit dem Gefecht zwischen Shannon und Chesapeake.",
+      "orientation": "Brightons erstes Buch sammelt Zeugnisse aus dem Umfeld Brokes. Darunter findet sich der Bericht des beteiligten Offiziers Provo Wallis, dem Brighton später ein eigenes Buch widmete.",
+      "origin": [
+        "Geburts- und Todesdatum sind für den Verfasser offen. Die Ausgabe von 1866 weist ihn als Geistlichen mit medizinischem Doktorgrad und als Rektor von Kentstown aus."
+      ],
+      "career": [
+        "1866 erschien seine aus Briefen und Journalen zusammengestellte Lebensbeschreibung Sir Philip Brokes. Hutchinson brachte 1892 in London Brightons Biografie des Admirals Provo Wallis heraus."
+      ],
+      "literature": [
+        "Die beiden Bücher führen in die Segelmarine und zu den persönlichen Aufzeichnungen, auf die ihre Geschichte angewiesen ist."
+      ],
+      "legacy": "Ein Ereignis lässt sich durch zwei Offiziersleben verfolgen, deren Wege sich auf der Shannon kreuzten.",
+      "bridge": "Admiral of the Fleet, Sir Provo W. P. Wallis verfolgt das lange Dienstleben des Admirals.",
+      "description": "John George Brighton schrieb über die britischen Marineoffiziere Philip Broke und Provo Wallis. Seine Bücher verbinden die Lebensgeschichte beider Männer mit dem Gefecht zwischen Shannon und Chesapeake.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "Two lives from the age of sail.",
+      "intro": "John George Brighton wrote about British naval officers Philip Broke and Provo Wallis, whose careers converged in the action between Shannon and Chesapeake.",
+      "orientation": "In the Broke memoir, Brighton assembled material from Broke’s circle. It includes a report from Provo Wallis, to whom Brighton later devoted a volume of his own.",
+      "origin": [
+        "Brighton’s dates of birth and death remain unestablished. In 1866 he was identified as a clergyman, a doctor of medicine and the rector of Kentstown."
+      ],
+      "career": [
+        "His life of Sir Philip Broke appeared in 1866 and drew on letters and journals. Hutchinson published Brighton’s life of Admiral Provo Wallis in London in 1892."
+      ],
+      "literature": [
+        "The two books bring the reader into the Royal Navy and show how naval biographies can be built from personal papers."
+      ],
+      "legacy": "Brighton follows an action that can be read through the experience of two officers who served together aboard Shannon.",
+      "bridge": "Admiral of the Fleet, Sir Provo W. P. Wallis follows the admiral’s long naval career.",
+      "description": "John George Brighton wrote about British naval officers Philip Broke and Provo Wallis, whose careers converged in the action between Shannon and Chesapeake.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No securely identified portrait of Brighton. Contemporary illustrations depict Broke or Wallis."
+  },
+  "timeline": [
+    [
+      "1866",
+      "Broke memoir published",
+      "Broke-Biografie erscheint"
+    ],
+    [
+      "1892",
+      "Wallis memoir published",
+      "Wallis-Biografie erscheint"
+    ]
+  ],
+  "connections": [
+    {
+      "slug": "william-james",
+      "kind": "thematic-comparison",
+      "sources": [
+        "EXAM",
+        "DCB"
+      ],
+      "de": "William James behandelt die Seekriege, zu denen das Gefecht zwischen Shannon und Chesapeake gehört.",
+      "en": "William James examines the naval war in which Shannon fought Chesapeake."
+    }
+  ]
+}

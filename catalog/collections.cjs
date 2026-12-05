@@ -12,7 +12,7 @@ const northAmerica = 'north-american-theatre';
 
 const authorSlugs = {
   'geostrategic-works': ['george-nathaniel-curzon', 'edward-frederick-knight'],
-  'indian-operations': ['arthur-campbell-yate', 'leonard-shadwell', 'lionel-james-trotter', 'george-john-younghusband'],
+  'indian-operations': ['arthur-campbell-yate', 'leonard-shadwell', 'lionel-james-trotter', 'george-john-younghusband', 'owen-tudor-burne'],
   'imperial-campaigns': ['william-robertson', 'william-birdwood', 'evelyn-wood', 'george-grey-aston', 'edmund-allenby', 'harry-pirie-gordon'],
   'civil-war': ['philip-h-sheridan'],
   'polar-world': ['robert-falcon-scott']

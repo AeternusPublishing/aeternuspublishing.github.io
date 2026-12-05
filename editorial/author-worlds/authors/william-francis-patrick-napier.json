@@ -1,0 +1,204 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "william-francis-patrick-napier",
+  "name": "William Francis Patrick Napier",
+  "dates": "1785–1860",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "DIB",
+      "title": "Dictionary of Irish Biography · Sir William Francis Patrick Napier",
+      "url": "https://www.dib.ie/biography/napier-sir-william-francis-patrick-a6137",
+      "note": "Origins, service, wounds, history of the Peninsula, appointments and death.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "NPG",
+      "title": "National Portrait Gallery · Sir William Francis Patrick Napier",
+      "url": "https://www.npg.org.uk/collections/search/person/mp03251/sir-william-francis-patrick-napier",
+      "note": "Identity, rank and portrait records.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Napier was born at Castletown near Celbridge, County Kildare, in 1785. He died at Clapham in 1860.",
+      "sources": [
+        "DIB",
+        "NPG"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He entered the army in 1800 and joined the 43rd Foot as a captain in 1804.",
+      "sources": [
+        "DIB"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served in Spain and Portugal, was wounded at the Coa and Casal Novo and fought at Salamanca.",
+      "sources": [
+        "DIB"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He began his history in 1823. Its six volumes appeared from 1828 to 1840.",
+      "sources": [
+        "DIB"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Napier used material provided by Wellington and by French marshals Soult and Suchet.",
+      "sources": [
+        "DIB"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served as lieutenant-governor of Guernsey between 1842 and 1847, and was promoted to general in 1859.",
+      "sources": [
+        "DIB"
+      ]
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Kriegsteilnehmer schreibt die Geschichte der Iberischen Halbinsel.",
+      "intro": "William Francis Patrick Napier kämpfte in Spanien und Portugal und verfasste später eine sechsbändige Geschichte des Krieges auf der Iberischen Halbinsel und in Südfrankreich.",
+      "orientation": "Napier wusste aus eigener Erfahrung, wie wenig ein Offizier auf dem Schlachtfeld über die übrigen Verbände erfährt. Für sein Geschichtswerk zog er deshalb auch Unterlagen französischer Befehlshaber heran.",
+      "origin": [
+        "Napier wurde 1785 bei Celbridge im irischen County Kildare geboren. 1800 trat er in die britische Armee ein, 1804 kam er als Hauptmann zum 43rd Foot."
+      ],
+      "career": [
+        "Er wurde am Coa und bei Casal Novo verwundet und kämpfte bei Salamanca. Später war er Vizegouverneur von Guernsey und stieg 1859 zum General auf."
+      ],
+      "literature": [
+        "1823 begann Napier sein Geschichtswerk. Die sechs Bände erschienen 1828 bis 1840. Er erhielt Unterlagen von Wellington und den französischen Marschällen Soult und Suchet."
+      ],
+      "legacy": "Bei Napier lässt sich der Weg vom eigenen Gefechtserlebnis zur Darstellung eines Feldzuges verfolgen, der über Jahre und mehrere Länder reichte.",
+      "bridge": "History of the War in the Peninsula and in the South of France behandelt die Feldzüge von 1807 bis 1814.",
+      "description": "William Francis Patrick Napier kämpfte in Spanien und Portugal und verfasste später eine sechsbändige Geschichte des Krieges auf der Iberischen Halbinsel und in Südfrankreich.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "en": {
+      "tagline": "A soldier writes the history of the Peninsular War.",
+      "intro": "William Francis Patrick Napier fought in Spain and Portugal and later wrote a six-volume history of the war in the Peninsula and southern France.",
+      "orientation": "Napier knew how little any one officer could see of a battle. In writing his history, he consulted documents from commanders on both sides.",
+      "origin": [
+        "Born near Celbridge in County Kildare in 1785, he entered the British Army in 1800 and joined the 43rd Foot as a captain in 1804."
+      ],
+      "career": [
+        "He was wounded at the Coa and Casal Novo and fought at Salamanca. Later he served as lieutenant-governor of Guernsey. He became a general in 1859."
+      ],
+      "literature": [
+        "Napier began his history in 1823 and published six volumes between 1828 and 1840. Wellington and the French marshals Soult and Suchet provided material."
+      ],
+      "legacy": "The history shows how a participant could use sources from other armies to reconstruct a war he had witnessed from one part of the battlefield.",
+      "bridge": "History of the War in the Peninsula and in the South of France covers the campaigns of 1807 to 1814.",
+      "description": "William Francis Patrick Napier fought in Spain and Portugal and later wrote a six-volume history of the war in the Peninsula and southern France.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "rank": {
+    "de": "General Sir William Francis Patrick Napier",
+    "en": "General Sir William Francis Patrick Napier"
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-william-francis-patrick-napier-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:William-Francis-Patrick-Napier.jpg",
+    "artist": "Engraver unidentified",
+    "rights": "Historic engraving published in 1855, public domain; digital source CC0 1.0.",
+    "provenance": "william-napier-1855-original.jpg, SHA-256 b75698798681f66c169fccc589bfc29340940850cce2232e8c59f4883555bda2. Colourised master william-napier-gpt-kolorierung-v1.png, SHA-256 9f41b8e15016bd4a5009e0a5456b5a80ad3bd1e03ecc15164680d2b70db3577d.",
+    "checked": "2026-12-05",
+    "processing": "GPT image tool interpretative colourisation and proportionate WebP encoding.",
+    "sha256": "2ffae6a0aa001c6de0c9e6d6cfa0b0eba9ccc132cf41a57fe3ff834622f359bd",
+    "width": 740,
+    "height": 879,
+    "caption": {
+      "de": "William Francis Patrick Napier. Stich aus einer Ausgabe von 1855, digital koloriert.",
+      "en": "William Francis Patrick Napier. Engraving published in 1855, digitally tinted."
+    }
+  },
+  "timeline": [
+    [
+      "1800",
+      "Army commission",
+      "Offizierspatent"
+    ],
+    [
+      "1812",
+      "Salamanca",
+      "Salamanca"
+    ],
+    [
+      "1828–1840",
+      "Six volumes of the history published",
+      "Sechs Bände des Geschichtswerks erscheinen"
+    ]
+  ],
+  "connections": [
+    {
+      "slug": "william-james",
+      "kind": "thematic-comparison",
+      "sources": [
+        "DIB"
+      ],
+      "de": "William James untersucht die Seekriege derselben Epoche.",
+      "en": "William James examines the naval wars of the same period."
+    }
+  ]
+}
