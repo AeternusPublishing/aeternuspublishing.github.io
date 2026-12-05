@@ -1,0 +1,222 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "owen-tudor-burne",
+  "name": "Owen Tudor Burne",
+  "dates": "1837–1909",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "NAM",
+      "title": "National Army Museum · Sir Owen Tudor Burne",
+      "url": "https://collection.nam.ac.uk/detail.php?acc=1977-04-78-1",
+      "note": "Military service, offices, honours and portrait by Eliza Anne Leslie-Melville.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "DNB",
+      "title": "Dictionary of National Biography · Sir Owen Tudor Burne",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1912_supplement/Burne,_Owen_Tudor",
+      "note": "Origins, family, public offices, death and published writings.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BOOK",
+      "title": "Owen Tudor Burne · Clyde and Strathnairn, Oxford edition",
+      "url": "https://archive.org/details/clydestrathnairn00burnrich",
+      "note": "Title page and structure of the original work.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Burne was born at Plymouth in 1837 and died in 1909.",
+      "sources": [
+        "DNB"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He received a commission in the 20th Regiment of Foot in 1855 and served in India during the uprising of 1857.",
+      "sources": [
+        "NAM",
+        "DNB"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He became military secretary to Sir Hugh Rose in 1861 and later served as private secretary to the Viceroy, Lord Mayo.",
+      "sources": [
+        "NAM"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Burne sat on the Council of India from 1887 to 1897.",
+      "sources": [
+        "NAM"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "In 1896 he became Knight Grand Commander of the Order of the Indian Empire.",
+      "sources": [
+        "NAM"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "His Clyde and Strathnairn appeared in the Rulers of India series in 1891.",
+      "sources": [
+        "DNB",
+        "BOOK"
+      ]
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Vom Feldzug in den Council of India.",
+      "intro": "Owen Tudor Burne diente im Aufstand von 1857 in Indien und schrieb später über die Feldherren Colin Campbell und Hugh Rose.",
+      "orientation": "In seiner Doppelbiografie treffen die Entscheidungen der Oberbefehlshaber auf die Erfahrungen eines Offiziers, der Hugh Roses Stab aus eigener Anschauung kannte.",
+      "origin": [
+        "Burne wurde 1837 in Plymouth geboren. 1855 erhielt er sein Offizierspatent im 20th Regiment of Foot."
+      ],
+      "career": [
+        "Nach dem Einsatz in Indien wurde er 1861 Militärsekretär von Sir Hugh Rose. Danach diente er dem Vizekönig Lord Mayo. Von 1887 bis 1897 gehörte er dem Council of India an."
+      ],
+      "literature": [
+        "Clyde and Strathnairn erschien 1891 in der Reihe Rulers of India. Burne zeichnet darin zwei militärische Laufbahnen, die sich im Aufstand von 1857 kreuzten."
+      ],
+      "legacy": "Das Buch überliefert, wie sich ein Offizier aus dem britischen Verwaltungsapparat an die militärische Niederschlagung des Aufstands erinnerte.",
+      "bridge": "Clyde and Strathnairn führt in die Feldzüge Colin Campbells und Hugh Roses.",
+      "description": "Owen Tudor Burne diente im Aufstand von 1857 in Indien und schrieb später über die Feldherren Colin Campbell und Hugh Rose.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "en": {
+      "tagline": "An officer’s path from the field to the Council of India.",
+      "intro": "Owen Tudor Burne served in India during the uprising of 1857. He later wrote about commanders Colin Campbell and Hugh Rose.",
+      "orientation": "Burne’s account of the commanders is informed by the years he spent in Hugh Rose’s military circle.",
+      "origin": [
+        "Born at Plymouth in 1837, Burne received a commission in the 20th Regiment of Foot in 1855."
+      ],
+      "career": [
+        "He became military secretary to Sir Hugh Rose in 1861 and later private secretary to Lord Mayo, Viceroy of India. He served on the Council of India from 1887 to 1897."
+      ],
+      "literature": [
+        "Published in the Rulers of India series in 1891, Clyde and Strathnairn brings together the military careers of Campbell and Rose during the uprising."
+      ],
+      "legacy": "The book preserves the perspective of a soldier who later took part in the government of British India.",
+      "bridge": "Clyde and Strathnairn follows the campaigns led by Colin Campbell and Hugh Rose.",
+      "description": "Owen Tudor Burne served in India during the uprising of 1857. He later wrote about commanders Colin Campbell and Hugh Rose.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Major-General Sir Owen Tudor Burne",
+    "en": "Major-General Sir Owen Tudor Burne"
+  },
+  "honours": [
+    {
+      "name": "Knight Grand Commander of the Order of the Indian Empire",
+      "year": "1896",
+      "category": "order",
+      "sources": [
+        "NAM"
+      ]
+    }
+  ],
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-owen-tudor-burne-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eliza_Anne_Leslie-Melville_(1829-1919)_-_Major-General_Sir_Owen_Tudor_Burne_(1837%E2%80%931909),_GCIE,_KSI_-_NAM._1977-04-78_-_National_Army_Museum.jpg",
+    "artist": "Eliza Anne Leslie-Melville",
+    "rights": "Public Domain Mark 1.0; faithful reproduction of the 1900 painting, National Army Museum NAM.1977-04-78.",
+    "provenance": "burne-leslie-melville-1900.jpg, SHA-256 f4e30d260eabb9cd0aa04d0797bdb78873fd7809042eb33f5a66838d28d82f1f.",
+    "checked": "2026-12-05",
+    "processing": "Proportionate WebP encoding. Historic colour and framing retained.",
+    "sha256": "0f2f0363d861f662687af9c7cf08a710c58fe854c20afa8c7e571ebe5337e335",
+    "width": 716,
+    "height": 900,
+    "caption": {
+      "de": "Owen Tudor Burne, gemalt von Eliza Anne Leslie-Melville, 1900.",
+      "en": "Owen Tudor Burne, painted by Eliza Anne Leslie-Melville, 1900."
+    }
+  },
+  "timeline": [
+    [
+      "1855",
+      "Army commission",
+      "Offizierspatent"
+    ],
+    [
+      "1861",
+      "Military secretary to Hugh Rose",
+      "Militärsekretär von Hugh Rose"
+    ],
+    [
+      "1891",
+      "Clyde and Strathnairn published",
+      "Clyde and Strathnairn erscheint"
+    ]
+  ],
+  "connections": [
+    {
+      "slug": "lionel-james-trotter",
+      "kind": "thematic-comparison",
+      "sources": [
+        "BOOK"
+      ],
+      "de": "Trotters Biografie John Nicholsons erschließt eine weitere Laufbahn aus dem Aufstand von 1857.",
+      "en": "Trotter’s biography of John Nicholson traces another career from the uprising of 1857."
+    }
+  ]
+}

@@ -63,5 +63,20 @@
     "slug": "william-james",
     "series": "gruen",
     "englishEditions": false
+  },
+  {
+    "slug": "owen-tudor-burne",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "william-francis-patrick-napier",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "john-george-brighton",
+    "series": "gruen",
+    "englishEditions": false
   }
 ]
