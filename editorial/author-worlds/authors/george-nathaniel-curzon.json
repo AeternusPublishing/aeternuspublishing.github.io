@@ -1,0 +1,269 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "george-nathaniel-curzon",
+  "name": "George Nathaniel Curzon",
+  "dates": "1859–1925",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "FCDO",
+      "title": "GOV.UK · History of George Nathaniel Curzon",
+      "url": "https://www.gov.uk/government/history/past-foreign-secretaries/george-curzon",
+      "note": "Travels and geopolitical interests, Viceroy of India, departure in 1905, Foreign Secretary and the Treaty of Lausanne.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ODNB",
+      "title": "Oxford Dictionary of National Biography · George Nathaniel Curzon",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579950335",
+      "note": "Opening extract: birth and family at Kedleston Hall.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "LOC",
+      "title": "Library of Congress · Persia and the Persian Question",
+      "url": "https://www.loc.gov/item/01018083/",
+      "note": "Edition record and description, bibliographic years for the Russian Central Asia and Persia titles.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "IRANICA",
+      "title": "Encyclopaedia Iranica · George Nathaniel Curzon",
+      "url": "https://www.iranicaonline.org/articles/curzon-george-nathaniel/",
+      "note": "Persian travel, Curzon’s strategic interpretation and the statecraft of his later career.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "GAZ",
+      "title": "London Gazette, issue 28547, p. 7951",
+      "url": "https://www.thegazette.co.uk/London/issue/28547/page/7951/data.pdf",
+      "note": "Attestation of the Knight Grand Commander grades of the Star of India and of the Indian Empire in 1911.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Curzon was born at Kedleston Hall, Derbyshire, in 1859.",
+      "sources": [
+        "ODNB"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He travelled in Central Asia and Persia and published Russia in Central Asia in 1889 and Persia and the Persian Question in 1892.",
+      "sources": [
+        "LOC",
+        "FCDO",
+        "IRANICA"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He was Viceroy of India from 1899 to 1905. His departure followed a dispute with Lord Kitchener over the organisation of the Indian Army.",
+      "sources": [
+        "FCDO"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The London Gazette attests his Knight Grand Commander standing in the Order of the Star of India and the Order of the Indian Empire in 1911.",
+      "sources": [
+        "GAZ"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He was Foreign Secretary from October 1919 to January 1924. The Treaty of Lausanne was negotiated in 1923.",
+      "sources": [
+        "FCDO"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Curzon died in 1925.",
+      "sources": [
+        "FCDO",
+        "ODNB"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Reisender vermisst die Räume der imperialen Politik.",
+      "intro": "George Nathaniel Curzon schrieb über Zentralasien und Persien, bevor er Vizekönig von Indien und britischer Außenminister wurde. Die Wege, die er bereiste, erschienen ihm auch als Verbindungen zwischen den Machtzentren seiner Zeit.",
+      "orientation": "Für Curzon war der Wettbewerb zwischen dem Russischen und dem Britischen Reich eine Frage der Entfernungen, Übergänge und wirtschaftlichen Verbindungen. Persien besaß dabei eine eigene politische Ordnung, mit der britische Entwürfe rechnen mussten.",
+      "origin": [
+        "Curzon wurde 1859 in Kedleston Hall in Derbyshire geboren. Als junger Abgeordneter bereiste er Zentralasien, Persien und den Fernen Osten."
+      ],
+      "career": [
+        "Von 1899 bis 1905 war Curzon Vizekönig von Indien. Er schied nach einem Konflikt mit Lord Kitchener über die Organisation der indischen Armee aus dem Amt.",
+        "1919 übernahm er das Foreign Office. Zu den wichtigsten Stationen seiner Amtszeit gehörte 1923 der Vertrag von Lausanne."
+      ],
+      "literature": [
+        "Russia in Central Asia erschien 1889. Persia and the Persian Question folgte 1892. In beiden Werken stehen Beobachtungen zu Verkehr, Handel und Herrschaft neben Überlegungen zur Sicherheit Britisch-Indiens."
+      ],
+      "legacy": "Curzons Bücher halten fest, wie ein bedeutender britischer Staatsmann das Verhältnis von Nachbarschaft und Macht aus den bereisten Landschaften heraus las.",
+      "bridge": "Die beiden englischen Werke führen nach Zentralasien und Persien in den Jahren vor Curzons Amtsantritt in Indien.",
+      "description": "George Nathaniel Curzon schrieb über Zentralasien und Persien, bevor er Vizekönig von Indien und britischer Außenminister wurde. Die Wege, die er bereiste, erschienen ihm auch als Verbindungen zwischen den Machtzentren seiner Zeit.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "en": {
+      "tagline": "A traveller reads the routes of imperial power.",
+      "intro": "George Nathaniel Curzon wrote on Central Asia and Persia before he became Viceroy of India and British Foreign Secretary. His journeys gave him a detailed view of the routes and institutions on which imperial policy depended.",
+      "orientation": "For Curzon the rivalry between Britain and Russia ran through frontiers, commercial routes and independent states. His books record the features he thought a British government had to reckon with.",
+      "origin": [
+        "Born at Kedleston Hall in Derbyshire in 1859, Curzon travelled through Central Asia, Persia and the Far East while a young Member of Parliament."
+      ],
+      "career": [
+        "Curzon served as Viceroy of India from 1899 to 1905. He left after a dispute with Lord Kitchener over the command of the Indian Army.",
+        "He became Foreign Secretary in 1919. The Treaty of Lausanne, negotiated in 1923, was a major undertaking of his tenure."
+      ],
+      "literature": [
+        "Russia in Central Asia appeared in 1889 and Persia and the Persian Question in 1892. Both put observations about trade, communications and government into the context of Britain’s position in India."
+      ],
+      "legacy": "Read together, the books show the geographical habits of thought Curzon brought to government.",
+      "bridge": "The two works follow Curzon through Central Asia and Persia before his years in office.",
+      "description": "George Nathaniel Curzon wrote on Central Asia and Persia before he became Viceroy of India and British Foreign Secretary. His journeys gave him a detailed view of the routes and institutions on which imperial policy depended.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "rank": {
+    "de": "George Nathaniel Curzon, 1st Marquess Curzon of Kedleston",
+    "en": "George Nathaniel Curzon, 1st Marquess Curzon of Kedleston"
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-george-nathaniel-curzon-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Curzon1.jpg",
+    "artist": "John Singer Sargent",
+    "provenance": "Unaltered subject and framing from the Commons reproduction of the RGS painting. Source asset: curzon-sargent-1914-original.jpg, SHA-256 05362929c0b0886a7fe76661790239285d769a598584b8efff43da4655ce4bb0.",
+    "rights": "Public Domain Mark 1.0, faithful reproduction of Sargent’s 1914 painting, Royal Geographical Society RGS700243.",
+    "checked": "2026-12-05",
+    "processing": "Encoded for the website as WebP, with proportional downsampling when needed.",
+    "sha256": "ef4195e5eedc7d63d0f02b73257a934ebdf64360bea9f72523758168356683f1",
+    "width": 560,
+    "height": 737,
+    "caption": {
+      "de": "George Nathaniel Curzon, gemalt von John Singer Sargent, 1914. Royal Geographical Society.",
+      "en": "George Nathaniel Curzon, by John Singer Sargent, 1914. Royal Geographical Society."
+    }
+  },
+  "timeline": [
+    [
+      "1859",
+      "Born at Kedleston Hall",
+      "Geburt in Kedleston Hall"
+    ],
+    [
+      "1889",
+      "Russia in Central Asia published",
+      "Russia in Central Asia erscheint"
+    ],
+    [
+      "1892",
+      "Persia and the Persian Question published",
+      "Persia and the Persian Question erscheint"
+    ],
+    [
+      "1899–1905",
+      "Viceroy of India",
+      "Vizekönig von Indien"
+    ],
+    [
+      "1919–24",
+      "Foreign Secretary",
+      "Britischer Außenminister"
+    ],
+    [
+      "1923",
+      "Treaty of Lausanne",
+      "Vertrag von Lausanne"
+    ],
+    [
+      "1925",
+      "Dies",
+      "Tod"
+    ]
+  ],
+  "honours": [
+    {
+      "name": "Order of the Star of India · Knight Grand Commander",
+      "year": "attested 1911",
+      "category": "order",
+      "sources": [
+        "GAZ"
+      ]
+    },
+    {
+      "name": "Order of the Indian Empire · Knight Grand Commander",
+      "year": "attested 1911",
+      "category": "order",
+      "sources": [
+        "GAZ"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "de": [
+        "Persien",
+        "Die Reise bildete die Grundlage von Persia and the Persian Question."
+      ],
+      "en": [
+        "Persia",
+        "Curzon’s journey supplied the material for Persia and the Persian Question."
+      ]
+    }
+  ]
+}

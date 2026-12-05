@@ -45,7 +45,9 @@ const definitions = [
       'en-charles-metcalfe-macgregor-life-and-opinions-volume-ii',
       'en-younghusband-the-relief-of-chitral',
       'en-henry-doveton-hutchinson-the-campaign-in-tirah',
-      'en-arthur-campbell-yate-lieutenant-colonel-john-haughton'
+      'en-arthur-campbell-yate-lieutenant-colonel-john-haughton',
+      'en-leonard-julius-shadwell-lockharts-advance-through-tirah',
+      'en-lionel-james-trotter-the-life-of-john-nicholson'
     ],
     germanBookIds: ['tagebuch-der-katastrophe'] },
   { series: green, line: empire, nr: 'III', id: 'imperial-campaigns', title: 'Imperial Campaigns', public: true,
@@ -65,7 +67,8 @@ const definitions = [
       'en-ian-hamilton-gallipoli-diary-volume-i',
       'en-ian-hamilton-gallipoli-diary-volume-ii',
       'en-william-robertson-from-private-to-field-marshal',
-      'en-william-birdwood-khaki-and-gown'
+      'en-william-birdwood-khaki-and-gown',
+      'en-evelyn-wood-from-midshipman-to-field-marshal-volume-i'
     ],
     germanBookIds: ['der-sturz-prempehs'] },
   { series: green, line: empire, nr: 'IV', id: 'polar-world', title: 'The Polar World', public: true,
@@ -84,7 +87,7 @@ const definitions = [
   { series: green, line: northAmerica, nr: 'I', id: 'civil-war', title: 'The Civil War', public: true, inPreparation: true,
     region: '1861 to 1865',
     intro: 'The heart of this line: the American Civil War in the words of those who fought it. The first editions are in preparation.',
-    bookIds: [] },
+    bookIds: ['en-philip-h-sheridan-personal-memoirs-volume-i', 'en-philip-h-sheridan-personal-memoirs-volume-ii'] },
   { series: green, line: northAmerica, nr: 'II', id: 'wars-for-the-continent', title: 'Wars for the Continent', public: true,
     region: 'The Revolution · 1812 · Mexico · Cuba 1898',
     intro: 'The wars that decided the continent, from the southern campaigns of the Revolution and the War of 1812 to Mexico and Cuba.',

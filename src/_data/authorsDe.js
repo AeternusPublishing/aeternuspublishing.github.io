@@ -1890,3 +1890,17 @@ for (const [slug, eyebrow, birthDate, deathDate] of [
     schema: { birthDate, deathDate, description: de.description },
   });
 }
+
+for (const { slug, series, englishEditions } of require('../../catalog/author-wave-profiles-20261205.json')) {
+  const profile = require('../../editorial/author-worlds/authors/' + slug + '.json');
+  const { name, dates, locales: { de } } = profile;
+  module.exports.push({
+    slug, name, dates, tagline: de.tagline, intro: de.intro, metaDescription: de.description,
+    eyebrow: series === 'gruen' ? 'GRÜNE REIHE · AETERNUS' : 'ANTHRAZITREIHE · AETERNUS',
+    preview: false, portrait: { modern: false }, books: [],
+    editionLanguage: englishEditions ? 'en' : undefined,
+    sisterUrl: 'https://aeternuspublishing.com/authors/' + slug + '/',
+    sisterLabel: 'Zur englischen Autorenseite',
+    schema: { description: de.description },
+  });
+}

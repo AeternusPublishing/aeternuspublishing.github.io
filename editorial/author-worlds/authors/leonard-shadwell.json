@@ -1,0 +1,237 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "leonard-shadwell",
+  "name": "Leonard Julius Shadwell",
+  "dates": "1860–1930",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "TIRAH",
+      "title": "Leonard Julius Shadwell · Lockhart’s Advance Through Tirah (1898), University of Toronto copy",
+      "url": "https://archive.org/details/lockhartsadvance00shad",
+      "note": "Title page, preface, list of illustrations and narrative of the Dargai operations.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "IWM",
+      "title": "Imperial War Museums · Lives of the First World War, Leonard Julius Shadwell",
+      "url": "https://livesofthefirstworldwar.iwm.org.uk/lifestory/3968112",
+      "note": "Civil registration and service evidence. Read for the book’s fact dossier on 2026-12-02.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "GAZ",
+      "title": "The London Gazette, 1917, supplement to issue 30136, p. 6030",
+      "url": "https://www.thegazette.co.uk/London/issue/30136/supplement/6030/data.pdf",
+      "note": "Appointment dated 23 April 1917.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BURKE",
+      "title": "Burke’s Peerage, 107th ed., vol. II, p. 2703, cited in The Peerage · Leonard Julius Shadwell",
+      "url": "https://thepeerage.com/p51322.htm#i513219",
+      "note": "Identifies Shadwell as Vicar at Woolacombe. The local memorial is separately attested by the publisher’s citation to the North Devon Journal, 30 October 1930, p. 7.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Leonard Julius Shadwell lived from 1860 to 1930.",
+      "sources": [
+        "IWM"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The title page of his 1898 book names him as a captain of the Suffolk Regiment and special correspondent of The Pioneer and the London Daily News.",
+      "sources": [
+        "TIRAH"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Shadwell says in the preface that he wrote on board ship and received information about Dargai from Lord Methuen.",
+      "sources": [
+        "TIRAH"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "A report of his appointment as Deputy Assistant Director of Labour with effect from 23 April 1917 names him as Lieutenant-Colonel on retired pay.",
+      "sources": [
+        "GAZ"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Burke’s Peerage identifies him as Vicar at Woolacombe in Devon.",
+      "sources": [
+        "BURKE"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The book’s frontispiece shows the fort at Saragarhi. Its plates and narrative include Dargai.",
+      "sources": [
+        "TIRAH"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Woolacombe memorial tablet",
+      "decision": "The local newspaper reference supplied by the publisher is North Devon Journal, 30 October 1930, p. 7. The accessible evidence for his office is Burke’s Peerage."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Offizier berichtet aus dem Tirah-Feldzug.",
+      "intro": "Leonard Julius Shadwell schrieb als Hauptmann des Suffolk Regiment und Korrespondent über den Feldzug von 1897 und 1898 im Tirah-Gebirge.",
+      "orientation": "Wer den Weg der Kolonnen durch Tirah verfolgt, liest bei Shadwell von den Höhen, die sie erst nehmen mussten, und von den Schwierigkeiten, sie zu halten.",
+      "origin": [
+        "Shadwell wurde 1860 geboren. Als sein Buch über Tirah erschien, nannte ihn das Titelblatt Hauptmann des Suffolk Regiment und Sonderkorrespondent des Pioneer und der London Daily News."
+      ],
+      "career": [
+        "1917 verzeichnete die London Gazette den bereits im Ruhestand geführten Lieutenant-Colonel als Deputy Assistant Director of Labour. Später war Shadwell nach Burke’s Peerage Pfarrer in Woolacombe in Devon."
+      ],
+      "literature": [
+        "Shadwell schrieb das Buch an Bord eines Schiffes. Für seinen Bericht über Dargai erhielt er Auskünfte von Lord Methuen. Karten und Bildtafeln gehören zum Aufbau des Bandes. Das Frontispiz zeigt das Fort von Saragarhi."
+      ],
+      "legacy": "Der Bericht erschließt Tirah als Gebirge, in dem Gelände und Versorgung jede Bewegung bestimmten.",
+      "bridge": "Lockhart’s Advance Through Tirah erschien 1898. Die englische Ausgabe begleitet den Bericht mit historischem Apparat.",
+      "description": "Leonard Julius Shadwell schrieb als Hauptmann des Suffolk Regiment und Korrespondent über den Feldzug von 1897 und 1898 im Tirah-Gebirge.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "en": {
+      "tagline": "A soldier’s account of the campaign in Tirah.",
+      "intro": "Leonard Julius Shadwell wrote about the Tirah campaign of 1897–98 as a Suffolk Regiment officer and special correspondent.",
+      "orientation": "In Shadwell’s narrative the movement of a column depends on the ground it can cross and the positions it can keep supplied.",
+      "origin": [
+        "Born in 1860, Shadwell appears on the 1898 title page as a captain of the Suffolk Regiment and special correspondent of The Pioneer and the London Daily News."
+      ],
+      "career": [
+        "In 1917 the London Gazette announced his appointment as Deputy Assistant Director of Labour, naming him as a lieutenant-colonel on retired pay. Burke’s Peerage records his later service as Vicar at Woolacombe in Devon."
+      ],
+      "literature": [
+        "Shadwell composed the book on board ship. His preface credits Lord Methuen with information about Dargai. The maps and plates set the campaign in a physical landscape, beginning with the frontispiece of the fort at Saragarhi."
+      ],
+      "legacy": "The account is a record of what steep ground and long lines of supply demanded from a field force.",
+      "bridge": "The English edition presents Shadwell’s 1898 account of Lockhart’s advance.",
+      "description": "Leonard Julius Shadwell wrote about the Tirah campaign of 1897–98 as a Suffolk Regiment officer and special correspondent.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Lieutenant-Colonel Leonard Julius Shadwell",
+    "en": "Lieutenant-Colonel Leonard Julius Shadwell"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No identified photograph survives according to the publisher decision of 2026-12-02. The Saragarhi plate depicts the fort."
+  },
+  "timeline": [
+    [
+      "1860",
+      "Born",
+      "Geburt"
+    ],
+    [
+      "1898",
+      "Lockhart’s Advance Through Tirah published",
+      "Lockhart’s Advance Through Tirah erscheint"
+    ],
+    [
+      "1917",
+      "Deputy Assistant Director of Labour",
+      "Ernennung zum Deputy Assistant Director of Labour"
+    ],
+    [
+      "1930",
+      "Dies",
+      "Tod"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Dargai",
+        "Shadwell widmete den Gefechten auf den Höhen von Dargai einen eigenen Teil seines Berichts."
+      ],
+      "en": [
+        "Dargai",
+        "The actions on the Dargai heights occupy a substantial part of Shadwell’s account."
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "slug": "arthur-campbell-yate",
+      "kind": "thematic-comparison",
+      "sources": [
+        "TIRAH"
+      ],
+      "de": "Yate erschließt denselben Feldzug durch die Laufbahn John Haughtons.",
+      "en": "Yate approaches the same campaign through the life of John Haughton."
+    },
+    {
+      "slug": "henry-doveton-hutchinson",
+      "kind": "thematic-comparison",
+      "sources": [
+        "TIRAH"
+      ],
+      "de": "Ein weiterer Bericht über den Feldzug in Tirah.",
+      "en": "Another contemporary account of the campaign in Tirah."
+    }
+  ]
+}
