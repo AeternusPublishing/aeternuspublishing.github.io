@@ -5,7 +5,7 @@
   "dates": "1789–1851",
   "depth": "expanded",
   "scope": {
-    "de": false,
+    "de": true,
     "en": true,
     "legacyEn": false
   },
@@ -23,6 +23,20 @@
       "url": "https://www.gutenberg.org/ebooks/940",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
+    },
+    {
+      "id": "AAS",
+      "title": "American Antiquarian Society · James Fenimore Cooper Papers, 1792–1884",
+      "url": "https://www.americanantiquarian.org/Findingaids/james_fenimore_cooper.pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "Collection description, pp. 1–2: Burlington, Cooperstown, early naval service, novels and period in Europe. The finding aid dates the family’s return to New York to 1834, while Scudder and the New York Public Library put the return from Europe in 1833."
+    },
+    {
+      "id": "CUP",
+      "title": "Cambridge Companion to American Novelists · James Fenimore Cooper",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-american-novelists/james-fenimore-cooper/35A42C4E667581BA9B4A67CF94126EA9",
+      "checked": "2026-12-05",
+      "note": "Opening summary: The Pioneers (1823) and Templeton modelled on Cooperstown."
     }
   ],
   "facts": [
@@ -33,7 +47,8 @@
       "statement": "American novelist, 1789–1851; served in the navy before writing.",
       "sources": [
         "LOC",
-        "BOOK"
+        "BOOK",
+        "AAS"
       ]
     },
     {
@@ -43,7 +58,8 @@
       "statement": "The Leatherstocking novels include The Pioneers (1823) and The Last of the Mohicans (1826).",
       "sources": [
         "LOC",
-        "BOOK"
+        "BOOK",
+        "CUP"
       ]
     },
     {
@@ -57,7 +73,13 @@
       ]
     }
   ],
-  "uncertainties": [],
+  "uncertainties": [
+    {
+      "status": "WIDERSPRUCH",
+      "claim": "Return from Europe and resettlement in Cooperstown",
+      "decision": "Scudder gives 1833 for the return. The American Antiquarian Society dates the family's return to New York to 1834 and their resettlement at Otsego Hall to 1836. The German narrative distinguishes the return from later settlement without specifying a year."
+    }
+  ],
   "interpretation": {
     "kind": "historical-interpretation",
     "fields": [
@@ -97,6 +119,28 @@
         "F02",
         "F03"
       ]
+    },
+    "de": {
+      "tagline": "Am Waldrand: der Lederstrumpf und die Siedler.",
+      "intro": "James Fenimore Cooper machte den Übergang vom Wald zur Siedlung zum Schauplatz seiner Lederstrumpf-Romane. Um Natty Bumppo treffen Jäger, Siedler und Soldaten aufeinander. Jeder von ihnen beansprucht denselben Boden auf seine Weise.",
+      "orientation": "Die Lederstrumpf-Romane versetzen ihren Helden in verschiedene Abschnitte einer Geschichte, in der Siedlungen wachsen, Grenzen wandern und Bündnisse zerbrechen.",
+      "origin": [
+        "Cooper wurde in Burlington, New Jersey, geboren und wuchs in Cooperstown am Otsego Lake auf. Er fuhr zur See und erhielt 1808 ein Patent als Midshipman der US-Marine."
+      ],
+      "career": [
+        "The Pioneers erschien 1823, The Last of the Mohicans drei Jahre später. Cooper ging 1826 mit seiner Familie nach Europa. Nach seiner Rückkehr lebte er wieder in Cooperstown."
+      ],
+      "literature": [
+        "In The Last of the Mohicans gerät eine Reise durch das Waldland in den Krieg zwischen Großbritannien und Frankreich. Die Wege, auf denen die Figuren Schutz suchen, führen mitten durch das Gelände, um das beide Mächte ringen."
+      ],
+      "legacy": "Cooper gab dem amerikanischen Abenteuerroman eine Landschaft mit Geschichte. Die Spuren älterer Bündnisse und Ansprüche bestimmen darin, was den Figuren offensteht.",
+      "bridge": "Die Lederstrumpf-Romane folgen Natty Bumppo durch eine Welt, deren Grenzen sich im Lauf seines Lebens verschieben.",
+      "description": "James Fenimore Cooper machte den Übergang vom Wald zur Siedlung zum Schauplatz seiner Lederstrumpf-Romane. Um Natty Bumppo treffen Jäger, Siedler und Soldaten aufeinander. Jeder von ihnen beansprucht denselben Boden auf seine Weise.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03"
+      ]
     }
   },
   "image": {
@@ -112,7 +156,10 @@
       "sha256": "2f3e924e821c57c4265531e87e2b625886314bc07a79615095a21dacacbe8881"
     },
     "provenance": "Digital colourisation (GPT image tool, Codex thread web_en_welle2_portraet_kolorierung) of the previously approved portrait /assets/images/portrait-coo-cooper-jarvis-1822-20261008.webp. Colourised master james-fenimore-cooper_KOLORIERT_V1.png (sha256 02010827dae70fdd767b0b64a69ccb3bde4f8ace987ca9bcb345e4d666029e9c).",
-    "processing": "Colourised master converted to WebP (quality 88, longest side at most 1400 px, 1127x1396). Colours are an interpretation, not a record."
+    "processing": "Colourised master converted to WebP (quality 88, longest side at most 1400 px, 1127x1396). Colours are an interpretation, not a record.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Fenimore_Cooper_by_Jarvis.jpg",
+    "rights": "John Wesley Jarvis (d. 1840), painting of 1822, public domain. The website reproduces the publisher-approved colourised derivative.",
+    "checked": "2026-12-05"
   },
   "previous_image": {
     "status": "publisher-approved",
@@ -143,17 +190,29 @@
     [
       "1823",
       "The Pioneers",
-      ""
+      "The Pioneers erscheint"
     ],
     [
       "1826",
       "The Last of the Mohicans; departure for Europe",
-      ""
+      "The Last of the Mohicans erscheint. Aufbruch nach Europa"
     ],
     [
       "1833",
       "Return to the United States",
-      ""
+      "Rückkehr aus Europa laut Horace E. Scudder"
     ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Cooperstown am Otsego Lake",
+        "Cooper verbrachte hier seine Jugend. Der Ort bildet das Vorbild für die Siedlung Templeton in The Pioneers."
+      ],
+      "en": [
+        "Cooperstown and Otsego Lake",
+        "Cooper grew up here. The village provided a model for Templeton in The Pioneers."
+      ]
+    }
   ]
 }

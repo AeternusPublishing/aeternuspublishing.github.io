@@ -1870,3 +1870,23 @@ haggard.sisterLabel = 'Zu den englischsprachigen Ausgaben';
 
 module.exports.push(require('../../catalog/cd001-author-r9-20261026.cjs').de);
 module.exports.push(require('../../catalog/acy001-author-de.cjs'));
+
+// German author worlds for the existing English catalogue entries.
+for (const [slug, eyebrow, birthDate, deathDate] of [
+  ['william-robertson', 'GRÜNE REIHE · AETERNUS', '1860-01-29', '1933-02-12'],
+  ['william-birdwood', 'GRÜNE REIHE · AETERNUS', '1865-09-13', undefined],
+  ['james-fenimore-cooper', 'BERNSTEINREIHE · AETERNUS', '1789-09-15', '1851-09-14'],
+]) {
+  const profile = require('../../editorial/author-worlds/authors/' + slug + '.json');
+  const { name, dates, locales: { de } } = profile;
+  module.exports.push({
+    slug, name, dates, eyebrow,
+    tagline: de.tagline, intro: de.intro, metaDescription: de.description,
+    portrait: { modern: false }, preview: false,
+    editionLanguage: 'en',
+    sisterUrl: 'https://aeternuspublishing.com/authors/' + slug + '/',
+    sisterLabel: 'Zur englischen Autorenseite',
+    books: [],
+    schema: { birthDate, deathDate, description: de.description },
+  });
+}

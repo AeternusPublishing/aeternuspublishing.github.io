@@ -10471,6 +10471,81 @@
     },
     {
       "site": "en",
+      "id": "en-william-birdwood-khaki-and-gown",
+      "language": "en",
+      "url": "/books/en-william-birdwood-khaki-and-gown/",
+      "front_url": "/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+          "sha256": "06ff1193d20ec788e28b6fd038d9b94e73e8e03e8aa5133124b48607d9ca1a75"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053112",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "produkt_id": "WRB_WILLIAM_RIDDELL_BIRDWOOD/WRB_001|en|B1|taschenbuch",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "werk_id": "WRB_001",
+              "status": "GEBAUT",
+              "isbn13": "978-3-67605-311-2",
+              "isbn10": "3676053117",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053129",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "produkt_id": "WRB_WILLIAM_RIDDELL_BIRDWOOD/WRB_001|en|B1|hardcover",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "werk_id": "WRB_001",
+              "status": "GEBAUT",
+              "isbn13": "978-3-67605-312-9",
+              "isbn10": "3676053125",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053136",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "produkt_id": "WRB_WILLIAM_RIDDELL_BIRDWOOD/WRB_001|en|B1|ebook",
+              "sprache": "en",
+              "produktform": "ebook",
+              "werk_id": "WRB_001",
+              "status": "GEBAUT",
+              "isbn13": "978-3-67605-313-6",
+              "isbn10": "3676053133",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "PAKET_INGRAM_V9C_20261203",
+        "file": "INGRAM/9783676053136_cover.jpg",
+        "sha256": "06ff1193d20ec788e28b6fd038d9b94e73e8e03e8aa5133124b48607d9ca1a75",
+        "decision_id": "decision_wrb001_e3_freigabe_paket_v9c_ingram_kdp_veroeffentlichung_20261203"
+      }
+    },
+    {
+      "site": "en",
       "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "language": "en",
       "url": "/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",

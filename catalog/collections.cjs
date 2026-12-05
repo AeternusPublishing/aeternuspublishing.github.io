@@ -64,7 +64,8 @@ const definitions = [
       'en-charles-edward-callwell-the-life-of-sir-stanley-maude',
       'en-ian-hamilton-gallipoli-diary-volume-i',
       'en-ian-hamilton-gallipoli-diary-volume-ii',
-      'en-william-robertson-from-private-to-field-marshal'
+      'en-william-robertson-from-private-to-field-marshal',
+      'en-william-birdwood-khaki-and-gown'
     ],
     germanBookIds: ['der-sturz-prempehs'] },
   { series: green, line: empire, nr: 'IV', id: 'polar-world', title: 'The Polar World', public: true,

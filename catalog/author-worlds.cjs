@@ -13,7 +13,7 @@ function portraitFor(slugOrRoute, lang) {
   const image = profile?.image;
   if (!image || !['verified', 'publisher-approved'].includes(image.status)) return null;
   return {
-    file: image.file,
+    file: image.webDerivatives?.[lang]?.file || image.file,
     name: image.personName || profile.name,
     caption: image.caption[lang] || image.caption.en || image.caption.de,
     source: image.sourceUrl || image.provenance?.match(/^https?:\/\/\S+/)?.[0] || null,
