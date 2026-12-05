@@ -6281,7 +6281,7 @@
       "slug": "james-fenimore-cooper",
       "name": "James Fenimore Cooper",
       "scope": {
-        "de": false,
+        "de": true,
         "en": true,
         "legacyEn": false
       },
@@ -6579,7 +6579,7 @@
       "slug": "william-robertson",
       "name": "William Robert Robertson",
       "scope": {
-        "de": false,
+        "de": true,
         "en": true,
         "legacyEn": false
       },

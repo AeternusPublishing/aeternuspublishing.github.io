@@ -1,0 +1,72 @@
+{
+  "id": "en-william-birdwood-khaki-and-gown",
+  "work_id": "WRB_001",
+  "language": "en",
+  "title": "Khaki and Gown (Annotated)",
+  "subtitle": "An Autobiography",
+  "author": "william-birdwood",
+  "authorName": "William Riddell Birdwood",
+  "contributors": [],
+  "series": "gruen",
+  "series_number": null,
+  "original_title": "Khaki and Gown: An Autobiography",
+  "original_publication_year": 1941,
+  "isbn": {
+    "paperback": "978-3-67605-311-2",
+    "hardcover": "978-3-67605-312-9",
+    "ebook": "978-3-67605-313-6"
+  },
+  "formats": {},
+  "description": {
+    "short": "Field Marshal William Riddell Birdwood recalls his service in India and South Africa, the landing at Gallipoli and command in France.",
+    "long": "Field Marshal William Riddell Birdwood recalls his service in India and South Africa, the landing at Gallipoli and command in France."
+  },
+  "publisherDescriptionHTML": "<ul><li>Complete text of the first edition of 1941, word for word, without its foreword</li><li>The seventeen plates of the original, fully captioned</li><li>Publisher’s Foreword, About the Author and The Service of the Crown</li><li>Afterword, the concluding essay Birdwood and Churchill, Editorial Note</li></ul><p>First published in 1941, <i>Khaki and Gown</i> is the autobiography of Field-Marshal William Riddell Birdwood, First Baron Birdwood of Anzac and of Totnes, whose military career extended from Victorian India to the supreme command of the Indian Army.</p><p>A cavalry officer of the old imperial service, Birdwood fought upon the North-West Frontier and served under Lord Kitchener in South Africa. During the Great War he commanded the Australian and New Zealand Army Corps at Gallipoli, Australian formations upon the Western Front and, finally, the British Fifth Army.</p><p>Promoted Field-Marshal in 1925, he subsequently became Master of Peterhouse, Cambridge.</p><p>Published during the Second World War, his memoir preserves the professional world of a soldier whose service united the traditions of the Victorian Army with the responsibilities of modern command.</p><p>The original edition carried a foreword by Winston Churchill, who had known Birdwood personally since the South African War.</p><p>The AETERNUS edition includes an historical account of the author, his military formations and principal actions, the honours of the Crown, and a concluding examination of his relations with Churchill and the commanders under whom he served.</p><p>A soldier’s testimony from the last great age of the British Empire.</p><p>GREEN SERIES · AETERNUS</p>",
+  "cover": "/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-william-birdwood-khaki-and-gown/",
+  "authorUrl": "/authors/william-birdwood/",
+  "seriesName": "Green Series",
+  "seriesColor": "#243d2b",
+  "brandOnly": true,
+  "legacy": {
+    "modal": {
+      "metadata": "GREEN SERIES · AETERNUS"
+    }
+  },
+  "provenance": "WRB_001 / PAKET_INGRAM_V9C_20261203 / METADATEN/ingram_ebook.json (SHA-256 15ddb465764c1904a72cfbe81f8b7e3a7bcd3094f29f76a4c157d23660f8de1c)",
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "978-3-67605-311-2",
+      "links": []
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "978-3-67605-312-9",
+      "links": []
+    },
+    {
+      "label": "E-Book",
+      "isbn": "978-3-67605-313-6",
+      "links": []
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "dates": "1860–1933",
   "depth": "expanded",
   "scope": {
-    "de": false,
+    "de": true,
     "en": true,
     "legacyEn": false
   },
@@ -34,9 +34,9 @@
     {
       "id": "STUDY",
       "title": "1914–1918 Online · William Robert Robertson",
-      "url": "https://encyclopedia.1914-1918-online.net/article/robertson-william-robert/",
-      "checked": "2026-10-20",
-      "note": "Institutional biography or collection description; retrieved 20 October 2026"
+      "url": "https://encyclopedia.1914-1918-online.net/article/robertson-william-robert/?format=pdf#page=1",
+      "checked": "2026-12-05",
+      "note": "David R. Woodward, international encyclopedia of the First World War, pp. 1–3. Birth, enlistment, staff service, Western Front strategy and disagreement with Lloyd George."
     },
     {
       "id": "GCVO",
@@ -55,7 +55,8 @@
       "sources": [
         "MEMOIR",
         "KCL",
-        "GAZETTE"
+        "GAZETTE",
+        "STUDY"
       ]
     },
     {
@@ -66,7 +67,8 @@
       "sources": [
         "MEMOIR",
         "KCL",
-        "GAZETTE"
+        "GAZETTE",
+        "STUDY"
       ]
     },
     {
@@ -127,6 +129,28 @@
         "F02",
         "F03"
       ]
+    },
+    "de": {
+      "tagline": "Der Weg aus dem Glied an die Spitze des Generalstabs.",
+      "intro": "William Robert Robertson trat 1877 als einfacher Soldat in die britische Armee ein. Im Ersten Weltkrieg wurde er Chef des Imperial General Staff. Seinen Aufstieg bis zum Feldmarschall hielt er in seinen Erinnerungen fest.",
+      "orientation": "Robertsons Laufbahn führt vom Regimentsdienst in die Auseinandersetzung darüber, wo Großbritannien seine Kräfte im Weltkrieg einsetzen sollte.",
+      "origin": [
+        "Robertson stammte aus Lincolnshire. 1877 trat er in die Kavallerie ein. Aus dem Dienst in der Truppe führte sein Weg über das Offizierspatent in den Stab."
+      ],
+      "career": [
+        "Als Chef des Imperial General Staff wollte Robertson die britischen Kräfte an der Westfront gegen Deutschland konzentrieren. Sein Streit mit David Lloyd George über die Kriegführung legte offen, wie weit der politische Auftrag und das Urteil des Generalstabs auseinandergehen konnten."
+      ],
+      "literature": [
+        "In From Private to Field-Marshal schrieb Robertson über die Jahre, in denen er sich das Handwerk des Offiziers aneignete, und über die Entscheidungen, die er später als Generalstabschef zu vertreten hatte."
+      ],
+      "legacy": "In seinen Erinnerungen lässt sich verfolgen, wie ein Soldat sich das Wissen erwarb, dem er in Fragen der Kriegführung Gewicht beimaß.",
+      "bridge": "From Private to Field-Marshal erschien 1921. Die englische Ausgabe führt durch Robertsons Laufbahn vom Regiment bis in den Generalstab.",
+      "description": "William Robert Robertson trat 1877 als einfacher Soldat in die britische Armee ein. Im Ersten Weltkrieg wurde er Chef des Imperial General Staff. Seinen Aufstieg bis zum Feldmarschall hielt er in seinen Erinnerungen fest.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03"
+      ]
     }
   },
   "image": {
@@ -152,31 +176,39 @@
         "caption": "Elliott & Fry, 1917; colourised",
         "source": "WR_001/05_PARATEXT/WR001_PARATEXT_SATZFASSUNG_V1.json"
       }
-    ]
+    ],
+    "webDerivatives": {
+      "de": {
+        "file": "/assets/images/portrait-william-robertson-1917-web-20261205.webp",
+        "sha256": "92fbd813b8d0883d695cd18c1e0429436195b48217d0d7a5c331c334ef07cc92",
+        "processing": "WebP encoding at the source dimensions, quality 96."
+      }
+    }
   },
   "rank": {
-    "en": "Field Marshal Sir William Robert Robertson, 1st Baronet"
+    "en": "Field Marshal Sir William Robert Robertson, 1st Baronet",
+    "de": "Field Marshal Sir William Robert Robertson, 1st Baronet"
   },
   "timeline": [
     [
       "1877",
       "Enlists as a private soldier",
-      ""
+      "Eintritt in die Armee als einfacher Soldat"
     ],
     [
       "1915–18",
       "Chief of the Imperial General Staff",
-      ""
+      "Chef des britischen Imperial General Staff"
     ],
     [
       "1920",
       "Field marshal",
-      ""
+      "Beförderung zum Feldmarschall"
     ],
     [
       "1921",
       "From Private to Field-Marshal",
-      ""
+      "From Private to Field-Marshal erscheint"
     ]
   ],
   "honours": [
