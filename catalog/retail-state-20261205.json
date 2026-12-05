@@ -1,6 +1,6 @@
 {
   "schema": "AETERNUS_EN_WEBSITE_RETAIL_OBSERVATIONS_V1",
-  "captured_date": "20261205",
+  "captured_date": "2026-12-05",
   "source": "scripts/export-retail-state.cjs from BUCHREGISTER.ndjson; English editions matched by exact ISBN; on sale = any LIVE event, not withdrawn",
   "verified_asins": [
     "3676050304",
