@@ -19,11 +19,27 @@ module.exports = [
     "slug": "editorial-method",
     "title": "The source comes first.",
     "kicker": "Editorial method",
-    "description": "How AETERNUS approaches historical works and new editions.",
+    "description": "How AETERNUS approaches historical works and new editions: first editions, page-by-page reading, recorded corrections and a publisher’s apparatus written for each book.",
     "sections": [
       {
         "heading": "Begin with the original.",
         "text": "The content, meaning and historical character of a work guide the edition. We state whether an edition preserves the original language, presents a translation or renews older language and syntax for today’s readers."
+      },
+      {
+        "heading": "Start from the first edition.",
+        "text": "Each edition is built on a named source, as a rule the first edition. We obtain page images of the printed original from libraries and archives and keep them beside the text throughout the work. Where a copy is damaged or incomplete, we compare it with a second copy before deciding a reading."
+      },
+      {
+        "heading": "Read every page, more than once.",
+        "text": "Old type, faded ink and worn pages make errors easy. Every text is therefore read several times, independently, and the readings are compared word by word. Wherever they disagree, the decision is made at the image of the printed page. Numbers, names, dates, punctuation, footnote marks and index entries are checked against the original in the same way. A book goes to print only when the text and the page images agree."
+      },
+      {
+        "heading": "Corrections on record.",
+        "text": "Obvious misprints of the source are corrected. Every departure from the original, every correction and every restored passage is listed in the Editorial Note at the back of the book, so that readers can see exactly what the edition changes and what it keeps."
+      },
+      {
+        "heading": "Plates, maps and the printed page.",
+        "text": "Illustrations are restored from the best surviving copies for sharp reproduction in print. Maps that can no longer be read are redrawn on the geometry of the original and named as such. Each edition is newly typeset in the house design of its series and checked page by page in proof before release. Picture sources are listed in the picture credits."
       },
       {
         "heading": "Renew the language. Preserve the meaning.",
@@ -31,7 +47,7 @@ module.exports = [
       },
       {
         "heading": "Keep the voices distinct.",
-        "text": "Introductions, notes and contextual material accompany the author’s work. The publisher’s contribution remains distinct from the original text."
+        "text": "Introductions, notes and contextual material accompany the author’s work. Prefaces, author profiles, glossaries, plate captions and notes are written for each edition by the publisher, and their facts are checked against archives and reference works. The publisher’s contribution remains distinct from the original text."
       },
       {
         "heading": "Look inside each edition.",
