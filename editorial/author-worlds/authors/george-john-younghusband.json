@@ -1,0 +1,220 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "george-john-younghusband",
+  "name": "George John Younghusband",
+  "dates": "1859–1944",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "AIM",
+      "title": "AIM25 · Sir Francis Edward and Sir George John Younghusband",
+      "url": "https://atom.aim25.com/index.php/younghusband-sir-francis-edward-1863-1942-and-sir-george-john-1859-1944-2",
+      "note": "Distinct service histories, Afghan service, Chitral, South Africa, division command and retirement.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "CINII",
+      "title": "CiNii Books · Indian Frontier Warfare",
+      "url": "https://ci.nii.ac.jp/ncid/BA47332132?l=en",
+      "note": "Catalogues George John Younghusband as author of Indian Frontier Warfare.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BOOK",
+      "title": "CiNii Books · Indian Frontier Warfare (1898)",
+      "url": "https://ci.nii.ac.jp/ncid/BA47332132?l=en",
+      "note": "Bibliographic catalogue record for the title, year and identified author.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "George John Younghusband lived from 1859 to 1944. He was the elder brother of Francis Edward Younghusband.",
+      "sources": [
+        "AIM"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He joined the Army in 1878 and served in Afghanistan, Sudan, Burma and the North-West Frontier.",
+      "sources": [
+        "AIM"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served in the Chitral Relief Force in 1895.",
+      "sources": [
+        "AIM"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "George John Younghusband wrote Indian Frontier Warfare, published in 1898.",
+      "sources": [
+        "CINII",
+        "BOOK"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He commanded a division of the Indian Army in 1916 and retired in 1917.",
+      "sources": [
+        "AIM"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Der ältere Younghusband und der Dienst an der indischen Grenze.",
+      "intro": "George John Younghusband diente in der britisch-indischen Armee. Die Erfahrungen, die er in Afghanistan, Burma und an der Nordwestgrenze sammelte, stehen hinter seinen Büchern über diesen Dienst.",
+      "orientation": "Indian Frontier Warfare blickt auf die Gelände- und Versorgungsfragen, die sich bei Feldzügen in den Gebirgen an der Grenze stellten.",
+      "origin": [
+        "George John Younghusband wurde 1859 geboren. 1878 trat er in die Armee ein. Sein jüngerer Bruder Francis Edward ging einen eigenen militärischen und politischen Weg."
+      ],
+      "career": [
+        "Younghusband diente in Afghanistan, im Sudan und in Burma. 1895 gehörte er zur Entsatztruppe von Chitral. Im Ersten Weltkrieg befehligte er eine Division der indischen Armee, bevor er 1917 in den Ruhestand trat."
+      ],
+      "literature": [
+        "Indian Frontier Warfare erschien 1898 unter George John Younghusbands Namen. Die gemeinsam geführte Autorenwelt im Verlag verzeichnet die Laufbahnen beider Brüder."
+      ],
+      "legacy": "Das Buch hält fest, was ein Offizier aus früheren Grenzfeldzügen für den Dienst seiner Zeit ableitete.",
+      "bridge": "Indian Frontier Warfare gehört zu George John Younghusbands Schriften über die Nordwestgrenze.",
+      "description": "George John Younghusband diente in der britisch-indischen Armee. Die Erfahrungen, die er in Afghanistan, Burma und an der Nordwestgrenze sammelte, stehen hinter seinen Büchern über diesen Dienst.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "The elder Younghusband and the Indian frontier.",
+      "intro": "George John Younghusband served in the British Indian Army. His books on the frontier drew on the experience of an officer who had served in Afghanistan, Burma and on the North-West Frontier.",
+      "orientation": "Indian Frontier Warfare examines the difficulties of ground and supply that arose when troops moved through the mountain country.",
+      "origin": [
+        "Born in 1859, George John joined the Army in 1878. His younger brother Francis Edward followed a distinct career in military and political service."
+      ],
+      "career": [
+        "George John served in Afghanistan, Sudan and Burma. In 1895 he served with the Chitral Relief Force. He held divisional command in the Indian Army in 1916 and retired in 1917."
+      ],
+      "literature": [
+        "Indian Frontier Warfare appeared in 1898 under George John Younghusband’s name. The publisher’s shared author page records the careers of both brothers."
+      ],
+      "legacy": "The book preserves one officer’s reading of what earlier frontier campaigns could teach the Army of his day.",
+      "bridge": "Indian Frontier Warfare belongs to George John Younghusband’s writing on the North-West Frontier.",
+      "description": "George John Younghusband served in the British Indian Army. His books on the frontier drew on the experience of an officer who had served in Afghanistan, Burma and on the North-West Frontier.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Major-General Sir George John Younghusband",
+    "en": "Major-General Sir George John Younghusband"
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-george-john-younghusband-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_John_Younghusband.png",
+    "artist": "Photographer unidentified",
+    "rights": "Public domain; anonymous portrait published in The Navy and Army Illustrated, 15 February 1902, p. 529.",
+    "provenance": "younghusband-navy-army-1902.png, SHA-256 3d7896d5c6bd190f6c322cdb20d2a1ab1532cfd7d24584366c699662fe3806b8. Colourised master younghusband-gpt-kolorierung-v1.png, SHA-256 22408070529b45669ea1c2c7c46c29e910afda92349cc3d1048ad19b185e569a.",
+    "processing": "GPT image tool colourisation of the identified print witness, then proportional WebP encoding. Colours are interpretative.",
+    "checked": "2026-12-05",
+    "sha256": "71a20641d3da2b0f776037ce29cea97cb2c465f0e88a5771af41ebf4f8e63b1f",
+    "width": 775,
+    "height": 900,
+    "caption": {
+      "de": "George John Younghusband. Aufnahme aus The Navy and Army Illustrated, 1902, digital koloriert.",
+      "en": "George John Younghusband. Portrait published in The Navy and Army Illustrated, 1902, digitally colourised."
+    }
+  },
+  "timeline": [
+    [
+      "1878",
+      "Joins the Army",
+      "Eintritt in die Armee"
+    ],
+    [
+      "1895",
+      "Chitral Relief Force",
+      "Entsatztruppe von Chitral"
+    ],
+    [
+      "1898",
+      "Indian Frontier Warfare published",
+      "Indian Frontier Warfare erscheint"
+    ],
+    [
+      "1916",
+      "Divisional command",
+      "Divisionskommando"
+    ],
+    [
+      "1944",
+      "Dies",
+      "Tod"
+    ]
+  ],
+  "connections": [
+    {
+      "slug": "younghusband",
+      "kind": "institutional-context",
+      "sources": [
+        "AIM"
+      ],
+      "de": "Gemeinsame Autorenwelt der Brüder George John und Francis Edward.",
+      "en": "The shared author page for brothers George John and Francis Edward Younghusband."
+    },
+    {
+      "slug": "francis-younghusband",
+      "kind": "institutional-context",
+      "sources": [
+        "AIM"
+      ],
+      "de": "Die eigene Autorenwelt seines Bruders Francis Edward.",
+      "en": "The separate author page of his brother Francis Edward."
+    }
+  ]
+}

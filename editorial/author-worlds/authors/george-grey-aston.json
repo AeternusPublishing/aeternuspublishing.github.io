@@ -1,0 +1,195 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "george-grey-aston",
+  "name": "George Grey Aston",
+  "dates": "1861–1938",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "AIM",
+      "title": "AIM25 · Papers of Major-General Sir George Grey Aston",
+      "url": "https://atom.aim25.com/index.php/aston-maj-gen-sir-george-grey-1861-1938%3Bisad?sf_culture=en",
+      "note": "Service chronology and bibliography. The record distinguishes service, staff work and books.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ODNB",
+      "title": "Oxford Dictionary of National Biography · Sir George Grey Aston",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579445875",
+      "note": "Birth in Cape Colony and family background.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BOOK",
+      "title": "Open Library · Sir George Grey Aston",
+      "url": "https://openlibrary.org/authors/OL159642A/Sir_George_Grey_Aston",
+      "note": "The Duke of Connaught and Strathearn biography, first published in 1929.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Aston was born in Cape Colony in 1861 and died in 1938.",
+      "sources": [
+        "AIM",
+        "ODNB"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He joined the Royal Marine Artillery in 1879 and served in Sudan and South Africa.",
+      "sources": [
+        "AIM"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He worked in naval intelligence and taught fortification at Greenwich.",
+      "sources": [
+        "AIM"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He held senior wartime posts and worked in the War Cabinet secretariat in 1918–19.",
+      "sources": [
+        "AIM"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He published Sea, Land and Air Strategy in 1914, Memories of a Marine in 1919 and his biography of the Duke of Connaught in 1929.",
+      "sources": [
+        "AIM",
+        "BOOK"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Marineoffizier schreibt über Menschen und Institutionen des Empire.",
+      "intro": "George Grey Aston diente in der Royal Marine Artillery, arbeitete im Nachrichtendienst und lehrte in Greenwich. Als Autor wandte er sich neben der Strategie auch der Biografie des Duke of Connaught zu.",
+      "orientation": "Land und See beschäftigten Aston im selben Beruf. In seinen Schriften stellt sich die Frage, wie die verschiedenen Teile einer Streitmacht zusammenarbeiten.",
+      "origin": [
+        "Aston wurde 1861 in der Kapkolonie geboren. Er kam über die Westminster School und die Ausbildung in Greenwich 1879 zur Royal Marine Artillery."
+      ],
+      "career": [
+        "Aston diente im Sudan und in Südafrika, arbeitete im Nachrichtendienst der Admiralität und lehrte Befestigungswesen. Gegen Ende des Ersten Weltkriegs arbeitete er im Sekretariat des Kriegskabinetts."
+      ],
+      "literature": [
+        "Sea, Land and Air Strategy erschien 1914, Memories of a Marine 1919. 1929 veröffentlichte Aston seine Biografie des Duke of Connaught and Strathearn."
+      ],
+      "legacy": "Seine Bücher reichen von Fragen der Kriegführung bis zum Leben eines Mannes, dessen öffentlicher Dienst sich über mehrere Teile des Empire erstreckte.",
+      "bridge": "His Royal Highness the Duke of Connaught and Strathearn erschien 1929 als biografische Studie.",
+      "description": "George Grey Aston diente in der Royal Marine Artillery, arbeitete im Nachrichtendienst und lehrte in Greenwich. Als Autor wandte er sich neben der Strategie auch der Biografie des Duke of Connaught zu.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "A Royal Marine writes about the people and institutions of empire.",
+      "intro": "George Grey Aston served in the Royal Marine Artillery, worked in naval intelligence and taught at Greenwich. Alongside his strategic writing he produced a life of the Duke of Connaught.",
+      "orientation": "Aston’s professional life crossed the boundary between the services. His books repeatedly ask how land and sea power work together.",
+      "origin": [
+        "Aston was born in Cape Colony in 1861. He studied at Westminster School and Greenwich before joining the Royal Marine Artillery in 1879."
+      ],
+      "career": [
+        "His service took him to Sudan and South Africa. He also worked in Admiralty intelligence and taught fortification. Near the end of the First World War he joined the War Cabinet secretariat."
+      ],
+      "literature": [
+        "Aston published Sea, Land and Air Strategy in 1914, and Memories of a Marine in 1919. His Royal Highness the Duke of Connaught and Strathearn appeared in 1929."
+      ],
+      "legacy": "His bibliography extends from the practical problems of joint operations to biography and public service.",
+      "bridge": "The 1929 life of the Duke of Connaught and Strathearn brings Aston’s interest in service to a biographical subject.",
+      "description": "George Grey Aston served in the Royal Marine Artillery, worked in naval intelligence and taught at Greenwich. Alongside his strategic writing he produced a life of the Duke of Connaught.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Major-General Sir George Grey Aston",
+    "en": "Major-General Sir George Grey Aston"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "The National Portrait Gallery identifies Aston in a 1928 photograph. The Connaught cover art depicts the subject of Aston’s book."
+  },
+  "timeline": [
+    [
+      "1879",
+      "Joins the Royal Marine Artillery",
+      "Eintritt in die Royal Marine Artillery"
+    ],
+    [
+      "1914",
+      "Sea, Land and Air Strategy published",
+      "Sea, Land and Air Strategy erscheint"
+    ],
+    [
+      "1918–19",
+      "War Cabinet secretariat",
+      "Sekretariat des Kriegskabinetts"
+    ],
+    [
+      "1929",
+      "Biography of the Duke of Connaught published",
+      "Biografie des Duke of Connaught erscheint"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Greenwich",
+        "Aston lehrte am Royal Naval College Befestigungswesen."
+      ],
+      "en": [
+        "Greenwich",
+        "Aston taught fortification at the Royal Naval College."
+      ]
+    }
+  ]
+}

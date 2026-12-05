@@ -1,0 +1,219 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "edmund-allenby",
+  "name": "Edmund Henry Hynman Allenby",
+  "dates": "1861–1936",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "NAM",
+      "title": "National Army Museum · Edmund Allenby",
+      "url": "https://www.nam.ac.uk/explore/edmund-allenby",
+      "note": "Cavalry service, Western Front, Egyptian Expeditionary Force and High Commission.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "OX",
+      "title": "Middle East Centre Archive, St Antony’s College, Oxford · Allenby collection",
+      "url": "https://www.sant.ox.ac.uk/wp-content/uploads/2023/12/gb165-0005-allenby-collection.pdf#page=1",
+      "note": "Service chronology and biographical authority.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "AWM",
+      "title": "Australian War Memorial · General Edmund Henry Hynman Allenby",
+      "url": "https://www.awm.gov.au/collection/P8027",
+      "note": "Life dates and senior appointments.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "RECORD",
+      "title": "A Brief Record of the Advance of the Egyptian Expeditionary Force, Cairo, 1919",
+      "url": "https://archive.org/details/briefrecordofadv00cair",
+      "note": "Original record, compiled from official sources, with Allenby’s despatches.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Allenby lived from 1861 to 1936. He joined the Inniskilling Dragoons.",
+      "sources": [
+        "NAM",
+        "AWM",
+        "OX"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served in South Africa, and commanded cavalry and then the Third Army on the Western Front.",
+      "sources": [
+        "NAM",
+        "OX"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He commanded the Egyptian Expeditionary Force from 1917. His force took Jerusalem in December 1917 and advanced into Syria in 1918.",
+      "sources": [
+        "NAM",
+        "OX"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He became a field marshal in 1919 and served as High Commissioner in Egypt until 1925.",
+      "sources": [
+        "NAM",
+        "AWM"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The 1919 Brief Record is an official compilation from General Headquarters with Allenby’s despatches and a military editor, H. Pirie-Gordon.",
+      "sources": [
+        "RECORD"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Vom Kavalleriekommando an der Westfront zur Egyptian Expeditionary Force.",
+      "intro": "Edmund Henry Hynman Allenby befehligte 1917 und 1918 die Egyptian Expeditionary Force. Seine Depeschen gehören zu dem amtlichen Bericht, den das Hauptquartier 1919 in Kairo veröffentlichte.",
+      "orientation": "Im amtlichen Bericht stehen Allenbys Depeschen neben Karten, Truppenübersichten und den Aufzeichnungen der Dienste, die den Vormarsch ermöglichten.",
+      "origin": [
+        "Allenby wurde 1861 geboren. Seine Offizierslaufbahn begann bei den Inniskilling Dragoons. Er diente in Südafrika und führte im Ersten Weltkrieg zunächst Kavallerie an der Westfront."
+      ],
+      "career": [
+        "Nach dem Kommando über die Third Army übernahm Allenby 1917 die Egyptian Expeditionary Force. Im Dezember fiel Jerusalem. 1918 rückte die Streitmacht bis nach Syrien vor.",
+        "1919 wurde Allenby Feldmarschall. Bis 1925 war er britischer Hochkommissar in Ägypten."
+      ],
+      "literature": [
+        "Der Brief Record ist eine amtliche Zusammenstellung der Egyptian Expeditionary Force. Er enthält Allenbys Depeschen. Für die militärische Redaktion war H. Pirie-Gordon zuständig."
+      ],
+      "legacy": "Allenbys Berichte und die Aufzeichnungen der einzelnen Dienste zeigen denselben Vormarsch aus verschiedenen Ebenen des Hauptquartiers.",
+      "bridge": "A Brief Record of the Advance of the Egyptian Expeditionary Force erschien 1919 in Kairo.",
+      "description": "Edmund Henry Hynman Allenby befehligte 1917 und 1918 die Egyptian Expeditionary Force. Seine Depeschen gehören zu dem amtlichen Bericht, den das Hauptquartier 1919 in Kairo veröffentlichte.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "From a cavalry command in France to the Egyptian Expeditionary Force.",
+      "intro": "Edmund Henry Hynman Allenby commanded the Egyptian Expeditionary Force in 1917 and 1918. His despatches form part of the official record published in Cairo in 1919.",
+      "orientation": "The record places Allenby’s despatches beside maps, formations and the work of the services that sustained the advance.",
+      "origin": [
+        "Allenby was born in 1861 and began his commissioned career in the Inniskilling Dragoons. He served in South Africa and commanded cavalry on the Western Front."
+      ],
+      "career": [
+        "After commanding the Third Army, Allenby took charge of the Egyptian Expeditionary Force in 1917. His force took Jerusalem in December and advanced into Syria in 1918.",
+        "Made field marshal in 1919, he served as High Commissioner in Egypt until 1925."
+      ],
+      "literature": [
+        "The Brief Record was an official compilation of the Egyptian Expeditionary Force. It contains Allenby’s despatches, with Lieutenant-Colonel H. Pirie-Gordon credited as military editor."
+      ],
+      "legacy": "The record preserves both the commander’s account and the documentation of the services on which his operations depended.",
+      "bridge": "A Brief Record of the Advance of the Egyptian Expeditionary Force appeared at Cairo in 1919.",
+      "description": "Edmund Henry Hynman Allenby commanded the Egyptian Expeditionary Force in 1917 and 1918. His despatches form part of the official record published in Cairo in 1919.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Field Marshal Edmund Henry Hynman Allenby, 1st Viscount Allenby",
+    "de": "Field Marshal Edmund Henry Hynman Allenby, 1st Viscount Allenby"
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-edmund-allenby-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Sir_Edmund_Allenby,_Kcb_Art.IWMART1553.jpg",
+    "artist": "James McBey",
+    "provenance": "allenby-mcbey-1918-original.jpg, SHA-256 64684e133ef8f337eaa82df67b3475609b4a0b39635f2c979f8a8740383d3b61.",
+    "rights": "UK Crown copyright expired; the 1918 watercolour is held by the Imperial War Museums (ART 1553).",
+    "checked": "2026-12-05",
+    "processing": "Proportional downsampling and WebP encoding; original framing and colours retained.",
+    "sha256": "4d09c23ed995e03dae917ea1205b9f5aefc671d1ddecbfa340b906e236ad36b1",
+    "width": 627,
+    "height": 800,
+    "caption": {
+      "de": "Edmund Allenby, Aquarell von James McBey, 1918.",
+      "en": "Edmund Allenby, watercolour by James McBey, 1918."
+    }
+  },
+  "timeline": [
+    [
+      "1915",
+      "Third Army command",
+      "Übernimmt die Third Army"
+    ],
+    [
+      "1917",
+      "Egyptian Expeditionary Force",
+      "Kommando über die Egyptian Expeditionary Force"
+    ],
+    [
+      "1919",
+      "Field marshal and High Commissioner",
+      "Feldmarschall und Hochkommissar"
+    ],
+    [
+      "1925",
+      "Leaves the High Commission",
+      "Ende des Hochkommissariats"
+    ]
+  ],
+  "connections": [
+    {
+      "slug": "harry-pirie-gordon",
+      "kind": "institutional-context",
+      "sources": [
+        "RECORD"
+      ],
+      "de": "Militärischer Redakteur des amtlichen Berichts, der Allenbys Depeschen enthält.",
+      "en": "Military editor of the official record that includes Allenby’s despatches."
+    }
+  ]
+}

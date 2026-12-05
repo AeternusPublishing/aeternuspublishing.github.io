@@ -1,7 +1,12 @@
-const { definitions } = require('../../catalog/collections.cjs');
+const { definitions, collectionAuthors } = require('../../catalog/collections.cjs');
 const catalogue = require('./catalogue');
 const english = require('../../catalog/collection-editions-en.json');
 const scott = require('../../catalog/ws001-en.cjs');
+const waveEditions = [
+  ...require('../../catalog/author-wave-books-20261205.json'),
+  require('../../catalog/acy001-en-20261205.json').book,
+  require('../../catalog/wrb001-en-20261205.json'),
+];
 const labels = {
   'geostrategic-works': ['Geostrategische Werke', 'To Command and to Conquer · I. Das strategische Denken des Empire: die Verteidigung Indiens, Persien und Zentralasien.'],
   'indian-operations': ['Indische Operationen', 'To Command and to Conquer · II. Feldzüge der Armee in Indien, vom Rückzug aus Kabul bis Chitral und Tirah.'],
@@ -27,13 +32,20 @@ const views = definitions.filter(c => c.series === 'gruen').map(c => {
     return { id: b.id, title: b.title, author: b.author, url: b.url, language: 'de', publicationStatus: b.pending ? 'forthcoming' : 'published' };
   });
   for (const b of english.books.filter(b => (englishMembership(b.id)?.id || formerIds[b.collection]) === c.id)) books.push({ ...b, language: 'en' });
+  for (const edition of waveEditions) {
+    if (!c.bookIds.includes(edition.id) || books.some(book => book.id === edition.id)) continue;
+    books.push({ id: edition.id, title: edition.title, author: edition.authorName, language: 'en',
+      url: `https://aeternuspublishing.com/books/${edition.id}/`,
+      publicationStatus: edition.availability === 'AVAILABLE' ? 'published' : 'forthcoming' });
+  }
   if (c.id === 'wars-for-the-continent') {
     for (const book of scott.books) books.push({ id: book.id, title: book.title + ' · ' + book.subtitle,
       author: book.authorName, url: 'https://aeternuspublishing.com' + book.url, language: 'en', publicationStatus: 'forthcoming' });
   }
   if (!labels[c.id]) throw new Error(`Missing German collection label: ${c.id}`);
-  return { id: c.id, series: c.series, title: labels[c.id][0], intro: labels[c.id][1], public: c.public && books.length > 0,
-    url: `/sammlungen/gruen/${c.id}/`, englishUrl: `https://aeternuspublishing.com${c.url}`, books,
+  const authors = collectionAuthors(c.id);
+  return { id: c.id, series: c.series, title: labels[c.id][0], intro: labels[c.id][1], public: c.public && (books.length > 0 || authors.length > 0),
+    url: `/sammlungen/gruen/${c.id}/`, englishUrl: `https://aeternuspublishing.com${c.url}`, books, authors,
     published: books.filter(b => b.publicationStatus === 'published'), forthcoming: books.filter(b => b.publicationStatus === 'forthcoming') };
 });
 const bookAssignments = Object.fromEntries(catalogue.books.map(book => {
