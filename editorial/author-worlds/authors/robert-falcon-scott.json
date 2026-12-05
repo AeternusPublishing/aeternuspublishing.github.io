@@ -1,0 +1,209 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "robert-falcon-scott",
+  "name": "Robert Falcon Scott",
+  "dates": "1868–1912",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "RMG",
+      "title": "Royal Museums Greenwich · Captain Robert Falcon Scott",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/captain-robert-falcon-scott",
+      "note": "Naval service, Discovery and Terra Nova, the South Pole and the return journey.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "NPG",
+      "title": "National Portrait Gallery · Robert Falcon Scott",
+      "url": "https://www.npg.org.uk/collections/search/person/mp04011/robert-falcon-scott",
+      "note": "Biographical summary and portraits.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "JOURNAL",
+      "title": "Robert Falcon Scott · Scott’s Last Expedition, vol. I",
+      "url": "https://archive.org/details/scottslastexpedi01scot",
+      "note": "1913 edition of the journals, including the Antarctic journey and scientific work.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Scott was born in 1868 and served in the Royal Navy.",
+      "sources": [
+        "RMG",
+        "NPG"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He led the Discovery expedition of 1901–04.",
+      "sources": [
+        "RMG"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He sailed again in Terra Nova in 1910. His party reached the South Pole in January 1912 after Amundsen.",
+      "sources": [
+        "RMG",
+        "NPG"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Scott and his polar party died on the return journey in 1912.",
+      "sources": [
+        "RMG",
+        "NPG"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Scott’s journals appeared posthumously in Scott’s Last Expedition in 1913.",
+      "sources": [
+        "JOURNAL"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Zwei Reisen in die Antarktis. Ein Tagebuch vom Weg zum Pol.",
+      "intro": "Robert Falcon Scott führte die Discovery- und die Terra-Nova-Expedition. Seine Aufzeichnungen verbinden die Arbeit der Forscher mit dem Alltag der Männer, die auf dem Eis unterwegs waren.",
+      "orientation": "Die Fahrt zum Südpol war nur ein Teil einer Expedition, die zugleich vermessen, beobachten und sammeln sollte.",
+      "origin": [
+        "Scott wurde 1868 geboren und trat früh in die Royal Navy ein. 1901 übernahm er die Führung der Discovery-Expedition."
+      ],
+      "career": [
+        "Scott fuhr 1910 mit der Terra Nova erneut in die Antarktis. Seine Gruppe erreichte im Januar 1912 den Südpol nach Roald Amundsen. Auf dem Rückweg starben alle fünf Männer der Polgruppe."
+      ],
+      "literature": [
+        "Scott’s Last Expedition erschien 1913. Die Tagebuchaufzeichnungen bewahren die Arbeit der Expedition ebenso wie die Folgen der Entscheidungen auf dem Rückweg."
+      ],
+      "legacy": "Der Wechsel zwischen Messung, Marsch und Lager bestimmt den Rhythmus von Scotts Tagebuch.",
+      "bridge": "Scott’s Last Expedition dokumentiert die Terra-Nova-Expedition aus den Aufzeichnungen ihrer Teilnehmer.",
+      "description": "Robert Falcon Scott führte die Discovery- und die Terra-Nova-Expedition. Seine Aufzeichnungen verbinden die Arbeit der Forscher mit dem Alltag der Männer, die auf dem Eis unterwegs waren.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "Two voyages to Antarctica. A journal of the way to the Pole.",
+      "intro": "Robert Falcon Scott led the Discovery and Terra Nova expeditions. His journals set the scientific work beside the daily experience of travel on the ice.",
+      "orientation": "The journey to the South Pole formed part of an expedition that also surveyed, observed and collected.",
+      "origin": [
+        "Born in 1868, Scott entered the Royal Navy young. He took charge of the Discovery expedition in 1901."
+      ],
+      "career": [
+        "In 1910 Scott sailed for Antarctica again in Terra Nova. His party reached the South Pole in January 1912 after Roald Amundsen. All five members of the polar party died on the return journey."
+      ],
+      "literature": [
+        "Scott’s Last Expedition appeared in 1913. The journals preserve the work of the expedition and the decisions made in the final weeks."
+      ],
+      "legacy": "His diary passes repeatedly from measurement and marching to the practical work of making camp.",
+      "bridge": "Scott’s Last Expedition records the Terra Nova expedition through the writings of its members.",
+      "description": "Robert Falcon Scott led the Discovery and Terra Nova expeditions. His journals set the scientific work beside the daily experience of travel on the ice.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Captain Robert Falcon Scott, Royal Navy",
+    "de": "Captain Robert Falcon Scott, Royal Navy"
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-robert-falcon-scott-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Falcon_Scott_by_Daniel_Albert_Wehrschmidt_1905.jpg",
+    "artist": "Daniel Albert Wehrschmidt",
+    "provenance": "scott-wehrschmidt-1905-original.jpg, SHA-256 b3ff33c20d171fa63441f0edfcb7acb243382e66e80c0990c5604b119c122f09.",
+    "rights": "Public domain; faithful reproduction of the 1905 painting, National Portrait Gallery NPG 2079.",
+    "checked": "2026-12-05",
+    "processing": "Proportional downsampling and WebP encoding; original framing and colours retained.",
+    "sha256": "07a2eb8443b2c9828b23dfb626b68f1c8be9cdb0e66490cb87bcddfe4ff2154e",
+    "width": 533,
+    "height": 800,
+    "caption": {
+      "de": "Robert Falcon Scott, gemalt von Daniel Albert Wehrschmidt, 1905.",
+      "en": "Robert Falcon Scott, painted by Daniel Albert Wehrschmidt, 1905."
+    }
+  },
+  "timeline": [
+    [
+      "1901–04",
+      "Discovery expedition",
+      "Discovery-Expedition"
+    ],
+    [
+      "1910",
+      "Terra Nova sails",
+      "Abfahrt der Terra Nova"
+    ],
+    [
+      "1912",
+      "Reaches the South Pole and dies on the return journey",
+      "Erreicht den Südpol und stirbt auf dem Rückweg"
+    ],
+    [
+      "1913",
+      "Scott’s Last Expedition published",
+      "Scott’s Last Expedition erscheint"
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "South Pole",
+        "Reached by Scott’s party in January 1912."
+      ],
+      "de": [
+        "Südpol",
+        "Scotts Gruppe erreichte den Pol im Januar 1912."
+      ]
+    }
+  ]
+}

@@ -10,6 +10,16 @@ const base = id => `/collections/${seriesSlugs[id]}/`;
 const empire = 'to-command-and-to-conquer';
 const northAmerica = 'north-american-theatre';
 
+const authorSlugs = {
+  'geostrategic-works': ['george-nathaniel-curzon'],
+  'indian-operations': ['arthur-campbell-yate', 'leonard-shadwell', 'lionel-james-trotter', 'george-john-younghusband'],
+  'imperial-campaigns': ['william-robertson', 'william-birdwood', 'evelyn-wood', 'george-grey-aston', 'edmund-allenby', 'harry-pirie-gordon'],
+  'civil-war': ['philip-h-sheridan']
+};
+const collectionAuthors = id => (authorSlugs[id] || []).map(slug => ({
+  slug, name: require(`../editorial/author-worlds/authors/${slug}.json`).name
+}));
+
 const lines = [
   {
     series: green, id: empire, title: 'To Command and to Conquer', kicker: 'The British Empire',
@@ -84,9 +94,9 @@ const definitions = [
     intro: 'Expeditions carried out under the flag of the Empire, from the assault on Everest to the hunting grounds of Somaliland.',
     bookIds: ['en-francis-younghusband-the-epic-of-mount-everest-illustrated', 'en-melliss-lion-hunting-in-somali-land-annotated'] },
   // Green Series · The North American Theatre
-  { series: green, line: northAmerica, nr: 'I', id: 'civil-war', title: 'The Civil War', public: true, inPreparation: true,
+  { series: green, line: northAmerica, nr: 'I', id: 'civil-war', title: 'The Civil War', public: true,
     region: '1861 to 1865',
-    intro: 'The heart of this line: the American Civil War in the words of those who fought it. The first editions are in preparation.',
+    intro: 'The American Civil War in the words of those who fought it.',
     bookIds: ['en-philip-h-sheridan-personal-memoirs-volume-i', 'en-philip-h-sheridan-personal-memoirs-volume-ii'] },
   { series: green, line: northAmerica, nr: 'II', id: 'wars-for-the-continent', title: 'Wars for the Continent', public: true,
     region: 'The Revolution · 1812 · Mexico · Cuba 1898',
@@ -250,7 +260,7 @@ function bind(englishBooks, germanBooks, series) {
         url: `https://aeternus-verlag.de${book.url}`, publicationStatus: 'published' };
     });
     if (definition.public && !books.length && !publishedGerman.length && !definition.inPreparation) throw new Error(`Empty public collection: ${definition.id}`);
-    return { ...definition, books, publishedGerman,
+    return { ...definition, books, publishedGerman, authors: collectionAuthors(definition.id),
       publishedBooks: books.filter(book => book.availability === 'AVAILABLE'),
       catalogueBooks: books.filter(book => book.availability !== 'AVAILABLE' && book.hideAvailabilityTeaser),
       forthcomingBooks: books.filter(book => book.availability !== 'AVAILABLE' && !book.hideAvailabilityTeaser) };
@@ -310,4 +320,4 @@ function bind(englishBooks, germanBooks, series) {
   return { collections, lines: boundLines, themes: boundThemes, redirects, bySeries, landingSeries, green: bySeries[green] };
 }
 
-module.exports = { definitions, lines, themes, redirects, seriesSlugs, bind };
+module.exports = { definitions, lines, themes, redirects, seriesSlugs, bind, collectionAuthors };

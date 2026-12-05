@@ -28,5 +28,40 @@
     "slug": "george-nathaniel-curzon",
     "series": "gruen",
     "englishEditions": false
+  },
+  {
+    "slug": "robert-falcon-scott",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "george-grey-aston",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "edward-frederick-knight",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "george-john-younghusband",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "edmund-allenby",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "harry-pirie-gordon",
+    "series": "gruen",
+    "englishEditions": false
+  },
+  {
+    "slug": "william-james",
+    "series": "gruen",
+    "englishEditions": false
   }
 ]

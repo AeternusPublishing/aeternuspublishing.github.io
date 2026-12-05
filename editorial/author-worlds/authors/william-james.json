@@ -1,0 +1,174 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "william-james",
+  "name": "William James",
+  "dates": "† 1827",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "ODNB",
+      "title": "Oxford Dictionary of National Biography · William James, naval historian",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580768615",
+      "note": "Legal practice in Jamaica and pamphlet on naval actions between Britain and the United States.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "UPENN",
+      "title": "University of Pennsylvania · The Online Books Page, James, William, −1827",
+      "url": "https://onlinebooks.library.upenn.edu/webbin/who/James%2C%20William%2C%20-1827",
+      "note": "Distinct author authority record and facsimiles of the Naval History.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "CUP",
+      "title": "Cambridge University Press · The Naval History of Great Britain",
+      "url": "https://www.cambridge.org/core/books/the-naval-history-of-great-britain/22BE0E7EB5B2A5F5D81DC14EF601A2E0",
+      "note": "Later edition; the press gives 1780 as birth year. The 1822 bibliographic witness governs the first-edition dating.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "William James was a lawyer and naval historian who died in 1827.",
+      "sources": [
+        "ODNB",
+        "UPENN",
+        "CUP"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He practised in Jamaica from 1801 to 1813, including in the vice-admiralty court.",
+      "sources": [
+        "ODNB"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "His 1816 pamphlet examined British and American frigate actions.",
+      "sources": [
+        "ODNB"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "His Naval History of Great Britain covers the naval wars from 1793 and uses tables to accompany the narrative. An 1822 edition survives.",
+      "sources": [
+        "UPENN"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Birth year",
+      "decision": "Cambridge University Press gives 1780. ODNB and the university bibliography use the death year only. The profile follows the narrower authority form."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Jurist prüft die Zahlen hinter den Seegefechten.",
+      "intro": "William James war Jurist in Jamaika und schrieb später über die britische Marine. In seiner Naval History of Great Britain stehen neben der Erzählung auch Tabellen, anhand derer sich Schiffe und Kräfte vergleichen lassen.",
+      "orientation": "James nahm die Aussagen der am Krieg beteiligten Seiten als Gegenstand der Prüfung. Die Stärke der Besatzungen und die Bewaffnung der Schiffe beeinflussen sein Urteil über die Gefechte.",
+      "origin": [
+        "James arbeitete von 1801 bis 1813 in Jamaika als Anwalt. Zu seiner Praxis gehörte das dortige Vizeadmiralitätsgericht."
+      ],
+      "career": [
+        "1816 veröffentlichte er eine Schrift über die wichtigsten Seegefechte zwischen Großbritannien und den Vereinigten Staaten. Er fragte, welche Unterschiede in Größe, Bewaffnung und Besatzung die Ergebnisse erklären konnten."
+      ],
+      "literature": [
+        "Die Naval History of Great Britain führt vom Kriegsbeginn 1793 durch die folgenden Seekriege. Tabellen und Verzeichnisse begleiten die Darstellung. James starb 1827."
+      ],
+      "legacy": "In der Verbindung von Akten, Tabellen und Gefechtserzählung liegt die Eigenart seines Werks.",
+      "bridge": "The Naval History of Great Britain verbindet die Chronik der britischen Seekriege mit umfangreichen tabellarischen Belegen.",
+      "description": "William James war Jurist in Jamaika und schrieb später über die britische Marine. In seiner Naval History of Great Britain stehen neben der Erzählung auch Tabellen, anhand derer sich Schiffe und Kräfte vergleichen lassen.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ]
+    },
+    "en": {
+      "tagline": "A lawyer examines the numbers behind naval action.",
+      "intro": "William James practised law in Jamaica and later became a naval historian. His Naval History of Great Britain places a narrative of operations alongside tables for comparing ships and strength.",
+      "orientation": "James treated the rival accounts of the belligerents as evidence to be tested. The guns carried by a ship and the men available to serve them mattered to his judgement of the action.",
+      "origin": [
+        "From 1801 to 1813 James practised law in Jamaica, including in the vice-admiralty court."
+      ],
+      "career": [
+        "In 1816 he published a pamphlet on the principal naval actions between Britain and the United States. He compared the dimensions, armament and crews of their frigates."
+      ],
+      "literature": [
+        "The Naval History begins with the war of 1793 and follows the succeeding campaigns at sea. Tables and lists accompany the narrative. James died in 1827."
+      ],
+      "legacy": "His history retains its particular character through the combination of documents, figures and accounts of action.",
+      "bridge": "The Naval History of Great Britain joins the chronology of Britain’s naval wars to a substantial tabular record.",
+      "description": "William James practised law in Jamaica and later became a naval historian. His Naval History of Great Britain places a narrative of operations alongside tables for comparing ships and strength.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ]
+    }
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No reliable portrait has been identified for the naval historian. Portraits of the East India Company commodore and the American philosopher depict other people."
+  },
+  "timeline": [
+    [
+      "1801–13",
+      "Legal practice in Jamaica",
+      "Rechtspraxis in Jamaika"
+    ],
+    [
+      "1816",
+      "Pamphlet on British and American naval actions",
+      "Schrift über britisch-amerikanische Seegefechte"
+    ],
+    [
+      "1822",
+      "Early Naval History edition",
+      "Frühe Ausgabe der Naval History"
+    ],
+    [
+      "1827",
+      "Dies",
+      "Tod"
+    ]
+  ]
+}

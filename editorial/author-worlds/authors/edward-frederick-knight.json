@@ -1,0 +1,192 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "edward-frederick-knight",
+  "name": "Edward Frederick Knight",
+  "dates": "1852–1925",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "WEST",
+      "title": "Westminster School Archive · Edward Frederick Knight",
+      "url": "https://collections.westminster.org.uk/index.php/james/term/relatedAuthorities?listLimit=10&listPage=20&onlyDirect=1&page=14&sort=lastUpdated&sortDir=asc",
+      "note": "School biographical register, bar, press assignments and wound at Belmont.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BOOK",
+      "title": "Edward Frederick Knight · Where Three Empires Meet (1893), Central Secretariat Library copy",
+      "url": "https://archive.org/details/india.history.resource.84410",
+      "note": "Title, preface and chapters on Kashmir, Gilgit and Hunza–Nagar.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ATCL",
+      "title": "At the Circulating Library · Edward Frederick Knight",
+      "url": "https://www.victorianresearch.org/atcl/show_author.php?aid=2884",
+      "note": "Bibliographic authority record, lifespan and Times obituary reference.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Knight lived from 1852 to 1925 and trained as a barrister.",
+      "sources": [
+        "WEST",
+        "ATCL"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He travelled in Kashmir and the adjoining mountain regions and reported on the Hunza–Nagar campaign of 1891.",
+      "sources": [
+        "WEST",
+        "BOOK"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Where Three Empires Meet was published in 1893 and describes encounters with the territories of Britain, Russia and China in its preface.",
+      "sources": [
+        "WEST",
+        "BOOK"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Knight worked as a correspondent for The Times and The Morning Post.",
+      "sources": [
+        "WEST"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He was severely wounded at Belmont during the South African War and lost his right arm.",
+      "sources": [
+        "WEST"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Korrespondent folgt den Wegen nach Gilgit.",
+      "intro": "Edward Frederick Knight reiste über Kaschmir und Ladakh in die Grenzregion um Gilgit. Aus der Reise und seiner Beobachtung des Hunza-Nagar-Feldzugs entstand Where Three Empires Meet.",
+      "orientation": "Bei Knight bestimmen Pässe, Träger und Straßen, wie weit Regierung und Heer in die Gebirge hineinreichen.",
+      "origin": [
+        "Knight wurde 1852 geboren und ließ sich zum Anwalt ausbilden. Er arbeitete später als Korrespondent."
+      ],
+      "career": [
+        "1891 berichtete er über die Unternehmung in Hunza und Nagar. Im Südafrikanischen Krieg wurde er bei Belmont schwer verwundet und verlor seinen rechten Arm."
+      ],
+      "literature": [
+        "Where Three Empires Meet erschien 1893. Knight stellt die Schauplätze in den Zusammenhang britischer, russischer und chinesischer Macht und beschreibt zugleich die eigene politische Welt der Bergstaaten."
+      ],
+      "legacy": "Sein Bericht lohnt sich dort, wo die Reisebeobachtung zeigt, aus welchen alltäglichen Lasten Grenzpolitik bestand.",
+      "bridge": "Where Three Empires Meet führt von Kaschmir über die Hochgebirgswege nach Gilgit und in das Gebiet von Hunza und Nagar.",
+      "description": "Edward Frederick Knight reiste über Kaschmir und Ladakh in die Grenzregion um Gilgit. Aus der Reise und seiner Beobachtung des Hunza-Nagar-Feldzugs entstand Where Three Empires Meet.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "A correspondent takes the road to Gilgit.",
+      "intro": "Edward Frederick Knight travelled through Kashmir and Ladakh to the frontier around Gilgit. His journey and his reporting on the Hunza–Nagar campaign supplied the material for Where Three Empires Meet.",
+      "orientation": "Roads, passes and the people obliged to carry loads make imperial geography a practical matter in Knight’s account.",
+      "origin": [
+        "Born in 1852, Knight trained as a barrister before his work as a correspondent."
+      ],
+      "career": [
+        "In 1891 he reported on the Hunza–Nagar campaign. He was later severely wounded at Belmont while covering the South African War and lost his right arm."
+      ],
+      "literature": [
+        "Where Three Empires Meet appeared in 1893. It considers the frontier in relation to Britain, Russia and China and attends to the politics of the mountain states themselves."
+      ],
+      "legacy": "The strength of the book is the way the traveller’s eye makes the burden of frontier government visible.",
+      "bridge": "Where Three Empires Meet leads from Kashmir along mountain roads towards Gilgit, Hunza and Nagar.",
+      "description": "Edward Frederick Knight travelled through Kashmir and Ladakh to the frontier around Gilgit. His journey and his reporting on the Hunza–Nagar campaign supplied the material for Where Three Empires Meet.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "The portrait identified in book production needs a web provenance and derivative check."
+  },
+  "timeline": [
+    [
+      "1891",
+      "Reports on Hunza–Nagar",
+      "Berichtet über Hunza und Nagar"
+    ],
+    [
+      "1893",
+      "Where Three Empires Meet published",
+      "Where Three Empires Meet erscheint"
+    ],
+    [
+      "1899",
+      "Wounded at Belmont",
+      "Verwundung bei Belmont"
+    ],
+    [
+      "1925",
+      "Dies",
+      "Tod"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Gilgit",
+        "Knight folgte der Gebirgsstraße bis zum britischen Vorposten."
+      ],
+      "en": [
+        "Gilgit",
+        "Knight followed the mountain road to the British frontier post."
+      ]
+    }
+  ]
+}

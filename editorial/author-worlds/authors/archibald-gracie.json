@@ -178,8 +178,21 @@
     "en": "Colonel Archibald Gracie"
   },
   "image": {
-    "status": "not-available",
-    "reason": "The first edition identifies Gracie’s frontispiece. A colour web version remains to be verified."
+    "status": "verified",
+    "file": "/assets/images/portrait-archibald-gracie-20261205.webp",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/67584/pg67584-images.html",
+    "artist": "Photographer unidentified",
+    "rights": "Public domain; the original photograph was published as the frontispiece of Mitchell Kennerley’s 1913 first edition.",
+    "provenance": "T01_IA_0006.jp2, SHA-256 4b0a193c029d2d6f0e451c357b76f7ec53160f9059e216cdd9f2986611d91af6. Colourised master gracie-gpt-kolorierung-v1.png, SHA-256 f2b7203d4d294e29f3c8f641030e3cda31f08a0cb4625d424c1d5582a5194e89.",
+    "processing": "GPT image tool colourisation of the identified print witness, then proportional WebP encoding. Colours are interpretative.",
+    "checked": "2026-12-05",
+    "sha256": "f471ecc562200ab4ceba8ba1843275a3357f105d954c06e475e8b53875ee2c1b",
+    "width": 618,
+    "height": 900,
+    "caption": {
+      "de": "Colonel Archibald Gracie. Frontispiz der Erstausgabe von 1913, digital koloriert.",
+      "en": "Colonel Archibald Gracie. Frontispiece of the 1913 first edition, digitally colourised."
+    }
   },
   "timeline": [
     [

@@ -1,0 +1,178 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "harry-pirie-gordon",
+  "name": "Charles Harry Clinton Pirie-Gordon",
+  "dates": "1883–1969",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "STUDY",
+      "title": "The Military Orders, vol. VII · Study of Harry Pirie-Gordon",
+      "url": "https://prussia.online/Data/Book/pi/piety-pugnacity-and-property/Piety%2C%20Pugnacity%20and%20Property%20%282020%29%2C%20OCR.pdf#page=318",
+      "note": "Full name, background, education and interests in the medieval orders.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "RECORD",
+      "title": "A Brief Record of the Advance of the Egyptian Expeditionary Force, Cairo, 1919",
+      "url": "https://archive.org/details/briefrecordofadv00cair",
+      "note": "Preliminary matter, Lieutenant-Colonel H. Pirie-Gordon credited as military editor.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BIB",
+      "title": "Antiquarian Booksellers’ Association · Description of the 1919 Brief Record",
+      "url": "https://aba.org.uk/assets/catalogues/enquiries%40typeandforme.com/Summer-Misc-proof.pdf#page=25",
+      "note": "Imprint and editorial work at The Palestine News, identity and life years.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Charles Harry Clinton Pirie-Gordon, known as Harry, was born in 1883 and died in 1969.",
+      "sources": [
+        "STUDY",
+        "BIB"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He studied history at Magdalen College, Oxford, with interests in the Crusades and military orders.",
+      "sources": [
+        "STUDY"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He travelled in the Middle East before and during the First World War.",
+      "sources": [
+        "STUDY"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He edited The Palestine News, the newspaper of the Egyptian Expeditionary Force, and is credited as military editor of the 1919 Brief Record.",
+      "sources": [
+        "RECORD",
+        "BIB"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Redakteur ordnet die amtlichen Berichte des Vormarschs.",
+      "intro": "Charles Harry Clinton Pirie-Gordon redigierte The Palestine News. Beim amtlichen Bericht über den Vormarsch der Egyptian Expeditionary Force von 1917 und 1918 zeichnete er als militärischer Redakteur.",
+      "orientation": "Berichte, Karten und Aufstellungen folgen im Brief Record verschiedenen Aufgaben. Pirie-Gordons Arbeit gehört zur Redaktion dieses Materials.",
+      "origin": [
+        "Pirie-Gordon wurde 1883 geboren. Er studierte Geschichte am Magdalen College in Oxford und befasste sich mit den Kreuzzügen und den Ritterorden."
+      ],
+      "career": [
+        "Vor und während des Ersten Weltkriegs reiste er im Nahen Osten. Bei der Egyptian Expeditionary Force redigierte er deren Zeitung The Palestine News."
+      ],
+      "literature": [
+        "Die Kairoer Ausgabe des Brief Record von 1919 nennt ihn Lieutenant-Colonel H. Pirie-Gordon, Military Editor. Die Depeschen im Werk stammen vom Oberbefehlshaber Allenby."
+      ],
+      "legacy": "Die Arbeit am Bericht steht an der Schnittstelle zwischen Presse, Kartografie und amtlicher Überlieferung.",
+      "bridge": "Der Brief Record versammelt die Unterlagen der Egyptian Expeditionary Force in einer amtlichen Veröffentlichung.",
+      "description": "Charles Harry Clinton Pirie-Gordon redigierte The Palestine News. Beim amtlichen Bericht über den Vormarsch der Egyptian Expeditionary Force von 1917 und 1918 zeichnete er als militärischer Redakteur.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ]
+    },
+    "en": {
+      "tagline": "An editor brings the official records of an advance together.",
+      "intro": "Charles Harry Clinton Pirie-Gordon edited The Palestine News. The official record of the Egyptian Expeditionary Force’s advance credits him as military editor.",
+      "orientation": "The Brief Record draws on several kinds of evidence. Its maps, despatches and records of individual services reflect distinct responsibilities.",
+      "origin": [
+        "Pirie-Gordon was born in 1883. He read history at Magdalen College, Oxford, with an interest in the Crusades and military orders."
+      ],
+      "career": [
+        "He travelled in the Middle East before and during the First World War. He was editor of The Palestine News, the newspaper of the Egyptian Expeditionary Force."
+      ],
+      "literature": [
+        "The 1919 Cairo edition of the Brief Record names him as Lieutenant-Colonel H. Pirie-Gordon, Military Editor. Allenby’s despatches are the work of the commander."
+      ],
+      "legacy": "The edition stands at the point where military reporting, mapping and publication met.",
+      "bridge": "The Brief Record brings records written by the Egyptian Expeditionary Force into an official publication.",
+      "description": "Charles Harry Clinton Pirie-Gordon edited The Palestine News. The official record of the Egyptian Expeditionary Force’s advance credits him as military editor.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Lieutenant-Colonel H. Pirie-Gordon, militärischer Redakteur",
+    "en": "Lieutenant-Colonel H. Pirie-Gordon, Military Editor"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No identified, freely licensed portrait of Pirie-Gordon has been established."
+  },
+  "timeline": [
+    [
+      "1883",
+      "Born",
+      "Geburt"
+    ],
+    [
+      "1919",
+      "Military editor of the Brief Record",
+      "Militärischer Redakteur des Brief Record"
+    ],
+    [
+      "1969",
+      "Dies",
+      "Tod"
+    ]
+  ],
+  "connections": [
+    {
+      "slug": "edmund-allenby",
+      "kind": "institutional-context",
+      "sources": [
+        "RECORD"
+      ],
+      "de": "Oberbefehlshaber der Egyptian Expeditionary Force und Verfasser der Depeschen.",
+      "en": "Commander of the Egyptian Expeditionary Force and author of the despatches."
+    }
+  ]
+}
