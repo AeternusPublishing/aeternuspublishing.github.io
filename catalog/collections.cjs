@@ -11,10 +11,11 @@ const empire = 'to-command-and-to-conquer';
 const northAmerica = 'north-american-theatre';
 
 const authorSlugs = {
-  'geostrategic-works': ['george-nathaniel-curzon'],
+  'geostrategic-works': ['george-nathaniel-curzon', 'edward-frederick-knight'],
   'indian-operations': ['arthur-campbell-yate', 'leonard-shadwell', 'lionel-james-trotter', 'george-john-younghusband'],
   'imperial-campaigns': ['william-robertson', 'william-birdwood', 'evelyn-wood', 'george-grey-aston', 'edmund-allenby', 'harry-pirie-gordon'],
-  'civil-war': ['philip-h-sheridan']
+  'civil-war': ['philip-h-sheridan'],
+  'polar-world': ['robert-falcon-scott']
 };
 const collectionAuthors = id => (authorSlugs[id] || []).map(slug => ({
   slug, name: require(`../editorial/author-worlds/authors/${slug}.json`).name
@@ -82,8 +83,8 @@ const definitions = [
     ],
     germanBookIds: ['der-sturz-prempehs'] },
   { series: green, line: empire, nr: 'IV', id: 'polar-world', title: 'The Polar World', public: true,
-    region: 'Arctic Canada · the opening of the North-West Passage',
-    intro: 'The Royal Navy in the Arctic and the long search for the North-West Passage, in the journals of the men who made it.',
+    region: 'Arctic Canada · the North-West Passage · Antarctica',
+    intro: 'Expedition journals take readers from the search for the North-West Passage to the British expeditions in Antarctica.',
     bookIds: ['en-john-franklin-narrative-of-a-journey-to-the-shores-of-the-polar-sea', 'en-robert-mcclure-the-discovery-of-the-north-west-passage'] },
   { series: green, line: empire, nr: 'V', id: 'the-dominions', title: 'The Dominions', public: true,
     region: 'Canada · Australia',

@@ -6147,23 +6147,23 @@
       "title": "From Private to Field-Marshal",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-william-robertson-from-private-to-field-marshal-trade-20261122.jpg",
+      "front_url": "/assets/images/cover-wr001-v22-20261205.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-william-robertson-from-private-to-field-marshal-trade-20261122.jpg",
-          "sha256": "3fab17ab31aa51db6f2804296074a8ea1d8145e3a66686608fe91013beb886ef"
+          "path": "src/assets/images/cover-wr001-v22-20261205.jpg",
+          "sha256": "b9ed50b57d01e2f9681cbd5220fbabd733619030a323f9c09d6952fea1639a1d"
         },
         {
-          "path": "src/assets/images/cover-en-william-robertson-from-private-to-field-marshal-trade-20261122.webp",
-          "sha256": "6a268b25fd696112bb8e64b7ee747229089b92819ae24c33c183ba690cea5a0d"
+          "path": "src/assets/images/cover-wr001-v22-20261205.webp",
+          "sha256": "f55128336d1fe2b39386487800bfebee32ca282db1f2c30013b7116fc8be25b1"
         },
         {
-          "path": "src/assets/images/back-en-william-robertson-from-private-to-field-marshal-trade-20261122.jpg",
-          "sha256": "322f77d1a7280fe13bd84c4ce4d1fb233be01c00bd1df4b5db2ea4ec9645279c"
+          "path": "src/assets/images/back-wr001-v22-20261205.jpg",
+          "sha256": "65e7814b3b94ffd4d3dd57870007954ff77809a21415d95fe951891c9a159d0a"
         },
         {
-          "path": "src/assets/images/back-en-william-robertson-from-private-to-field-marshal-trade-20261122.webp",
-          "sha256": "d83ee3d5fc5b876091f86f99acfe40c0411b20f8fc801b7c1e0e92103abf57ae"
+          "path": "src/assets/images/back-wr001-v22-20261205.webp",
+          "sha256": "d225102914182d43478153c46ce14583a62ed834c698df9e04208af56b46aa93"
         }
       ],
       "formats": [
