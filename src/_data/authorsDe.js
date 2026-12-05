@@ -1869,3 +1869,4 @@ haggard.sisterUrl = 'https://aeternuspublishing.com/authors/henry-rider-haggard/
 haggard.sisterLabel = 'Zu den englischsprachigen Ausgaben';
 
 module.exports.push(require('../../catalog/cd001-author-r9-20261026.cjs').de);
+module.exports.push(require('../../catalog/acy001-author-de.cjs'));
