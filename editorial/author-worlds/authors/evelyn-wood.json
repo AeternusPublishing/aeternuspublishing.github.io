@@ -1,0 +1,252 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "evelyn-wood",
+  "name": "Henry Evelyn Wood",
+  "dates": "1838–1919",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "NAM",
+      "title": "National Army Museum · Colonel Sir Henry Evelyn Wood VC, c. 1880",
+      "url": "https://collection.nam.ac.uk/detail.php?acc=1951-04-22-36",
+      "note": "Careers in the Royal Navy and Army, Victoria Cross, campaigns and field marshalship.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "NPG",
+      "title": "National Portrait Gallery · Sir (Henry) Evelyn Wood",
+      "url": "https://www.npg.org.uk/collections/search/person/mp04911/sir-henry-evelyn-wood",
+      "note": "Identity, lifespan and year of the Victoria Cross.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "WOOD",
+      "title": "Evelyn Wood · From Midshipman to Field Marshal, vol. I",
+      "url": "https://www.gutenberg.org/files/61812/61812-h/61812-h.htm",
+      "note": "Digital transcription of the autobiography, including the first volume and service record.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "VC",
+      "title": "London Gazette, issue 22392, 22 May 1860",
+      "url": "https://www.thegazette.co.uk/London/issue/22392/data.pdf",
+      "note": "Official notice of the Victoria Cross for actions in India.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Henry Evelyn Wood lived from 1838 to 1919 and began his service in the Royal Navy.",
+      "sources": [
+        "NAM",
+        "NPG"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served in the Naval Brigade in the Crimean War, was wounded and transferred to the British Army.",
+      "sources": [
+        "NAM"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Wood was awarded the Victoria Cross for his service in India. The National Portrait Gallery gives 1859; the official notice appeared in 1860.",
+      "sources": [
+        "VC",
+        "NPG"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Wood served with Garnet Wolseley in the Ashanti War of 1873–74 and led the Left Flank Column in the Zulu War of 1879.",
+      "sources": [
+        "NAM"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served in the Transvaal and in Egypt and Sudan, and attained the rank of field marshal in 1903.",
+      "sources": [
+        "NAM"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "The first volume of From Midshipman to Field Marshal covers Wood's early naval service, the Crimea and the first stages of his career in the Army.",
+      "sources": [
+        "WOOD"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Seekadett wird Feldmarschall.",
+      "intro": "Henry Evelyn Wood kam aus der Royal Navy. Im Krimkrieg ging er mit der Naval Brigade an Land. Von der Kavallerie führte sein Weg über Indien und die Feldzüge in Afrika bis zum Feldmarschall.",
+      "orientation": "Die Erinnerungen setzen bei den Lehrjahren eines Seekadetten ein. In den späteren Kapiteln geht es um die Verantwortung eines Offiziers, der Männer und Material über große Entfernungen führen musste.",
+      "origin": [
+        "Wood wurde 1838 geboren und begann seinen Dienst zur See. Nach einer Verwundung auf der Krim wechselte er zu den 13th Light Dragoons."
+      ],
+      "career": [
+        "Für seinen Einsatz in Indien erhielt Wood das Victoria Cross. Im Aschanti-Krieg diente er unter Garnet Wolseley. 1879 führte er im Zulukrieg die linke Kolonne. Weitere Kommandos brachten ihn in den Transvaal, nach Ägypten und in den Sudan.",
+        "Nach Stabs- und Kommandoposten in Großbritannien erreichte Wood 1903 den Rang eines Feldmarschalls."
+      ],
+      "literature": [
+        "From Midshipman to Field Marshal beginnt mit der Seefahrt und Woods Dienst auf der Krim. Der erste Band hält fest, was er beim Übergang vom Schiff in die Kavallerie lernte."
+      ],
+      "legacy": "Woods Rückblick zeigt eine Armee, deren Offiziere zwischen weit auseinanderliegenden Kriegsschauplätzen eingesetzt wurden.",
+      "bridge": "Band I führt von der Ausbildung zur See über die Krim in die frühen Jahre des Heeresdienstes.",
+      "description": "Henry Evelyn Wood kam aus der Royal Navy. Im Krimkrieg ging er mit der Naval Brigade an Land. Von der Kavallerie führte sein Weg über Indien und die Feldzüge in Afrika bis zum Feldmarschall.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "en": {
+      "tagline": "A midshipman’s passage to field marshal.",
+      "intro": "Henry Evelyn Wood came to the British Army from the Royal Navy. He had served ashore in the Crimean War. His cavalry service in India and his commands in Africa led towards the rank of field marshal.",
+      "orientation": "Wood’s autobiography begins with the lessons of a young sailor and ends in the world of the Army’s senior command.",
+      "origin": [
+        "Wood was born in 1838 and entered naval service young. Wounded during the Crimean War, he transferred to the 13th Light Dragoons."
+      ],
+      "career": [
+        "Wood received the Victoria Cross for service in India. He served under Garnet Wolseley in the Ashanti War and commanded the Left Flank Column in the Zulu War of 1879. He served in the Transvaal, Egypt and Sudan.",
+        "After further staff and command appointments in Britain, Wood reached the rank of field marshal in 1903."
+      ],
+      "literature": [
+        "From Midshipman to Field Marshal opens with his naval service and the Crimea. Its first volume traces the steps that took Wood from a ship’s company into the cavalry."
+      ],
+      "legacy": "Wood’s account records a career spent moving between theatres of imperial service and the Army’s institutions at home.",
+      "bridge": "Volume I follows Wood from his apprenticeship at sea to his first years of army service.",
+      "description": "Henry Evelyn Wood came to the British Army from the Royal Navy. He had served ashore in the Crimean War. His cavalry service in India and his commands in Africa led towards the rank of field marshal.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Field Marshal Sir Henry Evelyn Wood",
+    "en": "Field Marshal Sir Henry Evelyn Wood"
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-evelyn-wood-20261205.webp",
+    "sourceUrl": "https://www.npg.org.uk/collections/search/portrait/mw120921/Sir-Henry-Evelyn-Wood",
+    "artist": "Lock & Whitfield",
+    "provenance": "Album portrait identified by NPG Ax17702. Cover artist’s derivative approved on 26 November 2026. Source asset: EW001_COVERMOTIV_BAND_I_KOLORIERT.png, SHA-256 0b24491e75c1a36989f65bc2914c2f4e63de14fd8eeca7a1ee191b8dc38254cc.",
+    "rights": "Historic published portrait (Men of Mark, 1883), public domain. The website uses the publisher-approved AETERNUS colourised cover artwork.",
+    "checked": "2026-12-05",
+    "processing": "Encoded for the website as WebP, with proportional downsampling when needed.",
+    "sha256": "0f58485a8d7bbf42d49bf8f406c551fbd983a86e63c6a99ecc6c6290434fd7a6",
+    "width": 908,
+    "height": 1200,
+    "caption": {
+      "de": "Henry Evelyn Wood, Lock & Whitfield, veröffentlicht 1883. Digital koloriert.",
+      "en": "Henry Evelyn Wood, Lock & Whitfield, published 1883. Digitally colourised."
+    }
+  },
+  "timeline": [
+    [
+      "1838",
+      "Born",
+      "Geburt"
+    ],
+    [
+      "1854–56",
+      "Crimean War and transfer to the Army",
+      "Krimkrieg und Wechsel ins Heer"
+    ],
+    [
+      "1873–74",
+      "Ashanti War",
+      "Aschanti-Krieg"
+    ],
+    [
+      "1879",
+      "Commands a column in the Zulu War",
+      "Kolonnenkommando im Zulukrieg"
+    ],
+    [
+      "1903",
+      "Field marshal",
+      "Beförderung zum Feldmarschall"
+    ],
+    [
+      "1919",
+      "Dies",
+      "Tod"
+    ]
+  ],
+  "honours": [
+    {
+      "name": "Victoria Cross",
+      "year": "gazetted 1860",
+      "category": "decoration",
+      "sources": [
+        "VC"
+      ],
+      "note": {
+        "de": "Bekanntmachung 1860, für Taten in Indien.",
+        "en": "Gazetted in 1860 for actions in India."
+      }
+    }
+  ],
+  "places": [
+    {
+      "de": [
+        "Krim",
+        "Wood diente hier zunächst mit der Naval Brigade."
+      ],
+      "en": [
+        "Crimea",
+        "Wood first served here with the Naval Brigade."
+      ]
+    }
+  ]
+}

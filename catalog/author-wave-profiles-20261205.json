@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "archibald-gracie",
+    "series": "anthrazit",
+    "englishEditions": true
+  },
+  {
+    "slug": "philip-h-sheridan",
+    "series": "gruen",
+    "englishEditions": true
+  },
+  {
+    "slug": "leonard-shadwell",
+    "series": "gruen",
+    "englishEditions": true
+  },
+  {
+    "slug": "lionel-james-trotter",
+    "series": "gruen",
+    "englishEditions": true
+  },
+  {
+    "slug": "evelyn-wood",
+    "series": "gruen",
+    "englishEditions": true
+  },
+  {
+    "slug": "george-nathaniel-curzon",
+    "series": "gruen",
+    "englishEditions": false
+  }
+]

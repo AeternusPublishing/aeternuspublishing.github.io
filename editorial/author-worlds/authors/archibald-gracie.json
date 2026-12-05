@@ -1,0 +1,213 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "archibald-gracie",
+  "name": "Archibald Gracie",
+  "dates": "1858–1912",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "FIRST",
+      "title": "Archibald Gracie · The Truth about the Titanic (1913)",
+      "url": "https://archive.org/details/truthabouttitani00grac",
+      "note": "First edition, Mitchell Kennerley. The author’s narrative and the separate accounts arranged by boat are identified in its contents.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "LOC",
+      "title": "U.S. Copyright Office · Copyright Records Bear Witness to Fascination with Titanic",
+      "url": "https://www.copyright.gov/history/lore/pdfs/201205%20CLore_May2012.pdf#page=1",
+      "note": "Names Gracie as a survivor and his book among the early Titanic works, registered in April 1913.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "BPL",
+      "title": "Brooklyn Public Library · Titanic: A Survivor’s Story",
+      "url": "https://discover.bklynlibrary.org/item?b=11810483",
+      "note": "Catalogue authority form dates Gracie 1858–1912 and links the title to The Truth about the Titanic.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ET",
+      "title": "Encyclopedia Titanica · Colonel Archibald Gracie",
+      "url": "https://www.encyclopedia-titanica.org/titanic-biography/colonel-archibald-gracie.html",
+      "note": "Family background, The Truth About Chickamauga, passage and death. Gives 1859 as birth year.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "LETTER",
+      "title": "Associated Press · Letter written aboard Titanic",
+      "url": "https://apnews.com/article/553f1f51da688913379b0d66d0d9ab3e",
+      "note": "Letter dated 10 April 1912 from the voyage, embarkation at Southampton and account of survival.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Archibald Gracie, a member of the New York Gracie family, wrote The Truth About Chickamauga.",
+      "sources": [
+        "ET"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Gracie embarked at Southampton on 10 April 1912 as a first-class passenger of Titanic.",
+      "sources": [
+        "LETTER",
+        "ET"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He survived the sinking and was taken aboard Carpathia.",
+      "sources": [
+        "LETTER",
+        "ET"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "On his return he wrote an account of the sinking, arranged in part around the separate experiences of the boats.",
+      "sources": [
+        "FIRST",
+        "LETTER"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He died in December 1912. The Truth about the Titanic was published in 1913.",
+      "sources": [
+        "ET",
+        "FIRST",
+        "LOC"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "WIDERSPRUCH",
+      "claim": "Year of birth",
+      "decision": "Library catalogues use 1858. Encyclopedia Titanica gives 1859. The heading follows the library authority form."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Überlebender verfolgt die Wege der Rettungsboote.",
+      "intro": "Archibald Gracie überlebte den Untergang der Titanic. In seinem Buch setzte er die eigene Erinnerung neben die Berichte der Menschen, die in anderen Booten vom Schiff fortkamen.",
+      "orientation": "Auf einem sinkenden Schiff sieht jeder Zeuge nur seinen Ausschnitt. Bei Gracie ergibt sich daraus die Form des Buchs. Auf den eigenen Bericht folgen die Wege der einzelnen Boote.",
+      "origin": [
+        "Gracie entstammte einer New Yorker Familie. Vor der Überfahrt hatte er sich in The Truth About Chickamauga mit einer Schlacht des amerikanischen Bürgerkriegs befasst."
+      ],
+      "career": [
+        "Am 10. April 1912 ging Gracie in Southampton als Passagier erster Klasse an Bord. Nach dem Untergang gelangte er auf ein gekentertes Faltboot. Er wurde schließlich auf die Carpathia gebracht."
+      ],
+      "literature": [
+        "Zurück in New York arbeitete Gracie an seinem Bericht. Er starb im Dezember 1912. Das Buch erschien 1913 bei Mitchell Kennerley."
+      ],
+      "legacy": "Der Wechsel von der eigenen Erinnerung zu den Berichten aus den Booten macht sichtbar, wie verschieden dieselbe Nacht erlebt wurde.",
+      "bridge": "The Truth about the Titanic erzählt von der Überfahrt und dem Untergang aus Gracies Sicht und versammelt weitere Augenzeugenberichte.",
+      "description": "Archibald Gracie überlebte den Untergang der Titanic. In seinem Buch setzte er die eigene Erinnerung neben die Berichte der Menschen, die in anderen Booten vom Schiff fortkamen.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    },
+    "en": {
+      "tagline": "A survivor traces the paths of the boats.",
+      "intro": "Archibald Gracie survived the sinking of Titanic. His book sets what he remembered beside the accounts of passengers who left the ship in other boats.",
+      "orientation": "A witness can see only a part of what happens on a sinking ship. Gracie made that limitation part of the book’s structure, following his own narrative with accounts arranged by boat.",
+      "origin": [
+        "Gracie came from a New York family. Before the voyage he had written The Truth About Chickamauga, a study of a Civil War battle."
+      ],
+      "career": [
+        "On 10 April 1912 Gracie embarked at Southampton as a first-class passenger. He survived on an overturned collapsible after the sinking and was eventually taken aboard Carpathia."
+      ],
+      "literature": [
+        "Gracie wrote his account after returning to New York. He died in December 1912. Mitchell Kennerley published the book in 1913."
+      ],
+      "legacy": "The movement from personal memory to testimony from other boats preserves several distinct experiences of the same night.",
+      "bridge": "The Truth about the Titanic combines Gracie’s narrative with accounts from other survivors.",
+      "description": "Archibald Gracie survived the sinking of Titanic. His book sets what he remembered beside the accounts of passengers who left the ship in other boats.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Colonel Archibald Gracie",
+    "en": "Colonel Archibald Gracie"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "The first edition identifies Gracie’s frontispiece. A colour web version remains to be verified."
+  },
+  "timeline": [
+    [
+      "1912",
+      "Boards Titanic at Southampton, 10 April",
+      "Geht am 10. April in Southampton an Bord der Titanic"
+    ],
+    [
+      "1912",
+      "Survives the sinking in April and dies in December",
+      "Überlebt im April den Untergang und stirbt im Dezember"
+    ],
+    [
+      "1913",
+      "The Truth about the Titanic published",
+      "The Truth about the Titanic erscheint"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Southampton",
+        "Gracie ging hier am 10. April 1912 an Bord."
+      ],
+      "en": [
+        "Southampton",
+        "Gracie embarked here on 10 April 1912."
+      ]
+    }
+  ]
+}

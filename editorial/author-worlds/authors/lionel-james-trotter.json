@@ -1,0 +1,227 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "lionel-james-trotter",
+  "name": "Lionel James Trotter",
+  "dates": "1827–1912",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "editionStatus": "IN_PREPARATION",
+  "sources": [
+    {
+      "id": "BUCKLAND",
+      "title": "C. E. Buckland · Dictionary of Indian Biography, p. 428, Lionel James Trotter",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Dictionary_of_Indian_biography%3B_%28IA_dictionaryofindi00buck%29.pdf#page=445",
+      "note": "Entry on education, service in the Indian Army and published books.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "KARTTUNEN",
+      "title": "Klaus Karttunen · Persons of Indian Studies, Lionel James Trotter",
+      "url": "https://whowaswho-indology.info/5064/trotter-lionel-james/",
+      "note": "Birth in Calcutta, death at Oxford and bibliography. Exact days are not used.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "NLS",
+      "title": "National Library of Scotland · Letters to John Murray, publishers, of Lionel Trotter",
+      "url": "https://manuscripts.nls.uk/repositories/2/archival_objects/19811",
+      "note": "Letters of 1895–1902 on preparation and publication of the Nicholson biography.",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "DIB",
+      "title": "Dictionary of Irish Biography · John Nicholson",
+      "url": "https://www.dib.ie/index.php/biography/nicholson-john-a6208",
+      "note": "Nicholson’s career in Punjab and death after the assault on Delhi.",
+      "checked": "2026-12-05"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Lionel James Trotter was born in Calcutta in 1827 and died in Oxford in 1912.",
+      "sources": [
+        "KARTTUNEN"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He was educated at Charterhouse and Merton College, Oxford, before entering the Indian Army in 1847.",
+      "sources": [
+        "BUCKLAND"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He served in the Punjab campaign at Chilianwala and Gujrat, later in Burma, and commanded at Sabathu during the uprising of 1857.",
+      "sources": [
+        "BUCKLAND"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "He left the Army in 1862. His published subjects included Warren Hastings and Lord Auckland.",
+      "sources": [
+        "BUCKLAND"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "John Murray first published Trotter’s biography of John Nicholson in 1897. The archive preserves letters about the book from 1895 to 1902.",
+      "sources": [
+        "NLS"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "status": "BELEGT",
+      "statement": "Nicholson served in the Punjab and was mortally wounded leading an assault column at Delhi in 1857.",
+      "sources": [
+        "DIB"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "OFFEN",
+      "claim": "Days of birth and death",
+      "decision": "The author heading uses the years supported by the National Library of Scotland."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Editorial reading of the books and their historical setting."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "Editorial prose by AETERNUS."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Ein Offizier schreibt die Geschichte Britisch-Indiens.",
+      "intro": "Lionel James Trotter diente im Punjab und in Burma. Nach dem Ausscheiden aus der Armee machte er die Geschichte des britischen Indien zu seinem Gegenstand.",
+      "orientation": "Trotters Biografie John Nicholsons führt durch die Bezirke des Punjab bis zu den Toren Delhis. Einem Dienstleben folgt sie bereits dort, wo später die Militärgeschichte einsetzt.",
+      "origin": [
+        "Trotter kam 1827 in Kalkutta zur Welt. Er besuchte Charterhouse und Merton College in Oxford und trat 1847 in die indische Armee ein."
+      ],
+      "career": [
+        "Er nahm bei Chilianwala und Gujrat am Punjabfeldzug teil und diente später in Burma. Während des Aufstands von 1857 kommandierte er in Sabathu. 1862 schied er aus der Armee aus."
+      ],
+      "literature": [
+        "Trotter schrieb über Warren Hastings, Lord Auckland und John Nicholson. Die National Library of Scotland bewahrt seine Briefe an John Murray über die Entstehung der Nicholson-Biografie, deren erste Ausgabe 1897 erschien."
+      ],
+      "legacy": "Trotters Bücher verbinden die Chronik von Feldzügen mit dem Blick auf die Beamten und Offiziere, die britische Herrschaft in Indien ausübten.",
+      "bridge": "The Life of John Nicholson, Soldier and Administrator verfolgt Nicholson vom Dienst im Punjab bis zu seiner tödlichen Verwundung beim Sturm auf Delhi.",
+      "description": "Lionel James Trotter diente im Punjab und in Burma. Nach dem Ausscheiden aus der Armee machte er die Geschichte des britischen Indien zu seinem Gegenstand.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    "en": {
+      "tagline": "An officer turns from campaigning to the history of British India.",
+      "intro": "Lionel James Trotter served in the Punjab and Burma. After leaving the Indian Army he wrote histories and biographies of the people who governed and fought there.",
+      "orientation": "His account of John Nicholson follows the officer through districts of the Punjab and on to Delhi. Trotter’s subject is a career that held civil and military office together.",
+      "origin": [
+        "Trotter was born in Calcutta in 1827. He attended Charterhouse and Merton College, Oxford, before entering the Indian Army in 1847."
+      ],
+      "career": [
+        "He served in the Punjab campaign at Chilianwala and Gujrat, and subsequently in Burma. During the uprising of 1857 he commanded at Sabathu. He left the army in 1862."
+      ],
+      "literature": [
+        "Trotter wrote on Warren Hastings, Lord Auckland and John Nicholson. His letters to John Murray about the Nicholson biography are held by the National Library of Scotland. The book first appeared in 1897."
+      ],
+      "legacy": "His books preserve the way a former officer understood the link between campaigning and imperial government.",
+      "bridge": "The Life of John Nicholson, Soldier and Administrator follows Nicholson from the Punjab to the wound he received in the assault on Delhi.",
+      "description": "Lionel James Trotter served in the Punjab and Burma. After leaving the Indian Army he wrote histories and biographies of the people who governed and fought there.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Captain Lionel James Trotter",
+    "de": "Captain Lionel James Trotter"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "The National Library of Scotland catalogues a photograph of Trotter from 1899. A digital copy with an established reuse basis has not been located."
+  },
+  "timeline": [
+    [
+      "1827",
+      "Born in Calcutta",
+      "Geburt in Kalkutta"
+    ],
+    [
+      "1847",
+      "Enters the Indian Army",
+      "Eintritt in die indische Armee"
+    ],
+    [
+      "1857",
+      "Commands at Sabathu",
+      "Kommando in Sabathu"
+    ],
+    [
+      "1862",
+      "Leaves the Indian Army",
+      "Ausscheiden aus der Armee"
+    ],
+    [
+      "1897",
+      "The Life of John Nicholson published",
+      "The Life of John Nicholson erscheint"
+    ],
+    [
+      "1912",
+      "Dies at Oxford",
+      "Tod in Oxford"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Punjab",
+        "Trotter nahm hier 1848 und 1849 am Feldzug teil. Die Region kehrt als Schauplatz seiner Biografie Nicholsons wieder."
+      ],
+      "en": [
+        "Punjab",
+        "Trotter campaigned here in 1848 and 1849. The region also forms much of the setting of his book on Nicholson."
+      ]
+    }
+  ]
+}

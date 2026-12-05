@@ -10546,6 +10546,450 @@
     },
     {
       "site": "en",
+      "id": "en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "language": "en",
+      "url": "/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/",
+      "front_url": "/assets/images/cover-ljs001-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ljs001-20261205.jpg",
+          "sha256": "eb97d9cdb96d5c5765999ae10e4eec7adb1b8349874146c2402dd5e02528318f"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053501",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-350-1",
+              "isbn10": "3676053508",
+              "produkt_id": "LJS_001|en|B1|taschenbuch",
+              "werk_kanon": "LJS_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053518",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-351-8",
+              "isbn10": "3676053516",
+              "produkt_id": "LJS_001|en|B1|hardcover",
+              "werk_kanon": "LJS_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053525",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-352-5",
+              "isbn10": "3676053524",
+              "produkt_id": "LJS_001|en|B1|ebook",
+              "werk_kanon": "LJS_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "PAKET_INGRAM_V17B",
+        "file": "9783676053525_cover.jpg",
+        "sha256": "eb97d9cdb96d5c5765999ae10e4eec7adb1b8349874146c2402dd5e02528318f"
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-lionel-james-trotter-the-life-of-john-nicholson",
+      "language": "en",
+      "url": "/books/en-lionel-james-trotter-the-life-of-john-nicholson/",
+      "front_url": "/assets/images/cover-ljt001-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ljt001-20261205.jpg",
+          "sha256": "511c84883e603bb363ccebe1d0d847f1b1dcdef4b1c9431790c4210971108c55"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053426",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-342-6",
+              "isbn10": "3676053427",
+              "produkt_id": "LJT_LIONEL_JAMES_TROTTER/LJT_001|en|B1|taschenbuch",
+              "werk_kanon": "LJT_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053433",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-343-3",
+              "isbn10": "3676053435",
+              "produkt_id": "LJT_LIONEL_JAMES_TROTTER/LJT_001|en|B1|hardcover",
+              "werk_kanon": "LJT_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053440",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-344-0",
+              "isbn10": "3676053443",
+              "produkt_id": "LJT_LIONEL_JAMES_TROTTER/LJT_001|en|B1|ebook",
+              "werk_kanon": "LJT_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "PAKET_INGRAM_V4",
+        "file": "9783676053440_cover.jpg",
+        "sha256": "511c84883e603bb363ccebe1d0d847f1b1dcdef4b1c9431790c4210971108c55"
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "language": "en",
+      "url": "/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/",
+      "front_url": "/assets/images/cover-ew001-i-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ew001-i-20261205.jpg",
+          "sha256": "6628c0e1846654f5364bc389deb5c74bd73b061b3005a9e74eab6e7cecd68225"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053365",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053365",
+              "isbn10": "3676053362",
+              "produkt_id": "EW_001|en|B1|taschenbuch",
+              "werk_kanon": "EW_001_BAND_1",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN KDP:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053372",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053372",
+              "isbn10": "3676053370",
+              "produkt_id": "EW_001|en|B1|hardcover",
+              "werk_kanon": "EW_001_BAND_1",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053389",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053389",
+              "isbn10": "3676053389",
+              "produkt_id": "EW_001|en|B1|ebook",
+              "werk_kanon": "EW_001_BAND_1",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "KDP:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "EW001_EN_BAND_I",
+        "file": "EBOOK_COVER.jpg",
+        "sha256": "6628c0e1846654f5364bc389deb5c74bd73b061b3005a9e74eab6e7cecd68225"
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-archibald-gracie-the-truth-about-the-titanic",
+      "language": "en",
+      "url": "/books/en-archibald-gracie-the-truth-about-the-titanic/",
+      "front_url": "/assets/images/cover-agr001-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-agr001-20261205.jpg",
+          "sha256": "040a50f400b6e26edd739cbfa58ac7b175dd478119e77b934038518fb6a0586d"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053600",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-360-0",
+              "isbn10": "3676053605",
+              "produkt_id": "AGR_ARCHIBALD_GRACIE/AGR_001|en|B1|taschenbuch",
+              "werk_kanon": "AGR_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053617",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-361-7",
+              "isbn10": "3676053613",
+              "produkt_id": "AGR_ARCHIBALD_GRACIE/AGR_001|en|B1|hardcover",
+              "werk_kanon": "AGR_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053624",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-362-4",
+              "isbn10": "3676053621",
+              "produkt_id": "AGR_ARCHIBALD_GRACIE/AGR_001|en|B1|ebook",
+              "werk_kanon": "AGR_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "UPLOADPAKET_V1_EN_KDP_INGRAM_PB_HC_EBOOK_20261205",
+        "file": "9783676053624_cover.jpg",
+        "sha256": "040a50f400b6e26edd739cbfa58ac7b175dd478119e77b934038518fb6a0586d"
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-philip-h-sheridan-personal-memoirs-volume-i",
+      "language": "en",
+      "url": "/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
+      "front_url": "/assets/images/cover-phs001-i-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-phs001-i-20261205.jpg",
+          "sha256": "f4ede08499b05d27fec79fde7d1d8b6fc8f505e5837a5670eb221668b4795306"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053532",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-353-2",
+              "isbn10": "3676053532",
+              "produkt_id": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001|en|B1|taschenbuch",
+              "werk_kanon": "PHS_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053549",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-354-9",
+              "isbn10": "3676053540",
+              "produkt_id": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001|en|B1|hardcover",
+              "werk_kanon": "PHS_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053556",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-355-6",
+              "isbn10": "3676053559",
+              "produkt_id": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001|en|B1|ebook",
+              "werk_kanon": "PHS_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "PHS001_BI_EPUB_ISBN_9783676053556.epub",
+        "file": "PHS001_BI_approved_epub_cover.jpg",
+        "sha256": "f4ede08499b05d27fec79fde7d1d8b6fc8f505e5837a5670eb221668b4795306"
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "language": "en",
+      "url": "/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
+      "front_url": "/assets/images/cover-phs001-ii-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-phs001-ii-20261205.jpg",
+          "sha256": "8eb481cc0d746f7556c1391274976830af2e4e0b1c84fc892f8d880e94b9523f"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053563",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-356-3",
+              "isbn10": "3676053567",
+              "produkt_id": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001|en|B2|taschenbuch",
+              "werk_kanon": "PHS_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053570",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-357-0",
+              "isbn10": "3676053575",
+              "produkt_id": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001|en|B2|hardcover",
+              "werk_kanon": "PHS_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053587",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-358-7",
+              "isbn10": "3676053583",
+              "produkt_id": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001|en|B2|ebook",
+              "werk_kanon": "PHS_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "OHNE_PLATTFORM:VERGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-05"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "PHS001_BII_EPUB_ISBN_9783676053587.epub",
+        "file": "PHS001_BII_approved_epub_cover.jpg",
+        "sha256": "8eb481cc0d746f7556c1391274976830af2e4e0b1c84fc892f8d880e94b9523f"
+      }
+    },
+    {
+      "site": "en",
       "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "language": "en",
       "url": "/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
