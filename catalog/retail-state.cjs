@@ -16,7 +16,12 @@ function toIsbn10(d13) {
 // Buying routes for one LIVE format. Amazon defaults to amazon.com; the page script switches the
 // marketplace (US/UK/CA/AU). A direct /dp/ link is used only for a verified listing, otherwise an
 // ISBN search, which every marketplace answers.
-function buyRoutes(format, kdp) {
+// Bookshop.org and Barnes & Noble are fed through Ingram: they are offered only for an ISBN with an
+// INGRAM LIVE observation, and Barnes & Noble only when the newest retailer evidence saw it listed
+// (an unlisted ISBN answers with a 404 page there).
+const evidenceFile = fs.readdirSync(__dirname).filter(f => /^retailer-evidence-\d{8}\.json$/.test(f)).sort().pop();
+const bnListed = new Set(evidenceFile ? require('./' + evidenceFile).barnesandnoble_listed.map(isbn) : []);
+function buyRoutes(format, kdp, ingram) {
   const d13 = isbn(format.isbn);
   const ebook = /kindle|e-book/i.test(format.label);
   const d10 = toIsbn10(d13);
@@ -29,9 +34,9 @@ function buyRoutes(format, kdp) {
     isbn13: d13,
     asin: directAsin,
     amazon: directAsin ? `https://www.amazon.com/dp/${directAsin}` : `https://www.amazon.com/s?k=${d13}&i=stripbooks`,
-    others: ebook ? [] : [
+    others: ebook || !ingram ? [] : [
       { label: 'Bookshop.org', url: `https://bookshop.org/search?keywords=${d13}` },
-      { label: 'Barnes & Noble', url: `https://www.barnesandnoble.com/s/${d13}` }
+      ...(bnListed.has(d13) ? [{ label: 'Barnes & Noble', url: `https://www.barnesandnoble.com/s/${d13}` }] : [])
     ]
   };
 }
@@ -131,7 +136,7 @@ function applyOne(book) {
       if (row.seitenzahl && row.produktform !== 'ebook') format.pages = row.seitenzahl;
       const price = usd(ingram) || usd(kdp);
       if (price) format.price_display = price;
-      format.buy = buyRoutes(format, kdp);
+      format.buy = buyRoutes(format, kdp, ingram);
       if (format.buy || format.links.length) delete format.availability_note;
       else format.availability_note = 'Published edition · retailer link under verification.';
       const key = { Paperback: 'paperback', Hardcover: 'hardcover', Kindle: 'ebook', 'Kindle eBook': 'ebook', 'E-Book': 'ebook' }[format.label];
