@@ -1649,7 +1649,8 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
 module.exports.seriesItems.find(series => series.slug === "bernstein").authors.push({
   name: "Arthur Conan Doyle",
   slug: "arthur-conan-doyle",
-  landingUrl: { de: "/autoren/arthur-conan-doyle/", en: "/en/authors/arthur-conan-doyle/" },
+  // Die englische Autorenseite lebt nur auf aeternuspublishing.com; /en/authors/arthur-conan-doyle/ gibt es hier nicht (404, Lagebericht 05.12.2026).
+  landingUrl: { de: "/autoren/arthur-conan-doyle/", en: "https://aeternuspublishing.com/authors/arthur-conan-doyle/" },
   bio: {
     de: "Arthur Conan Doyles historischer Roman The White Company führt durch England, Frankreich und Spanien des 14. Jahrhunderts. Die illustrierte englische AETERNUS-Ausgabe umfasst drei Bände.",
     en: "Arthur Conan Doyle's historical novel The White Company follows its company through fourteenth-century England, France and Spain. The illustrated English AETERNUS edition is arranged in three volumes."
