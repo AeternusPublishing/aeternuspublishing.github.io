@@ -14,7 +14,7 @@
     {
       "id": "WEST",
       "title": "Westminster School Archive · Edward Frederick Knight",
-      "url": "https://collections.westminster.org.uk/index.php/james/term/relatedAuthorities?listLimit=10&listPage=20&onlyDirect=1&page=14&sort=lastUpdated&sortDir=asc",
+      "url": "https://collections.westminster.org.uk/index.php/actor/browse?languages=en&page=165&sort=lastUpdated&sortDir=desc&subject=827",
       "note": "School biographical register, bar, press assignments and wound at Belmont.",
       "checked": "2026-12-05"
     },
@@ -152,8 +152,21 @@
     }
   },
   "image": {
-    "status": "not-available",
-    "reason": "The portrait identified in book production needs a web provenance and derivative check."
+    "status": "verified",
+    "file": "/assets/images/portrait-edward-frederick-knight-20261205.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edward_Frederick_Knight.png",
+    "artist": "Photographer unidentified",
+    "rights": "Public domain; frontispiece of The Awakening of Turkey, J. B. Lippincott Company, Philadelphia, 1909.",
+    "provenance": "Edward_Frederick_Knight_commons.png, SHA-256 2ce03655e310c4f01d7e93626e4344eb0ecea3a36680818cbe638e0502b0f914. Colourised master knight-gpt-kolorierung-v1.png, SHA-256 1e05586a58be6ba8efc62f27008990443a04c2dd0a50a33083166dccd7ba44b2.",
+    "processing": "GPT image tool colourisation of the identified print witness, then proportional WebP encoding. Colours are interpretative.",
+    "checked": "2026-12-05",
+    "sha256": "779901ea0558853bb300fc95e8acbdfbae84d0e5f5edc96129a3edffc96af324",
+    "width": 512,
+    "height": 900,
+    "caption": {
+      "de": "Edward Frederick Knight. Frontispiz von The Awakening of Turkey, 1909, digital koloriert.",
+      "en": "Edward Frederick Knight. Frontispiece of The Awakening of Turkey, 1909, digitally colourised."
+    }
   },
   "timeline": [
     [

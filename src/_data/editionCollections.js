@@ -11,7 +11,7 @@ const labels = {
   'geostrategic-works': ['Geostrategische Werke', 'To Command and to Conquer · I. Das strategische Denken des Empire: die Verteidigung Indiens, Persien und Zentralasien.'],
   'indian-operations': ['Indische Operationen', 'To Command and to Conquer · II. Feldzüge der Armee in Indien, vom Rückzug aus Kabul bis Chitral und Tirah.'],
   'imperial-campaigns': ['Feldzüge des Empire', 'To Command and to Conquer · III. Expeditionskriege jenseits Indiens, von Afrika bis Mesopotamien und Gallipoli.'],
-  'polar-world': ['Die polare Welt', 'To Command and to Conquer · IV. Die Royal Navy in der Arktis und die Suche nach der Nordwestpassage.'],
+  'polar-world': ['Die polare Welt', 'To Command and to Conquer · IV. Die Suche nach der Nordwestpassage und britische Expeditionen in die Antarktis.'],
   'the-dominions': ['Die Dominions', 'To Command and to Conquer · V. Die Dominions des Empire: Kanada und Australien.'],
   'imperial-expeditions': ['Expeditionen des Empire', 'To Command and to Conquer · VI. Expeditionen unter der Flagge des Empire, vom Everest bis Somaliland.'],
   'civil-war': ['Der Bürgerkrieg', 'The North American Theatre · I. Der Amerikanische Bürgerkrieg in den Worten derer, die ihn führten.'],
