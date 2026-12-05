@@ -1,0 +1,91 @@
+{
+  "author": {
+    "slug": "arthur-campbell-yate",
+    "name": "Arthur Campbell Yate",
+    "dates": "1853–1929",
+    "eyebrow": "GREEN SERIES · AETERNUS",
+    "tagline": "A soldier of the Indian frontier who kept the record of a regimental commander.",
+    "intro": "Arthur Campbell Yate served the Indian Army from the Afghan Boundary Commission to the command of a Baluchi regiment, and wrote as he served. In 1900 he published the life of Lieutenant-Colonel John Haughton, who commanded the 36th Sikhs on the Samana and fell at the Shinkamar Pass in January 1898.",
+    "metaDescription": "Arthur Campbell Yate (1853–1929), Indian Army officer, writer on Central Asia and author of the memoir of Lieutenant-Colonel John Haughton of the 36th Sikhs.",
+    "portrait": {
+      "modern": false
+    },
+    "brandOnly": true,
+    "books": []
+  },
+  "book": {
+    "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+    "work_id": "ACY_001",
+    "language": "en",
+    "title": "Lieutenant-Colonel John Haughton",
+    "subtitle": "Commandant of the 36th Sikhs · A Hero of Tirah",
+    "author": "arthur-campbell-yate",
+    "authorName": "Arthur Campbell Yate",
+    "contributors": [],
+    "series": "gruen",
+    "series_number": null,
+    "original_title": "Lieutenant-Colonel John Haughton, Commandant of the 36th Sikhs: A Hero of Tirah. A Memoir",
+    "original_publication_year": 1900,
+    "isbn": {
+      "ebook": "978-3-67605-365-5",
+      "paperback": "978-3-67605-363-1",
+      "hardcover": "978-3-67605-364-8"
+    },
+    "formats": {},
+    "description": {
+      "short": "Yate’s memoir of the officer who commanded the 36th Sikhs on the Samana and in the Tirah Expedition of 1897–1898, with the plates of the original and a historical apparatus.",
+      "long": "Yate’s memoir of the officer who commanded the 36th Sikhs on the Samana and in the Tirah Expedition of 1897–1898, with the plates of the original and a historical apparatus."
+    },
+    "publisherDescriptionHTML": "<ul><li>Complete text of the first edition of 1900, word for word, with plates</li><li>About the Author and The Author’s Record</li><li>The Subject of the Memoir and the Service Record of John Haughton</li><li>The Regiments of John Haughton, The Sikh Military Inheritance and The Honours of the Samana</li><li>Dramatis Personae, Glossary and Note on the Text</li><li>The Officer and the Mountains, an original historical essay</li></ul><p>In September 1897 the mountain country of the North-West Frontier rose against the authority of British India. Upon the Samana Range, a succession of isolated military posts stood between the gathering forces of the Afridis and Orakzais and the settled districts beyond the mountains. Among the officers entrusted with their defence was Lieutenant-Colonel John Haughton.</p><p>At Saragarhi, twenty-one soldiers of his regiment perished in the defence of their post. At Gulistan, their comrades sustained a prolonged siege. During the subsequent expedition into Tirah, the 36th Sikhs repeatedly distinguished themselves in operations whose difficulties demanded the utmost from officers and men. His first campaign would also be his last.</p><p>Drawing upon family papers, private letters, military records and the testimony of fellow officers, Yate follows Haughton from his upbringing and professional education through his service in the British and Indian armies to his death at Shinkamar. Several of the original photographs were taken by Haughton himself.</p><p>This edition reproduces, word for word, the first edition published by John Murray in London in 1900, with its plates, and closes with The Officer and the Mountains, an original essay on command, imperial frontier policy and the country between Afghanistan and the plains of the Indus.</p>",
+    "cover": "/assets/images/cover-acy001-en-20261205.jpg",
+    "publication_date": null,
+    "pricing": {},
+    "availability": "COMING_SOON",
+    "links": {
+      "shop": null,
+      "amazon": null,
+      "ingram": null
+    },
+    "distribution_status": {
+      "own_shop": "NOT_CONFIGURED",
+      "amazon": "UNKNOWN",
+      "ingram": "UNKNOWN",
+      "other": {}
+    },
+    "commerce": {
+      "shopify_product_id": null,
+      "shopify_handle": null
+    },
+    "url": "/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
+    "authorUrl": "/authors/arthur-campbell-yate/",
+    "seriesName": "Green Series",
+    "seriesColor": "#243d2b",
+    "brandOnly": true,
+    "legacy": {
+      "modal": {
+        "metadata": "GREEN SERIES · AETERNUS"
+      }
+    },
+    "provenance": "ACY_001 ENDBAU_V1_20261205 (Buchregister GEBAUT), e-book front cover SHA-256 ec609aebfb8b985844ba4fd87c26e7005b129c84c11591a4f762a8fde3309376; not released, retail not observed live.",
+    "retailer_formats": [
+      {
+        "label": "Paperback",
+        "isbn": "978-3-67605-363-1",
+        "status": "GEBAUT",
+        "links": []
+      },
+      {
+        "label": "Hardcover",
+        "isbn": "978-3-67605-364-8",
+        "status": "GEBAUT",
+        "links": []
+      },
+      {
+        "label": "E-Book",
+        "isbn": "978-3-67605-365-5",
+        "status": "GEBAUT",
+        "links": []
+      }
+    ]
+  }
+}

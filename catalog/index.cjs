@@ -300,6 +300,11 @@ englishBooks.push(require('./pp001-en-20261125.json'));
 // WRB_002: commissioned English author world (QR target); edition card awaits a catalogue entry.
 authorsEn.push(require('./wrb002-author-20261123.cjs'));
 
+// ACY_001: author world (QR target) and edition card; no retailer link until observed live.
+const acy001 = require('./acy001-en-20261205.json');
+authorsEn.push(acy001.author);
+englishBooks.push(acy001.book);
+
 const ggi001 = require('./ggi001-en-20261107.json');
 authorsEn.push(ggi001.author);
 englishBooks.push(ggi001.book);

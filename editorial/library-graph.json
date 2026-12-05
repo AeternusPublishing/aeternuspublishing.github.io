@@ -2464,6 +2464,25 @@
       }
     },
     {
+      "id": "book:en-robert-baden-powell-scouting-for-boys",
+      "type": "book",
+      "label": {
+        "de": "Scouting for Boys (Annotated)",
+        "en": "Scouting for Boys (Annotated)"
+      },
+      "author": "Robert Baden-Powell",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-scouting-for-boys-v24.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-robert-baden-powell-scouting-for-boys/",
+        "en": "https://aeternuspublishing.com/books/en-robert-baden-powell-scouting-for-boys/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Baden-Powell’s 1908 handbook introduces observation, tracking, woodcraft and citizenship through twenty-eight Camp Fire Yarns."
+      }
+    },
+    {
       "id": "book:en-younghusband-the-relief-of-chitral",
       "type": "book",
       "label": {
@@ -2917,6 +2936,25 @@
       "summary": {
         "de": "",
         "en": "Philippe Pinel’s treatise on mental derangement and the government of the Paris hospitals, in the Sheffield translation of 1806, complete and annotated."
+      }
+    },
+    {
+      "id": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+      "type": "book",
+      "label": {
+        "de": "Lieutenant-Colonel John Haughton",
+        "en": "Lieutenant-Colonel John Haughton"
+      },
+      "author": "Arthur Campbell Yate",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-acy001-en-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
+        "en": "https://aeternuspublishing.com/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Yate’s memoir of the officer who commanded the 36th Sikhs on the Samana and in the Tirah Expedition of 1897–1898, with the plates of the original and a historical apparatus."
       }
     },
     {
@@ -3633,6 +3671,14 @@
       }
     },
     {
+      "id": "author:Arthur Campbell Yate",
+      "type": "author",
+      "label": {
+        "de": "Arthur Campbell Yate",
+        "en": "Arthur Campbell Yate"
+      }
+    },
+    {
       "id": "author:George Rutledge Gibson",
       "type": "author",
       "label": {
@@ -4141,6 +4187,11 @@
       "type": "series"
     },
     {
+      "source": "book:en-robert-baden-powell-scouting-for-boys",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
       "source": "book:en-younghusband-the-relief-of-chitral",
       "target": "series:gruen",
       "type": "series"
@@ -4258,6 +4309,11 @@
     {
       "source": "book:en-philippe-pinel-a-treatise-on-insanity",
       "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+      "target": "series:gruen",
       "type": "series"
     },
     {
@@ -5117,6 +5173,11 @@
       "type": "author"
     },
     {
+      "source": "book:en-robert-baden-powell-scouting-for-boys",
+      "target": "author:Robert Baden-Powell",
+      "type": "author"
+    },
+    {
       "source": "book:en-younghusband-the-relief-of-chitral",
       "target": "author:George John Younghusband & Francis Edward Younghusband",
       "type": "author"
@@ -5234,6 +5295,11 @@
     {
       "source": "book:en-philippe-pinel-a-treatise-on-insanity",
       "target": "author:Philippe Pinel",
+      "type": "author"
+    },
+    {
+      "source": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+      "target": "author:Arthur Campbell Yate",
       "type": "author"
     },
     {

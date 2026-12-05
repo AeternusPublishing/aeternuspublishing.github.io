@@ -10468,6 +10468,83 @@
         "sha256": "88420ecd68fd4c5c41e60bdea48352dfcbddad09265f21853d47fc8cdc1a9ea5"
       },
       "primary_isbn13": "9783676050531"
+    },
+    {
+      "site": "en",
+      "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+      "language": "en",
+      "url": "/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
+      "front_url": "/assets/images/cover-acy001-en-20261205.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-acy001-en-20261205.jpg",
+          "sha256": "ec609aebfb8b985844ba4fd87c26e7005b129c84c11591a4f762a8fde3309376"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053631",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "zeile_id": "ACY_001|en|ingram_paperback",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "werk_id": "ACY_001",
+              "status": "GEBAUT",
+              "isbn13": "978-3-67605-363-1",
+              "isbn10": "367605363X",
+              "version": "ENDBAU_V1_20261205",
+              "stand_utc": "2026-12-05T13:11:20Z"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053648",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "zeile_id": "ACY_001|en|ingram_hardcover",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "werk_id": "ACY_001",
+              "status": "GEBAUT",
+              "isbn13": "978-3-67605-364-8",
+              "isbn10": "3676053648",
+              "version": "ENDBAU_V1_20261205",
+              "stand_utc": "2026-12-05T13:11:20Z"
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053655",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "zeile_id": "ACY_001|en|ingram_ebook",
+              "sprache": "en",
+              "produktform": "ebook",
+              "werk_id": "ACY_001",
+              "status": "GEBAUT",
+              "isbn13": "978-3-67605-365-5",
+              "isbn10": "3676053656",
+              "version": "ENDBAU_V1_20261205",
+              "stand_utc": "2026-12-05T13:11:20Z"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "EBOOK_V1 ENDBAU_V1_20261205",
+        "file": "ACY001_EN_EBOOK_DECKEL.jpg",
+        "sha256": "ec609aebfb8b985844ba4fd87c26e7005b129c84c11591a4f762a8fde3309376"
+      }
     }
   ],
   "additional_pages": [
