@@ -37,7 +37,7 @@
       "long": "Yate’s memoir of the officer who commanded the 36th Sikhs on the Samana and in the Tirah Expedition of 1897–1898, with the plates of the original and a historical apparatus."
     },
     "publisherDescriptionHTML": "<ul><li>Complete text of the first edition of 1900, word for word, with plates</li><li>About the Author and The Author’s Record</li><li>The Subject of the Memoir and the Service Record of John Haughton</li><li>The Regiments of John Haughton, The Sikh Military Inheritance and The Honours of the Samana</li><li>Dramatis Personae, Glossary and Note on the Text</li><li>The Officer and the Mountains, an original historical essay</li></ul><p>In September 1897 the mountain country of the North-West Frontier rose against the authority of British India. Upon the Samana Range, a succession of isolated military posts stood between the gathering forces of the Afridis and Orakzais and the settled districts beyond the mountains. Among the officers entrusted with their defence was Lieutenant-Colonel John Haughton.</p><p>At Saragarhi, twenty-one soldiers of his regiment perished in the defence of their post. At Gulistan, their comrades sustained a prolonged siege. During the subsequent expedition into Tirah, the 36th Sikhs repeatedly distinguished themselves in operations whose difficulties demanded the utmost from officers and men. His first campaign would also be his last.</p><p>Drawing upon family papers, private letters, military records and the testimony of fellow officers, Yate follows Haughton from his upbringing and professional education through his service in the British and Indian armies to his death at Shinkamar. Several of the original photographs were taken by Haughton himself.</p><p>This edition reproduces, word for word, the first edition published by John Murray in London in 1900, with its plates, and closes with The Officer and the Mountains, an original essay on command, imperial frontier policy and the country between Afghanistan and the plains of the Indus.</p>",
-    "cover": "/assets/images/cover-acy001-en-20261205.jpg",
+    "cover": "/assets/images/cover-acy001-en-20261205-v2.jpg",
     "publication_date": null,
     "pricing": {},
     "availability": "COMING_SOON",
@@ -66,7 +66,7 @@
         "metadata": "GREEN SERIES · AETERNUS"
       }
     },
-    "provenance": "ACY_001 ENDBAU_V1_20261205 (Buchregister GEBAUT), e-book front cover SHA-256 ec609aebfb8b985844ba4fd87c26e7005b129c84c11591a4f762a8fde3309376; not released, retail not observed live.",
+    "provenance": "ACY_001 ENDBAU_V2_20261205 (Buchregister GEBAUT), e-book front cover SHA-256 75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5; not released, retail not observed live.",
     "retailer_formats": [
       {
         "label": "Paperback",

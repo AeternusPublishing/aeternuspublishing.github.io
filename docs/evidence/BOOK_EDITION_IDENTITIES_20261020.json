@@ -10474,11 +10474,11 @@
       "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "language": "en",
       "url": "/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
-      "front_url": "/assets/images/cover-acy001-en-20261205.jpg",
+      "front_url": "/assets/images/cover-acy001-en-20261205-v2.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-acy001-en-20261205.jpg",
-          "sha256": "ec609aebfb8b985844ba4fd87c26e7005b129c84c11591a4f762a8fde3309376"
+          "path": "src/assets/images/cover-acy001-en-20261205-v2.jpg",
+          "sha256": "75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5"
         }
       ],
       "formats": [
@@ -10541,9 +10541,9 @@
         }
       ],
       "cover_source": {
-        "package": "EBOOK_V1 ENDBAU_V1_20261205",
+        "package": "EBOOK_V1 ENDBAU_V2_20261205",
         "file": "ACY001_EN_EBOOK_DECKEL.jpg",
-        "sha256": "ec609aebfb8b985844ba4fd87c26e7005b129c84c11591a4f762a8fde3309376"
+        "sha256": "75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5"
       }
     }
   ],
