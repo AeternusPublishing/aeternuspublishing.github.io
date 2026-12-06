@@ -146,8 +146,21 @@
     }
   },
   "image": {
-    "status": "not-available",
-    "reason": "No reliable portrait has been identified for the naval historian. Portraits of the East India Company commodore and the American philosopher depict other people."
+    "status": "verified",
+    "file": "/assets/images/portrait-william-james-coloured-20261206.webp",
+    "sourceUrl": "https://www.e-rara.ch/zut/content/pageview/22836762",
+    "artist": "W. Read after W. McCall",
+    "provenance": "ETH-Bibliothek Zürich, e-rara image 22836762, frontispiece to volume I of The Naval History of Great Britain (Richard Bentley, 1837). The plate gives the sitter’s name and is dated 1836. Source scan SHA-256 26064fe567dea6e531f2baafe1a069462ea682cb26c4e0c8457c7d15809ffe92. Native colourisation SHA-256 6c69e420655d38bb19b06fd6b0ab8bde57f86daf3e462ac3f634dabd288de214.",
+    "rights": "Public domain. The engraving was issued in London in 1836. ETH-Bibliothek marks the digitised edition Public Domain Mark. Catalogue: https://www.e-rara.ch/zut/content/titleinfo/22836754",
+    "checked": "2026-12-06",
+    "processing": "Modern GPT colourisation of the historical engraving, with the original plate lettering and margins cropped. Subtle changes to engraved lines and an inferred palette. WebP derivative 800 × 1000 px.",
+    "sha256": "7a2ab07232487c71180f1f294c38116c6bdec851244a04ccffc35752dc2719d1",
+    "width": 800,
+    "height": 1000,
+    "caption": {
+      "de": "William James. Stich von W. Read nach W. McCall, 1836. Ausschnitt aus dem Frontispiz zu Band I, ETH-Bibliothek Zürich. Moderne digitale Kolorierung.",
+      "en": "William James. Engraving by W. Read after W. McCall, 1836. Detail from the frontispiece to volume I, ETH Library Zurich. Modern digital colourisation."
+    }
   },
   "timeline": [
     [
