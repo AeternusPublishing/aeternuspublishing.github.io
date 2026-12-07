@@ -30,9 +30,32 @@ export async function stripeSignature(raw, header, secret, timestamp = Date.now(
 export function createService(env, suppliedProvider, suppliedCatalog = catalog) {
   const db = env.DB;
   const simulation = env.MODE === 'simulation';
-  const provider = suppliedProvider || (!simulation ? providers(env) : null);
-  assert(['simulation','sandbox'].includes(env.MODE), 'Live commerce is disabled', 503);
+  const live = env.MODE === 'production';
+  assert(['simulation','sandbox','production'].includes(env.MODE), 'Unknown commerce mode', 503);
   assert(env.ADMIN_TOKEN?.length >= 32, 'Administrative authentication missing', 503);
+  // Production refuses to start without the seller master data every invoice and confirmation needs.
+  if (live) for (const name of ['SELLER_NAME','SELLER_ADDRESS','OPERATOR_EMAIL','TERMS_URL','WITHDRAWAL_URL'])
+    assert(typeof env[name] === 'string' && env[name].trim(), `Production configuration missing: ${name}`, 503);
+  const provider = suppliedProvider || (!simulation ? providers(env) : null);
+  const keyPattern = live ? /^(sk|rk)_live_/ : /^sk_test_/;
+  const sessionPrefix = live ? 'cs_live_' : 'cs_test_';
+  // Markets are opened one by one by the publisher (LIVE_COUNTRIES); building production opens nothing.
+  const openMarkets = () => live ? String(env.LIVE_COUNTRIES || '').split(',').map(x => x.trim().toUpperCase()).filter(x => readiness.countries[x]) : Object.keys(readiness.countries);
+  const counted = ['PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION','SHIPPED','DELIVERED','REFUND_PENDING'];
+  // Sales limits per market (tax thresholds): SALES_LIMIT_<CC> gross cents in market currency over a rolling 365 days,
+  // optional SALES_LIMIT_COUNT_<CC>. For US the limit applies per state (economic nexus).
+  function marketKey(address) {return address.country_code === 'US' ? `US-${address.state_code}` : address.country_code;}
+  function limits(address) {
+    const gross = env[`SALES_LIMIT_${address.country_code}`], count = env[`SALES_LIMIT_COUNT_${address.country_code}`];
+    return {gross:gross === undefined ? null : Number(gross), count:count === undefined ? null : Number(count)};
+  }
+  async function marketVolume(address) {
+    // Rolling 365 days: never less strict than calendar-year (US states) or 12-month/4-quarter rules (AU, CA).
+    const since = new Date(Date.now() - 365*24*3600*1000).toISOString();
+    const row = await query(`SELECT COALESCE(SUM(json_extract(data,'$.total')),0) AS gross, COUNT(*) AS n FROM orders WHERE status IN (${counted.map(() => '?').join(',')}) AND json_extract(data,'$.address.country_code')=? AND (?='' OR json_extract(data,'$.address.state_code')=?) AND created>=?`,
+      ...counted, address.country_code, address.country_code === 'US' ? address.state_code : '', address.state_code || '', since).first();
+    return {gross:Number(row?.gross || 0), count:Number(row?.n || 0), since};
+  }
   const query = (sql, ...args) => db.prepare(sql).bind(...args);
   async function get(id) {
     const row = await query('SELECT * FROM orders WHERE id=?', id).first();
@@ -40,7 +63,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     return {...row, data:JSON.parse(row.data)};
   }
   const event = (id, kind, data = {}) => query('INSERT INTO events VALUES (?,?,?,?,?)', uuid(), id, now(), kind, JSON.stringify(data));
-  const mail = (order, kind, body) => query('INSERT INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)', uuid(), order.id, now(), kind, order.data.email, JSON.stringify(renderMessage(order,kind,body)));
+  const mail = (order, kind, body) => query('INSERT INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)', uuid(), order.id, now(), kind, order.data.email, JSON.stringify(renderMessage(order,kind,body,env)));
   async function transition(order, status, extra = {}, message = {}) {
     assert(statuses.includes(status), 'Invalid status');
     const result = await query('UPDATE orders SET status=?,data=?,updated=? WHERE id=? AND status=?', status, JSON.stringify({...order.data,...extra}), now(), order.id, order.status).run();
@@ -56,6 +79,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       result[name] = value;
     }
     assert(readiness.countries[result.country_code], 'Country not enabled for testing');
+    assert(openMarkets().includes(result.country_code), 'Direct sales are not open for this country', 409);
     assert(/^\+?[\d\s\-./()]{8,20}$/.test(result.phone_number), 'Phone number required by Lulu');
     assert(!['US','CA','AU'].includes(result.country_code) || /^[A-Z]{2,3}$/.test(result.state_code), 'State/province code required');
     return result;
@@ -85,6 +109,13 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     const merchandise = items.reduce((sum,i) => sum+i.unit*i.quantity,0);
     let costs = {cost_cents:items.reduce((sum,i) => sum+(i.format === 'Hardcover' ? 1500 : 900)*i.quantity,0)+650};
     if (!simulation) costs = await provider.quote(items,shipping,currency,shipping_level);
+    if (costs.cost_currency && costs.cost_currency !== currency) {
+      // Reviewed rate FX_<FROM>_<TO> (units of TO per FROM) plus a safety buffer (default 5 %), always rounded up.
+      const rate = Number(env[`FX_${costs.cost_currency}_${currency}`]), buffer = Number(env.FX_BUFFER_BPS ?? 500);
+      assert(Number.isFinite(rate) && rate > 0 && Number.isInteger(buffer) && buffer >= 0 && buffer <= 5000, 'Reviewed exchange rate missing', 409);
+      costs = {...costs, supplier_cents:costs.cost_cents, cost_cents:Math.ceil(costs.cost_cents * rate * (10000 + buffer) / 10000)};
+    }
+    if (live) assert(env.MAIL_READY === 'true', 'Order confirmation mail not configured', 503);
     // Tax policy must supply explicit reviewed gross shipping/retail prices. Lulu tax is a supplier cost, never retail tax.
     assert(simulation || env.TAX_POLICY_APPROVED === 'true', 'Destination tax policy not approved', 409);
     const delivery = simulation ? 650 : Number(env[`SHIPPING_GROSS_${currency}`]);
@@ -98,9 +129,16 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     const payment_fee = Math.ceil(total * fee_bps / 10000) + fee_fixed;
     const margin = retail_net - costs.cost_cents - payment_fee;
     assert(Number.isSafeInteger(costs.cost_cents) && margin >= Number(env.MIN_MARGIN_CENTS || 100), 'Cost exceeds reviewed margin', 409);
+    const limit = limits(shipping);
+    if (live) assert(Number.isSafeInteger(limit.gross) && limit.gross > 0, 'Market sales limit missing', 409);
+    if (limit.gross !== null || limit.count !== null) {
+      const volume = await marketVolume(shipping);
+      assert(limit.gross === null || volume.gross + total <= limit.gross, 'Market sales limit reached; tax registration review required', 409);
+      assert(limit.count === null || volume.count + 1 <= limit.count, 'Market order count limit reached; tax registration review required', 409);
+    }
     const id = uuid(); const token = uuid()+uuid();
     const data = {email:body.email, language:body.language==='en'?'en':'de', address:shipping, currency, items, shipping_level, merchandise, delivery, total,
-      retail_net, tax_bps, cost:costs.cost_cents, payment_fee, margin, simulation, expires:Date.now()+15*60*1000, provider_quote:costs.raw || null};
+      retail_net, tax_bps, cost:costs.cost_cents, supplier_cost:costs.supplier_cents ?? null, payment_fee, margin, simulation, live, expires:Date.now()+15*60*1000, provider_quote:costs.raw || null};
     await db.batch([query('INSERT INTO orders (id,token,created,updated,status,data) VALUES (?,?,?,?,?,?)',id,token,now(),now(),'QUOTED',JSON.stringify(data)), event(id,'QUOTED')]);
     return {id,token,currency,merchandise,delivery,total,expires:data.expires,simulation};
   }
@@ -114,25 +152,35 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   }
   async function completeCheckout(order, origin) {
     const session = simulation ? {id:`cs_test_${order.id}`,url:`${origin}/shop/?order=${order.id}#status`} : await provider.checkout(order,origin);
-    assert(session.id?.startsWith('cs_test_') && (simulation ? new URL(session.url).origin === origin : new URL(session.url).origin === 'https://checkout.stripe.com'), 'Unexpected checkout response', 502);
+    assert(session.id?.startsWith(sessionPrefix) && (simulation ? new URL(session.url).origin === origin : new URL(session.url).origin === 'https://checkout.stripe.com'), 'Unexpected checkout response', 502);
     await query('UPDATE orders SET session_id=?,data=?,updated=? WHERE id=? AND status=?', session.id,JSON.stringify({...order.data,checkout_url:session.url}),now(),order.id,'PAYMENT_PENDING').run();
     return {url:session.url,simulation};
   }
   async function paid(id, session, eventId) {
     const order = await get(id);
-    assert(session.livemode === false && session.payment_status === 'paid' && session.amount_total === order.data.total && session.currency?.toUpperCase() === order.data.currency && session.id === order.session_id, 'Payment does not match order',409);
+    assert(session.livemode === live && session.payment_status === 'paid' && session.amount_total === order.data.total && session.currency?.toUpperCase() === order.data.currency && session.id === order.session_id, 'Payment does not match order',409);
     assert(session.client_reference_id === order.id, 'Payment reference mismatch',409);
     const exists = await query('SELECT id FROM events WHERE id=?',eventId).first();
     if (exists || order.status !== 'PAYMENT_PENDING') return {duplicate:true};
+    const invoiceNumber = live ? `AET-${new Date().getUTCFullYear()}-${id.slice(0,8).toUpperCase()}` : `TEST-${new Date().getUTCFullYear()}-${id}`;
+    const limit = limits(order.data.address || {});
+    const before = limit.gross ? await marketVolume(order.data.address) : null;
     try {await db.batch([
       query('INSERT INTO events VALUES (?,?,?,?,?)',eventId,id,now(),'PAYMENT_VERIFIED',JSON.stringify({session_id:session.id})),
       query('UPDATE orders SET status=?,data=?,updated=? WHERE id=? AND status=?','PAID',JSON.stringify({...order.data,payment_intent:session.payment_intent}),now(),id,'PAYMENT_PENDING'),
-      query('INSERT INTO documents VALUES (?,?,?,?,?)',uuid(),id,now(),'INVOICE_DRAFT',JSON.stringify({schema_version:1,number:`TEST-${new Date().getUTCFullYear()}-${id}`,legal_status:'DRAFT_NOT_A_TAX_INVOICE',order_id:id,
-        customer:{email:order.data.email,address:order.data.address},currency:order.data.currency,lines:order.data.items.map(i=>({sku:i.sku,isbn:i.isbn,title:i.title,quantity:i.quantity,unit_gross_cents:i.unit,line_gross_cents:i.unit*i.quantity})),shipping_gross_cents:order.data.delivery,total_gross_cents:order.data.total,retail_net_cents:order.data.retail_net,retail_tax_bps:order.data.tax_bps,seller_details_status:'REQUIRES_VERIFIED_LEGAL_MASTER_DATA'})),
-      mail(order,'ORDER_RECEIPT',{order_id:id,total:order.data.total,currency:order.data.currency,simulation})
+      query('INSERT INTO documents VALUES (?,?,?,?,?)',uuid(),id,now(),live?'INVOICE':'INVOICE_DRAFT',JSON.stringify({schema_version:1,number:invoiceNumber,legal_status:live?'INVOICE':'DRAFT_NOT_A_TAX_INVOICE',order_id:id,issued:now(),
+        seller:live?{name:env.SELLER_NAME,address:env.SELLER_ADDRESS,email:env.OPERATOR_EMAIL,phone:env.SELLER_PHONE||null,tax_note:env.SELLER_TAX_NOTE||null}:null,
+        customer:{email:order.data.email,address:order.data.address},currency:order.data.currency,lines:order.data.items.map(i=>({sku:i.sku,isbn:i.isbn,title:i.title,quantity:i.quantity,unit_gross_cents:i.unit,line_gross_cents:i.unit*i.quantity})),shipping_gross_cents:order.data.delivery,total_gross_cents:order.data.total,retail_net_cents:order.data.retail_net,retail_tax_bps:order.data.tax_bps,seller_details_status:live?'FROM_PRODUCTION_CONFIGURATION':'REQUIRES_VERIFIED_LEGAL_MASTER_DATA'})),
+      mail(order,'ORDER_RECEIPT',{order_id:id,total:order.data.total,currency:order.data.currency,simulation,invoice_number:invoiceNumber})
     ]);} catch(error) {
       if ((await get(id)).status !== 'PAYMENT_PENDING') return {duplicate:true};
       throw error;
+    }
+    if (before) {
+      // One operator warning when this payment carries the market across 80 % of its sales limit.
+      const after = await marketVolume(order.data.address), mark = limit.gross * 0.8;
+      if (before.gross < mark && after.gross >= mark) await query('INSERT INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)',uuid(),id,now(),'MARKET_LIMIT_WARNING',env.OPERATOR_EMAIL || readiness.operator_email,
+        JSON.stringify(renderMessage(order,'MARKET_LIMIT_WARNING',{market:marketKey(order.data.address),percent:Math.floor(after.gross*100/limit.gross),gross:after.gross,limit:limit.gross,currency:order.data.currency,count:after.count,since:after.since.slice(0,10)},env))).run();
     }
     return {received:true};
   }
@@ -229,7 +277,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     try {
       const url = new URL(request.url); const path = url.pathname;
       if (simulation) assert(['127.0.0.1','localhost','[::1]'].includes(url.hostname),'Simulation is local only',403);
-      assert(!env.STRIPE_KEY || env.STRIPE_KEY.startsWith('sk_test_'),'Live keys prohibited',503);
+      assert(!env.STRIPE_KEY || keyPattern.test(env.STRIPE_KEY),'Stripe key does not match mode',503);
       if (request.method !== 'GET' && path !== '/api/webhooks/stripe') {
         assert(request.headers.get('Origin') === url.origin,'Same-origin request required',403);
         assert(request.headers.get('Content-Type')?.includes('application/json'),'JSON required',415);
@@ -237,14 +285,15 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       if (path.startsWith('/api/admin/')) {
         assert(safeEqual(request.headers.get('Authorization') || '',`Bearer ${env.ADMIN_TOKEN}`),'Administrative login required',401);
       }
-      if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live_enabled:false,countries:readiness.countries,items:catalog.items.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
+      if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,readiness.countries[c]])),
+        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null}:null,items:catalog.items.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
       if (path === '/api/quote' && request.method === 'POST') return json(await quote(await request.json()),201);
       if (path === '/api/webhooks/stripe' && request.method === 'POST') {
         assert(!simulation,'External webhooks disabled in simulation',403);
         const raw = await request.text(); assert(raw.length <= 128000,'Webhook too large',413);
         await stripeSignature(raw,request.headers.get('Stripe-Signature'),env.STRIPE_WEBHOOK_SECRET);
         const payload = JSON.parse(raw);
-        assert(payload.livemode === false && /^evt_/.test(payload.id || ''),'Live or invalid webhook prohibited',409);
+        assert(payload.livemode === live && /^evt_/.test(payload.id || ''),'Webhook mode mismatch or invalid event',409);
         if (!['checkout.session.completed','checkout.session.async_payment_succeeded'].includes(payload.type)) return json({ignored:true});
         if (payload.data.object.payment_status !== 'paid') return json({awaiting_payment:true});
         return json(await paid(payload.data.object.client_reference_id,payload.data.object,payload.id));
@@ -255,13 +304,15 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
         assert(safeEqual(request.headers.get('X-Order-Token') || '',order.token),'Order access denied',403);
         if (request.method === 'GET' && !customer[2]) return json(publicOrder(order));
         if (request.method === 'POST' && customer[2] === 'checkout') {
-          const body = await request.json(); assert(body.accepted_test === true,'Test acknowledgement required');
+          const body = await request.json();
+          assert(live ? body.accepted_terms === true : body.accepted_test === true, live ? 'Acceptance of the terms required' : 'Test acknowledgement required');
           // Recovery only for Stripe's safely idempotent session creation.
           return json(order.status === 'PAYMENT_PENDING' && !order.data.checkout_url ? await completeCheckout(order,url.origin) : await checkout(order,url.origin));
         }
         if (request.method === 'POST' && customer[2] === 'withdrawal') return json(await withdrawal(order,await request.json()),201);
       }
-      if (path === '/api/admin/readiness' && request.method === 'GET') return json({...readiness,mode:env.MODE,credentials:{stripe:!!env.STRIPE_KEY?.startsWith('sk_test_'),lulu:!!env.LULU_CLIENT_KEY,webhook:!!env.STRIPE_WEBHOOK_SECRET}});
+      if (path === '/api/admin/readiness' && request.method === 'GET') return json({...readiness,mode:env.MODE,open_markets:openMarkets(),mail_ready:env.MAIL_READY === 'true',
+        credentials:{stripe:keyPattern.test(env.STRIPE_KEY || ''),lulu:!!env.LULU_CLIENT_KEY,webhook:!!env.STRIPE_WEBHOOK_SECRET}});
       if (path === '/api/admin/orders' && request.method === 'GET') return json((await query("SELECT orders.*, EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id AND kind='WITHDRAWAL') AS withdrawal_pending FROM orders ORDER BY created DESC LIMIT 500").all()).results.map(o=>({...o,token:undefined,data:JSON.parse(o.data)})));
       if (path === '/api/admin/outbox' && request.method === 'GET') return json((await query('SELECT * FROM outbox ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/requests' && request.method === 'GET') return json((await query('SELECT * FROM requests ORDER BY created DESC LIMIT 500').all()).results);

@@ -1,5 +1,6 @@
 // Lulu request shapes: https://api.lulu.com/api-docs/openapi-specs/openapi_public.yml
-// This module intentionally has no live endpoint or live payment support.
+// MODE=sandbox: Stripe test keys and api.sandbox.lulu.com only.
+// MODE=production: Stripe live keys (sk_live_/rk_live_) and api.lulu.com only. Keys never mix across modes.
 export function cents(value) {
   if (!/^\d+(\.\d{1,2})?$/.test(String(value))) throw new Error('Invalid monetary amount');
   const [whole, fraction = ''] = String(value).split('.');
@@ -12,13 +13,18 @@ async function checked(response) {
   return response.json();
 }
 export function providers(env, fetcher = fetch) {
-  if (env.MODE !== 'sandbox') throw new Error('Sandbox provider mode required');
-  if (env.STRIPE_KEY && !env.STRIPE_KEY.startsWith('sk_test_')) throw new Error('Stripe test key required');
-  const lulu = 'https://api.sandbox.lulu.com';
+  if (!['sandbox','production'].includes(env.MODE)) throw new Error('Sandbox or production provider mode required');
+  const live = env.MODE === 'production';
+  const keyMatches = key => live ? /^(sk|rk)_live_/.test(key || '') : (key || '').startsWith('sk_test_');
+  const keyMessage = live ? 'Stripe live key required' : 'Stripe test key required';
+  if (env.STRIPE_KEY && !keyMatches(env.STRIPE_KEY)) throw new Error(keyMessage);
+  const lulu = live ? 'https://api.lulu.com' : 'https://api.sandbox.lulu.com';
+  // Lulu bills in the account currency (EUR for AETERNUS). The service converts with a reviewed rate.
+  const luluCurrency = requested => env.LULU_ACCOUNT_CURRENCY || requested;
   let access;
   let accessExpires=0;
   async function request(path, body, method = 'POST') {
-    if (!env.LULU_CLIENT_KEY || !env.LULU_CLIENT_SECRET) throw new Error('Lulu sandbox credentials missing');
+    if (!env.LULU_CLIENT_KEY || !env.LULU_CLIENT_SECRET) throw new Error('Lulu credentials missing');
     if (!access || Date.now()>=accessExpires) {
       access = await checked(await fetcher(`${lulu}/auth/realms/glasstree/protocol/openid-connect/token`, {
         method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded',
@@ -33,7 +39,7 @@ export function providers(env, fetcher = fetch) {
       ...(body ? {body:JSON.stringify(body)} : {}), signal:AbortSignal.timeout(25000)}));
   }
   async function stripe(path, body, key) {
-    if (!env.STRIPE_KEY?.startsWith('sk_test_')) throw new Error('Stripe test key required');
+    if (!keyMatches(env.STRIPE_KEY)) throw new Error(keyMessage);
     return checked(await fetcher(`https://api.stripe.com/v1/${path}`, {method:'POST',
       headers:{Authorization:`Bearer ${env.STRIPE_KEY}`, 'Content-Type':'application/x-www-form-urlencoded', 'Idempotency-Key':key},
       body:new URLSearchParams(body), signal:AbortSignal.timeout(25000)}));
@@ -47,12 +53,13 @@ export function providers(env, fetcher = fetch) {
     },
     async quote(items, address, currency, level) {
       const lines = items.map(i => ({page_count:i.pages, pod_package_id:i.package, quantity:i.quantity}));
-      const options = await request('/shipping-options/', {currency, line_items:lines,
+      const billed = luluCurrency(currency);
+      const options = await request('/shipping-options/', {currency:billed, line_items:lines,
         shipping_address:{...address, country:address.country_code, state:address.state_code}});
-      if (!options.some(o => o.level === level && o.currency === currency)) throw new Error('Shipping unavailable in selected currency');
+      if (!options.some(o => o.level === level && o.currency === billed)) throw new Error('Shipping unavailable in selected currency');
       const cost = await request('/print-job-cost-calculations/', {line_items:lines, shipping_address:address, shipping_option:level});
-      if (cost.currency !== currency) throw new Error(`Lulu currency mismatch: requested ${currency}, received ${cost.currency}`);
-      return {cost_cents:cents(cost.total_cost_incl_tax), raw:cost, options};
+      if (cost.currency !== billed) throw new Error(`Lulu currency mismatch: requested ${billed}, received ${cost.currency}`);
+      return {cost_cents:cents(cost.total_cost_incl_tax), cost_currency:billed, raw:cost, options};
     },
     checkout(order, origin) {
       return stripe('checkout/sessions', {
@@ -60,7 +67,8 @@ export function providers(env, fetcher = fetch) {
         'metadata[order_id]':order.id, 'payment_intent_data[metadata][order_id]':order.id,
         'line_items[0][price_data][currency]':order.data.currency.toLowerCase(),
         'line_items[0][price_data][unit_amount]':String(order.data.total),
-        'line_items[0][price_data][product_data][name]':'AETERNUS test order',
+        'line_items[0][price_data][product_data][name]':live ? `AETERNUS order ${order.id.slice(0,8).toUpperCase()}` : 'AETERNUS test order',
+        locale:order.data.language === 'en' ? 'en' : 'de',
         'line_items[0][quantity]':'1',
         success_url:`${origin}/shop/?order=${order.id}#status`, cancel_url:`${origin}/shop/?order=${order.id}#status`
       }, `checkout-${order.id}`);

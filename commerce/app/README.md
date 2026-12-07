@@ -94,3 +94,30 @@ wrangler deploy --dry-run --config commerce/app/wrangler.jsonc
 Der vorhandene internationale Website-Check enthält ältere Katalog-/DE-HTML-Snapshotwerte und schlägt bereits auf dem unveränderten Basisstand fehl. Zusätzlich fehlt auf der bestehenden EN-Atlas-Vorschau der noindex-Marker. Diese Befunde bleiben dokumentiert; keine Snapshotwerte wurden zur Erzeugung eines grünen Tests aktualisiert. Das neue Commerce-Laufzeitsystem verwendet ausschließlich Node-/Web-Standardbibliotheken; es erhält keine Eleventy-Abhängigkeiten. Der vorhandene Website-Build hat beim npm-Audit 12 transitive/direkte Entwicklungsbefunde (5 moderate, 7 high). Kein pauschales `audit fix --force` ausgeführt.
 
 Offizielle Schnittstellen: [Lulu OpenAPI](https://api.lulu.com/api-docs/openapi-specs/openapi_public.yml), [Stripe Checkout](https://docs.stripe.com/api/checkout/sessions/create), [Stripe Webhooks](https://docs.stripe.com/webhooks/signature), [Stripe Refunds](https://docs.stripe.com/refunds), [Cloudflare Access JWT](https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/).
+
+## Verkaufsmodus (MODE=production), Stand 07.12.2026
+
+Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_telefon_verkaufsmodus_bauen_20261207`). Gebaut ist er; **verkauft wird erst, wenn der Verleger einen Markt öffnet.**
+
+- **Konfiguration:** `wrangler.production.jsonc`. Eigener Worker `aeternus-commerce`, eigene D1-Datenbank, Adresse `shop.aeternuspublishing.com`. Schlüssel nur über `wrangler secret put`.
+- **Sperren:**
+  - Der Worker antwortet erst mit `PRODUCTION_DEPLOYMENT_VERIFIED=true`.
+  - Bestellungen nimmt er nur aus Ländern in `LIVE_COUNTRIES` an (leer = keine).
+  - Weitere Voraussetzungen: `MAIL_READY=true`, `TAX_POLICY_APPROVED=true`, geprüfte Versand-, Gebühren- und Kurswerte sowie eine Verkaufsgrenze je Markt.
+  - Ohne Verkäuferstammdaten und Rechtslinks startet der Dienst nicht.
+- **Schlüssel:** In der Produktion gelten nur Live-Schlüssel (`rk_live_`/`sk_live_`) und `api.lulu.com`; Live-Sitzungen (`cs_live_`), `livemode=true` an Zahlung und Webhook. Test und Live mischen sich nie.
+- **Währung:** Lulu rechnet in Kontowährung EUR (`LULU_ACCOUNT_CURRENCY`). Die Kosten werden mit dem hinterlegten Kurs `FX_EUR_<CUR>` plus Puffer `FX_BUFFER_BPS` (Standard 5 %) aufgerundet umgerechnet. Danach greift die Mindestmarge.
+- **Verkaufsgrenzen (Steuerschwellen):**
+  - Gezählt wird der Bruttobetrag je Markt über rollierende 365 Tage, in den USA je Bundesstaat.
+  - Bei 80 % geht eine einmalige Meldung an den Betreiber (Postausgang `MARKET_LIMIT_WARNING`).
+  - Bei 100 % nimmt der Shop in diesem Markt keine Bestellungen mehr an.
+- **Beleg:** Nach bestätigter Zahlung entsteht genau eine Rechnung `AET-<Jahr>-<Kennung>` mit Verkäuferangaben. Dazu kommt eine Bestellbestätigung mit Links zu AGB und Widerrufsbelehrung, Rechnungsnummer und Anschrift.
+- **Druck:** Je Bestellung ein Lulu-Druckauftrag mit Innenteil- und Umschlag-PDF per URL. Vor jedem Druck werden Freigabe und sha256 erneut geprüft. Die automatische Übergabe ist erst mit `AUTO_FULFILLMENT=true` aktiv.
+- **Shop:** Die AGB-Zustimmung ersetzt den Testhinweis, der Knopf heißt „Zahlungspflichtig bestellen“. Verwaltung (`/admin`, `/api/admin`) nur hinter Cloudflare Access und Betreiberschlüssel.
+- **Noch offen vor dem ersten Markt:**
+  - Mailversand aus dem Postausgang
+  - Lulu-Druckdateien und Preise je Titel im Katalog
+  - geprüfte Versandpreise, Gebühren und Kurse
+  - D1 anlegen und den Access-Zugang für die Verwaltung einrichten
+  - Rechtsseiten online
+  - Ende-zu-Ende-Probe mit einer echten Kleinbestellung

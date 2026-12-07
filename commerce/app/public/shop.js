@@ -20,7 +20,7 @@ function render(){
   translate(); const currency=catalog.countries[$('#country').value]; const list=$('#catalog');list.replaceChildren();
   const needle=$('#search').value.toLowerCase();const editionLanguage=$('#edition-language').value;
   const filtered=catalog.items.filter(b=>(editionLanguage==='all'||b.language===editionLanguage)&&`${b.title} ${b.author} ${b.isbn}`.toLowerCase().includes(needle));
-  $('#catalog-count').textContent=`${filtered.length} ${tr('Ausgaben · Alle im Testbetrieb','editions · All in test mode')}`;
+  $('#catalog-count').textContent=`${filtered.length} ${catalog.live?tr('Ausgaben','editions'):tr('Ausgaben · Alle im Testbetrieb','editions · All in test mode')}`;
   $('#more').hidden=filtered.length<=limit;
   for(const b of filtered.slice(0,limit)){
     const card=node('article',undefined,'book'); let art=node('div',undefined,'book-art');
@@ -50,17 +50,20 @@ $('#address').onsubmit=async event=>{event.preventDefault();try{
   quote=await api('/api/quote',{email,language:lang,address:form,items:Object.entries(cart).map(([sku,quantity])=>({sku,quantity}))});
   active=quote.id;sessionStorage.setItem('aeternus-active-order',active);sessionStorage.setItem(`aeternus-order-${active}`,quote.token);
   const area=$('#quote');area.replaceChildren();area.append(node('p',`${tr('Bücher','Books')}: ${money(quote.merchandise,quote.currency)} · ${tr('Versand','Shipping')}: ${money(quote.delivery,quote.currency)}`),node('p',tr('Gesamt: ','Total: ')+money(quote.total,quote.currency),'total'));
-  const label=node('label');const check=node('input');check.type='checkbox';label.append(check,document.createTextNode(tr(' Ich habe verstanden: ausschließlich Testbestellung, keine echte Zahlung.',' I understand: test order only, no real payment.')));
-  const pay=node('button',tr('Testbestellung fortsetzen','Continue test order'),'primary');pay.disabled=true;check.onchange=()=>pay.disabled=!check.checked;
-  pay.onclick=async()=>{pay.disabled=true;try{const result=await api(`/api/orders/${active}/checkout`,{accepted_test:true});location.assign(result.url);}catch(error){message(error);pay.disabled=false;}};
+  const label=node('label');const check=node('input');check.type='checkbox';label.append(check);
+  if(catalog.live){const link=(href,text)=>{const a=node('a',text);a.href=href;a.target='_blank';a.rel='noopener';return a;};
+    label.append(document.createTextNode(tr(' Ich habe die ',' I have read the ')),link(catalog.legal.terms,tr('AGB','terms of sale')),document.createTextNode(tr(' und die ',' and the ')),link(catalog.legal.withdrawal,tr('Widerrufsbelehrung','cancellation policy')),document.createTextNode(tr(' gelesen und akzeptiere die AGB.',' and accept the terms of sale.')));}
+  else label.append(document.createTextNode(tr(' Ich habe verstanden: ausschließlich Testbestellung, keine echte Zahlung.',' I understand: test order only, no real payment.')));
+  const pay=node('button',catalog.live?tr('Zahlungspflichtig bestellen','Order and pay'):tr('Testbestellung fortsetzen','Continue test order'),'primary');pay.disabled=true;check.onchange=()=>pay.disabled=!check.checked;
+  pay.onclick=async()=>{pay.disabled=true;try{const result=await api(`/api/orders/${active}/checkout`,catalog.live?{accepted_terms:true}:{accepted_test:true});location.assign(result.url);}catch(error){message(error);pay.disabled=false;}};
   area.append(label,pay);$('#message').textContent='';
 }catch(error){message(error);}};
 async function refresh(){if(!active)return;const data=await api(`/api/orders/${active}`);$('#status').hidden=false;
   const area=$('#order-status');area.replaceChildren();area.append(node('p',`${tr('Bestellung','Order')} ${data.id.slice(0,8)}`),node('p',data.status,'badge'),node('p',tr('Gesamt: ','Total: ')+money(data.total,data.currency)));
   for(const i of data.items)area.append(node('p',`${i.quantity} × ${i.title} · ${i.format}`));
-  if(data.status==='PAYMENT_PENDING')area.append(node('p',tr('Die Zahlung wartet. In der lokalen Verwaltung kann sie simuliert werden.','Payment is pending. It can be simulated in local administration.')));
+  if(data.status==='PAYMENT_PENDING')area.append(node('p',catalog.live?tr('Die Zahlung wird bestätigt. Bitte diese Seite gleich neu laden.','Your payment is being confirmed. Please refresh this page shortly.'):tr('Die Zahlung wartet. In der lokalen Verwaltung kann sie simuliert werden.','Payment is pending. It can be simulated in local administration.')));
   $('#withdrawal').hidden=['QUOTED','PAYMENT_PENDING'].includes(data.status);
 }
 $('#refresh').onclick=()=>refresh().catch(message);
 $('#withdrawal').onsubmit=async event=>{event.preventDefault();try{const result=await api(`/api/orders/${active}/withdrawal`,{note:new FormData(event.target).get('note')});$('#withdrawal-result').textContent=tr('Widerruf eingegangen. Vorgang: ','Withdrawal received. Reference: ')+result.request_id;}catch(error){message(error);}};
-try{catalog=await api('/api/catalog');if(!catalog.simulation)$('#testbar').textContent='SANDBOX · Testzahlungen / Testdruckaufträge';render();await refresh();}catch(error){message(error);}
+try{catalog=await api('/api/catalog');if(catalog.live)$('#testbar').hidden=true;else if(!catalog.simulation)$('#testbar').textContent='SANDBOX · Testzahlungen / Testdruckaufträge';render();await refresh();}catch(error){message(error);}

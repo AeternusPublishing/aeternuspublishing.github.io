@@ -1,0 +1,60 @@
+// Production configuration of the AETERNUS direct shop.
+// Deploying this file opens NOTHING for sale: LIVE_COUNTRIES stays empty until the publisher opens a market
+// (one Verlegerwort per market). Secrets are never written here; the publisher enters them with
+//   npx wrangler secret put <NAME> --config commerce/app/wrangler.production.jsonc
+// STRIPE_KEY (restricted live key, rk_live_), STRIPE_WEBHOOK_SECRET, LULU_CLIENT_KEY, LULU_CLIENT_SECRET, ADMIN_TOKEN.
+// Fixed costs: none. Workers Free, D1 Free, Stripe and Lulu charge per order only.
+{
+  "name": "aeternus-commerce",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../../dist/shop-assets",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "triggers": {"crons": ["*/30 * * * *"]},
+  "vars": {
+    "MODE": "production",
+    "PRODUCTION_DEPLOYMENT_VERIFIED": "false",
+    "LIVE_COUNTRIES": "",
+    "AUTO_FULFILLMENT": "false",
+    "MAIL_READY": "false",
+    "TAX_POLICY_APPROVED": "false",
+    "SELLER_NAME": "AETERNUS PUBLISHING (AETERNUS VERLAG, owner Patrick Fleck)",
+    "SELLER_ADDRESS": "Zecher Weg 6, 19246 Zarrentin am Schaalsee, Germany",
+    "SELLER_PHONE": "+49 177 5061767",
+    "OPERATOR_EMAIL": "kontakt@aeternus-verlag.de",
+    "TERMS_URL": "https://aeternuspublishing.com/shop/terms/",
+    "WITHDRAWAL_URL": "https://aeternuspublishing.com/shop/cancellation/",
+    "PRIVACY_URL": "https://aeternuspublishing.com/privacy/",
+    "ACCESS_ALLOWED_EMAILS": "kontakt@aeternus-verlag.de",
+    "ACCESS_ISSUER": "https://quiet-meadow-ff04.cloudflareaccess.com",
+    "ACCESS_AUDIENCE": "SET_AFTER_ACCESS_APPLICATION_FOR_ADMIN",
+    "LULU_ACCOUNT_CURRENCY": "EUR",
+    "FX_BUFFER_BPS": "500",
+    "MIN_MARGIN_CENTS": "100",
+    // Sales limits, gross cents in market currency over a rolling 365 days (tax thresholds, PLAN.md Nachtrag 27.11.):
+    // US per state 100,000 USD or 200 orders (lowest common economic-nexus rule), Canada 30,000 CAD, Australia 75,000 AUD.
+    // The shop warns the operator at 80 % and stops taking orders in that market at 100 %.
+    "SALES_LIMIT_US": "10000000",
+    "SALES_LIMIT_COUNT_US": "200",
+    "SALES_LIMIT_CA": "3000000",
+    "SALES_LIMIT_AU": "7500000"
+    // Still to be set from reviewed data before any market opens: SHIPPING_GROSS_<CUR>, RETAIL_TAX_BPS_<CC>,
+    // PAYMENT_FEE_BPS, PAYMENT_FEE_FIXED_<CUR>, FX_EUR_<CUR>.
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aeternus-commerce",
+      "database_id": "SET_AFTER_D1_CREATE",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "routes": [
+    {"pattern": "shop.aeternuspublishing.com", "custom_domain": true}
+  ]
+}
