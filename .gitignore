@@ -14,3 +14,8 @@ dist/
 output/
 .playwright-cli/
 .wrangler/
+.dev.vars
+.dev.vars.*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
