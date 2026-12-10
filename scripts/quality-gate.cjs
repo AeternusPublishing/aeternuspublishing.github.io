@@ -38,6 +38,7 @@ const BLOCKING = [
 // Reported, not blocking: older checks that pin single-book values and need a publisher answer
 // or a rewrite first (see docs/evidence/WEB_WELLE4_QUALITAETSGATE_20261122.md).
 const ADVISORY = [
+  ['viewport lengths', node, ['scripts/check-page-lengths.cjs']],
   ['pages report', node, ['scripts/check-pages.js']],
   ['hreflang report', node, ['scripts/check-hreflang.js']],
   ['wilderness (old pins)', node, ['scripts/check-wilderness.cjs']],

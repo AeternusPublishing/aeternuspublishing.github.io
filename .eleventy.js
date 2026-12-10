@@ -1,17 +1,26 @@
 module.exports = function(eleventyConfig){
     const { legacyEnglish, replaceLinks } = require('./catalog/site-routes.cjs');
+    const moved = { ...legacyEnglish, '/sammlungen/gruen/': '/reihen/gruen/' };
     const { seriesWorks } = require('./catalog/series-works.cjs');
+    const shelf = require('./catalog/shelf.cjs');
+    eleventyConfig.addFilter('shelfBooks', shelf.recent);
+    eleventyConfig.addFilter('shelfAuthors', shelf.authors);
+    eleventyConfig.addFilter('newest', shelf.newest);
+    eleventyConfig.addFilter('firstItems', (items, count) => items.slice(0, count));
     eleventyConfig.addFilter('seriesWorks', (books, series) =>
         seriesWorks(books.filter(book => book.series === series), 'de'));
     eleventyConfig.addTransform('legacy-english-routes', function(html) {
         if (!this.page.outputPath?.endsWith('.html')) return html;
-        const target = legacyEnglish[this.page.url];
-        if (!target) return replaceLinks(html, legacyEnglish, 'https://aeternus-verlag.de');
-        return '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
-            '<title>Page moved · AETERNUS</title><meta name="robots" content="noindex">' +
-            '<link rel="canonical" href="' + target + '">' +
+        const target = moved[this.page.url];
+        if (!target) return replaceLinks(html, moved, 'https://aeternus-verlag.de');
+        const local = target.startsWith('/');
+        const canonical = local ? 'https://aeternus-verlag.de' + target : target;
+        const label = local ? 'Weiter zur Grünen Reihe' : 'Continue to AETERNUS PUBLISHING';
+        return '<!doctype html><html lang="' + (local ? 'de' : 'en') + '"><head><meta charset="utf-8">' +
+            '<title>AETERNUS</title><meta name="robots" content="noindex">' +
+            '<link rel="canonical" href="' + canonical + '">' +
             '<meta http-equiv="refresh" content="0; url=' + target + '"></head>' +
-            '<body><p><a href="' + target + '">Continue to AETERNUS PUBLISHING</a></p></body></html>';
+            '<body><p><a href="' + target + '">' + label + '</a></p></body></html>';
     });
     eleventyConfig.addPlugin(require('./catalog/author-worlds.cjs').plugin);
     eleventyConfig.addPlugin(require('./catalog/thumbs.cjs'));

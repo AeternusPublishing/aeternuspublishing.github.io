@@ -90,10 +90,10 @@ check('all local HTML links and assets resolve; SEO matches deployment mode', ()
   console.log('Checked HTML pages:',count);
 });
 check('English Instagram is linked without automatic third-party loading', () => {
-  const home=fs.readFileSync(path.join(output,'index.html'),'utf8');
-  assert(home.includes('https://www.instagram.com/aeternus.publishing/'));
-  assert(home.includes('data-load-instagram'));
-  assert(!/<(?:iframe|script)[^>]+src="https:\/\/[^\"]*(instagram|facebook)/.test(home));
+  const about=fs.readFileSync(path.join(output,'about/index.html'),'utf8');
+  assert(about.includes('https://www.instagram.com/aeternus.publishing/'));
+  assert(about.includes('data-load-instagram'));
+  assert(!/<(?:iframe|script)[^>]+src="https:\/\/[^\"]*(instagram|facebook)/.test(about));
   for(const post of require('../catalog/social.json').instagram.posts) {
     assert(catalog.englishBooks.some(b=>b.id===post.book_id));
     assert(/^https:\/\/www.instagram.com\/p\/[A-Za-z0-9_-]+\/$/.test(post.url));

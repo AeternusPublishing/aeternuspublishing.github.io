@@ -1,7 +1,29 @@
 ---
 layout: layout.njk
 title: Books
-description: "Explore the English-language AETERNUS editions: nature writing, historical sources, frontier novels and adventure classics."
-permalink: /books/index.html
+description: Explore AETERNUS editions by author, series and format.
 ---
-<section class="shell page-intro"><p class="kicker">The English-language catalogue</p><h1>Books to return to.</h1><p>Explore the editions, their authors and the worlds they record.</p></section><section class="shell international-section"><div class="books-grid">{% for item in site.books %}{% include 'book-card.njk' %}{% endfor %}</div></section>
+<link rel="stylesheet" href="/assets/css/shelf.css">
+<script src="/assets/js/shelf.js" defer></script>
+<div class="shell catalogue-page compact-section" data-shelf data-page-size="6" data-result-label="editions">
+  <h1>Books</h1>
+  <a class="text-link" href="/book-universe/">Book Universe →</a>
+  <form class="shelf-controls" data-shelf-filters role="search" hidden>
+    <label>Search <input type="search" name="q"></label>
+    <label>Series <select name="reihe"><option value="">All</option>{% for s in site.series %}<option value="{{ s.id }}">{{ s.name.en }}</option>{% endfor %}</select></label>
+    <label>Author <select name="autor"><option value="">All</option>{% for author in site.books | shelfAuthors %}<option value="{{ author.url }}">{{ author.name | escape }}</option>{% endfor %}</select></label>
+    <label>Format <select name="format"><option value="">All</option><option value="paperback">Paperback</option><option value="hardcover">Hardcover</option><option value="ebook">E-Book</option></select></label>
+    <label>Availability <select name="verfuegbar"><option value="">All</option><option value="1">Available only</option></select></label>
+    <label>Sort <select name="sort"><option value="">Catalogue</option><option value="title">Title, A–Z</option><option value="recent">Newest first</option></select></label>
+    <button type="reset">Reset</button>
+  </form>
+  <p data-shelf-status role="status">{{ site.books.length }} editions</p>
+  <div class="books-grid first-view" data-shelf-list>
+  {% for item in site.books | shelfBooks %}
+    <div data-shelf-item data-title="{{ item.title | escape }}" data-series="{{ item.series }}" data-formats="{{ item.shelfFormats }}" data-author="{{ item.authorUrl }}" data-date="{{ item.shelfDate }}" data-live="{{ 'true' if item.live else 'false' }}" data-search="{{ item.title | escape }} {{ item.authorName | escape }} {{ item.teaser | escape }} {{ item.searchIsbns }}">
+      {% include 'book-card.njk' %}
+    </div>
+  {% endfor %}
+  </div>
+  <button type="button" class="button ink-button shelf-more" data-shelf-more hidden>Show more books</button>
+</div>
