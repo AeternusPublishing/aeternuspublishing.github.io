@@ -11546,6 +11546,62 @@
         "sha256": "e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517"
       },
       "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+      "language": "en",
+      "url": "/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i/",
+      "front_url": "/assets/images/cover-ets011-en-band1-r12t-20261210-v2.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ets011-en-band1-r12t-20261210-v2.jpg",
+          "sha256": "43ea2e67e3d231491cfc0b4087c0717b40ebb786647d4970e53e3f6257343b97"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053020",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053020",
+              "isbn10": "3676053028",
+              "produkt_id": "ETS_011|en|B1|taschenbuch",
+              "werk_kanon": "ETS_011_BAND_I",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN KDP:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053037",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053037",
+              "isbn10": "3676053036",
+              "produkt_id": "ETS_011|en|B1|hardcover",
+              "werk_kanon": "ETS_011_BAND_I",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN KDP:GEBAUT",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "Approved ETS_011 EN I R12T package PREFLIGHT_RESULT sha256 8edf86526896f3dda6e757952c15586def0c9bf6a95dbc61b554c32f606eca8b. Front derived at 200 ppi from approved Ingram PB cover PDF sha256 d331f5c53685745f47baf8e08c4f4609fcdbeebaed12ed26b2510d549e783a8b, using front_rect_in in hash-bound compiler report sha256 8c9a79734bd58fc2107a61d1c66ad35b60605dbb4c23e70525f686780be71d92.",
+        "sha256": "43ea2e67e3d231491cfc0b4087c0717b40ebb786647d4970e53e3f6257343b97"
+      },
+      "review_20261210": "Edition and forms matched against released package and book register; rendered front reviewed visually."
     }
   ],
   "additional_pages": [
