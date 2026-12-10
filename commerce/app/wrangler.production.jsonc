@@ -42,9 +42,17 @@
     "SALES_LIMIT_US": "10000000",
     "SALES_LIMIT_COUNT_US": "200",
     "SALES_LIMIT_CA": "3000000",
-    "SALES_LIMIT_AU": "7500000"
-    // Still to be set from reviewed data before any market opens: SHIPPING_GROSS_<CUR>, RETAIL_TAX_BPS_<CC>,
-    // PAYMENT_FEE_BPS, PAYMENT_FEE_FIXED_<CUR>, FX_EUR_<CUR>.
+    "SALES_LIMIT_AU": "7500000",
+    // Reviewed 10.12.2026 for the US pilot (decision_direktshop_pilot_cbb001_usa_preis_5prozent_unter_liste_20261210):
+    // ECB reference 09.12.2026 1 EUR = 1.0880 USD (plus FX_BUFFER_BPS); Stripe DE non-EEA cards 3.15 % + 0.25 EUR
+    // plus 2 % conversion (stripe.com/de/payments/pricing); shipping charged at cost, Lulu MAIL to NY 5.54 EUR excl. tax.
+    // No US sales tax is collected below the state thresholds; Lulu's own tax on the print job is a supplier cost.
+    "FX_EUR_USD": "1.0880",
+    "PAYMENT_FEE_BPS": "515",
+    "PAYMENT_FEE_FIXED_USD": "28",
+    "SHIPPING_GROSS_USD": "599",
+    "RETAIL_TAX_BPS_US": "0"
+    // Canada and Australia stay unset until those markets are decided.
   },
   "d1_databases": [
     {
