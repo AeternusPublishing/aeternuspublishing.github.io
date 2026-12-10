@@ -23,7 +23,12 @@ eleventyComputed:
   {% if editionCollections.bySeries[s.slug].length %}
   <h2>Sammlungen</h2>
   <div class="compact-grid">
-  {% for collection in editionCollections.bySeries[s.slug] %}<article class="compact-card"><h3><a href="{{ collection.url }}">{{ collection.title }}</a></h3></article>{% endfor %}
+  {% if s.slug == 'gruen' %}
+  {% for line in ['to-command-and-to-conquer', 'north-american-theatre'] %}
+  <article class="compact-card"><h3>{% if loop.first %}To Command and to Conquer{% else %}The North American Theatre{% endif %}</h3><ul>{% for collection in editionCollections.seriesLines %}{% if collection.line == line %}<li><a href="{{ collection.link }}">{{ collection.nr }} · {{ collection.title }}</a> ({{ collection.titleCount }} Titel)</li>{% endif %}{% endfor %}</ul></article>
+  {% endfor %}
+  {% for collection in editionCollections.bySeries[s.slug] %}{% if not collection.line %}<article class="compact-card"><h3><a href="{{ collection.url }}">{{ collection.title }}</a></h3><p>{{ collection.books.length }} Titel</p></article>{% endif %}{% endfor %}
+  {% else %}{% for collection in editionCollections.bySeries[s.slug] %}<article class="compact-card"><h3><a href="{{ collection.url }}">{{ collection.title }}</a></h3><p>{{ collection.books.length }} Titel</p></article>{% endfor %}{% endif %}
   </div>
   {% endif %}
   {% set works = catalogue.books | shelfBooks | seriesWorks(s.slug) %}
@@ -32,6 +37,7 @@ eleventyComputed:
   <div class="compact-grid">
   {% for item in works | firstItems(8) %}
     <article class="compact-card">
+      <a class="compact-cover" href="{{ item.url }}"><img src="/assets/images/{{ item.cover }}-fallback.jpg" width="400" height="600" loading="lazy" decoding="async" alt="{{ item.title | escape }}"></a>
       <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
       <p><a href="{{ item.authorUrl }}">{{ item.author }}</a></p>
       {% if item.seriesFormats.length %}<p>{% for format in item.seriesFormats %}<span class="status-pill">{{ format }}</span> {% endfor %}</p>{% endif %}

@@ -23,8 +23,8 @@ eleventyComputed:
   {% if collections.publicCollections.length %}
   <h2>Lines and collections</h2>
   <div class="compact-grid">
-  {% for line in collections.lines %}{% if line.collections.length %}<article class="compact-card"><h3><a href="{{ line.url }}">{{ line.title }}</a></h3><p>{{ line.tagline }}</p></article>{% endif %}{% endfor %}
-  {% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3></article>{% endfor %}
+  {% for line in collections.lines %}{% if line.collections.length %}<article class="compact-card"><h3><a href="{{ line.url }}">{{ line.title }}</a></h3><p>{{ line.tagline }}</p><ul>{% for collection in line.collections %}<li><a href="{{ collection.url }}">{{ collection.nr }} · {{ collection.title }}</a> ({{ collection.books.length + collection.publishedGerman.length }} titles)</li>{% endfor %}</ul></article>{% endif %}{% endfor %}
+  {% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p>{{ item.books.length }} titles</p></article>{% endfor %}
   </div>
   {% endif %}
   {% set works = s.id | seriesBooks | shelfBooks | seriesWorks %}
@@ -33,6 +33,7 @@ eleventyComputed:
   <div class="compact-grid">
   {% for item in works | firstItems(8) %}
     <article class="compact-card">
+      {% set cover = item.cover | existingImage %}{% if cover %}<a class="compact-cover" href="{{ item.url }}"><img src="{{ cover | thumb(480) }}" width="400" height="600" loading="lazy" decoding="async" alt="{{ item.title | escape }}"></a>{% endif %}
       <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
       <p><a href="{{ item.authorUrl }}">{{ item.authorName }}</a></p>
       {% if item.seriesFormats.length %}<p>{% for format in item.seriesFormats %}<span class="status-pill">{{ format }}</span> {% endfor %}</p>{% endif %}

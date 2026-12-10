@@ -44,7 +44,7 @@ const views = definitions.filter(c => c.series === 'gruen').map(c => {
   }
   if (!labels[c.id]) throw new Error(`Missing German collection label: ${c.id}`);
   const authors = collectionAuthors(c.id);
-  return { id: c.id, series: c.series, title: labels[c.id][0], intro: labels[c.id][1], public: c.public && (books.length > 0 || authors.length > 0),
+  return { id: c.id, series: c.series, line: c.line, nr: c.nr, title: labels[c.id][0], intro: labels[c.id][1], public: c.public && (books.length > 0 || authors.length > 0),
     url: `/sammlungen/gruen/${c.id}/`, englishUrl: `https://aeternuspublishing.com${c.url}`, books, authors,
     published: books.filter(b => b.publicationStatus === 'published'), forthcoming: books.filter(b => b.publicationStatus === 'forthcoming') };
 });
@@ -57,5 +57,10 @@ const bookAssignments = Object.fromEntries(catalogue.books.map(book => {
 const redirects = [['british-empire', ''], ['american-military-history', 'wars-for-the-continent'],
   ['american-frontier-rangers', 'frontier-and-rangers'], ['exploration-frontier-worlds', 'imperial-expeditions'], ['north-american-theatre', 'wars-for-the-continent']]
   .map(([from, to]) => ({ from: `/sammlungen/gruen/${from}/`, to: to ? `/sammlungen/gruen/${to}/` : '/sammlungen/gruen/' }));
-module.exports = { redirects, collections: views, publicCollections: views.filter(c => c.public), bookAssignments,
+const seriesLines = definitions.filter(c => c.series === 'gruen' && c.line && c.public).map(c => {
+  const view = views.find(v => v.id === c.id);
+  return { ...view, titleCount: c.bookIds.length + (c.germanBookIds || []).length,
+    link: view.public ? view.url : view.englishUrl };
+});
+module.exports = { redirects, collections: views, seriesLines, publicCollections: views.filter(c => c.public), bookAssignments,
   bySeries: Object.fromEntries(catalogue.series.map(s => [s.slug, views.filter(c => c.series === s.slug && c.public)])) };

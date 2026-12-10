@@ -24,6 +24,7 @@
   <div class="compact-grid">
   {% for book in catalogue.books | newest %}
     <article class="compact-card">
+      <a class="compact-cover" href="{{ book.url }}"><img src="/assets/images/{{ book.cover }}-fallback.jpg" width="400" height="600" loading="lazy" decoding="async" alt="{{ book.title | escape }}"></a>
       <h3><a href="{{ book.url }}">{{ book.title }}</a></h3>
       <p><a href="{{ book.authorUrl }}">{{ book.author }}</a></p>
       <p>{{ book.teaser }}</p>

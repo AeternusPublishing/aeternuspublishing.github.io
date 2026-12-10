@@ -1,12 +1,6 @@
-const { snapshotFile } = require('./retail-state.cjs');
-const { records } = require('./' + snapshotFile);
 const identity = value => String(value || '').replace(/[-\s]/g, '').toUpperCase();
-const latest = new Map(Object.entries(require('./shelf-register.json').live));
-for (const row of records) {
-  const date = row.erstmals_live_utc || row.stand_utc;
-  const key = identity(row.isbn13);
-  if (row.status === 'LIVE' && key && date > (latest.get(key) || '')) latest.set(key, date);
-}
+const register = require('./shelf-register.json');
+const latest = new Map(Object.entries(register.live));
 
 function decorate(book) {
   const formats = Array.isArray(book.formats)
@@ -19,12 +13,12 @@ function decorate(book) {
   const storefrontId = (book.amazon || book.links?.amazon)?.match(/\/dp\/([A-Z0-9]+)/)?.[1];
   const dates = [...booksIsbns, storefrontId, ...offers.flatMap(format => [format.isbn, format.asin])]
     .filter(value => typeof value === 'string').map(value => latest.get(identity(value))).filter(Boolean);
-  const live = dates.length > 0 && !book.pending &&
-    (book.availability == null || book.availability === 'AVAILABLE');
+  const live = dates.length > 0 &&
+    (!book.publication_date || book.publication_date <= register.captured_date);
   const description = book.description?.short || book.description || '';
   return {
     ...book, live, shelfFormats: [...new Set(formatKeys.filter(Boolean))].join(' '),
-    shelfDate: book.publication_date || dates.sort().at(-1) || '',
+    shelfDate: dates.sort().at(-1) || '',
     teaser: description.trim().split(/\s+/).slice(0, 35).join(' '),
   };
 }

@@ -13,8 +13,8 @@ for (const { isbn13, asin, stand_utc } of JSON.parse(output)) {
   if (!stand_utc) continue;
   for (const id of [isbn13, asin].filter(Boolean)) {
     const key = id.replace(/[-\s]/g, '').toUpperCase();
-    if (stand_utc > (observations[key] || '')) observations[key] = stand_utc.slice(0, 10);
+    if (stand_utc > (observations[key] || '')) observations[key] = stand_utc;
   }
 }
 fs.writeFileSync(path.join(__dirname, '../catalog/shelf-register.json'),
-  JSON.stringify({ source: 'aeternus.py buchregister abfrage', live: Object.fromEntries(Object.entries(observations).sort()) }, null, 2) + '\n');
+  JSON.stringify({ source: 'aeternus.py buchregister abfrage', captured_date: new Date().toISOString().slice(0, 10), live: Object.fromEntries(Object.entries(observations).sort()) }, null, 2) + '\n');

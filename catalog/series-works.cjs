@@ -9,6 +9,14 @@ const formatKeys = {
   Kindle: 'ebook', 'E-Book': 'ebook',
 };
 
+function volumeNumber(value) {
+  if (!value) return 0;
+  if (/^\d+$/.test(value)) return Number(value);
+  const digits = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
+  const roman = value.toUpperCase();
+  return [...roman].reduce((sum, digit, index) => sum + (digits[digit] < (digits[roman[index + 1]] || 0) ? -digits[digit] : digits[digit]), 0);
+}
+
 function seriesWorks(books, language) {
   const works = new Map();
   for (const book of books) {
@@ -30,7 +38,7 @@ function seriesWorks(books, language) {
       if (label) work.seriesFormats.add(label);
     }
   }
-  return [...works.values()].map(work => ({ ...work, seriesFormats: [...work.seriesFormats] }));
+  return [...works.values()].map(work => ({ ...work, seriesEditions: work.seriesEditions.sort((a, b) => volumeNumber(a.band) - volumeNumber(b.band)), seriesFormats: [...work.seriesFormats] }));
 }
 
 function pageTitle(book) {
