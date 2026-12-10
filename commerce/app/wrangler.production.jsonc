@@ -58,7 +58,7 @@
     {
       "binding": "DB",
       "database_name": "aeternus-commerce",
-      "database_id": "SET_AFTER_D1_CREATE",
+      "database_id": "4845304f-281a-4c9d-9a38-2a096d95ccb6",
       "migrations_dir": "migrations"
     }
   ],
