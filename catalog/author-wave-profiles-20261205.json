@@ -27,27 +27,27 @@
   {
     "slug": "george-nathaniel-curzon",
     "series": "gruen",
-    "englishEditions": false
+    "englishEditions": true
   },
   {
     "slug": "robert-falcon-scott",
     "series": "gruen",
-    "englishEditions": false
+    "englishEditions": true
   },
   {
     "slug": "george-grey-aston",
     "series": "gruen",
-    "englishEditions": false
+    "englishEditions": true
   },
   {
     "slug": "edward-frederick-knight",
     "series": "gruen",
-    "englishEditions": false
+    "englishEditions": true
   },
   {
     "slug": "george-john-younghusband",
     "series": "gruen",
-    "englishEditions": false
+    "englishEditions": true
   },
   {
     "slug": "edmund-allenby",
@@ -67,7 +67,7 @@
   {
     "slug": "owen-tudor-burne",
     "series": "gruen",
-    "englishEditions": false
+    "englishEditions": true
   },
   {
     "slug": "william-francis-patrick-napier",
