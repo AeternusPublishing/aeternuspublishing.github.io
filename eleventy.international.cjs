@@ -1,6 +1,8 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const catalog = require('./catalog/index.cjs');
+const { authorMoves, authorRoute, replaceLinks } = require('./catalog/site-routes.cjs');
+const { seriesWorks, pageTitle } = require('./catalog/series-works.cjs');
 module.exports = function(config) {
   config.addPlugin(require('./catalog/author-worlds.cjs').plugin);
   // International assets take precedence where both sites define the same path.
@@ -17,6 +19,14 @@ module.exports = function(config) {
   config.addFilter('shopUrl', catalog.directShopUrl);
   config.addFilter('authorBooks', author => catalog.englishBooks.filter(b => b.author === author));
   config.addFilter('seriesBooks', series => catalog.englishBooks.filter(b => b.series === series));
+  config.addFilter('seriesWorks', books => seriesWorks(books, 'en'));
+  config.addFilter('volumePageTitle', pageTitle);
+  config.addFilter('authorRoute', authorRoute);
+  config.addTransform('canonical-author-links', function(html) {
+    return this.page.outputPath?.endsWith('.html')
+      ? replaceLinks(html, authorMoves, 'https://aeternuspublishing.com')
+      : html;
+  });
   config.addFilter('existingImage', filename => filename && fs.existsSync(path.join(__dirname, 'src', filename.replace(/^\//, ''))) ? filename : null);
   config.addFilter('bookSchema', book => ({ '@context': 'https://schema.org', '@type': 'Book', name: book.title, description: book.description.short, inLanguage: book.language, url: 'https://aeternuspublishing.com' + book.url, author: { '@type': 'Person', name: book.authorName }, publisher: { '@type': 'Organization', name: book.brandOnly || book.work_id === 'NAJ_001' || book.work_id === 'HDH_001' ? 'AETERNUS' : 'AETERNUS PUBLISHING' }, ...(book.cover ? { image: 'https://aeternuspublishing.com' + book.cover } : {}) }));
   config.addFilter('productSchema', book => {

@@ -5,6 +5,7 @@ const crypto=require('node:crypto');
 const {parseDocument}=require('htmlparser2');
 const {findAll,textContent}=require('domutils');
 const {profiles,get}=require('../catalog/author-worlds.cjs');
+const {authorRoute,legacyEnglish}=require('../catalog/site-routes.cjs');
 const baseline=require('../docs/author-worlds/inventory-before.json');
 const deOnly=process.argv.includes('--de-only');
 const tags=doc=>findAll(n=>n.type==='tag',doc.children);
@@ -42,10 +43,15 @@ let routes=0,bookLinks=0;const pageRecords=[];
 for(const p of profiles){
  const targets=[];
  if(p.scope.de)targets.push(['de','public',`/autoren/${p.slug}/`]);
- if(p.scope.en&&!deOnly)targets.push(['en','dist/release',`/authors/${p.slug}/`]);
+ if(p.scope.en&&!deOnly&&p.slug!=='younghusband')targets.push(['en','dist/release',authorRoute(p.slug)]);
  if(p.scope.legacyEn)targets.push(['en','public',`/en/authors/${p.slug}/`]);
  for(const [lang,root,route] of targets){
   const file=path.join(root,route,'index.html'),html=fs.readFileSync(file,'utf8'),doc=parseDocument(html),nodes=tags(doc),world=get(p.slug,lang);
+  if(legacyEnglish[route]){
+   assert(html.includes('name="robots" content="noindex"')&&html.includes('rel="canonical" href="'+legacyEnglish[route]+'"'),route+': legacy redirect');
+   routes++;
+   continue;
+  }
   assert(html.includes(`data-author-world="${p.slug}"`),route+': world missing');
   assert.equal(nodes.filter(n=>n.name==='h1').length,1,route+': h1');
   assert.equal(textContent(nodes.find(n=>n.name==='h1')),p.name,route+': heading');
@@ -63,7 +69,11 @@ for(const p of profiles){
   const portrait=nodes.find(n=>n.name==='img'&&n.attribs?.alt===(p.image.personName||p.name));
   assert.equal(Boolean(portrait),Boolean(world.portrait),route+': portrait visibility mismatch');
   if(world.portrait){assert.equal(portrait.attribs.src,world.portrait.file);assert(textContent(doc).includes(p.image.caption[lang]),route+': portrait caption missing');}
-  for(const l of world.connections)assert(html.includes(l.url),route+': connection missing');
+  for(const l of world.connections){
+   const url=new URL(l.url);
+   const link=url.origin==='https://aeternuspublishing.com'&&root==='dist/release' ? url.origin+authorRoute(url.pathname.split('/')[2]) : l.url;
+   assert(html.includes(link),route+': connection missing');
+  }
   if(lang==='en'){
    const expected=require('../catalog/index.cjs').englishBooks.filter(b=>b.author===p.slug&&(!p.wilderness||require('../catalog/wilderness.cjs').live(b)));
    const cards=nodes.filter(n=>n.name==='article'&&n.attribs?.class==='author-book');
@@ -80,7 +90,7 @@ for(const p of profiles){
   pageRecords.push({route,root,language:lang,sha256:crypto.createHash('sha256').update(html).digest('hex')});routes++;
  }
 }
-assert.equal(routes,deOnly?54:126);
+assert.equal(routes,deOnly?54:125);
 assert.equal(profiles.filter(p=>p.scope.de).length,42);assert.equal(profiles.filter(p=>p.scope.en).length,72);
 // The original catalogue data are retained verbatim; all generated book-page text is compared locally.
 let unchangedBooks=0;
@@ -97,7 +107,7 @@ for(const [oldRoot,newRoot,folder] of [['work/before-de','public','buecher'],['w
  }
 }
 for(const row of baseline.authors){const p=profiles.find(p=>p.slug===row.slug);assert.deepEqual(p.scope,row.scope,p.slug+': route scope changed');}
-const result={status:'PASS',mode:deOnly?'de-build':'both-builds',authors:profiles.length,germanPages:42,englishPages:deOnly?0:72,legacyEnglishPages:12,routes,bookLinks,unchangedBooks,negativeFixtures:4,
+const result={status:'PASS',mode:deOnly?'de-build':'both-builds',authors:profiles.length,germanPages:42,englishPages:deOnly?0:71,legacyEnglishRedirects:12,routes,bookLinks,unchangedBooks,negativeFixtures:4,
  depths:Object.fromEntries(['compact','expanded','comprehensive'].map(d=>[d,profiles.filter(p=>p.depth===d).map(p=>p.slug)])),
  honours:profiles.filter(p=>p.honours?.length).length,timelines:profiles.filter(p=>p.timeline?.length).length,connections:profiles.reduce((n,p)=>n+(p.connections?.length||0),0),approvedPortraits:profiles.filter(p=>p.image.status==='publisher-approved').length,verifiedPortraits:profiles.filter(p=>p.image.status==='verified').length,pages:pageRecords};
 if(process.argv.includes('--record'))fs.writeFileSync('docs/author-worlds/validation.json',JSON.stringify(result,null,2)+'\n');

@@ -5,6 +5,7 @@ const path = require('node:path');
 const { Parser } = require('htmlparser2');
 const catalogue = require('../catalog/index.cjs');
 const worlds = require('../catalog/author-worlds.cjs');
+const { authorMoves } = require('../catalog/site-routes.cjs');
 const snapshot = require('../catalog/' + require('../catalog/retail-state.cjs').snapshotFile);
 const root = path.resolve('dist/release');
 const origin = 'https://aeternuspublishing.com';
@@ -52,6 +53,13 @@ for (const book of catalogue.englishBooks) {
 }
 const directory = pages.get('/authors/').html;
 for (const author of catalogue.authorsEn) {
+  if (author.slug === 'younghusband') {
+    const from = '/authors/younghusband/';
+    const target = authorMoves[from];
+    assert(!pages.has(from) && pages.has(target), 'Younghusband alias must resolve to the canonical author');
+    assert(fs.readFileSync(path.join(root, '_redirects'), 'utf8').includes(from + ' ' + target + ' 301'));
+    continue;
+  }
   const world = worlds.get(author.slug, 'en');
   // The directory may show the 480 px thumbnail rendered from the approved file, never another image.
   const thumb = world.portrait && `/assets/thumbs/${path.basename(world.portrait.file).replace(/\.[^.]+$/, '')}-480.webp`;

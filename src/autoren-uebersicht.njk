@@ -1,0 +1,15 @@
+---
+layout: editorial-base.njk
+title: "Autoren · AETERNUS Verlag"
+description: "Die Autoren des AETERNUS Verlags und ihre Werke."
+lang: de
+permalink: /autoren/index.html
+---
+<main id="main" class="shell catalogue-page">
+  <div class="catalogue-heading"><h1>Autoren</h1></div>
+  <ul class="author-index">
+    {% for author in authorsDe | sort(attribute="name") %}
+    <li><a href="/autoren/{{ author.slug }}/">{{ author.name | safe }}</a></li>
+    {% endfor %}
+  </ul>
+</main>

@@ -6,7 +6,7 @@ pagination:
   size: 1
   alias: author
   addAllPagesToCollections: true
-permalink: "/authors/{{ author.slug }}/index.html"
+permalink: "{{ author.slug | authorRoute }}index.html"
 eleventyComputed:
   title: "{{ author.name | safe }}"
   description: "{{ author.metaDescription | safe }}"
