@@ -1,4 +1,18 @@
 module.exports = function(eleventyConfig){
+    const { legacyEnglish, replaceLinks } = require('./catalog/site-routes.cjs');
+    const { seriesWorks } = require('./catalog/series-works.cjs');
+    eleventyConfig.addFilter('seriesWorks', (books, series) =>
+        seriesWorks(books.filter(book => book.series === series), 'de'));
+    eleventyConfig.addTransform('legacy-english-routes', function(html) {
+        if (!this.page.outputPath?.endsWith('.html')) return html;
+        const target = legacyEnglish[this.page.url];
+        if (!target) return replaceLinks(html, legacyEnglish, 'https://aeternus-verlag.de');
+        return '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
+            '<title>Page moved · AETERNUS</title><meta name="robots" content="noindex">' +
+            '<link rel="canonical" href="' + target + '">' +
+            '<meta http-equiv="refresh" content="0; url=' + target + '"></head>' +
+            '<body><p><a href="' + target + '">Continue to AETERNUS PUBLISHING</a></p></body></html>';
+    });
     eleventyConfig.addPlugin(require('./catalog/author-worlds.cjs').plugin);
     eleventyConfig.addPlugin(require('./catalog/thumbs.cjs'));
     eleventyConfig.addFilter('authorImage', (name, modern, cover) => {

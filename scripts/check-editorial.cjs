@@ -3,8 +3,9 @@ const path = require("node:path");
 const assert = require("node:assert/strict");
 const catalogue = require("../src/_data/catalogue");
 const sample = require("../src/_data/readingSample.json");
+const { legacyEnglish } = require("../catalog/site-routes.cjs");
 const root = path.resolve("public");
-const pages = ["/", "/en/", "/buecher/", "/reihen/", "/verlag/", "/edition/", "/presse/", ...catalogue.series.map(s => "/reihen/" + s.slug + "/"), ...catalogue.books.map(b => b.url)];
+const pages = ["/", "/autoren/", "/buecher/", "/reihen/", "/verlag/", "/edition/", "/presse/", ...catalogue.series.map(s => "/reihen/" + s.slug + "/"), ...catalogue.books.map(b => b.url)];
 const read = url => fs.readFileSync(path.join(root, url, "index.html"), "utf8");
 let links = 0;
 for (const page of pages) {
@@ -30,6 +31,12 @@ for (const page of pages) {
 }
 assert.equal(new Set(catalogue.books.map(b => b.url)).size, catalogue.books.length);
 const sitemap = fs.readFileSync(path.join(root, "sitemap.xml"), "utf8");
+for (const [from, to] of Object.entries(legacyEnglish)) {
+  const html = read(from);
+  assert(html.includes('rel="canonical" href="' + to + '"'), from + ': legacy canonical');
+  assert(html.includes('http-equiv="refresh" content="0; url=' + to + '"'), from + ': legacy redirect');
+  assert(!sitemap.includes('https://aeternus-verlag.de' + from), from + ': redirected route in sitemap');
+}
 for (const book of catalogue.books) {
   assert(sitemap.includes("https://aeternus-verlag.de" + book.url), "Book absent from sitemap");
   const html = read(book.url);
