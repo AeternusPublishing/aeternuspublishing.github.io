@@ -1,4 +1,4 @@
-const volume = /[\s,·–-]+(?:Volume|Band)\s+([IVXLCDM]+|\d+)\b/i;
+const volume = /(?:^|[\s,·–-]+)(?:Volume|Band)\s+([IVXLCDM]+|\d+)\b/i;
 const volumeLabel = book => (book.title.match(volume) || book.subtitle?.match(volume))?.[1];
 const formatLabels = {
   en: { paperback: 'Paperback', hardcover: 'Hardcover', ebook: 'E-book' },
@@ -23,7 +23,8 @@ function seriesWorks(books, language) {
     work.seriesEditions.push({ url: book.url, band });
     const formats = Array.isArray(book.formats)
       ? book.formats.map(format => formatKeys[format.name])
-      : Object.keys(book.formats || {}).filter(key => book.formats[key]);
+      : [...Object.keys(book.formats || {}).filter(key => book.formats[key]),
+        ...(book.retailer_formats || []).map(format => formatKeys[format.label])];
     for (const format of formats) {
       const label = formatLabels[language][format];
       if (label) work.seriesFormats.add(label);
