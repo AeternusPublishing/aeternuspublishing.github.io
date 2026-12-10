@@ -312,6 +312,7 @@ for (const { slug, series, englishEditions } of require('./author-wave-profiles-
 }
 englishBooks.push(...require('./author-wave-books-20261205.json'));
 englishBooks.push(...require('./author-wave-books-20261210.json'));
+englishBooks.push(require('./ets011-en-band1-20261210.json'));
 
 
 // ACY_001: author world (QR target) and edition card; no retailer link until observed live.

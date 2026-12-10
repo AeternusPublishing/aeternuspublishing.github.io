@@ -1,0 +1,68 @@
+{
+  "id": "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+  "work_id": "ETS_011_BAND_I",
+  "language": "en",
+  "title": "The Book of Woodcraft and Indian Lore, Volume I (Illustrated)",
+  "subtitle": "",
+  "author": "ernest-thompson-seton",
+  "authorName": "Ernest Thompson Seton",
+  "contributors": [],
+  "series": "bernstein",
+  "series_number": null,
+  "original_title": "The Book of Woodcraft and Indian Lore",
+  "original_publication_year": 1912,
+  "isbn": {
+    "paperback": "9783676053020",
+    "hardcover": "9783676053037",
+    "ebook": null
+  },
+  "formats": {},
+  "description": {
+    "short": "Seton brings the activities and practical knowledge of his Woodcraft programme together in the first volume of this illustrated edition.",
+    "long": "Seton brings the activities and practical knowledge of his Woodcraft programme together in the first volume of this illustrated edition."
+  },
+  "publisherDescriptionHTML": "<ul><li>Complete 1912 text, word for word</li><li>Seton’s own drawings from the first edition</li><li>Publisher’s preface and afterword</li><li>Author portrait and biography</li><li>Glossary and Dramatis Personae</li></ul><p>Ernest Thompson Seton’s <i>The Book of Woodcraft and Indian Lore</i> brings together the activities, customs, practical knowledge, and imaginative framework of his Woodcraft program. First published in 1912, it grew from years of outdoor teaching and earlier versions of <i>The Birch-Bark Roll</i>.</p><p>The first volume of this two-volume edition covers the foundations and organization of the group, honors and degrees, ceremonies, suggested programs, indoor and outdoor activities, and communication through signs and signals. Its range allows the reader to move between the organization of shared learning and the detailed exercises that give that learning substance.</p><p>New editorial material includes an author portrait, a preface, a glossary, and an afterword examining Seton’s educational approach alongside the work of Robert Baden-Powell and Daniel Carter Beard. The edition is intended for readers of classic outdoor literature and for anyone interested in the history of practical learning, youth organizations, and camp life.</p>",
+  "cover": "/assets/images/cover-ets011-en-band1-r12t-20261210-v2.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i/",
+  "authorUrl": "/authors/ernest-thompson-seton/",
+  "seriesName": "AMBER SERIES",
+  "seriesColor": "#b48137",
+  "brandOnly": true,
+  "legacy": {
+    "modal": {
+      "metadata": "AETERNUS"
+    }
+  },
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "9783676053020",
+      "links": []
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676053037",
+      "links": []
+    }
+  ],
+  "volume": "I",
+  "provenance": "Approved ETS_011 EN I R12T package PREFLIGHT_RESULT sha256 8edf86526896f3dda6e757952c15586def0c9bf6a95dbc61b554c32f606eca8b. Front derived at 200 ppi from approved Ingram PB cover PDF sha256 d331f5c53685745f47baf8e08c4f4609fcdbeebaed12ed26b2510d549e783a8b, using front_rect_in in hash-bound compiler report sha256 8c9a79734bd58fc2107a61d1c66ad35b60605dbb4c23e70525f686780be71d92."
+}
