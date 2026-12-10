@@ -40,7 +40,7 @@
         {% if lang != 'en' %}<a href="/autoren/"{% if page.url == '/autoren/' %} aria-current="page"{% endif %}>Autoren</a>{% endif %}
         <a href="{% if lang == 'en' %}/en/house/{% else %}/verlag/{% endif %}">{% if lang == 'en' %}The house{% else %}Verlag{% endif %}</a>
         {% if lang != 'en' %}<a href="/shop/"{% if section == 'shop' %} aria-current="page"{% endif %}>Shop</a>{% endif %}
-        <span class="language-links"><a href="/" lang="de"{% if lang != 'en' %} aria-current="true"{% endif %}>DE</a><span aria-hidden="true">/</span><a href="https://aeternuspublishing.com/" lang="en" hreflang="en">EN</a></span>
+        <span class="language-links">{% if lang == 'en' %}<a href="/" lang="de"{% if lang != 'en' %} aria-current="true"{% endif %}>DE</a><span aria-hidden="true">/</span>{% endif %}<a href="https://aeternuspublishing.com/" lang="en" hreflang="en">EN</a></span>
       </nav>
     </div>
   </header>
