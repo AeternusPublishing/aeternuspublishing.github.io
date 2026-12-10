@@ -12,7 +12,8 @@
 .compact-section { padding-block: clamp(1.25rem, 4vw, 3rem); }
 .compact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  grid-auto-rows: 1fr;
   gap: 1rem;
 }
 .compact-card { padding: .75rem 1rem; border: 1px solid currentColor; }
@@ -25,6 +26,7 @@
 .compact-card h3, .book-card-title, .shop-card h2 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .books-grid > [data-shelf-item] { height: 100%; }
 .books-grid > [data-shelf-item] > .book-tile { height: 100%; }
+.books-grid.first-view, .shop-grid { grid-auto-rows: 1fr; }
 .shop-cover img { aspect-ratio: 2 / 3; object-fit: contain; }
 .compact-hero { position: relative; isolation: isolate; padding: 4rem 0; background: #182522; color: #fff; }
 .compact-hero img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .4; }
