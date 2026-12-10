@@ -37,7 +37,7 @@ export function renderMessage(order,kind,details,env={}) {
     if(kind==='ORDER_RECEIPT'&&env.TERMS_URL&&env.WITHDRAWAL_URL)lines.push('',
       english?`Terms of sale: ${env.TERMS_URL}`:`Allgemeine Geschäftsbedingungen: ${env.TERMS_URL}`,
       english?`Cancellation and returns: ${env.WITHDRAWAL_URL}`:`Widerrufsbelehrung und Muster-Widerrufsformular: ${env.WITHDRAWAL_URL}`);
-    lines.push('',env.SELLER_NAME||'AETERNUS',env.SELLER_ADDRESS||'',env.OPERATOR_EMAIL||'');
+    lines.push('',env.SELLER_NAME||'AETERNUS',env.SELLER_ADDRESS||'',env.CUSTOMER_EMAIL||env.OPERATOR_EMAIL||'');
     return {subject:`${titles[kind]} ${reference}`,text:lines.filter((l,i,a)=>!(l===''&&a[i-1]==='')).join('\n'),details};
   }
   lines.push('',english?'TEST MODE: no real payment, production or shipment.':'TESTBETRIEB: keine echte Zahlung, Produktion oder Lieferung.','AETERNUS');

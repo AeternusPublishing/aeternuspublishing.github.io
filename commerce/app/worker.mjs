@@ -1,5 +1,6 @@
 import {createService} from './service.mjs';
 import {verifyAccess} from './access.mjs';
+import {sendOutbox} from './mailer.mjs';
 // sandbox: the whole shop is private behind Cloudflare Access (only the signed Stripe webhook is open).
 // production: the shop and its customer API are public; /admin and /api/admin stay behind Access and the admin token.
 const isAdminPath = path => path === '/admin' || path.startsWith('/admin/') || path.startsWith('/api/admin/');
@@ -8,6 +9,8 @@ export default {
     const sandboxReady = env.MODE==='sandbox' && env.PRIVATE_DEPLOYMENT_VERIFIED==='true';
     const productionReady = env.MODE==='production' && env.PRODUCTION_DEPLOYMENT_VERIFIED==='true';
     if((sandboxReady || productionReady) && env.AUTO_FULFILLMENT==='true')ctx.waitUntil(createService(env).processQueue());
+    // Queued messages go out on every run once mail is configured (MAIL_READY + SMTP secret).
+    if(sandboxReady || productionReady)ctx.waitUntil(sendOutbox(env).catch(()=>null));
   },
   async fetch(request,env) {
     const live = env.MODE === 'production';

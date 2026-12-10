@@ -6,6 +6,7 @@ const { Parser } = require('htmlparser2');
 const catalogue = require('../catalog/index.cjs');
 const worlds = require('../catalog/author-worlds.cjs');
 const { authorMoves } = require('../catalog/site-routes.cjs');
+const { pageTitle } = require('../catalog/series-works.cjs');
 const snapshot = require('../catalog/' + require('../catalog/retail-state.cjs').snapshotFile);
 const root = path.resolve('dist/release');
 const origin = 'https://aeternuspublishing.com';
@@ -24,6 +25,7 @@ const parse = html => {
 const routeFile = route => path.join(root, route, route.endsWith('/') ? 'index.html' : '');
 const routes = [...fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
 const pages = new Map(routes.map(route => { const html = fs.readFileSync(routeFile(route), 'utf8'); return [route, { html, ...parse(html) }]; }));
+assert(pages.get('/').links.includes('/book-universe/'), 'English homepage must link to the Book Universe');
 const targets = new Set(), assets = new Set();
 for (const [route, page] of pages) {
   for (const href of [...page.links, ...page.images]) {
@@ -72,6 +74,7 @@ const libraryPayload = JSON.parse(library.payload);
 assert.equal(libraryPayload.aliases['book:de:the-white-company-band-i'], 'book:en-arthur-conan-doyle-the-white-company-volume-i', 'Legacy English-edition deep link lost');
 assert(!pages.get('/book-universe/').html.includes('>Der Waldteufel</a>'), 'German title in default English shelf');
 const scottII = catalogue.englishBooks.find(b => b.id === 'en-winfield-scott-memoirs-volume-ii');
+assert(pageTitle(scottII).endsWith('Volume II'), 'Scott volume number must appear in the page title');
 assert.equal(scottII.retailer_formats[0].pages, snapshot.records.find(r => r.isbn13.replace(/-/g, '') === '9783676052467' && r.status === 'LIVE').seitenzahl, 'Scott volumes conflated');
 for (const book of catalogue.englishBooks.filter(b => b.publication_date > snapshot.captured_date)) assert.equal(book.availability, 'COMING_SOON', `${book.id}: future release advertised as available now`);
 console.log(JSON.stringify({ status: 'PASS', routes: pages.size, internalTargets: targets.size, imageAssets: assets.size, englishBooks: catalogue.englishBooks.length, authors: catalogue.authorsEn.length }));

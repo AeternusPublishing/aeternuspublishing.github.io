@@ -9,7 +9,6 @@ const payload = kosmos;
 assert.equal(payload.nodes.length, kosmos.count);
 assert.equal(new Set(payload.nodes.map(n => n.id)).size, payload.nodes.length);
 assert(read('/').includes('href="/kosmos/"'), 'Homepage must link to atlas');
-assert(fs.readFileSync('dist/release/index.html','utf8').includes('href="/book-universe/"'), 'English homepage must link to the Book Universe');
 assert(fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('https://aeternus-verlag.de/kosmos/'));
 assert(html.includes('rel="canonical" href="https://aeternus-verlag.de/kosmos/netzwerk/"'));
 assert(!html.includes('src="https://cdn.'), 'Runtime assets must be self-hosted');
