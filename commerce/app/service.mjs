@@ -169,7 +169,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       query('INSERT INTO events VALUES (?,?,?,?,?)',eventId,id,now(),'PAYMENT_VERIFIED',JSON.stringify({session_id:session.id})),
       query('UPDATE orders SET status=?,data=?,updated=? WHERE id=? AND status=?','PAID',JSON.stringify({...order.data,payment_intent:session.payment_intent}),now(),id,'PAYMENT_PENDING'),
       query('INSERT INTO documents VALUES (?,?,?,?,?)',uuid(),id,now(),live?'INVOICE':'INVOICE_DRAFT',JSON.stringify({schema_version:1,number:invoiceNumber,legal_status:live?'INVOICE':'DRAFT_NOT_A_TAX_INVOICE',order_id:id,issued:now(),
-        seller:live?{name:env.SELLER_NAME,address:env.SELLER_ADDRESS,email:env.OPERATOR_EMAIL,phone:env.SELLER_PHONE||null,tax_note:env.SELLER_TAX_NOTE||null}:null,
+        seller:live?{name:env.SELLER_NAME,address:env.SELLER_ADDRESS,email:env.CUSTOMER_EMAIL||env.OPERATOR_EMAIL,phone:env.SELLER_PHONE||null,tax_note:env.SELLER_TAX_NOTE||null}:null,
         customer:{email:order.data.email,address:order.data.address},currency:order.data.currency,lines:order.data.items.map(i=>({sku:i.sku,isbn:i.isbn,title:i.title,quantity:i.quantity,unit_gross_cents:i.unit,line_gross_cents:i.unit*i.quantity})),shipping_gross_cents:order.data.delivery,total_gross_cents:order.data.total,retail_net_cents:order.data.retail_net,retail_tax_bps:order.data.tax_bps,seller_details_status:live?'FROM_PRODUCTION_CONFIGURATION':'REQUIRES_VERIFIED_LEGAL_MASTER_DATA'})),
       mail(order,'ORDER_RECEIPT',{order_id:id,total:order.data.total,currency:order.data.currency,simulation,invoice_number:invoiceNumber})
     ]);} catch(error) {
