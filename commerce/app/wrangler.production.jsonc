@@ -22,6 +22,13 @@
     "LIVE_COUNTRIES": "",
     "AUTO_FULFILLMENT": "false",
     "MAIL_READY": "false",
+    // Mail: Google Workspace SMTP, login kontakt@ with app password (secret SMTP_PASSWORD);
+    // customers only see the anglo shop address orders@aeternuspublishing.com (Workspace domain alias, "send as").
+    "SMTP_HOST": "smtp.gmail.com",
+    "SMTP_PORT": "465",
+    "SMTP_USER": "kontakt@aeternus-verlag.de",
+    "MAIL_FROM": "AETERNUS <orders@aeternuspublishing.com>",
+    "CUSTOMER_EMAIL": "orders@aeternuspublishing.com",
     "TAX_POLICY_APPROVED": "false",
     "SELLER_NAME": "AETERNUS PUBLISHING (AETERNUS VERLAG, owner Patrick Fleck)",
     "SELLER_ADDRESS": "Zecher Weg 6, 19246 Zarrentin am Schaalsee, Germany",
