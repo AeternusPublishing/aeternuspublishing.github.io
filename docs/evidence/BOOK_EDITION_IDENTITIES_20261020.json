@@ -11064,6 +11064,488 @@
         "file": "ACY001_EN_EBOOK_DECKEL.jpg",
         "sha256": "75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5"
       }
+    },
+    {
+      "site": "en",
+      "id": "en-edward-frederick-knight-where-three-empires-meet",
+      "language": "en",
+      "url": "/books/en-edward-frederick-knight-where-three-empires-meet/",
+      "front_url": "/assets/images/cover-efk001-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-efk001-en-20261210.jpg",
+          "sha256": "3bc03752c1fbb47d5f5bde1996bd1db243c0fecb2d1853aa832c06df4b13a4f8"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053716",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-371-6",
+              "isbn10": "3676053710",
+              "produkt_id": "EFK_001|en|B1|ebook",
+              "werk_kanon": "EFK_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053709",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-370-9",
+              "isbn10": "3676053702",
+              "produkt_id": "EFK_001|en|B1|hardcover",
+              "werk_kanon": "EFK_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "EFK_001 approved package PREFLIGHT_RESULT sha256 8680152dce72b0d723b3ad44b263b4258032dae406b74450bfee35890b1e65ce; cover sha256 3bc03752c1fbb47d5f5bde1996bd1db243c0fecb2d1853aa832c06df4b13a4f8.",
+        "sha256": "3bc03752c1fbb47d5f5bde1996bd1db243c0fecb2d1853aa832c06df4b13a4f8"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-george-john-younghusband-indian-frontier-warfare",
+      "language": "en",
+      "url": "/books/en-george-john-younghusband-indian-frontier-warfare/",
+      "front_url": "/assets/images/cover-gjy002-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gjy002-en-20261210.jpg",
+          "sha256": "78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053686",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-368-6",
+              "isbn10": "3676053680",
+              "produkt_id": "GJY_002|en|B1|ebook",
+              "werk_kanon": "GJY_002",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053679",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-367-9",
+              "isbn10": "3676053672",
+              "produkt_id": "GJY_002|en|B1|hardcover",
+              "werk_kanon": "GJY_002",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053662",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-366-2",
+              "isbn10": "3676053664",
+              "produkt_id": "GJY_002|en|B1|taschenbuch",
+              "werk_kanon": "GJY_002",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "GJY_002 approved package PREFLIGHT_RESULT sha256 fc0729b34ac2113234c3d1719b55a5aad352aa058f5e7ff01c1319765d0266b8; cover sha256 78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b.",
+        "sha256": "78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+      "language": "en",
+      "url": "/books/en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i/",
+      "front_url": "/assets/images/cover-gnc001-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gnc001-en-20261210.jpg",
+          "sha256": "d8f9da28608414090df733126af8ff757e36ed3a7a6baf9fd151084bc2b8a3b4"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053280",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-328-0",
+              "isbn10": "3676053281",
+              "produkt_id": "GNC_001|en|B1|ebook",
+              "werk_kanon": "GNC_001_BAND_1",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053273",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-327-3",
+              "isbn10": "3676053273",
+              "produkt_id": "GNC_001|en|B1|hardcover",
+              "werk_kanon": "GNC_001_BAND_1",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover (cloth)",
+          "productform": "leinen",
+          "isbn13": "9783676053457",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-345-7",
+              "isbn10": "3676053451",
+              "produkt_id": "GNC_001|en|B1|leinen",
+              "werk_kanon": "GNC_001_BAND_1",
+              "sprache": "en",
+              "produktform": "leinen",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "GNC_001 approved package PREFLIGHT_RESULT sha256 393dd0f70aa073586563d26894965204b6f95f108e96a899a97b7f09c93ca06d; cover sha256 d8f9da28608414090df733126af8ff757e36ed3a7a6baf9fd151084bc2b8a3b4.",
+        "sha256": "d8f9da28608414090df733126af8ff757e36ed3a7a6baf9fd151084bc2b8a3b4"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+      "language": "en",
+      "url": "/books/en-george-nathaniel-curzon-russia-in-central-asia-in-1889/",
+      "front_url": "/assets/images/cover-gnc002-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gnc002-en-20261210.jpg",
+          "sha256": "a5e893cf26fda733578121d68e4b408e37b04ba6023139341a9f9dc91c556559"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053327",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-332-7",
+              "isbn10": "367605332X",
+              "produkt_id": "GNC_002|en|B1|ebook",
+              "werk_kanon": "GNC_002",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053310",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-331-0",
+              "isbn10": "3676053311",
+              "produkt_id": "GNC_002|en|B1|hardcover",
+              "werk_kanon": "GNC_002",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover (cloth)",
+          "productform": "leinen",
+          "isbn13": "9783676053594",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-359-4",
+              "isbn10": "3676053591",
+              "produkt_id": "GNC_002|en|B1|leinen",
+              "werk_kanon": "GNC_002",
+              "sprache": "en",
+              "produktform": "leinen",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "GNC_002 approved package PREFLIGHT_RESULT sha256 bda03d0186c2ec83be91efa67a4612766d81a31e12a8a63fdd7e82c230c47415; cover sha256 a5e893cf26fda733578121d68e4b408e37b04ba6023139341a9f9dc91c556559.",
+        "sha256": "a5e893cf26fda733578121d68e4b408e37b04ba6023139341a9f9dc91c556559"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-owen-tudor-burne-clyde-and-strathnairn",
+      "language": "en",
+      "url": "/books/en-owen-tudor-burne-clyde-and-strathnairn/",
+      "front_url": "/assets/images/cover-otb001-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-otb001-en-20261210.jpg",
+          "sha256": "128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053358",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-335-8",
+              "isbn10": "3676053354",
+              "produkt_id": "OTB_OWEN_TUDOR_BURNE/OTB_001|en|B1|ebook",
+              "werk_kanon": "OTB_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053341",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-334-1",
+              "isbn10": "3676053346",
+              "produkt_id": "OTB_OWEN_TUDOR_BURNE/OTB_001|en|B1|hardcover",
+              "werk_kanon": "OTB_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053334",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-333-4",
+              "isbn10": "3676053338",
+              "produkt_id": "OTB_OWEN_TUDOR_BURNE/OTB_001|en|B1|taschenbuch",
+              "werk_kanon": "OTB_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "OTB_001 approved package PREFLIGHT_RESULT sha256 de015d630f01c00596fbe094b21ccd8d060aca11b626c3112f14cfd15b08ca49; cover sha256 128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b.",
+        "sha256": "128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn",
+      "language": "en",
+      "url": "/books/en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn/",
+      "front_url": "/assets/images/cover-gac001-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gac001-en-20261210.jpg",
+          "sha256": "2cab200060fcf9edb48bd1b87446e01d254b0c21055882a0ba065af7dc57f362"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676053747",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-374-7",
+              "isbn10": "3676053745",
+              "produkt_id": "GAC_001|en|B1|ebook",
+              "werk_kanon": "GAC_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053730",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-373-0",
+              "isbn10": "3676053737",
+              "produkt_id": "GAC_001|en|B1|hardcover",
+              "werk_kanon": "GAC_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053723",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-372-3",
+              "isbn10": "3676053729",
+              "produkt_id": "GAC_001|en|B1|taschenbuch",
+              "werk_kanon": "GAC_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "GAC_001 approved package PREFLIGHT_RESULT sha256 9c6b605b0009f847dc947d90e269c14917de69f4ac8b70aabfe1f8cd1d7cc7f5; cover sha256 2cab200060fcf9edb48bd1b87446e01d254b0c21055882a0ba065af7dc57f362.",
+        "sha256": "2cab200060fcf9edb48bd1b87446e01d254b0c21055882a0ba065af7dc57f362"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+    },
+    {
+      "site": "en",
+      "id": "en-robert-falcon-scott-scotts-last-expedition-volume-i",
+      "language": "en",
+      "url": "/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/",
+      "front_url": "/assets/images/cover-rfs001-en-20261210.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-rfs001-en-20261210.jpg",
+          "sha256": "e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676052863",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "978-3-67605-286-3",
+              "isbn10": "3676052862",
+              "produkt_id": "RFS_001|en|ebook",
+              "werk_kanon": "RFS_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "KDP:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        },
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676052849",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676052849",
+              "isbn10": "3676052846",
+              "produkt_id": "RFS_001|en|taschenbuch",
+              "werk_kanon": "RFS_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN KDP:FREIGEGEBEN",
+              "source": "Buchregister / v_isbn, 2026-12-10"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "RFS_001 approved package PREFLIGHT_RESULT sha256 d8dfb2c2b7e5a729aa24be78cfcd76ac3c18e15692ce24681a2acfbee4277af4; cover sha256 e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517.",
+        "sha256": "e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517"
+      },
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
     }
   ],
   "additional_pages": [
