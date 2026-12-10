@@ -24,6 +24,7 @@ const parse = html => {
 const routeFile = route => path.join(root, route, route.endsWith('/') ? 'index.html' : '');
 const routes = [...fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
 const pages = new Map(routes.map(route => { const html = fs.readFileSync(routeFile(route), 'utf8'); return [route, { html, ...parse(html) }]; }));
+assert(pages.get('/').links.includes('/book-universe/'), 'English homepage must link to the Book Universe');
 const targets = new Set(), assets = new Set();
 for (const [route, page] of pages) {
   for (const href of [...page.links, ...page.images]) {
