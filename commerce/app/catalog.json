@@ -12,7 +12,9 @@
       "isbn": "9783676050999",
       "pages": 316,
       "package": "0600X0900.BW.STD.CW.060UC444.MXX",
-      "prices": {},
+      "prices": {
+        "USD": 2749
+      },
       "print_assets": null,
       "approved": false,
       "demo_cents": 3490,
@@ -30,7 +32,9 @@
       "isbn": "9783676050982",
       "pages": 316,
       "package": "0600X0900.BW.STD.PB.060UC444.MXX",
-      "prices": {},
+      "prices": {
+        "USD": 1899
+      },
       "print_assets": null,
       "approved": false,
       "demo_cents": 2490,
