@@ -2,6 +2,12 @@ const identity = value => String(value || '').replace(/[-\s]/g, '').toUpperCase(
 const register = require('./shelf-register.json');
 const latest = new Map(Object.entries(register.live));
 
+// Overview cards show a teaser of equal length: at most 24 words, cut at a word with an ellipsis.
+const TEASER_WORDS = 24;
+function teaser(text) {
+  const words = String(text).trim().split(/\s+/).filter(Boolean);
+  return words.length <= TEASER_WORDS ? words.join(' ') : words.slice(0, TEASER_WORDS).join(' ').replace(/[,;:.–—-]+$/, '') + '…';
+}
 function decorate(book) {
   const formats = Array.isArray(book.formats)
     ? book.formats
@@ -19,7 +25,7 @@ function decorate(book) {
   return {
     ...book, live, shelfFormats: [...new Set(formatKeys.filter(Boolean))].join(' '),
     shelfDate: dates.sort().at(-1) || '',
-    teaser: description.trim().split(/\s+/).slice(0, 35).join(' '),
+    teaser: teaser(description),
   };
 }
 const compareRecent = (a, b) => b.shelfDate.localeCompare(a.shelfDate) || a.title.localeCompare(b.title);

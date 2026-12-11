@@ -34,3 +34,4 @@
 .compact-hero a { color: inherit; }
 .compact-authors { display: flex; flex-wrap: wrap; gap: .7rem 1.3rem; padding: 0; list-style: none; }
 .first-view { margin-block: 1rem 2rem; }
+.compact-card > p:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; }
