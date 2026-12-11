@@ -12,7 +12,7 @@ const exists = url => fs.existsSync(path.join(output, url.slice(1), 'index.html'
 const escaped = value => value.replaceAll('&', '&amp;');
 const architecture = catalog.collectionArchitecture;
 const green = architecture.green;
-const overview = html('collections/green-series/index.html');
+const overview = html('series/gruen/index.html');
 const sitemap = html('sitemap.xml');
 const greenSeriesPage = html('series/gruen/index.html');
 
@@ -23,7 +23,7 @@ assert.deepEqual(green.lines.map(line => line.title), ['To Command and to Conque
 assert.deepEqual(green.lines[0].collections.map(c => c.nr + ' ' + c.title), [
   'I Geostrategic Works', 'II Indian Operations', 'III Imperial Campaigns', 'IV The Polar World', 'V The Dominions', 'VI Imperial Expeditions'
 ]);
-assert(greenSeriesPage.includes('Explore the Collections'));
+assert(greenSeriesPage.includes('Lines and collections'));
 for (const line of green.lines) {
   assert(exists(line.url) && sitemap.includes(line.url), `${line.id} line page`);
   assert(overview.includes(`href="${line.url}"`) && overview.includes(escaped(line.title)), `${line.id} on Green landing`);
@@ -52,8 +52,12 @@ for (const collection of architecture.collections) {
   if (!collection.public) continue;
   assert(collection.books.length || collection.inPreparation, collection.id);
   assert(collection.books.every(book => book.language === 'en'), `${collection.id}: English collection contains another edition language`);
-  const landing = html(`${collection.seriesUrl.slice(1)}index.html`);
-  assert(landing.includes(`href="${collection.url}"`) && landing.includes(escaped(collection.title)), `${collection.id} on series landing`);
+  const seriesRoute = `/series/${collection.series}/`;
+  const landing = html(`${seriesRoute.slice(1)}index.html`);
+  const line = architecture.lines.find(line => line.collections.some(entry => entry.url === collection.url));
+  const parent = line ? html(`${line.url.slice(1)}index.html`) : landing;
+  assert(parent.includes(`href="${collection.url}"`) && parent.includes(escaped(collection.title)), `${collection.id} linked from its parent`);
+  if (line) assert(landing.includes(`href="${line.url}"`), `${line.id} linked from the series`);
   const page = html(`${collection.url.slice(1)}index.html`);
   for (const book of collection.books) {
     assert(page.includes(book.url), book.id);
@@ -64,10 +68,10 @@ for (const collection of architecture.collections) {
   }
   assert(!page.includes('German-language edition'), `${collection.id}: English collections advertise German editions`);
 }
-for (const [from, to] of Object.entries(architecture.redirects)) {
+for (const { from, to } of require('../international/_data/site.js').collectionRedirects) {
   assert(html(`${from.slice(1)}index.html`).includes(`url=${to}`), from);
   assert(exists(to), to);
-  assert(!sitemap.includes(from), `${from} redirect in sitemap`);
+  assert(!sitemap.includes(from + '</loc>'), `${from} redirect in sitemap`);
 }
 for (const theme of architecture.themes) assert(exists(theme.url) && sitemap.includes(theme.url), theme.id);
 console.log('PASS series landings, lines, subseries, redirects and publication gates');

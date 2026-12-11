@@ -3,6 +3,8 @@ const path = require('node:path');
 const catalog = require('./catalog/index.cjs');
 const { authorMoves, authorRoute, replaceLinks } = require('./catalog/site-routes.cjs');
 const { seriesWorks, pageTitle } = require('./catalog/series-works.cjs');
+const shelf = require('./catalog/shelf.cjs');
+const { seriesMoves } = require('./international/_data/site.js');
 module.exports = function(config) {
   config.addPlugin(require('./catalog/author-worlds.cjs').plugin);
   // International assets take precedence where both sites define the same path.
@@ -20,11 +22,15 @@ module.exports = function(config) {
   config.addFilter('authorBooks', author => catalog.englishBooks.filter(b => b.author === author));
   config.addFilter('seriesBooks', series => catalog.englishBooks.filter(b => b.series === series));
   config.addFilter('seriesWorks', books => seriesWorks(books, 'en'));
+  config.addFilter('shelfBooks', shelf.recent);
+  config.addFilter('shelfAuthors', shelf.authors);
+  config.addFilter('newest', shelf.newest);
+  config.addFilter('firstItems', (items, count) => items.slice(0, count));
   config.addFilter('volumePageTitle', pageTitle);
   config.addFilter('authorRoute', authorRoute);
   config.addTransform('canonical-author-links', function(html) {
-    return this.page.outputPath?.endsWith('.html')
-      ? replaceLinks(html, authorMoves, 'https://aeternuspublishing.com')
+    return typeof this.page.outputPath === 'string' && this.page.outputPath.endsWith('.html')
+      ? replaceLinks(html, { ...authorMoves, ...seriesMoves }, 'https://aeternuspublishing.com')
       : html;
   });
   config.addFilter('existingImage', filename => filename && fs.existsSync(path.join(__dirname, 'src', filename.replace(/^\//, ''))) ? filename : null);
@@ -37,7 +43,7 @@ module.exports = function(config) {
   // Typography: straight apostrophes inside words (Broadfoot's) become ’ in visible text only.
   // Tags, attributes, scripts and styles stay untouched.
   config.addTransform('typographic-apostrophes', function(content) {
-    if (!(this.page.outputPath || '').endsWith('.html')) return content;
+    if (typeof this.page.outputPath !== 'string' || !this.page.outputPath.endsWith('.html')) return content;
     return content.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>)/)
       .map(part => part.startsWith('<') ? part : part.replace(/(?<=[A-Za-z])'(?=[A-Za-z])/g, '’'))
       .join('');

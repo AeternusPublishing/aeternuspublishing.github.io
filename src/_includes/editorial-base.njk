@@ -36,15 +36,11 @@
       <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation" hidden>{% if lang == 'en' %}Menu{% else %}Menü{% endif %} <span aria-hidden="true">☰</span></button>
       <nav class="main-navigation" id="main-navigation" aria-label="{% if lang == 'en' %}Main navigation{% else %}Hauptnavigation{% endif %}">
         <a href="/buecher/"{% if section == 'books' %} aria-current="page"{% endif %}>{% if lang == 'en' %}Books (DE){% else %}Bücher{% endif %}</a>
-        <a href="/kosmos/netzwerk/">{% if lang == 'en' %}Book cosmos (DE){% else %}Bücherkosmos{% endif %}</a>
         <a href="{% if lang == 'en' %}/en/series/{% else %}/reihen/{% endif %}">{% if lang == 'en' %}Series{% else %}Reihen{% endif %}</a>
         {% if lang != 'en' %}<a href="/autoren/"{% if page.url == '/autoren/' %} aria-current="page"{% endif %}>Autoren</a>{% endif %}
-        {% if lang != 'en' %}<a href="/warum-aeternus/"{% if section == 'why' %} aria-current="page"{% endif %}>Warum AETERNUS?</a>{% endif %}
-        <a href="{% if lang == 'en' %}/en/edition/{% else %}/edition/{% endif %}">Edition</a>
         <a href="{% if lang == 'en' %}/en/house/{% else %}/verlag/{% endif %}">{% if lang == 'en' %}The house{% else %}Verlag{% endif %}</a>
-        <a href="{% if lang == 'en' %}/en/press/{% else %}/presse/{% endif %}">{% if lang == 'en' %}Press{% else %}Presse{% endif %}</a>
         {% if lang != 'en' %}<a href="/shop/"{% if section == 'shop' %} aria-current="page"{% endif %}>Shop</a>{% endif %}
-        <span class="language-links"><a href="/" lang="de"{% if lang != 'en' %} aria-current="true"{% endif %}>DE</a><span aria-hidden="true">/</span><a href="https://aeternuspublishing.com/" lang="en" hreflang="en">EN</a></span>
+        <span class="language-links">{% if lang == 'en' %}<a href="/" lang="de"{% if lang != 'en' %} aria-current="true"{% endif %}>DE</a><span aria-hidden="true">/</span>{% endif %}<a href="https://aeternuspublishing.com/" lang="en" hreflang="en">EN</a></span>
       </nav>
     </div>
   </header>

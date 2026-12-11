@@ -353,6 +353,12 @@ for (const book of englishBooks) {
   book.hideAvailabilityTeaser = true;
   if (book.cardStatus && /forthcoming/i.test(book.cardStatus)) delete book.cardStatus;
 }
+// One public series name per colour line ("Green Series"), whatever form an edition record used.
+const SERIES_LINE = /^(anthracite|green|red|blue|amber|purple)(?:\s+series)?$/i;
+for (const book of englishBooks) {
+  const m = typeof book.seriesName === 'string' && book.seriesName.trim().match(SERIES_LINE);
+  if (m) book.seriesName = m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() + ' Series';
+}
 const collectionArchitecture = collectionModel.bind(englishBooks, german.books, series);
 
 function directShopUrl(book, language, settings = commerce) {

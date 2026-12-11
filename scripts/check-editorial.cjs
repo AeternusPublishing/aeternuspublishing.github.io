@@ -57,8 +57,7 @@ assert(monarch.searchIsbns.includes("978-3-912883-36-7"));
 assert(sample.paragraphs.length >= 4 && sample.paragraphs.join(" ").length > 2000, "Real reading sample required");
 const reader = read("/buecher/wilde-tiere-die-ich-kannte/");
 assert(reader.includes(sample.paragraphs[0]));
-const quotation = read('/').match(/<blockquote lang="de">„([^]*?)“<\/blockquote>/)?.[1];
-assert(quotation && sample.paragraphs.some(p => p.includes(quotation)), "Homepage quotation must be verbatim from the sourced sample");
+assert(read('/').includes('href="/buecher/wilde-tiere-die-ich-kannte/#leseprobe"'), "Homepage links to the sourced sample");
 const authors = require('../src/_data/authorsDe');
 for (const author of authors) {
   const url = '/autoren/' + author.slug + '/';

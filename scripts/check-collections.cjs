@@ -4,7 +4,10 @@ const path = require('node:path');
 const data = require('../src/_data/editionCollections');
 const root = path.resolve(__dirname, '../public');
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
-const overview = fs.readFileSync(path.join(root, 'sammlungen/gruen/index.html'), 'utf8');
+const moved = fs.readFileSync(path.join(root, 'sammlungen/gruen/index.html'), 'utf8');
+assert(moved.includes('http-equiv="refresh" content="0; url=/reihen/gruen/"'));
+assert(!sitemap.includes('/sammlungen/gruen/</loc>'));
+const overview = fs.readFileSync(path.join(root, 'reihen/gruen/index.html'), 'utf8');
 assert.equal(data.publicCollections.length, 8);
 for (const c of data.collections) {
   const file = path.join(root, c.url.slice(1), 'index.html');

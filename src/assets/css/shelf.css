@@ -1,0 +1,37 @@
+[data-shelf] [hidden] { display: none !important; }
+.shelf-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  align-items: end;
+  gap: .75rem;
+  margin: 1.25rem 0;
+}
+.shelf-controls label { display: grid; gap: .25rem; }
+.shelf-controls :is(input, select, button) { width: 100%; padding: .5rem; font: inherit; }
+.shelf-more { margin-block: 1.25rem; }
+.compact-section { padding-block: clamp(1.25rem, 4vw, 3rem); }
+.compact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  grid-auto-rows: 1fr;
+  gap: 1rem;
+}
+.compact-card { padding: .75rem 1rem; border: 1px solid currentColor; }
+.compact-card h2, .compact-card h3, .compact-card p { margin: .25em 0; }
+.compact-card h2, .compact-card h3 { font-size: clamp(1.05rem, 2vw, 1.4rem); }
+.compact-cover { float: left; width: clamp(56px, 30%, 88px); margin: 0 .8rem .5rem 0; }
+.compact-cover img { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; }
+.compact-card::after { content: ''; display: block; clear: both; }
+.compact-card ul { clear: both; padding-left: 1.15rem; font-size: .9rem; }
+.compact-card h3, .book-card-title, .shop-card h2 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.books-grid > [data-shelf-item] { height: 100%; }
+.books-grid > [data-shelf-item] > .book-tile { height: 100%; }
+.books-grid.first-view, .shop-grid { grid-auto-rows: 1fr; }
+.shop-cover img { aspect-ratio: 2 / 3; object-fit: contain; }
+.compact-hero { position: relative; isolation: isolate; padding: 4rem 0; background: #182522; color: #fff; }
+.compact-hero img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .4; }
+.compact-hero h1 { margin: .25em 0; color: inherit; }
+.compact-hero a { color: inherit; }
+.compact-authors { display: flex; flex-wrap: wrap; gap: .7rem 1.3rem; padding: 0; list-style: none; }
+.first-view { margin-block: 1rem 2rem; }
+.compact-card > p:last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; }
