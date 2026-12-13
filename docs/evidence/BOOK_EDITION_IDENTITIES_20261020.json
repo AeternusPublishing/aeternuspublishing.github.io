@@ -11602,6 +11602,80 @@
         "sha256": "43ea2e67e3d231491cfc0b4087c0717b40ebb786647d4970e53e3f6257343b97"
       },
       "review_20261210": "Edition and forms matched against released package and book register; rendered front reviewed visually."
+    },
+    {
+      "site": "en",
+      "id": "en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+      "language": "en",
+      "url": "/books/en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah/",
+      "front_url": "/assets/images/cover-aks001-en-20261213.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-aks001-en-20261213.jpg",
+          "sha256": "8954cbc9c4b2f40762513aed27be5835f6d30168035d0a8058ad3ae9f50a903a"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676054010",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054010",
+              "isbn10": "3676054016",
+              "produkt_id": "AKS_001|en|B1|taschenbuch",
+              "werk_kanon": "AKS_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "plattformen": "INGRAM:FREIGEGEBEN KDP:FREIGEGEBEN",
+              "source": "Buchregister / isbn AKS_001, 2026-12-13"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676054027",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054027",
+              "isbn10": "3676054024",
+              "produkt_id": "AKS_001|en|B1|hardcover",
+              "werk_kanon": "AKS_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister / isbn AKS_001, 2026-12-13"
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "productform": "ebook",
+          "isbn13": "9783676054034",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054034",
+              "isbn10": "3676054032",
+              "produkt_id": "AKS_001|en|B1|ebook",
+              "werk_kanon": "AKS_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "KDP:FREIGEGEBEN",
+              "source": "Buchregister / isbn AKS_001, 2026-12-13"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "PREFLIGHT_RESULT sha256 8afb2da0ca8a41f618e4f61ef02ff089c5b24d97d922eb68d16402fb2a2a6e93; cover derived from approved Ingram PB sha256 4b47b9d236cd59aa50ae21ef52a8f5d67fdc9f76ceeb5533e6ab9429145995eb, using compiler front_rect_in.",
+        "sha256": "8954cbc9c4b2f40762513aed27be5835f6d30168035d0a8058ad3ae9f50a903a"
+      },
+      "review_20261213": "Edition, formats and ISBNs matched against the released package and book register; rendered front reviewed visually."
     }
   ],
   "additional_pages": [

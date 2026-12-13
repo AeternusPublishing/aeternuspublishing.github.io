@@ -1,0 +1,67 @@
+{
+  "id": "en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+  "work_id": "AKS_001",
+  "language": "en",
+  "title": "The 2nd Battalion Derbyshire Regiment in Tirah (Annotated)",
+  "subtitle": "",
+  "author": "arthur-kerr-slessor",
+  "authorName": "Arthur Kerr Slessor",
+  "contributors": [],
+  "series": "gruen",
+  "series_number": null,
+  "original_title": "The 2nd Battalion Derbyshire Regiment in Tirah",
+  "original_publication_year": 1900,
+  "isbn": {
+    "paperback": "9783676054010",
+    "hardcover": "9783676054027",
+    "ebook": "9783676054034"
+  },
+  "formats": {},
+  "description": {
+    "short": "Arthur Kerr Slessor’s The 2nd Battalion Derbyshire Regiment in Tirah is the service record of a British infantry battalion in the Tirah expedition of 1897 to 1898, the punitive campaign against the Afridi and Orakzai tribes that followed the frontier rising of 1897. Written by a captain of the battalion from his own diary and the accounts of brother officers, it follows the regiment from Dargai, where Lieutenant Henry Singleton Pennell won the regiment’s first Victoria Cross, through the Sempagha and the Mastura Valley, the Bazar Valley and the winter in the Khyber.",
+    "long": "Arthur Kerr Slessor’s The 2nd Battalion Derbyshire Regiment in Tirah is the service record of a British infantry battalion in the Tirah expedition of 1897 to 1898, the punitive campaign against the Afridi and Orakzai tribes that followed the frontier rising of 1897. Written by a captain of the battalion from his own diary and the accounts of brother officers, it follows the regiment from Dargai, where Lieutenant Henry Singleton Pennell won the regiment’s first Victoria Cross, through the Sempagha and the Mastura Valley, the Bazar Valley and the winter in the Khyber."
+  },
+  "publisherDescriptionHTML": "<p>Arthur Kerr Slessor’s <i>The 2nd Battalion Derbyshire Regiment in Tirah</i> is the service record of a British infantry battalion in the Tirah expedition of 1897 to 1898, the punitive campaign against the Afridi and Orakzai tribes that followed the frontier rising of 1897. Written by a captain of the battalion from his own diary and the accounts of brother officers, it follows the regiment from Dargai, where Lieutenant Henry Singleton Pennell won the regiment’s first Victoria Cross, through the Sempagha and the Mastura Valley, the Bazar Valley and the winter in the Khyber.</p><p>The book records the assault across open ground, the rear guard fought back through the defiles, the picquet held in frost and the steady work of transport, supply and camp defence upon which imperial authority in the hills depended. The original campaign calendar and concluding rolls preserve the names, losses and distinctions of the battalion. Sir Reginald Clare Hart, himself a holder of the Victoria Cross, introduces the volume with an account of what regimental history owes to those who will serve after it.</p><p>The AETERNUS edition adds a publisher’s preface and afterword, an author profile, the battalion’s strength and casualty returns, an honours section, an extended timeline, a concise glossary, restored plates and a map newly drawn after the original. A passage from George Nathaniel Curzon opens the volume.</p>",
+  "cover": "/assets/images/cover-aks001-en-20261213.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah/",
+  "authorUrl": "/authors/arthur-kerr-slessor/",
+  "seriesName": "GREEN SERIES",
+  "seriesColor": "#3b3f23",
+  "brandOnly": true,
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "9783676054010",
+      "links": []
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676054027",
+      "links": []
+    },
+    {
+      "label": "E-book",
+      "isbn": "9783676054034",
+      "links": []
+    }
+  ],
+  "provenance": "PREFLIGHT_RESULT sha256 8afb2da0ca8a41f618e4f61ef02ff089c5b24d97d922eb68d16402fb2a2a6e93; cover derived from approved Ingram PB sha256 4b47b9d236cd59aa50ae21ef52a8f5d67fdc9f76ceeb5533e6ab9429145995eb, using compiler front_rect_in."
+}

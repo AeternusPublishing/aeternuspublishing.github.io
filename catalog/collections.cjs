@@ -59,6 +59,7 @@ const definitions = [
       'en-charles-metcalfe-macgregor-life-and-opinions-volume-ii',
       'en-younghusband-the-relief-of-chitral',
       'en-henry-doveton-hutchinson-the-campaign-in-tirah',
+      'en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah',
       'en-arthur-campbell-yate-lieutenant-colonel-john-haughton',
       'en-leonard-julius-shadwell-lockharts-advance-through-tirah',
       'en-lionel-james-trotter-the-life-of-john-nicholson',
