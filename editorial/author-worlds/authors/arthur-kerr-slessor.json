@@ -1,0 +1,139 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "arthur-kerr-slessor",
+  "name": "Arthur Kerr Slessor",
+  "dates": "1863–1931",
+  "depth": "compact",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "TIRAH",
+      "title": "Arthur Kerr Slessor, The 2nd Battalion Derbyshire Regiment in Tirah (1900)",
+      "url": "https://archive.org/details/2ndbnderbyshirereg-tirah",
+      "note": "Title page and preface.",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "GAZ",
+      "title": "The London Gazette, 21 February 1888, p. 1156",
+      "url": "https://www.thegazette.co.uk/London/issue/25789/page/1156/data.pdf",
+      "note": "Commission in the 2nd West India Regiment.",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "ODNB",
+      "title": "Oxford Dictionary of National Biography: Sir John Cotesworth Slessor",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/582689484",
+      "note": "Opening extract identifies his father and his dates.",
+      "checked": "2026-12-13"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Arthur Kerr Slessor, 1863–1931, served in the Sherwood Foresters and was Steward of Christ Church.",
+      "sources": [
+        "ODNB"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Slessor entered the 2nd West India Regiment from the Royal Military College in 1888.",
+      "sources": [
+        "GAZ"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Slessor wrote the 1900 account of the 2nd Battalion Derbyshire Regiment in Tirah.",
+      "sources": [
+        "TIRAH"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the approved author text."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the approved author text."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Arthur Kerr Slessor was an officer of the 2nd Battalion Derbyshire Regiment and the author of its account of the Tirah campaign.",
+      "intro": "Arthur Kerr Slessor was an officer of the 2nd Battalion Derbyshire Regiment and the author of its account of the Tirah campaign.",
+      "orientation": "During the expedition he served as a captain and stands upon the battalion’s roll of officers for the campaign. His recollections, supported by a substantial diary, formed the principal basis of the narrative down to the battalion’s time at Mastura. Having been invalided from that camp, he reconstructed the subsequent operations from the testimony and writings of brother officers. He states this distinction plainly in his original preface, which is dated from Shorncliffe in July 1899.",
+      "origin": [
+        "Arthur Kerr Slessor was an officer of the 2nd Battalion Derbyshire Regiment and the author of its account of the Tirah campaign. Born at Headbourne Worthy in Hampshire, he was educated at St Edward’s School and Christ Church, Oxford, where he graduated in 1887. He entered the Army from the Royal Military College in the following year, receiving a commission in the 2nd West India Regiment before his later service with the Derbyshire Regiment."
+      ],
+      "career": [
+        "In 1902 Arthur Kerr Slessor became Steward of Christ Church, returning to the college where he had studied. He held the rank of major in later life and was the father of Sir John Cotesworth Slessor, who became Marshal of the Royal Air Force. The Tirah volume preserves his own contribution to regimental memory, assembled while the campaign remained a recent experience among the men whose service it records."
+      ],
+      "literature": [
+        "Published in London in 1900, the book was the fifth number of the Derbyshire Campaign Series. Its author drew upon Major Harold Carmichael Wylly’s contributions to the regimental newspaper, official despatches, published campaign accounts and information supplied by the quartermaster. He wrote to explain the sequence and purpose of the battalion’s operations, and he observed throughout the obligations of a serving officer towards his superiors and comrades. His attention to equipment, transport and supply gives the account much of its particular character."
+      ],
+      "legacy": "The Tirah volume preserves his own contribution to regimental memory, assembled while the campaign remained a recent experience among the men whose service it records.",
+      "bridge": "Published in London in 1900, the book was the fifth number of the Derbyshire Campaign Series.",
+      "description": "Arthur Kerr Slessor was an officer of the 2nd Battalion Derbyshire Regiment and the author of its account of the Tirah campaign.",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Major Arthur Kerr Slessor"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No author portrait is identified in the released cover; the book cover is shown with the edition."
+  },
+  "timeline": [
+    [
+      "1863",
+      "Born",
+      null
+    ],
+    [
+      "1888",
+      "Commissioned in the 2nd West India Regiment",
+      null
+    ],
+    [
+      "1900",
+      "The 2nd Battalion Derbyshire Regiment in Tirah published",
+      null
+    ],
+    [
+      "1902",
+      "Steward of Christ Church",
+      null
+    ],
+    [
+      "1931",
+      "Died",
+      null
+    ]
+  ],
+  "places": [],
+  "connections": []
+}

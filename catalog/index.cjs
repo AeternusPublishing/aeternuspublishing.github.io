@@ -313,6 +313,15 @@ for (const { slug, series, englishEditions } of require('./author-wave-profiles-
 englishBooks.push(...require('./author-wave-books-20261205.json'));
 englishBooks.push(...require('./author-wave-books-20261210.json'));
 englishBooks.push(require('./ets011-en-band1-20261210.json'));
+// AKS_001: commissioned English author page and edition; retail links await LIVE.
+{
+  const world = require('../editorial/author-worlds/authors/arthur-kerr-slessor.json');
+  const en = world.locales.en;
+  authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
+    intro: en.intro, metaDescription: en.description, eyebrow: 'GREEN SERIES · AETERNUS',
+    brandOnly: true, books: [], portrait: {modern: false}});
+  englishBooks.push(require('./aks001-en-20261213.json'));
+}
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
 
