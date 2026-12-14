@@ -1904,3 +1904,95 @@ for (const { slug, series, englishEditions } of require('../../catalog/author-wa
     schema: { description: de.description },
   });
 }
+
+// CVDG_001: Ziel des gedruckten Kurzwegs /qr/goltz/. Kein Kaufweg, solange nicht LIVE beobachtet.
+module.exports.push({
+  "slug": "colmar-von-der-goltz",
+  "name": "Colmar Freiherr von der Goltz",
+  "monogram": "CG",
+  "dates": "1843–1916",
+  "seriesClass": "series-green",
+  "preview": false,
+  "nameClass": "bird-name",
+  "portrait": {
+    "file": "portrait-goltz",
+    "alt": "Colmar Freiherr von der Goltz",
+    "modern": true
+  },
+  "schema": {
+    "birthDate": "1843-08-12",
+    "deathDate": "1916-04-19",
+    "description": "Preußischer Generalfeldmarschall, Reformer der osmanischen Armee und Militärschriftsteller."
+  },
+  "eyebrow": "Grüne Reihe · Militär & Geostrategie",
+  "tagline": "Was wird aus dem Krieg, wenn Völker ihn führen?",
+  "intro": "Colmar von der Goltz hatte 1870/71 im Stab der II. Armee gesehen, wie Frankreich nach dem Verlust seiner Berufsheere neue Armeen aufstellte. 1883 zog er daraus die Summe: „Das Volk in Waffen“, ein Buch über das Heer, den Feldherrn und den Krieg der Millionen.",
+  "metaDescription": "Colmar Freiherr von der Goltz (1843–1916): Leben, Laufbahn in Preußen und im Osmanischen Reich und „Das Volk in Waffen“ von 1883 in der Grünen Reihe.",
+  "ogDescription": "Leben und Werk von Colmar Freiherr von der Goltz.",
+  "bioKicker": "Biografie",
+  "bioTitle": "Von Königsberg<br>nach Bagdad",
+  "bioLede": "Goltz’ Laufbahn verbindet Königsberg, Berlin, Konstantinopel und Bagdad. Er gehörte zwei Armeen an, der preußischen und der osmanischen, und schrieb neben dem Dienst über Kriegsgeschichte.",
+  "blocks": [
+    {
+      "h": "Herkunft",
+      "p": [
+        "Wilhelm Leopold Colmar Freiherr von der Goltz wurde am 12. August 1843 in Bielkenfeld bei Labiau in Ostpreußen geboren. 1861 wurde er Offizier im 5. Ostpreußischen Infanterie-Regiment Nr. 41, 1864 kam er an die Kriegsakademie in Berlin. Im Krieg von 1866 wurde er schwer verwundet."
+      ]
+    },
+    {
+      "h": "Lebensweg",
+      "p": [
+        "1867 kam er in den Großen Generalstab, im Krieg gegen Frankreich diente er als Generalstabsoffizier bei der II. Armee. Danach arbeitete er in der kriegsgeschichtlichen Abteilung und lehrte seit 1878, inzwischen Major, Kriegsgeschichte an der Kriegsakademie.",
+        "1883 ging er nach Konstantinopel. Er leitete das militärische Bildungswesen des Osmanischen Reiches und reorganisierte bis 1895 dessen Heer. Er wurde Pascha und zuletzt Marschall des Sultans.",
+        "In Preußen stand er seit 1898 an der Spitze des Ingenieur- und Pionierkorps und der Festungen, seit 1902 führte er das I. Armee-Korps in Königsberg. 1911 wurde er Generalfeldmarschall und gründete den Jungdeutschlandbund.",
+        "1914 war er für kurze Zeit Generalgouverneur im besetzten Belgien. Danach kehrte er in osmanische Dienste zurück und übernahm 1915 den Oberbefehl über die 6. Armee in Mesopotamien. Deren Truppen schlossen die britische Garnison in Kut el-Amara ein. Goltz erlebte die Übergabe nicht mehr; er starb am 19. April 1916 in Bagdad am Fleckfieber."
+      ]
+    },
+    {
+      "h": "Das Werk",
+      "p": [
+        "„Das Volk in Waffen“ ging aus den Jahren an der Kriegsakademie hervor und erschien 1883 in Berlin. Goltz misst die Marschtiefe eines Armeekorps, zählt seine Wagen und fragt, wie sich Millionenheere überhaupt noch führen lassen. Er erwartet, dass sie an Beweglichkeit verlieren und der Krieg erst mit der Erschöpfung eines Volkes endet.",
+        "Das Buch wurde ins Französische, Englische, Italienische, Türkische, Serbische und Bulgarische übersetzt."
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Reihe",
+      "Grüne Reihe"
+    ],
+    [
+      "Erstausgabe",
+      "Berlin, 1883"
+    ],
+    [
+      "Ausgaben",
+      "Hardcover · E-Book"
+    ],
+    [
+      "Status",
+      "In Vorbereitung"
+    ]
+  ],
+  "worksKicker": "Neu bei Aeternus",
+  "worksTitle": "Das Volk in Waffen",
+  "worksIntro": "Die AETERNUS-Ausgabe folgt der Berliner Erstausgabe von 1883. Nachwort, geostrategischer Essay, biographischer Apparat, Glossar und Personenverzeichnis erschließen das Werk.",
+  "gridClass": "single-item",
+  "books": [
+    {
+      "cover": {
+        "img": "cover-goltz-volk-in-waffen"
+      },
+      "meta": "Das Volk in Waffen · 1883 · 538 Seiten",
+      "title": "Das Volk in Waffen",
+      "subtitle": "Ein Buch über Heerwesen und Kriegführung unserer Zeit",
+      "modal": {
+        "metadata": "Aeternus Verlag · Grüne Reihe · Hardcover ISBN 978-3-67605-406-5 · E-Book ISBN 978-3-67605-407-2",
+        "summary": "1883 fragte ein Major des preußischen Großen Generalstabes, was aus dem Krieg wird, wenn nicht mehr Heere, sondern Völker ihn führen. Seine Antwort: Millionenheere verlieren ihre Beweglichkeit, Fronten erstarren, und der Kampf endet erst mit der Erschöpfung eines Volkes.",
+        "sample": "Die AETERNUS-Ausgabe folgt der Berliner Erstausgabe von 1883. Nachwort, geostrategischer Essay, biographischer Apparat, Glossar und Personenverzeichnis erschließen das Werk.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Hardcover und E-Book"
+      }
+    }
+  ]
+});

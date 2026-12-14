@@ -65,6 +65,7 @@
 .world-connections ul { list-style: none; padding: 0; }
 .world-connections li { padding: .6rem 0; }
 .world-connections p { margin: .35rem 0 0; font-size: .93rem; }
+.world-connections .edition-note { border-top: 0; padding-top: 0; }
 .world-sources ul { padding-left: 1.15rem; font-size: .9rem; }
 .world-sources li { margin-block: .6rem; overflow-wrap: anywhere; }
 .world-gallery img { max-width: 100%; height: auto; }

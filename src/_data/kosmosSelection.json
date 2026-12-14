@@ -1028,6 +1028,27 @@
       "landingUrl": "https://aeternus-verlag.de/buecher/der-heimgesuchte/",
       "amazonUrl": "",
       "sourceUrl": "https://aeternus-verlag.de/autoren/charles-dickens/"
+    },
+    {
+      "id": "goltz",
+      "title": "Das Volk in Waffen",
+      "author": "Colmar Freiherr von der Goltz",
+      "year": "1883",
+      "region": "europe",
+      "location": [
+        13.405,
+        52.52
+      ],
+      "place": "Berlin (Erstausgabe, 1883)",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-goltz-volk-in-waffen.webp",
+      "subtitle": "Ein Buch über Heerwesen und Kriegführung unserer Zeit",
+      "summary": "1883 fragte ein Major des preußischen Großen Generalstabes, was aus dem Krieg wird, wenn nicht mehr Heere, sondern Völker ihn führen. Seine Antwort: Millionenheere verlieren ihre Beweglichkeit, Fronten erstarren, und der Kampf endet erst mit der Erschöpfung eines Volkes.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/colmar-von-der-goltz/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/colmar-von-der-goltz/"
     }
   ],
   "links": [
