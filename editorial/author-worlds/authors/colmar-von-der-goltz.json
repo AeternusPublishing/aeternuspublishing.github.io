@@ -1,0 +1,336 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "colmar-von-der-goltz",
+  "name": "Colmar Freiherr von der Goltz",
+  "dates": "1843–1916",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": false,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "NDB",
+      "title": "Neue Deutsche Biographie · Colmar Freiherr von der Goltz",
+      "url": "https://www.deutsche-biographie.de/sfz21654.html",
+      "checked": "2026-12-14",
+      "note": "Lebensdaten, Laufbahn, Werke und Übersetzungen"
+    },
+    {
+      "id": "PLM",
+      "title": "Orden Pour le Mérite für Wissenschaften und Künste · Colmar Freiherr von der Goltz",
+      "url": "https://www.orden-pourlemerite.de/mitglieder/colmar-freiherr-von-der-goltz",
+      "checked": "2026-12-14",
+      "note": "Mitgliederbiographie; Aufnahme 1911"
+    },
+    {
+      "id": "IEWW",
+      "title": "1914-1918-online · Grüßhaber, Colmar Freiherr von der Goltz (2016)",
+      "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/958151/pdf/1914-1918-Online-goltz_colmar_freiherr_von_der-2016-07-20.pdf",
+      "checked": "2026-12-11",
+      "note": "Osmanischer Dienst im Ersten Weltkrieg"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Born 12 August 1843 at Bielkenfeld near Labiau, East Prussia; died 19 April 1916 in Baghdad of typhus.",
+      "sources": [
+        "NDB",
+        "PLM"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Commissioned in 1861 in Infantry Regiment No. 41; War Academy in Berlin from 1864; severely wounded in 1866.",
+      "sources": [
+        "NDB"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Served on the staff of the Second Army in the war of 1870–71 and later in the military history section of the Great General Staff.",
+      "sources": [
+        "NDB",
+        "PLM"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "From 1878 major and teacher of military history at the War Academy; Das Volk in Waffen appeared in 1883.",
+      "sources": [
+        "NDB"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "From 1883 directed Ottoman military education and reorganised the army until 1895, finally as marshal; created pasha.",
+      "sources": [
+        "PLM"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "From 1898 headed the engineer and pioneer corps and the fortresses; commanded I Army Corps from 1902.",
+      "sources": [
+        "NDB"
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Field marshal in 1911; member of the order Pour le Mérite for sciences and arts in 1911.",
+      "sources": [
+        "PLM"
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Founded and led the Jungdeutschlandbund from 1911.",
+      "sources": [
+        "NDB"
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Governor-general of occupied Belgium in 1914; commanded the Ottoman Sixth Army in Mesopotamia from 1915.",
+      "sources": [
+        "NDB",
+        "IEWW"
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Ottoman forces enclosed the British garrison at Kut al-Amara; Goltz died before the siege ended.",
+      "sources": [
+        "IEWW"
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Das Volk in Waffen was translated into French, English, Italian, Turkish, Serbian and Bulgarian.",
+      "sources": [
+        "NDB"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "WIDERSPRUCH",
+      "claim": "Beginn des Kommandos über das I. Armee-Korps",
+      "decision": "Die Ordensbiographie nennt 1901, die Neue Deutsche Biographie 1902. Die Seite folgt der NDB und der AETERNUS-Ausgabe."
+    },
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Weitere Orden",
+      "decision": "Auf der Seite stehen nur Ehrungen mit Jahr, die in den genannten Quellen ausdrücklich belegt sind."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical quotation."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Was wird aus dem Krieg, wenn Völker ihn führen?",
+      "intro": "Colmar von der Goltz hatte 1870/71 im Stab der II. Armee gesehen, wie Frankreich nach dem Verlust seiner Berufsheere neue Armeen aufstellte. 1883 zog er daraus die Summe: „Das Volk in Waffen“, ein Buch über das Heer, den Feldherrn und den Krieg der Millionen.",
+      "orientation": "Goltz’ Laufbahn verbindet Königsberg, Berlin, Konstantinopel und Bagdad. Er gehörte zwei Armeen an, der preußischen und der osmanischen, und schrieb neben dem Dienst über Kriegsgeschichte.",
+      "origin": [
+        "Wilhelm Leopold Colmar Freiherr von der Goltz wurde am 12. August 1843 in Bielkenfeld bei Labiau in Ostpreußen geboren. 1861 wurde er Offizier im 5. Ostpreußischen Infanterie-Regiment Nr. 41, 1864 kam er an die Kriegsakademie in Berlin. Im Krieg von 1866 wurde er schwer verwundet."
+      ],
+      "career": [
+        "1867 kam er in den Großen Generalstab, im Krieg gegen Frankreich diente er als Generalstabsoffizier bei der II. Armee. Danach arbeitete er in der kriegsgeschichtlichen Abteilung und lehrte seit 1878, inzwischen Major, Kriegsgeschichte an der Kriegsakademie.",
+        "1883 ging er nach Konstantinopel. Er leitete das militärische Bildungswesen des Osmanischen Reiches und reorganisierte bis 1895 dessen Heer. Er wurde Pascha und zuletzt Marschall des Sultans.",
+        "In Preußen stand er seit 1898 an der Spitze des Ingenieur- und Pionierkorps und der Festungen, seit 1902 führte er das I. Armee-Korps in Königsberg. 1911 wurde er Generalfeldmarschall und gründete den Jungdeutschlandbund.",
+        "1914 war er für kurze Zeit Generalgouverneur im besetzten Belgien. Danach kehrte er in osmanische Dienste zurück und übernahm 1915 den Oberbefehl über die 6. Armee in Mesopotamien. Deren Truppen schlossen die britische Garnison in Kut el-Amara ein. Goltz erlebte die Übergabe nicht mehr; er starb am 19. April 1916 in Bagdad am Fleckfieber."
+      ],
+      "literature": [
+        "„Das Volk in Waffen“ ging aus den Jahren an der Kriegsakademie hervor und erschien 1883 in Berlin. Goltz misst die Marschtiefe eines Armeekorps, zählt seine Wagen und fragt, wie sich Millionenheere überhaupt noch führen lassen. Er erwartet, dass sie an Beweglichkeit verlieren und der Krieg erst mit der Erschöpfung eines Volkes endet.",
+        "Das Buch wurde ins Französische, Englische, Italienische, Türkische, Serbische und Bulgarische übersetzt."
+      ],
+      "legacy": "„Das Volk in Waffen“ steht zwischen den raschen Feldzügen von 1866 und 1870 und dem Weltkrieg. Es zeigt, was ein Generalstabsoffizier drei Jahrzehnte vor 1914 vom Krieg der Massenheere schon sehen konnte.",
+      "bridge": "Die AETERNUS-Ausgabe folgt der Berliner Erstausgabe von 1883. Nachwort, geostrategischer Essay, biographischer Apparat, Glossar und Personenverzeichnis erschließen das Werk.",
+      "description": "Colmar Freiherr von der Goltz (1843–1916): Leben, Laufbahn in Preußen und im Osmanischen Reich und „Das Volk in Waffen“ von 1883 in der Grünen Reihe.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11"
+      ]
+    }
+  },
+  "rank": {
+    "de": "Preußischer Generalfeldmarschall · Pascha und Marschall des Osmanischen Reiches"
+  },
+  "image": {
+    "status": "publisher-approved",
+    "file": "/assets/images/portrait-goltz.webp",
+    "caption": {
+      "de": "Colmar Freiherr von der Goltz. Nach einer 1913 veröffentlichten Photographie von E. Bieber, Berlin; überarbeitet und koloriert.",
+      "en": "Colmar Freiherr von der Goltz. After a photograph by E. Bieber, Berlin, published in 1913; retouched and colourised."
+    },
+    "approval": {
+      "date": "2026-12-14",
+      "authority": "decision_cvdg001_umschlagmotiv_portraet_bieber_variante_b_autorzeilen_20261214",
+      "sha256": "4858b62a8f30a0288b71838546cdcc6a04c69cc0e9b77bc2adc08f91afbe1a1c"
+    },
+    "rights": "Historical photograph by E. Bieber, Berlin, published in 1913; public domain.",
+    "provenance": "Frederic William Wile, Men around the Kaiser, Philadelphia: Lippincott 1913. Master of the AETERNUS cover, sha256 2bffb224fd09c12f231b283809723832919eaeb750123c21bd1853c2c637d6d7",
+    "processing": "Crop of the approved colourised cover portrait, scaled for the web. Colours are an interpretation, not a record."
+  },
+  "timeline": [
+    [
+      "1843",
+      "",
+      "Geburt in Bielkenfeld bei Labiau"
+    ],
+    [
+      "1861",
+      "",
+      "Offizier im Infanterie-Regiment Nr. 41"
+    ],
+    [
+      "1866",
+      "",
+      "Schwere Verwundung im Krieg gegen Österreich"
+    ],
+    [
+      "1870/71",
+      "",
+      "Generalstabsoffizier bei der II. Armee"
+    ],
+    [
+      "1878",
+      "",
+      "Major und Lehrer an der Kriegsakademie"
+    ],
+    [
+      "1883",
+      "",
+      "„Das Volk in Waffen“; Beginn des osmanischen Dienstes"
+    ],
+    [
+      "1895",
+      "",
+      "Ende der osmanischen Dienstjahre, zuletzt Marschall"
+    ],
+    [
+      "1902",
+      "",
+      "Kommandierender General des I. Armee-Korps"
+    ],
+    [
+      "1911",
+      "",
+      "Generalfeldmarschall"
+    ],
+    [
+      "1914",
+      "",
+      "Generalgouverneur in Belgien"
+    ],
+    [
+      "1915",
+      "",
+      "Oberbefehl über die osmanische 6. Armee"
+    ],
+    [
+      "1916",
+      "",
+      "Tod in Bagdad"
+    ]
+  ],
+  "honours": [
+    {
+      "name": "Dr. phil. h. c. der Universität Königsberg",
+      "year": "1903",
+      "category": "academic",
+      "sources": [
+        "NDB",
+        "PLM"
+      ]
+    },
+    {
+      "name": "Orden Pour le Mérite für Wissenschaften und Künste",
+      "year": "1911",
+      "category": "order",
+      "sources": [
+        "PLM",
+        "NDB"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "de": [
+        "Konstantinopel",
+        "Von 1883 bis 1895 wirkte Goltz hier an der Ausbildung und Neuordnung der osmanischen Armee."
+      ]
+    },
+    {
+      "de": [
+        "Kut el-Amara",
+        "Osmanische Truppen schlossen hier 1915 die britische Garnison ein."
+      ]
+    },
+    {
+      "de": [
+        "Bagdad",
+        "Goltz starb hier am 19. April 1916, vor dem Ende der Belagerung von Kut."
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "slug": "charles-vere-ferrers-townshend",
+      "kind": "shared-campaign",
+      "sources": [
+        "IEWW"
+      ],
+      "de": "Townshend verteidigte Kut el-Amara gegen die osmanische 6. Armee unter Goltz’ Oberbefehl.",
+      "en": "Townshend defended Kut against the Ottoman Sixth Army under Goltz."
+    }
+  ]
+}

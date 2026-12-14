@@ -27,6 +27,7 @@ const AVAILABLE = {
   "carlo-collodi": ["de"],
   "felix-salten": ["de"],
   "theodore-roosevelt": ["de"],
+  "colmar-von-der-goltz": ["de"],
   "francis-parkman": ["de", "en"],
   "ernest-thompson-seton": ["de", "en", "es", "pl"],
   "robert-montgomery-bird": ["de", "en", "es"],

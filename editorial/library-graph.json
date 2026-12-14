@@ -360,6 +360,34 @@
       }
     },
     {
+      "id": "book:de:das-volk-in-waffen",
+      "type": "book",
+      "label": {
+        "de": "Das Volk in Waffen",
+        "en": "Das Volk in Waffen"
+      },
+      "author": "Colmar Freiherr von der Goltz",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-goltz-volk-in-waffen.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/das-volk-in-waffen/",
+        "en": "https://aeternus-verlag.de/buecher/das-volk-in-waffen/"
+      },
+      "summary": {
+        "de": "1883 fragte ein Major des preußischen Großen Generalstabes, was aus dem Krieg wird, wenn nicht mehr Heere, sondern Völker ihn führen. Seine Antwort: Millionenheere verlieren ihre Beweglichkeit, Fronten erstarren, und der Kampf endet erst mit der Erschöpfung eines Volkes.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          13.405,
+          52.52
+        ],
+        "region": "europe",
+        "place": "Berlin (Erstausgabe, 1883)",
+        "source": "kosmosSelection:goltz"
+      }
+    },
+    {
       "id": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
       "type": "book",
       "label": {
@@ -2377,7 +2405,7 @@
       },
       "author": "William Robertson",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-william-robertson-from-private-to-field-marshal-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-wr001-v22-20261205.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-william-robertson-from-private-to-field-marshal/",
         "en": "https://aeternuspublishing.com/books/en-william-robertson-from-private-to-field-marshal/"
@@ -2939,6 +2967,310 @@
       }
     },
     {
+      "id": "book:en-william-birdwood-khaki-and-gown",
+      "type": "book",
+      "label": {
+        "de": "Khaki and Gown (Annotated)",
+        "en": "Khaki and Gown (Annotated)"
+      },
+      "author": "William Riddell Birdwood",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-william-birdwood-khaki-and-gown/",
+        "en": "https://aeternuspublishing.com/books/en-william-birdwood-khaki-and-gown/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Field Marshal William Riddell Birdwood recalls his service in India and South Africa, the landing at Gallipoli and command in France."
+      }
+    },
+    {
+      "id": "book:en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "type": "book",
+      "label": {
+        "de": "Lockhart's Advance Through Tirah (Annotated)",
+        "en": "Lockhart's Advance Through Tirah (Annotated)"
+      },
+      "author": "Leonard Julius Shadwell",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-ljs001-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/",
+        "en": "https://aeternuspublishing.com/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Leonard Julius Shadwell’s contemporary account follows the Tirah expedition of 1897–98 through the mountains of the North-West Frontier."
+      }
+    },
+    {
+      "id": "book:en-lionel-james-trotter-the-life-of-john-nicholson",
+      "type": "book",
+      "label": {
+        "de": "The Life of John Nicholson (Annotated)",
+        "en": "The Life of John Nicholson (Annotated)"
+      },
+      "author": "Lionel James Trotter",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-ljt001-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-lionel-james-trotter-the-life-of-john-nicholson/",
+        "en": "https://aeternuspublishing.com/books/en-lionel-james-trotter-the-life-of-john-nicholson/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Lionel James Trotter traces Nicholson’s career from the Punjab to the assault on Delhi in 1857."
+      }
+    },
+    {
+      "id": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "type": "book",
+      "label": {
+        "de": "From Midshipman to Field Marshal, Volume I (Annotated)",
+        "en": "From Midshipman to Field Marshal, Volume I (Annotated)"
+      },
+      "author": "Henry Evelyn Wood",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-ew001-i-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In Volume I, Evelyn Wood recounts his early years at sea, the Crimea and the beginnings of his Army career."
+      }
+    },
+    {
+      "id": "book:en-archibald-gracie-the-truth-about-the-titanic",
+      "type": "book",
+      "label": {
+        "de": "The Truth about the Titanic (Annotated)",
+        "en": "The Truth about the Titanic (Annotated)"
+      },
+      "author": "Archibald Gracie",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-agr001-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-archibald-gracie-the-truth-about-the-titanic/",
+        "en": "https://aeternuspublishing.com/books/en-archibald-gracie-the-truth-about-the-titanic/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Archibald Gracie’s eyewitness account of the sinking of Titanic follows what happened aboard the ship and in the boats."
+      }
+    },
+    {
+      "id": "book:en-philip-h-sheridan-personal-memoirs-volume-i",
+      "type": "book",
+      "label": {
+        "de": "Personal Memoirs of P. H. Sheridan, Volume I",
+        "en": "Personal Memoirs of P. H. Sheridan, Volume I"
+      },
+      "author": "Philip Henry Sheridan",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-phs001-i-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Philip Henry Sheridan’s account of his military career, in the AETERNUS edition of his Personal Memoirs."
+      }
+    },
+    {
+      "id": "book:en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "Personal Memoirs of P. H. Sheridan, Volume II",
+        "en": "Personal Memoirs of P. H. Sheridan, Volume II"
+      },
+      "author": "Philip Henry Sheridan",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-phs001-ii-20261205.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Philip Henry Sheridan’s account of his military career, in the AETERNUS edition of his Personal Memoirs."
+      }
+    },
+    {
+      "id": "book:en-edward-frederick-knight-where-three-empires-meet",
+      "type": "book",
+      "label": {
+        "de": "Where Three Empires Meet (Annotated)",
+        "en": "Where Three Empires Meet (Annotated)"
+      },
+      "author": "Edward Frederick Knight",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-efk001-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-edward-frederick-knight-where-three-empires-meet/",
+        "en": "https://aeternuspublishing.com/books/en-edward-frederick-knight-where-three-empires-meet/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Where Three Empires Meet leads from Kashmir along mountain roads towards Gilgit, Hunza and Nagar."
+      }
+    },
+    {
+      "id": "book:en-george-john-younghusband-indian-frontier-warfare",
+      "type": "book",
+      "label": {
+        "de": "Indian Frontier Warfare (Annotated)",
+        "en": "Indian Frontier Warfare (Annotated)"
+      },
+      "author": "George John Younghusband",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gjy002-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-john-younghusband-indian-frontier-warfare/",
+        "en": "https://aeternuspublishing.com/books/en-george-john-younghusband-indian-frontier-warfare/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Indian Frontier Warfare belongs to George John Younghusband’s writing on the North-West Frontier."
+      }
+    },
+    {
+      "id": "book:en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+      "type": "book",
+      "label": {
+        "de": "Persia and the Persian Question (Annotated)",
+        "en": "Persia and the Persian Question (Annotated)"
+      },
+      "author": "George Nathaniel Curzon",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gnc001-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Volume I follows Curzon through northern Persia and examines the institutions of the Qajar state."
+      }
+    },
+    {
+      "id": "book:en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+      "type": "book",
+      "label": {
+        "de": "Russia in Central Asia in 1889 (Annotated)",
+        "en": "Russia in Central Asia in 1889 (Annotated)"
+      },
+      "author": "George Nathaniel Curzon",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gnc002-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-nathaniel-curzon-russia-in-central-asia-in-1889/",
+        "en": "https://aeternuspublishing.com/books/en-george-nathaniel-curzon-russia-in-central-asia-in-1889/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Curzon surveys the Transcaspian Railway and the rivalry between Britain and Russia in Central Asia."
+      }
+    },
+    {
+      "id": "book:en-owen-tudor-burne-clyde-and-strathnairn",
+      "type": "book",
+      "label": {
+        "de": "Clyde and Strathnairn (Annotated)",
+        "en": "Clyde and Strathnairn (Annotated)"
+      },
+      "author": "Owen Tudor Burne",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-otb001-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-owen-tudor-burne-clyde-and-strathnairn/",
+        "en": "https://aeternuspublishing.com/books/en-owen-tudor-burne-clyde-and-strathnairn/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Clyde and Strathnairn follows the campaigns led by Colin Campbell and Hugh Rose."
+      }
+    },
+    {
+      "id": "book:en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn",
+      "type": "book",
+      "label": {
+        "de": "His Royal Highness the Duke of Connaught and Strathearn (Annotated)",
+        "en": "His Royal Highness the Duke of Connaught and Strathearn (Annotated)"
+      },
+      "author": "George Grey Aston",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gac001-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn/",
+        "en": "https://aeternuspublishing.com/books/en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The 1929 life of the Duke of Connaught and Strathearn brings Aston’s interest in service to a biographical subject."
+      }
+    },
+    {
+      "id": "book:en-robert-falcon-scott-scotts-last-expedition-volume-i",
+      "type": "book",
+      "label": {
+        "de": "Scott’s Last Expedition, Volume I (Annotated)",
+        "en": "Scott’s Last Expedition, Volume I (Annotated)"
+      },
+      "author": "Robert Falcon Scott",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-rfs001-en-20261210.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Scott’s Last Expedition records the Terra Nova expedition through the writings of its members."
+      }
+    },
+    {
+      "id": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+      "type": "book",
+      "label": {
+        "de": "The Book of Woodcraft and Indian Lore, Volume I (Illustrated)",
+        "en": "The Book of Woodcraft and Indian Lore, Volume I (Illustrated)"
+      },
+      "author": "Ernest Thompson Seton",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-ets011-en-band1-r12t-20261210-v2.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Seton brings the activities and practical knowledge of his Woodcraft programme together in the first volume of this illustrated edition."
+      }
+    },
+    {
+      "id": "book:en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+      "type": "book",
+      "label": {
+        "de": "The 2nd Battalion Derbyshire Regiment in Tirah (Annotated)",
+        "en": "The 2nd Battalion Derbyshire Regiment in Tirah (Annotated)"
+      },
+      "author": "Arthur Kerr Slessor",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-aks001-en-20261213.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah/",
+        "en": "https://aeternuspublishing.com/books/en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Arthur Kerr Slessor’s The 2nd Battalion Derbyshire Regiment in Tirah is the service record of a British infantry battalion in the Tirah expedition of 1897 to 1898, the punitive campaign against the Afridi and Orakzai tribes that followed the frontier rising of 1897. Written by a captain of the battalion from his own diary and the accounts of brother officers, it follows the regiment from Dargai, where Lieutenant Henry Singleton Pennell won the regiment’s first Victoria Cross, through the Sempagha and the Mastura Valley, the Bazar Valley and the winter in the Khyber."
+      }
+    },
+    {
       "id": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "type": "book",
       "label": {
@@ -3260,6 +3592,14 @@
       "label": {
         "de": "Robert Baden-Powell",
         "en": "Robert Baden-Powell"
+      }
+    },
+    {
+      "id": "author:Colmar Freiherr von der Goltz",
+      "type": "author",
+      "label": {
+        "de": "Colmar Freiherr von der Goltz",
+        "en": "Colmar Freiherr von der Goltz"
       }
     },
     {
@@ -3671,6 +4011,110 @@
       }
     },
     {
+      "id": "author:William Riddell Birdwood",
+      "type": "author",
+      "label": {
+        "de": "William Riddell Birdwood",
+        "en": "William Riddell Birdwood"
+      }
+    },
+    {
+      "id": "author:Leonard Julius Shadwell",
+      "type": "author",
+      "label": {
+        "de": "Leonard Julius Shadwell",
+        "en": "Leonard Julius Shadwell"
+      }
+    },
+    {
+      "id": "author:Lionel James Trotter",
+      "type": "author",
+      "label": {
+        "de": "Lionel James Trotter",
+        "en": "Lionel James Trotter"
+      }
+    },
+    {
+      "id": "author:Henry Evelyn Wood",
+      "type": "author",
+      "label": {
+        "de": "Henry Evelyn Wood",
+        "en": "Henry Evelyn Wood"
+      }
+    },
+    {
+      "id": "author:Archibald Gracie",
+      "type": "author",
+      "label": {
+        "de": "Archibald Gracie",
+        "en": "Archibald Gracie"
+      }
+    },
+    {
+      "id": "author:Philip Henry Sheridan",
+      "type": "author",
+      "label": {
+        "de": "Philip Henry Sheridan",
+        "en": "Philip Henry Sheridan"
+      }
+    },
+    {
+      "id": "author:Edward Frederick Knight",
+      "type": "author",
+      "label": {
+        "de": "Edward Frederick Knight",
+        "en": "Edward Frederick Knight"
+      }
+    },
+    {
+      "id": "author:George John Younghusband",
+      "type": "author",
+      "label": {
+        "de": "George John Younghusband",
+        "en": "George John Younghusband"
+      }
+    },
+    {
+      "id": "author:George Nathaniel Curzon",
+      "type": "author",
+      "label": {
+        "de": "George Nathaniel Curzon",
+        "en": "George Nathaniel Curzon"
+      }
+    },
+    {
+      "id": "author:Owen Tudor Burne",
+      "type": "author",
+      "label": {
+        "de": "Owen Tudor Burne",
+        "en": "Owen Tudor Burne"
+      }
+    },
+    {
+      "id": "author:George Grey Aston",
+      "type": "author",
+      "label": {
+        "de": "George Grey Aston",
+        "en": "George Grey Aston"
+      }
+    },
+    {
+      "id": "author:Robert Falcon Scott",
+      "type": "author",
+      "label": {
+        "de": "Robert Falcon Scott",
+        "en": "Robert Falcon Scott"
+      }
+    },
+    {
+      "id": "author:Arthur Kerr Slessor",
+      "type": "author",
+      "label": {
+        "de": "Arthur Kerr Slessor",
+        "en": "Arthur Kerr Slessor"
+      }
+    },
+    {
       "id": "author:Arthur Campbell Yate",
       "type": "author",
       "label": {
@@ -3743,6 +4187,11 @@
     },
     {
       "source": "book:de:scouting-for-boys-uebersetzt",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:de:das-volk-in-waffen",
       "target": "series:gruen",
       "type": "series"
     },
@@ -4312,6 +4761,86 @@
       "type": "series"
     },
     {
+      "source": "book:en-william-birdwood-khaki-and-gown",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-lionel-james-trotter-the-life-of-john-nicholson",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-archibald-gracie-the-truth-about-the-titanic",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-philip-h-sheridan-personal-memoirs-volume-i",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-edward-frederick-knight-where-three-empires-meet",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-john-younghusband-indian-frontier-warfare",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-owen-tudor-burne-clyde-and-strathnairn",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-robert-falcon-scott-scotts-last-expedition-volume-i",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
       "source": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "target": "series:gruen",
       "type": "series"
@@ -4730,6 +5259,11 @@
     {
       "source": "book:de:scouting-for-boys-uebersetzt",
       "target": "author:Robert Baden-Powell",
+      "type": "author"
+    },
+    {
+      "source": "book:de:das-volk-in-waffen",
+      "target": "author:Colmar Freiherr von der Goltz",
       "type": "author"
     },
     {
@@ -5298,6 +5832,86 @@
       "type": "author"
     },
     {
+      "source": "book:en-william-birdwood-khaki-and-gown",
+      "target": "author:William Riddell Birdwood",
+      "type": "author"
+    },
+    {
+      "source": "book:en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "target": "author:Leonard Julius Shadwell",
+      "type": "author"
+    },
+    {
+      "source": "book:en-lionel-james-trotter-the-life-of-john-nicholson",
+      "target": "author:Lionel James Trotter",
+      "type": "author"
+    },
+    {
+      "source": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "target": "author:Henry Evelyn Wood",
+      "type": "author"
+    },
+    {
+      "source": "book:en-archibald-gracie-the-truth-about-the-titanic",
+      "target": "author:Archibald Gracie",
+      "type": "author"
+    },
+    {
+      "source": "book:en-philip-h-sheridan-personal-memoirs-volume-i",
+      "target": "author:Philip Henry Sheridan",
+      "type": "author"
+    },
+    {
+      "source": "book:en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "target": "author:Philip Henry Sheridan",
+      "type": "author"
+    },
+    {
+      "source": "book:en-edward-frederick-knight-where-three-empires-meet",
+      "target": "author:Edward Frederick Knight",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-john-younghusband-indian-frontier-warfare",
+      "target": "author:George John Younghusband",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+      "target": "author:George Nathaniel Curzon",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+      "target": "author:George Nathaniel Curzon",
+      "type": "author"
+    },
+    {
+      "source": "book:en-owen-tudor-burne-clyde-and-strathnairn",
+      "target": "author:Owen Tudor Burne",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-grey-aston-his-royal-highness-the-duke-of-connaught-and-strathearn",
+      "target": "author:George Grey Aston",
+      "type": "author"
+    },
+    {
+      "source": "book:en-robert-falcon-scott-scotts-last-expedition-volume-i",
+      "target": "author:Robert Falcon Scott",
+      "type": "author"
+    },
+    {
+      "source": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+      "target": "author:Ernest Thompson Seton",
+      "type": "author"
+    },
+    {
+      "source": "book:en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+      "target": "author:Arthur Kerr Slessor",
+      "type": "author"
+    },
+    {
       "source": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "target": "author:Arthur Campbell Yate",
       "type": "author"
@@ -5491,6 +6105,7 @@
     "book:atlas:haggard-en-hrh_003": "book:en-h-rider-haggard-nada-the-lily",
     "book:atlas:haggard-en-hrh_005": "book:en-h-rider-haggard-she",
     "book:atlas:haggard-en-hrh_006": "book:en-h-rider-haggard-ayesha",
-    "book:atlas:der-heimgesuchte": "book:de:der-heimgesuchte"
+    "book:atlas:der-heimgesuchte": "book:de:der-heimgesuchte",
+    "book:atlas:goltz": "book:de:das-volk-in-waffen"
   }
 }

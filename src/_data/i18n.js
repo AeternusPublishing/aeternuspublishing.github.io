@@ -618,6 +618,42 @@ module.exports = {
           ]
         },
         {
+          "name": "Colmar Freiherr von der Goltz",
+          "slug": "colmar-von-der-goltz",
+          "landingUrl": {
+            "de": "/autoren/colmar-von-der-goltz/",
+            "en": "/autoren/colmar-von-der-goltz/"
+          },
+          "bio": {
+            "de": "Preußischer Generalfeldmarschall, Reformer der osmanischen Armee und Verfasser von „Das Volk in Waffen“ (1883).",
+            "en": "Prussian field marshal, reformer of the Ottoman army and author of Das Volk in Waffen (1883)."
+          },
+          "books": [
+            {
+              "cover": "cover-goltz-volk-in-waffen",
+              "title": {
+                "de": "Das Volk in Waffen",
+                "en": "Das Volk in Waffen (German edition)"
+              },
+              "originalTitle": "Das Volk in Waffen, Berlin 1883",
+              "desc": {
+                "de": "Goltz’ Buch über Heerwesen und Kriegführung nach der Berliner Erstausgabe von 1883, mit Nachwort, geostrategischem Essay, biographischem Apparat, Glossar und Personenverzeichnis. In Vorbereitung.",
+                "en": "Goltz’s book on armies and the conduct of war, after the Berlin first edition of 1883. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 538,
+              "isbn": "978-3-67605-406-5",
+              "isbns": {
+                "hardcover": "978-3-67605-406-5",
+                "ebook": "978-3-67605-407-2"
+              }
+            }
+          ]
+        },
+        {
           name: "Banastre Tarleton",
           slug: "banastre-tarleton",
           landingUrl: { de: "/autoren/banastre-tarleton/", en: "/autoren/banastre-tarleton/" },

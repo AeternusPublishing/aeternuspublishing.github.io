@@ -10470,6 +10470,63 @@
       "primary_isbn13": "9783676050531"
     },
     {
+      "site": "de",
+      "id": "das-volk-in-waffen",
+      "url": "/buecher/das-volk-in-waffen/",
+      "title": "Das Volk in Waffen",
+      "language": "de",
+      "primary_isbn13": "9783676054065",
+      "front_url": "/assets/images/cover-goltz-volk-in-waffen-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-goltz-volk-in-waffen.webp",
+          "sha256": "9b22aabfa844039120bbe3fa41c71c3f9d45e90d65219f2a3c841a2f56f4ae29"
+        },
+        {
+          "path": "src/assets/images/cover-goltz-volk-in-waffen-fallback.jpg",
+          "sha256": "a4e5c4c00487a3d2dcff02b0762b9753cfb9b1dc702cef3bcd43bda7db13cd2d"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676054072",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "CVDG_001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Das Volk in Waffen",
+              "isbn13": "978-3-67605-407-2",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054065",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "CVDG_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Das Volk in Waffen",
+              "isbn13": "978-3-67605-406-5",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "908a522e48d6a1e2be0a7e8a4cbe1944b83a56129e637e35a191bbdd6b87c6b0",
+        "package_evidence": "Front board rendered from the approved hardcover cover.pdf."
+      }
+    },
+    {
       "site": "en",
       "id": "en-william-birdwood-khaki-and-gown",
       "language": "en",
