@@ -121,6 +121,10 @@ const definitions = [
     region: 'Texas · the Southern Plains',
     intro: 'Life and service on the Texas frontier, in the memoirs of the Rangers themselves.',
     bookIds: ['en-napoleon-augustus-jennings-a-texas-ranger-annotated', 'en-james-b-gillett-six-years-with-the-texas-rangers-illustrated'] },
+  { series: green, line: northAmerica, nr: 'IV', id: 'the-far-north', title: 'The Far North', public: true,
+    region: 'Alaska · the Arctic · American polar voyages',
+    intro: 'Alaska, the Arctic and the American voyages to the polar seas, in the records of those who went north.',
+    bookIds: ['en-harriman-alaska-expedition-alaska-1899'] },
   { series: green, id: 'european-military-history', title: 'European Military History', public: false, bookIds: [] },
 
   // Amber Series

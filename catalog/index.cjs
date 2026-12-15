@@ -322,6 +322,15 @@ englishBooks.push(require('./ets011-en-band1-20261210.json'));
     brandOnly: true, books: [], portrait: {modern: false}});
   englishBooks.push(require('./aks001-en-20261213.json'));
 }
+// HAE_001: commissioned English expedition page (QR target of the print edition) and edition; retail links await LIVE.
+{
+  const world = require('../editorial/author-worlds/authors/harriman-alaska-expedition.json');
+  const en = world.locales.en;
+  authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
+    intro: en.intro, metaDescription: en.description, eyebrow: 'GREEN SERIES · AETERNUS',
+    brandOnly: true, books: [], portrait: {modern: false}});
+  englishBooks.push(require('./hae001-en-20261215.json'));
+}
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
 

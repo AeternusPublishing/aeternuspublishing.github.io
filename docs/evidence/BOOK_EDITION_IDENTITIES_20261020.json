@@ -11733,6 +11733,62 @@
         "sha256": "8954cbc9c4b2f40762513aed27be5835f6d30168035d0a8058ad3ae9f50a903a"
       },
       "review_20261213": "Edition, formats and ISBNs matched against the released package and book register; rendered front reviewed visually."
+    },
+    {
+      "site": "en",
+      "id": "en-harriman-alaska-expedition-alaska-1899",
+      "language": "en",
+      "url": "/books/en-harriman-alaska-expedition-alaska-1899/",
+      "front_url": "/assets/images/cover-hae001-en-20261215.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-hae001-en-20261215.jpg",
+          "sha256": "27fd979a9160c5289be69f87360a711fcc41f111ad026bb2170e3041084fe0e2"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676054195",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054195",
+              "isbn10": "3676054199",
+              "produkt_id": "HAE_001|en|B1|hardcover",
+              "werk_kanon": "HAE_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "VERGEBEN (not yet submitted)",
+              "source": "Buchregister / isbn HAE_001, 2026-12-15"
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "productform": "ebook",
+          "isbn13": "9783676054201",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054201",
+              "isbn10": "3676054202",
+              "produkt_id": "HAE_001|en|B1|ebook",
+              "werk_kanon": "HAE_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "VERGEBEN (not yet submitted)",
+              "source": "Buchregister / isbn HAE_001, 2026-12-15"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "Hardcover cover build HAE001_EN_HC_INGRAM_9783676054195_V1 (BAU_BELEG 2026-12-15, CLAUDE_K2), front VORDERDECKEL_300.png sha256 989ce178e7f284b0733f6e72236e2a5c7431eba1966d510a0f8ce3901d495e1e, scaled to 1201x1801; production build, not yet released.",
+        "sha256": "27fd979a9160c5289be69f87360a711fcc41f111ad026bb2170e3041084fe0e2"
+      },
+      "review_20261215": "Edition, forms and ISBNs matched against the book register (status assigned, flagship: hardcover and e-book only); front derived by script from the hardcover cover build, not yet released."
     }
   ],
   "additional_pages": [

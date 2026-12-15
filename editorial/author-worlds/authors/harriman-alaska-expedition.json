@@ -1,0 +1,453 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "harriman-alaska-expedition",
+  "name": "The Harriman Alaska Expedition",
+  "dates": "1899",
+  "depth": "expanded",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "ALASKA1",
+      "title": "Alaska, Volume I: Narrative, Glaciers, Natives, New York: Doubleday, Page & Company, 1901 (digitised copy)",
+      "url": "https://archive.org/details/alaska01harr",
+      "note": "Harriman’s preface; Clinton Hart Merriam’s introduction (pp. xxv–xxxi); list of members and classified summary (pp. xxxiii–xxxv); John Burroughs, Narrative of the Expedition (pp. 1–118), including the entry into Harriman Fiord (pp. 72–73); John Muir, The Pacific Coast Glaciers (pp. 119–135); George Bird Grinnell, Natives of the Alaska Coast Region (pp. 137–183).",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "ALASKA2",
+      "title": "Alaska, Volume II: History, Geography, Resources, New York: Doubleday, Page & Company (digitised copy)",
+      "url": "https://archive.org/details/harrimanalaskase02harr",
+      "note": "Chapters by William Healey Dall, Charles Augustus Keeler, Bernhard Eduard Fernow, Henry Gannett, William Henry Brewer, Clinton Hart Merriam and George Bird Grinnell (pp. 185–370); the Smithsonian notice of July 1910 bound into this copy.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "PBS1899",
+      "title": "Public Broadcasting Service, Harriman: The Expedition of 1899",
+      "url": "https://www.pbs.org/harriman/1899/1899.html",
+      "note": "Harriman conceived, planned and paid for the two-month voyage of the George W. Elder.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "PBSCHRON",
+      "title": "Public Broadcasting Service, Harriman Expedition Chronology, 1899",
+      "url": "https://www.pbs.org/harriman/1899/chronology.html",
+      "note": "Day-by-day stations from Seattle, 31 May, to Plover Bay, 11 July, and the return to Seattle on 30 July 1899.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "PBSPART",
+      "title": "Public Broadcasting Service, Harriman Expedition participants",
+      "url": "https://www.pbs.org/harriman/1899/participants1899.html",
+      "note": "Life dates of Edward Henry Harriman (1848–1909), William Healey Dall (1845–1927), Charles Augustus Keeler (1871–1937) and John Muir (1838–1914).",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "PBSBOY",
+      "title": "Public Broadcasting Service, Edward Henry Harriman: the early years",
+      "url": "https://www.pbs.org/harriman/1899/1899_part/harriman_boy.html",
+      "note": "Born 25 February 1848; began work with a small Wall Street firm in 1862 at fourteen; member 281 of the New York Stock Exchange from 13 August 1870.",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "TRC",
+      "title": "Theodore Roosevelt Center at Dickinson State University: Edward H. Harriman",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/Capitalism-and-Labor/Edward-H-Harriman",
+      "note": "Birthplace Hempstead, New York, and his father an Episcopal clergyman. The page gives 20 February as the birthday and an 1887 presidency of the Union Pacific; neither is used here.",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "UNL",
+      "title": "Encyclopedia of the Great Plains, University of Nebraska–Lincoln: Harriman, Edward Henry",
+      "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.tra.014.html",
+      "note": "Union Pacific board December 1897, chairman a year later; the Northern Securities Company; death on 9 September 1909 at his home in New York.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "NPSMUIR",
+      "title": "National Park Service, Yosemite National Park: John Muir",
+      "url": "https://www.nps.gov/yose/learn/historyculture/muir.htm",
+      "note": "Born in Scotland in 1838; Yosemite in 1868; first glacier article 1871; Sierra Club president from 1892; Roosevelt in Yosemite 1903; died in a Los Angeles hospital on Christmas Eve 1914.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "HFMBURROUGHS",
+      "title": "The Henry Ford, Benson Ford Research Center: John Burroughs Papers, Accession 93-205, biographical note",
+      "url": "https://thfemu.s3.amazonaws.com/CollectionImages/PDF/93-205-0/JohnBurroughsPapers_Accession93-205.pdf#page=4",
+      "note": "Born 3 April 1837 at Roxbury, New York; married Ursula North 1857; Expression in the Atlantic Monthly 1860; Bark Study 1881; left the bank to write by 1885.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "TRCBURROUGHS",
+      "title": "Theodore Roosevelt Center at Dickinson State University: John Burroughs",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/conservation/john-burroughs/",
+      "note": "Life dates 1837–1921 and his place in the conservation movement.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "YALEGRINNELL",
+      "title": "Yale University, Beinecke Rare Book and Manuscript Library: George Bird Grinnell",
+      "url": "https://beineckeaudubon.yale.edu/news/collections-yale",
+      "note": "Born in Brooklyn on 20 September 1849; Yale bachelor’s degree 1870 and doctorate 1880; editor-in-chief of Forest and Stream from 1880; died in New York City on 11 April 1938.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "TRCGRINNELL",
+      "title": "Theodore Roosevelt Center at Dickinson State University: George Bird Grinnell",
+      "url": "https://www.theodorerooseveltcenter.org/encyclopedia/conservation/george-bird-grinnell/",
+      "note": "With Theodore Roosevelt he organized the Boone and Crockett Club in 1887.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "UCDMERRIAM",
+      "title": "University of California, Davis, C. Hart Merriam Museum of Anthropology: biography of Clinton Hart Merriam",
+      "url": "https://anthromuseum.ucdavis.edu/c-hart-merriam-biography",
+      "note": "Life dates 1855–1942; doctor of medicine 1879; surgeon of the Proteus and secretary of the American Ornithologists’ Union 1883; first president of the American Society of Mammalogists 1919–1921.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "SIADALL",
+      "title": "Smithsonian Institution Archives, Record Unit 7073: William Healey Dall Papers, biographical note",
+      "url": "https://sirismm.si.edu/EADpdfs/SIA.FARU7073.pdf#page=4",
+      "note": "Western Union Telegraph Expedition 1865, chief of its scientific corps 1866; United States Coast Survey 1871; paleontologist of the United States Geological Survey 1884–1925; gold medal of the Wagner Free Institute of Science 1899.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "CENSUSGANNETT",
+      "title": "United States Census Bureau: Henry Gannett",
+      "url": "https://www.census.gov/library/photos/1880/henry-gannett.html",
+      "note": "Geographer of the censuses of 1880, 1890 and 1900; United States Board on Geographic Names from 1890, chairman until 1910; president of the National Geographic Society 1910–1914.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "USGSGANNETT",
+      "title": "United States Geological Survey, National Geospatial Program: history",
+      "url": "https://www.usgs.gov/programs/national-geospatial-program/history",
+      "note": "Henry Gannett (1846–1914) began mapping topography with the Hayden survey of 1871.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "TRENTFERNOW",
+      "title": "Trent University Archives: Bernhard Eduard Fernow fonds, biographical sketch",
+      "url": "https://archives.trentu.ca/index.php/77-1008",
+      "note": "Chief of the Division of Forestry 1886–1898; director of the New York State College of Forestry at Cornell 1898–1903; dean of forestry at Toronto 1907–1919; died at Toronto on 6 February 1923.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "NYBGBREWER",
+      "title": "New York Botanical Garden, Mertz Library Archives: William Henry Brewer records, biographical note",
+      "url": "https://nybgarchives.libraryhost.com/repositories/2/resources/31",
+      "note": "Born at Poughkeepsie 1828; Sheffield Scientific School 1852; botany on the geological survey of California 1860–1864; chair of agriculture 1864–1903; died at New Haven 1910.",
+      "checked": "2026-12-14"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "kind": "historical-fact",
+      "statement": "Edward Henry Harriman organized the expedition and paid for it entirely at his own expense; it sailed in the steamship George W. Elder.",
+      "sources": [
+        "ALASKA1",
+        "PBS1899"
+      ]
+    },
+    {
+      "id": "F02",
+      "kind": "historical-fact",
+      "statement": "Harriman was born on 25 February 1848 at Hempstead, New York, the son of an Episcopal clergyman; he began work on Wall Street in 1862 at fourteen and became a member of the New York Stock Exchange in August 1870.",
+      "sources": [
+        "PBSBOY",
+        "TRC",
+        "PBSPART"
+      ]
+    },
+    {
+      "id": "F03",
+      "kind": "historical-fact",
+      "statement": "Harriman joined the board of the bankrupt Union Pacific Railroad in December 1897 and became chairman a year later; the Northern Securities Company followed from his contest for the Northern Pacific; he died at his home in New York on 9 September 1909.",
+      "sources": [
+        "UNL"
+      ]
+    },
+    {
+      "id": "F04",
+      "kind": "historical-fact",
+      "statement": "In March 1899 Harriman and his physician Lewis Rutherford Morris went to Washington to see Clinton Hart Merriam, who planned the scientific work and chose the members; Merriam edited the published volumes.",
+      "sources": [
+        "ALASKA1"
+      ]
+    },
+    {
+      "id": "F05",
+      "kind": "historical-fact",
+      "statement": "The party left New York by special train on 23 May 1899, sailed from Seattle on 31 May and returned to Seattle on 30 July 1899.",
+      "sources": [
+        "ALASKA1",
+        "PBSCHRON"
+      ]
+    },
+    {
+      "id": "F06",
+      "kind": "historical-fact",
+      "statement": "The classified summary counts 126 persons aboard, among them a scientific party of twenty-five and three artists.",
+      "sources": [
+        "ALASKA1"
+      ]
+    },
+    {
+      "id": "F07",
+      "kind": "historical-fact",
+      "statement": "On 26 June 1899 the ship entered an unmapped inlet beyond the Barry Glacier in Prince William Sound, named Harriman Fiord; Muir and Gannett surveyed it.",
+      "sources": [
+        "ALASKA1",
+        "PBSCHRON"
+      ]
+    },
+    {
+      "id": "F08",
+      "kind": "historical-fact",
+      "statement": "The ship touched rock on leaving St. Paul in the Pribilof Islands on 9 July and came off undamaged; on 11 July the party went ashore at Plover Bay, Siberia.",
+      "sources": [
+        "ALASKA1",
+        "PBSCHRON"
+      ]
+    },
+    {
+      "id": "F09",
+      "kind": "historical-fact",
+      "statement": "John Burroughs (1837–1921), born at Roxbury, New York, on 3 April 1837, wrote the Narrative of the Expedition as its historian.",
+      "sources": [
+        "ALASKA1",
+        "HFMBURROUGHS",
+        "TRCBURROUGHS"
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "historical-fact",
+      "statement": "John Muir (1838–1914), president of the Sierra Club from 1892, wrote The Pacific Coast Glaciers; he died in a Los Angeles hospital on Christmas Eve 1914.",
+      "sources": [
+        "ALASKA1",
+        "NPSMUIR"
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "historical-fact",
+      "statement": "George Bird Grinnell (1849–1938), editor-in-chief of Forest and Stream from 1880 and co-founder with Theodore Roosevelt of the Boone and Crockett Club in 1887, wrote the chapters on the natives of the coast and on the salmon industry.",
+      "sources": [
+        "ALASKA1",
+        "ALASKA2",
+        "YALEGRINNELL",
+        "TRCGRINNELL"
+      ]
+    },
+    {
+      "id": "F12",
+      "kind": "historical-fact",
+      "statement": "Clinton Hart Merriam (1855–1942), a doctor of medicine of 1879 and secretary of the American Ornithologists’ Union in 1883, was Chief of the Biological Survey and later first president of the American Society of Mammalogists.",
+      "sources": [
+        "ALASKA1",
+        "UCDMERRIAM"
+      ]
+    },
+    {
+      "id": "F13",
+      "kind": "historical-fact",
+      "statement": "William Healey Dall (1845–1927) went north with the Western Union Telegraph Expedition in 1865, was paleontologist of the United States Geological Survey from 1884 to 1925, received the gold medal of the Wagner Free Institute of Science in 1899 and wrote The Discovery and Exploration of Alaska.",
+      "sources": [
+        "SIADALL",
+        "PBSPART",
+        "ALASKA2"
+      ]
+    },
+    {
+      "id": "F14",
+      "kind": "historical-fact",
+      "statement": "Henry Gannett (1846–1914), geographer of the censuses of 1880, 1890 and 1900 and later president of the National Geographic Society, wrote Geography of Alaska.",
+      "sources": [
+        "CENSUSGANNETT",
+        "USGSGANNETT",
+        "ALASKA2"
+      ]
+    },
+    {
+      "id": "F15",
+      "kind": "historical-fact",
+      "statement": "Bernhard Eduard Fernow, William Henry Brewer and Charles Augustus Keeler wrote the chapters on the forests, the atmosphere and the birds of Alaska.",
+      "sources": [
+        "ALASKA2",
+        "TRENTFERNOW",
+        "NYBGBREWER",
+        "PBSPART"
+      ]
+    },
+    {
+      "id": "F16",
+      "kind": "historical-fact",
+      "statement": "In July 1910 Mary Averell Harriman transferred the publication of the expedition’s series to the Smithsonian Institution, and the remaining copies were issued with Smithsonian title pages.",
+      "sources": [
+        "ALASKA2"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Harriman’s birthday",
+      "decision": "The Public Broadcasting Service, a National Park Service publication and a newspaper of 25 February 1907 give 25 February 1848; the Theodore Roosevelt Center gives 20 February. The page gives only the year."
+    },
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Title-page year of Volume II",
+      "decision": "The narrative volumes are cited as the edition of 1901. One digitised binding of Volume II carries a Doubleday, Page title page dated 1902 and a Smithsonian title page of 1910; the page names no separate year for Volume II."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "The expedition is presented as a privately financed survey whose scientific work was planned by Merriam; the voices of the authors are characterised from their own chapters, without ascribing motives beyond those stated in the preface and the narrative."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the approved paratext of the AETERNUS edition (package V7, 14 December 2026)."
+  },
+  "locales": {
+    "en": {
+      "tagline": "In the summer of 1899 a railroad man filled a steamship with naturalists, painters and a poet, and sent them north to take the measure of Alaska.",
+      "intro": "Edward Henry Harriman paid for the voyage; Clinton Hart Merriam chose the company; John Burroughs, John Muir and George Bird Grinnell wrote it down.",
+      "orientation": "In the spring of 1899 Edward Henry Harriman, chairman of the Union Pacific Railroad, planned a summer cruise for his family as far as Kodiak Island, where he hoped to hunt the great bear. The steamship George W. Elder was larger than the party, and he decided to fill the empty cabins with guests who would gather knowledge and publish it. In March he went to Washington to see Clinton Hart Merriam, Chief of the Biological Survey of the United States Department of Agriculture, and the cruise became an expedition. When the ship left Seattle on 31 May she carried a scientific party of twenty-five and three artists among the hundred and twenty-six persons aboard. Two months later she was home again, having run up the Inside Passage, beneath the ice of Glacier Bay, out along the Aleutian chain and across Bering Sea to the coast of Siberia.",
+      "originHeading": "The patron",
+      "origin": [
+        "Edward Henry Harriman was born in 1848 at Hempstead, New York, the son of an Episcopal clergyman. At fourteen he went to work for a small firm on Wall Street, and in August 1870, at twenty-two, he became a member of the New York Stock Exchange. Through his marriage to Mary Williamson Averell he came to railroads. In December 1897 he joined the board of the Union Pacific Railroad, then in bankruptcy; a year later he was its chairman.",
+        "He ran the expedition by letting go of it. The day after the special train left New York he told the members that he did not wish to dictate the route or control the work, and committees took charge of route, sciences, lectures and music. On 26 June, in Prince William Sound, the chart of the Coast and Geodetic Survey ended at the face of the Barry Glacier, and a passage seemed to open beside it. Captain Peter Doran held back in unsounded water. Harriman told him to go ahead and that he would take the risk; the ship steamed into an inlet no map had shown, and it was named Harriman Fiord. When the ship struck rock leaving the Pribilof Islands on 9 July, Burroughs found that their host was not easily turned back, and two days later the boats came ashore at Plover Bay in Siberia."
+      ],
+      "careerHeading": "The authors",
+      "career": [
+        "John Burroughs, born on 3 April 1837 at Roxbury in the Catskill country of New York, was sixty-two when he was set down as the expedition’s historian. His Narrative of the Expedition is the work of a farmer at sea: he counts the livestock in the hold, notices the crops before the mountains, and remarks that in Alaska it was much easier to bag a glacier than a bear. John Muir, born in Scotland in 1838 and president of the Sierra Club from its founding in 1892, stood again before the glacier that bore his name, and his observations of twenty years before gave the expedition a measure of how far the ice had withdrawn; with Henry Gannett he was put ashore to survey the new fiord.",
+        "George Bird Grinnell, editor-in-chief of Forest and Stream since 1880 and co-founder with Theodore Roosevelt of the Boone and Crockett Club, described the Tlingit and the Eskimo of the coast as he saw them, and wrote on the salmon canneries in a businessman’s terms, counting the cases and naming the cause of the decline. William Healey Dall had known the North since 1865, when he went up with the Western Union Telegraph Expedition, and wrote the history of Russian America from Bering to the purchase. Henry Gannett, geographer of three censuses, gave the geography of the territory. Bernhard Eduard Fernow wrote on the forests, William Henry Brewer on the skies, the poet Charles Augustus Keeler on the birds, and Merriam himself on Bogoslof, the newest volcano of Bering Sea."
+      ],
+      "literature": [
+        "The two narrative volumes appeared in New York from Doubleday, Page & Company in 1901, with Harriman holding the copyright. The first carries the narrative, the glaciers and the natives; the second the history, geography and resources of the territory. Merriam, who edited them, wrote in his introduction that the work had taken practically all his time outside his official duties for nearly two years. A series of scientific volumes followed, and in July 1910 Mary Averell Harriman transferred its publication to the Smithsonian Institution."
+      ],
+      "legacy": "The voyage left its founder’s name on the map of Prince William Sound and left two volumes in which a nature writer, a student of glaciers and the editor of Forest and Stream took the measure of a territory the United States had held for thirty-two years and scarcely knew.",
+      "bridge": "The AETERNUS edition presents both narrative volumes of 1901 complete, with their plates, and adds accounts of the authors and of the patron, an itinerary of the voyage, an afterword, a glossary and a closing essay on Bering Strait.",
+      "description": "The Harriman Alaska Expedition of 1899: Edward Henry Harriman’s voyage to Alaska and Siberia with John Burroughs, John Muir, George Bird Grinnell and the scientists of the George W. Elder.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Patron Edward Henry Harriman · Editor Clinton Hart Merriam"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "The page presents an expedition rather than a single author; the book cover is shown with the edition."
+  },
+  "timeline": [
+    [
+      "23 May 1899",
+      "The party leaves New York by special train",
+      null
+    ],
+    [
+      "31 May 1899",
+      "The George W. Elder sails from Seattle",
+      null
+    ],
+    [
+      "9–14 June 1899",
+      "Glacier Bay and the Muir Glacier",
+      null
+    ],
+    [
+      "26 June 1899",
+      "Harriman Fiord entered in Prince William Sound",
+      null
+    ],
+    [
+      "1–4 July 1899",
+      "Kodiak Island",
+      null
+    ],
+    [
+      "9 July 1899",
+      "The ship strikes rock leaving St. Paul, Pribilof Islands",
+      null
+    ],
+    [
+      "11 July 1899",
+      "Ashore at Plover Bay, Siberia",
+      null
+    ],
+    [
+      "30 July 1899",
+      "Return to Seattle",
+      null
+    ],
+    [
+      "1901",
+      "The two narrative volumes published in New York",
+      null
+    ],
+    [
+      "July 1910",
+      "Publication of the series transferred to the Smithsonian Institution",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "Glacier Bay",
+        "For five days in June the party worked among the glaciers of the bay, and Muir’s observations of twenty years before showed how far the ice had withdrawn."
+      ]
+    },
+    {
+      "en": [
+        "Harriman Fiord, Prince William Sound",
+        "Entered on 26 June 1899 beyond the Barry Glacier, where the government chart ended; Muir and Gannett surveyed it for the map."
+      ]
+    },
+    {
+      "en": [
+        "Kodiak Island",
+        "The original goal of the cruise. Here Harriman shot his bear, and on the Fourth of July the party heard William Henry Brewer speak from the hurricane deck."
+      ]
+    },
+    {
+      "en": [
+        "Plover Bay, Siberia",
+        "On 11 July 1899 the boats came ashore on the Asian side of Bering Sea, the farthest reach of the outward voyage before Port Clarence and St. Matthew Island."
+      ]
+    }
+  ],
+  "connections": []
+}
