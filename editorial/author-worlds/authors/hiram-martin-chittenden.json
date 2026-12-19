@@ -1,0 +1,149 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "hiram-martin-chittenden",
+  "name": "Hiram Martin Chittenden",
+  "dates": "1858–1917",
+  "depth": "expanded",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "HL",
+      "title": "HistoryLink.org · Chittenden, Hiram Martin (1858–1917)",
+      "url": "https://www.historylink.org/file/20329",
+      "note": "Biographical essay: birth, education, Corps of Engineers, Yellowstone, Seattle District, Port of Seattle, death and commemoration.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "CULLUM",
+      "title": "George W. Cullum, Biographical Register of the Officers and Graduates of the United States Military Academy · No. 3023",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/Army/USMA/Cullums_Register/3023*.html",
+      "note": "Class of 1884, commissions, assignments, volunteer rank of 1898, promotion and retirement.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "RG77",
+      "title": "National Archives · Records of the Office of the Chief of Engineers (Record Group 77)",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/077.html",
+      "note": "Official name and history of the Corps of Engineers, United States Army.",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "FURTRADE",
+      "title": "Hiram Martin Chittenden, The American Fur Trade of the Far West (New York: Francis P. Harper, 1902)",
+      "url": "https://archive.org/details/americanfurtrad00chitgoog",
+      "note": "Title page of the first edition.",
+      "checked": "2026-12-14"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Born on 25 October 1858 in Yorkshire Township, Cattaraugus County, New York; died at Seattle on 9 October 1917.",
+      "sources": ["HL"]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Graduated from the United States Military Academy on 15 June 1884, third in his class, and was commissioned in the Corps of Engineers of the United States Army.",
+      "sources": ["HL", "CULLUM", "RG77"]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Served in Yellowstone National Park on road construction in 1891–1892 and again in five summer seasons between 1899 and 1906; his first book on the park appeared in 1895.",
+      "sources": ["HL", "CULLUM"]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "The American Fur Trade of the Far West was published in three volumes by Francis P. Harper, New York, in 1902.",
+      "sources": ["FURTRADE", "HL"]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "As District Engineer at Seattle from 1906 he settled the plan of the Lake Washington Ship Canal with its locks at Salmon Bay.",
+      "sources": ["HL"]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "Promoted brigadier general on 5 February 1910 and retired five days later, paralysed from the waist down.",
+      "sources": ["HL", "CULLUM"]
+    },
+    {
+      "id": "F7",
+      "kind": "historical-fact",
+      "statement": "First president of the Port of Seattle Commission from 1911 to 1915; the locks at Salmon Bay were named for him in 1956.",
+      "sources": ["HL"]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the approved author text of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the approved author text of the AETERNUS edition."
+  },
+  "rank": {
+    "en": "Brigadier General Hiram Martin Chittenden"
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No author portrait has been approved for this edition; the cover shows Fort Union, not the author."
+  },
+  "timeline": [
+    ["1858", "Born in Yorkshire Township, Cattaraugus County, New York", null],
+    ["1884", "Graduated from the United States Military Academy; commissioned in the Corps of Engineers", null],
+    ["1891", "First service in Yellowstone National Park", null],
+    ["1895", "The Yellowstone National Park: Historical and Descriptive published", null],
+    ["1902", "The American Fur Trade of the Far West published in three volumes", null],
+    ["1903", "History of Early Steamboat Navigation on the Missouri River published", null],
+    ["1906", "District Engineer at Seattle", null],
+    ["1910", "Brigadier General; retired", null],
+    ["1911", "First president of the Port of Seattle Commission", null],
+    ["1917", "Died at Seattle", null],
+    ["1956", "The locks at Salmon Bay named for him", null]
+  ],
+  "places": [],
+  "connections": [],
+  "locales": {
+    "en": {
+      "tagline": "Engineer of the Corps, chronicler of the Upper Missouri.",
+      "intro": "Hiram Martin Chittenden came to the history of the West as an engineer. The Missouri first reached him as a problem of channels, banks and snags; the men who had trapped along it reached him through the papers of the old St. Louis fur houses.",
+      "orientation": "His life ran on two tracks at once: the public works of the Corps of Engineers, from the Yellowstone roads to the locks at Salmon Bay, and the patient reconstruction of a trade that had left its record in ledgers, letters and the memory of old rivermen.",
+      "origin": [
+        "Born in 1858 in Yorkshire Township, Cattaraugus County, New York, the eldest child of a farming family, he went from the Ten Broeck Free Academy to Cornell University on a scholarship and entered the United States Military Academy at West Point in 1880."
+      ],
+      "career": [
+        "He graduated third in the class of 1884 and was commissioned in the Corps of Engineers of the United States Army. Surveys for the Department of the Platte and work for the Missouri River Commission followed, then service in Yellowstone National Park, where the country took hold of him.",
+        "In 1906 he took over the Seattle District and settled the long argument over joining Lake Washington to Puget Sound: a pair of locks at Salmon Bay and a lowered Lake Washington. Paralysis of the legs ended his army service; he was promoted brigadier general and retired in 1910, and the following year Seattle elected him first president of its port commission."
+      ],
+      "literature": [
+        "The historical half of his Yellowstone book of 1895 drew him from the geysers to the men who had seen them first, and from those men to the business that had sent them into the mountains. The American Fur Trade of the Far West, published in three volumes in 1902, follows that business from the trading posts of the Missouri to the rendezvous of the Rocky Mountains and the caravans to Santa Fe.",
+        "The steamboat history of 1903, built on the recollections of the pilot Joseph La Barge, and the edition of Father Pierre-Jean De Smet's letters with Alfred Talbot Richardson in 1905 came from the same ground."
+      ],
+      "legacy": "He wrote of the fur trade as an engineer judges a river: by its channels, its costs and its hazards. The locks at Salmon Bay have borne his name since 1956.",
+      "bridge": "The AETERNUS edition sets all three volumes of The American Fur Trade of the Far West from the first edition of 1902, with the map, the appendices and a new apparatus.",
+      "description": "Hiram Martin Chittenden, engineer of the Corps of Engineers of the United States Army and historian of the American fur trade of the Far West.",
+      "claimRefs": ["F1", "F2", "F3", "F4", "F5", "F6", "F7"]
+    }
+  }
+}

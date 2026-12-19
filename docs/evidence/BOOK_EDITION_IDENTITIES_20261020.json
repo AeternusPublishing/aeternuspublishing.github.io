@@ -11739,11 +11739,11 @@
       "id": "en-harriman-alaska-expedition-alaska-1899",
       "language": "en",
       "url": "/books/en-harriman-alaska-expedition-alaska-1899/",
-      "front_url": "/assets/images/cover-hae001-en-20261215.jpg",
+      "front_url": "/assets/images/cover-hae001-en-20261219.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-hae001-en-20261215.jpg",
-          "sha256": "27fd979a9160c5289be69f87360a711fcc41f111ad026bb2170e3041084fe0e2"
+          "path": "src/assets/images/cover-hae001-en-20261219.jpg",
+          "sha256": "e720cf16b28bbdb0a5424940e71ff3f5df74069ef210ff1d6d7bf89bb08a3d38"
         }
       ],
       "formats": [
@@ -11785,10 +11785,10 @@
         }
       ],
       "cover_source": {
-        "package_evidence": "Hardcover cover build HAE001_EN_HC_INGRAM_9783676054195_V1 (BAU_BELEG 2026-12-15, CLAUDE_K2), front VORDERDECKEL_300.png sha256 989ce178e7f284b0733f6e72236e2a5c7431eba1966d510a0f8ce3901d495e1e, scaled to 1201x1801; production build, not yet released.",
-        "sha256": "27fd979a9160c5289be69f87360a711fcc41f111ad026bb2170e3041084fe0e2"
+        "package_evidence": "E-book cover of package HAE001_EN_INGRAM_PAKET_V4 (EPUB_V6/EBOOK_DECKEL.jpg sha256 1e0e235fc433f7ea4b54b88a35b2463e9df2d180204b1054c17d2e031513842d), same front as the hardcover cover chosen by the publisher on 2026-12-19, scaled to 1200x1800.",
+        "sha256": "e720cf16b28bbdb0a5424940e71ff3f5df74069ef210ff1d6d7bf89bb08a3d38"
       },
-      "review_20261215": "Edition, forms and ISBNs matched against the book register (status assigned, flagship: hardcover and e-book only); front derived by script from the hardcover cover build, not yet released."
+      "review_20261219": "Edition, forms and ISBNs matched against the book register (flagship: hardcover and e-book only); front taken from the checked-out package V4 and reviewed visually."
     }
   ],
   "additional_pages": [
