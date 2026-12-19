@@ -1,0 +1,68 @@
+{
+  "id": "en-harriman-alaska-expedition-alaska-1899",
+  "work_id": "HAE_001",
+  "language": "en",
+  "title": "Alaska. The Harriman Alaska Expedition, 1899",
+  "subtitle": "",
+  "author": "harriman-alaska-expedition",
+  "authorName": "John Burroughs, John Muir, George Bird Grinnell and others",
+  "contributors": [
+    {
+      "role": "EDITOR",
+      "name": "Clinton Hart Merriam",
+      "note": "Editor of the 1901 edition"
+    }
+  ],
+  "series": "gruen",
+  "series_number": null,
+  "original_title": "Alaska",
+  "original_publication_year": 1901,
+  "isbn": {
+    "paperback": null,
+    "hardcover": "9783676054195",
+    "ebook": "9783676054201"
+  },
+  "formats": {},
+  "description": {
+    "short": "In the summer of 1899 a railroad man took the measure of the northernmost possession of the United States. Edward Henry Harriman paid for the ship, and Clinton Hart Merriam chose the company: geologists, botanists and zoologists from the federal bureaus and the universities, three painters and a photographer. These two volumes are the expedition’s own record: the voyage told by John Burroughs, the tidewater ice by John Muir, the peoples of the coast and the salmon trade by George Bird Grinnell.",
+    "long": "In the summer of 1899 a railroad man took the measure of the northernmost possession of the United States. Edward Henry Harriman paid for the ship, and Clinton Hart Merriam chose the company: geologists, botanists and zoologists from the federal bureaus and the universities, three painters and a photographer. These two volumes are the expedition’s own record: the voyage told by John Burroughs, the tidewater ice by John Muir, the peoples of the coast and the salmon trade by George Bird Grinnell."
+  },
+  "publisherDescriptionHTML": "<p>In the spring of 1899 Edward Henry Harriman, chairman of the Union Pacific Railroad, chartered the steamship <i>George W. Elder</i> for a summer cruise and filled her cabins, at his own expense, with twenty-five men of science and three artists. In two months she ran nine thousand miles: up the Inside Passage to Skagway and the White Pass, under the ice walls of Glacier Bay and the St. Elias range, out along the Aleutian chain, across Bering Sea to Siberia, and back to Seattle without serious accident.</p><p>John Burroughs wrote the narrative, John Muir the glaciers, George Bird Grinnell the peoples of the coast and their salmon. William Healey Dall and Henry Gannett gave the history and the geography of a territory the United States had held for thirty-two years and scarcely knew. Bernhard Eduard Fernow wrote on the forests, William Henry Brewer on the skies, Charles Augustus Keeler on the birds and Clinton Hart Merriam, who edited the whole, on the volcano of Bogoslof.</p><p>This edition presents both narrative volumes of the first edition (New York: Doubleday, Page &amp; Company, 1901) complete, with their plates and figures. It adds accounts of the authors and of the patron, an itinerary of the voyage, an afterword, a glossary, a register of persons and a closing essay on Bering Strait, where the westward road of the Republic met the eastward road of the Russian Empire.</p>",
+  "cover": "/assets/images/cover-hae001-en-20261219.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-harriman-alaska-expedition-alaska-1899/",
+  "authorUrl": "/authors/harriman-alaska-expedition/",
+  "seriesName": "GREEN SERIES",
+  "seriesColor": "#3b3f23",
+  "brandOnly": true,
+  "retailer_formats": [
+    {
+      "label": "Hardcover",
+      "isbn": "9783676054195",
+      "links": []
+    },
+    {
+      "label": "E-book",
+      "isbn": "9783676054201",
+      "links": []
+    }
+  ],
+  "provenance": "E-book cover of package HAE001_EN_INGRAM_PAKET_V4 (EPUB_V6/EBOOK_DECKEL.jpg sha256 1e0e235fc433f7ea4b54b88a35b2463e9df2d180204b1054c17d2e031513842d), same front as the hardcover cover chosen by the publisher on 2026-12-19, scaled to 1200x1800."
+}

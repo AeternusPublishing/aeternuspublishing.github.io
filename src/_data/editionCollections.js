@@ -17,6 +17,7 @@ const labels = {
   'civil-war': ['Der Bürgerkrieg', 'The North American Theatre · I. Der Amerikanische Bürgerkrieg in den Worten derer, die ihn führten.'],
   'wars-for-the-continent': ['Kriege um den Kontinent', 'The North American Theatre · II. Die Kriege, die den Kontinent entschieden: Unabhängigkeitskrieg, 1812, Mexiko, Kuba.'],
   'frontier-and-rangers': ['Grenze und Ranger', 'The North American Theatre · III. Leben und Dienst an der texanischen Grenze.'],
+  'the-far-north': ['Der hohe Norden', 'The North American Theatre · IV. Alaska, die Arktis und amerikanische Polarfahrten.'],
   'editorial-review': ['Redaktionelle Zuordnung', ''],
   'european-military-history': ['Europäische Militärgeschichte', '']
 };

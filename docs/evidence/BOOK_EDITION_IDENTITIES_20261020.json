@@ -11733,6 +11733,62 @@
         "sha256": "8954cbc9c4b2f40762513aed27be5835f6d30168035d0a8058ad3ae9f50a903a"
       },
       "review_20261213": "Edition, formats and ISBNs matched against the released package and book register; rendered front reviewed visually."
+    },
+    {
+      "site": "en",
+      "id": "en-harriman-alaska-expedition-alaska-1899",
+      "language": "en",
+      "url": "/books/en-harriman-alaska-expedition-alaska-1899/",
+      "front_url": "/assets/images/cover-hae001-en-20261219.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-hae001-en-20261219.jpg",
+          "sha256": "e720cf16b28bbdb0a5424940e71ff3f5df74069ef210ff1d6d7bf89bb08a3d38"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676054195",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054195",
+              "isbn10": "3676054199",
+              "produkt_id": "HAE_001|en|B1|hardcover",
+              "werk_kanon": "HAE_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "plattformen": "VERGEBEN (not yet submitted)",
+              "source": "Buchregister / isbn HAE_001, 2026-12-15"
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "productform": "ebook",
+          "isbn13": "9783676054201",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054201",
+              "isbn10": "3676054202",
+              "produkt_id": "HAE_001|en|B1|ebook",
+              "werk_kanon": "HAE_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "plattformen": "VERGEBEN (not yet submitted)",
+              "source": "Buchregister / isbn HAE_001, 2026-12-15"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "E-book cover of package HAE001_EN_INGRAM_PAKET_V4 (EPUB_V6/EBOOK_DECKEL.jpg sha256 1e0e235fc433f7ea4b54b88a35b2463e9df2d180204b1054c17d2e031513842d), same front as the hardcover cover chosen by the publisher on 2026-12-19, scaled to 1200x1800.",
+        "sha256": "e720cf16b28bbdb0a5424940e71ff3f5df74069ef210ff1d6d7bf89bb08a3d38"
+      },
+      "review_20261219": "Edition, forms and ISBNs matched against the book register (flagship: hardcover and e-book only); front taken from the checked-out package V4 and reviewed visually."
     }
   ],
   "additional_pages": [
