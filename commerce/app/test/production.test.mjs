@@ -140,5 +140,45 @@ test('production worker: shop public, administration behind Access, nothing befo
   const page=await worker.fetch(new Request(origin+'/shop/'),env);
   assert.equal(page.status,200);assert.equal(await page.text(),'shop page');assert.equal(page.headers.get('X-Robots-Tag'),null);
   assert.equal((await worker.fetch(new Request(origin+'/admin/'),env)).status,401);
+  assert.equal((await worker.fetch(new Request(origin+'/admin.html'),env)).status,401);
+  assert.equal((await worker.fetch(new Request(origin+'/api/admin'),env)).status,401);
   assert.equal((await worker.fetch(new Request(origin+'/api/admin/orders'),env)).status,401);
+});
+
+test('print assets require a scoped, expiring URL and stay out of public cache',async()=>{
+  const {default:worker}=await import('../worker.mjs');
+  const {luluAssetUrl}=await import('../print-assets.mjs');
+  const sha='a'.repeat(64);
+  const asset={sha256:sha,url:`https://shop.aeternuspublishing.com/print-assets/${sha}/interior.pdf`};
+  const fetched=[];
+  const env={...productionEnv(),ACCESS_AUDIENCE:'aud',PRODUCTION_DEPLOYMENT_VERIFIED:'true',
+    ASSETS:{fetch:async request=>{fetched.push(request.url);return new Response('fixture');}}};
+  const signed=await luluAssetUrl(asset,env);
+  for (const url of [asset.url,signed.replace('interior.pdf','cover.pdf'),signed.replace(/expires=\d+/,'expires=1000000000'),
+    signed.replace('/print-assets/','/print-assets%2f'),signed.replace('shop.aeternus','sandbox-shop.aeternus')]) {
+    assert.equal((await worker.fetch(new Request(url),env)).status,404);
+  }
+  assert.deepEqual(fetched,[]);
+  const response=await worker.fetch(new Request(signed),env);
+  assert.equal(response.status,200);
+  assert.equal(response.headers.get('cache-control'),'private, no-store');
+  assert.deepEqual(fetched,[asset.url]);
+  await assert.rejects(()=>luluAssetUrl({...asset,sha256:'b'.repeat(64)},env),/binding/);
+
+  const cover={...asset,url:asset.url.replace('interior.pdf','cover.pdf')};
+  const item={sku:'PILOT',title:'Fixture',quantity:1,package:'FIXTURE',print_assets:{cover,interior:asset}};
+  let submitted;
+  const provider=providers({...env,LULU_CLIENT_KEY:'fixture',LULU_CLIENT_SECRET:'fixture'},async (url,options)=>{
+    if(url.endsWith('/token')) return Response.json({access_token:'fixture'});
+    assert.equal(url,'https://api.lulu.com/print-jobs/');
+    submitted=JSON.parse(options.body);
+    return Response.json({id:1});
+  });
+  await provider.submit({id:'fixture',data:{items:[item]}});
+  for (const [part,original] of Object.entries(item.print_assets)) {
+    const url=new URL(submitted.line_items[0].printable_normalization[part].source_url);
+    assert.ok(url.searchParams.has('signature'));
+    assert.equal((await worker.fetch(new Request(url),env)).status,200);
+    assert.equal(item.print_assets[part].url,original.url);
+  }
 });
