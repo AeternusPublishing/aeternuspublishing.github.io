@@ -1,0 +1,18 @@
+<link rel="stylesheet" href="/assets/css/green-collections.css?v=20261127b"><link rel="stylesheet" href="/assets/css/empire.css?v=20261220">
+<div class="em gl">
+<header class="gl-head"><div class="shell">
+  <p class="em-eyebrow">The {{ s.name.en }} Series</p>
+  <h1>{{ s.label.en | plain }}</h1>
+  <p class="gl-intro">{{ site.seriesIntroductions[s.id] }}</p>
+</div></header>
+<nav class="gl-doors" aria-label="Lines of the Green Series">{% for line in collections.lines %}{% if line.collections.length %}
+  <a class="gl-door" href="#{{ line.id }}"><img src="/assets/images/empire/{% if line.id == 'to-command-and-to-conquer' %}hero-1200{% else %}sheridan-1920{% endif %}.webp" width="1200" height="712" alt=""{% if loop.first %} fetchpriority="high"{% endif %}><span class="gl-door-in"><span class="em-eyebrow">{{ line.kicker }}</span><strong>{{ line.title }}</strong><span>{{ line.tagline }}</span><em>{{ line.collections.length }} subseries</em></span></a>{% endif %}{% endfor %}
+</nav>
+<h2 class="gl-sr">Lines and collections</h2>
+{% for line in collections.lines %}{% if line.collections.length %}
+<section class="gl-line{% if loop.index0 % 2 %} gl-line-alt{% endif %}" id="{{ line.id }}"><div class="shell">
+  <div class="gl-line-head"><h2><a href="{{ line.url }}">{{ line.title }}</a></h2><div><p>{{ line.intro }}</p><a class="em-btn" href="{{ line.url }}">{% if line.id == 'to-command-and-to-conquer' %}The story of the Empire{% else %}Open this line{% endif %}</a></div></div>
+  <div class="th-grid">{% for card in line.collections %}{% include 'theatre-card.njk' %}{% endfor %}</div>
+</div></section>{% endif %}{% endfor %}
+{% if collections.looseCollections.length %}<section class="gl-line"><div class="shell compact-grid">{% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p>{{ item.books.length }} titles</p></article>{% endfor %}</div></section>{% endif %}
+</div>
