@@ -1,0 +1,70 @@
+---
+layout: layout.njk
+permalink: "/how-we-work/index.html"
+title: "How We Work"
+description: "From a worn page to a book you want to read: restored pictures, redrawn maps and newly set type. See the surviving scan and our edition side by side."
+---
+{% macro compare(id, w, h, alt, eager) %}<div class="hw-cmp" style="--ratio:{{ w }}/{{ h }}" data-compare>
+  <img src="/assets/images/how-we-work/{{ id }}-restored.webp" width="{{ w }}" height="{{ h }}" decoding="async"{% if not eager %} loading="lazy"{% endif %} alt="{{ alt }}, restored">
+  <img class="hw-before" src="/assets/images/how-we-work/{{ id }}-scan.webp" width="{{ w }}" height="{{ h }}" decoding="async"{% if not eager %} loading="lazy"{% endif %} alt="{{ alt }}, as it survives in the old book">
+  <span class="hw-line" aria-hidden="true"><i></i></span>
+  <input type="range" min="0" max="100" value="50" step="1" aria-label="Move between the surviving page and the restored picture" hidden>
+</div>{% endmacro %}
+<link rel="stylesheet" href="/assets/css/how-we-work.css?v=20261220"><script src="/assets/js/compare.js?v=20261220" defer></script>
+<div class="hw">
+<section class="hw-hero"><div class="shell hw-hero-in">
+  <div><h1>How We Work</h1>
+  <p class="hw-lead">Most of our books come to us tired: pale ink, broken type, pictures sunk into black. We bring them back.</p></div>
+  <div><figure>{{ compare('saragarhi', 1282, 1097, 'Soldiers among the ruins of Fort Saragarhi', true) }}
+    <figcaption><span>The surviving page</span><span>Our restoration</span></figcaption></figure>
+  <p class="hw-note">Move the line. The ruins of Fort Saragarhi on the Samana Range, 1897, from <a href="/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/">Lieutenant-Colonel John Haughton</a>, first published in 1900.</p></div>
+</div></section>
+
+<section class="hw-creed"><div class="shell">
+  <h2>We reconstruct. We bring back. We preserve.</h2>
+  <p>We do not rewrite history. What the author wrote and what the camera saw is our measure, and the old page has the last word.</p>
+</div></section>
+
+<section class="hw-row"><div class="shell hw-cols">
+  <figure class="hw-tall">{{ compare('tower', 1109, 1316, 'A fortified tower of the Afridi in Tirah') }}<figcaption><span>The surviving page</span><span>Our restoration</span></figcaption></figure>
+  <div><h2>Pictures that can be seen again</h2><p>A photograph of the 1890s was screened for the press, printed, handled for more than a century and copied again. Very little of its light is left.</p><p>We work with the most modern technology there is, and with a great deal of patience. Stone becomes stone again, and distance becomes distance.</p></div>
+</div></section>
+
+<section class="hw-wide"><div class="shell">
+  <figure>{{ compare('bagh', 1677, 855, 'The mosque at Bagh in Tirah behind bare trees') }}<figcaption><span>The surviving page</span><span>Our restoration</span></figcaption></figure>
+  <p class="hw-note">The mosque at Bagh, where the Afridi met in council. Tirah, 1897.</p>
+</div></section>
+
+<section class="hw-row"><div class="shell hw-cols hw-flip">
+  <figure class="hw-tall">{{ compare('haughton', 1038, 1414, 'Lieutenant-Colonel John Haughton, photographed in Newcastle upon Tyne in June 1893') }}<figcaption><span>The surviving page</span><span>Our restoration</span></figcaption></figure>
+  <div><h2>The same man, not a better one</h2><p>The look, the line of the moustache and the spots on the tie all come from the old plate. We clear away the dust and the glare, and look for the man who sat there.</p><p class="hw-small">Lieutenant-Colonel John Haughton, Commandant of the 36th Sikhs. He fell in January 1898.</p></div>
+</div></section>
+
+<section class="hw-paper"><div class="shell">
+  <div class="hw-head"><h2>Maps you can use</h2><p>Some maps have closed up into a black tangle. Where no sharper copy survives, we draw them anew: the same country and the old spelling, with the places the author speaks of.</p></div>
+  <div class="hw-pair hw-maps">
+    <figure><img src="/assets/images/how-we-work/map-scan.webp" width="1100" height="1464" loading="lazy" decoding="async" alt="The map of Central India in the old edition, almost illegible"><figcaption>Central India in the surviving copy</figcaption></figure>
+    <figure><img src="/assets/images/how-we-work/map-new.webp" width="1512" height="1610" loading="lazy" decoding="async" alt="The map of Central India, newly drawn and clearly legible"><figcaption>Newly drawn for our edition</figcaption></figure>
+  </div>
+  <div class="hw-head hw-second"><h2>A page that invites reading</h2><p>Every word is read against the old page, more than once. Then the book is set anew, with quiet margins and type made for long evenings.</p></div>
+  <div class="hw-pair">
+    <figure><img src="/assets/images/how-we-work/page-scan.webp" width="1000" height="1500" loading="lazy" decoding="async" alt="The opening of Chapter II in the yellowed edition of 1906"><figcaption>The edition of 1906</figcaption></figure>
+    <figure><img src="/assets/images/how-we-work/page-new.webp" width="1000" height="1500" loading="lazy" decoding="async" alt="The same chapter opening, newly set by AETERNUS"><figcaption>The same page, newly set</figcaption></figure>
+  </div>
+  <p class="hw-note">Both from Evelyn Wood, <a href="/authors/evelyn-wood/">From Midshipman to Field Marshal</a>.</p>
+</div></section>
+
+<section class="hw-row"><div class="shell hw-colour">
+  <div><h2>And sometimes, colour</h2><p>For our covers and this website we also colour old photographs, after the uniforms and orders of the time. It is our reading of the picture, and we say so.</p></div>
+  <div class="hw-pair">
+    <figure><img src="/assets/images/how-we-work/roberts-bw.webp" width="800" height="960" loading="lazy" decoding="async" alt="Frederick Sleigh Roberts in the original black and white photograph"><figcaption>Frederick Sleigh Roberts, 1897</figcaption></figure>
+    <figure><img src="/assets/images/empire/robertsp-color-800.webp" width="800" height="960" loading="lazy" decoding="async" alt="The same photograph of Frederick Sleigh Roberts in colour"><figcaption>Coloured by AETERNUS</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="hw-end"><div class="shell">
+  <h2>Nothing is changed in silence</h2>
+  <p>Where we correct a misprint, redraw a map or renew old language, the Editorial Note in the book tells you.</p>
+  <p class="hw-links"><a href="/editorial-method/">Our editorial method&nbsp;→</a><a href="/why-aeternus/">Why AETERNUS?&nbsp;→</a><a href="/books/">See the books&nbsp;→</a></p>
+</div></section>
+</div>

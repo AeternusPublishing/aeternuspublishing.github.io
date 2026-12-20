@@ -20,5 +20,5 @@ module.exports = {
   collectionRedirects: [...Object.entries({ ...catalog.collectionArchitecture.redirects, '/collections/': '/series/', ...seriesMoves, ...authorMoves }).map(([from, to]) => ({ from, to: seriesMoves[to] || to })), ...catalog.series.filter(s => s.offline).map(s => ({ from: '/series/' + s.id + '/', to: '/series/' }))],
   books: catalog.englishBooks, authors: catalog.authorsEn.filter(author => author.slug !== 'younghusband'),
   nav: [ ['Books', '/books/'], ['Series', '/series/'], ['Authors', '/authors/'], ['About', '/about/'], ['Shop', '/shop/'] ],
-  footer: [ ['About the House', '/about/'], ['Editorial Method', '/editorial-method/'], ['Reading Room', '/reading-room/'], ['Press / Booksellers', '/press/'], ['Contact', '/contact/'], ['Legal', '/legal/'], ['Privacy', '/privacy/'] ]
+  footer: [ ['About the House', '/about/'], ['How We Work', '/how-we-work/'], ['Editorial Method', '/editorial-method/'], ['Reading Room', '/reading-room/'], ['Press / Booksellers', '/press/'], ['Contact', '/contact/'], ['Legal', '/legal/'], ['Privacy', '/privacy/'] ]
 };

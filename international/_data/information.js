@@ -205,7 +205,8 @@ module.exports = [
       },
       {
         "heading": "Images that belong to the reading experience.",
-        "text": "Depending on the work, our editions include carefully restored historical illustrations or newly created image plates. Images are selected to accompany the world of the book. The edition description identifies its visual and editorial features."
+        "text": "Depending on the work, our editions include carefully restored historical illustrations or newly created image plates. Images are selected to accompany the world of the book. The edition description identifies its visual and editorial features.",
+        "link": { "label": "See the old page and the new one", "url": "/how-we-work/" }
       },
       {
         "heading": "Care you can see on the page.",
