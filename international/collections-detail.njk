@@ -9,12 +9,12 @@ pagination:
   addAllPagesToCollections: true
 permalink: "{{ collection.url }}index.html"
 eleventyComputed:
-  title: "{{ collection.title | safe }}{% if collection.lineInfo %} · {{ collection.lineInfo.title }}{% endif %}"
+  title: "{{ collection.title | safe }}{% if collection.lineInfo %} · {% if collection.series == 'gruen' and collection.lineInfo.id == 'to-command-and-to-conquer' %}{{ collection.lineInfo.kicker }}{% else %}{{ collection.lineInfo.title }}{% endif %}{% if collection.series == 'gruen' %} · Green Series{% endif %}{% endif %}"
   description: "{{ collection.intro }}"
 ---
 <div class="collection-hero cl-hero cl-hero-{{ collection.series }}"><div class="shell collection-hero-inner">
-  <nav class="collection-crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a><span aria-hidden="true">/</span><a href="{{ collection.seriesUrl }}">{{ collection.seriesInfo.name.en }}</a>{% if collection.lineInfo %}<span aria-hidden="true">/</span><a href="{{ collection.lineInfo.url }}">{{ collection.lineInfo.title }}</a>{% endif %}<span aria-hidden="true">/</span><span aria-current="page">{{ collection.title }}</span></nav>
-  <p class="kicker light-kicker">{% if collection.lineInfo %}{{ collection.lineInfo.title }} · {{ collection.nr }}{% else %}{{ collection.seriesInfo.name.en }} Series{% endif %}</p>
+  <nav class="collection-crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a><span aria-hidden="true">/</span><a href="{{ collection.seriesUrl }}">{{ collection.seriesInfo.name.en }}</a>{% if collection.lineInfo %}<span aria-hidden="true">/</span><a href="{{ collection.lineInfo.url }}">{% if collection.series == 'gruen' and collection.lineInfo.id == 'to-command-and-to-conquer' %}{{ collection.lineInfo.kicker }}{% else %}{{ collection.lineInfo.title }}{% endif %}</a>{% endif %}<span aria-hidden="true">/</span><span aria-current="page">{{ collection.title }}</span></nav>
+  <p class="kicker light-kicker">{% if collection.lineInfo %}{% if collection.series == 'gruen' %}Green Series · {% endif %}{% if collection.series == 'gruen' and collection.lineInfo.id == 'to-command-and-to-conquer' %}{{ collection.lineInfo.kicker }}{% else %}{{ collection.lineInfo.title }}{% endif %} · {{ collection.nr }}{% else %}{{ collection.seriesInfo.name.en }} Series{% endif %}</p>
   <h1>{{ collection.title }}</h1>
   {% if collection.region %}<p class="collection-subtitle">{{ collection.region }}</p>{% endif %}
   <p>{{ collection.intro }}</p>
