@@ -2,6 +2,7 @@
   {% if t %}<a class="th-picture" href="{{ card.url }}" tabindex="-1" aria-hidden="true"><img src="/assets/images/empire/{{ t.img }}-{{ t.s or 960 }}.webp" width="{{ t.w }}" height="{{ t.h }}" loading="lazy" decoding="async" alt=""></a>{% endif %}
   <div class="th-body">
     <p class="th-nr"><span>{{ card.nr }}</span></p>
+    <p class="th-chain">Green Series · {% if line.id == 'to-command-and-to-conquer' %}{{ line.kicker }}{% else %}{{ line.title }}{% endif %}</p>
     <h3><a href="{{ card.url }}">{{ card.title }}</a></h3>
     {% if t %}<p class="th-line">{{ t.line }}</p>{% endif %}
     <p class="th-region">{{ card.region }}</p>

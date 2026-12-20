@@ -23,7 +23,7 @@ eleventyComputed:
 </div></div>
 <section class="cl-subs"><div class="shell">
   <div class="collection-section-head"><p class="kicker">{{ line.collections.length }} subseries</p><h2>Choose a theatre</h2></div>
-  {% if line.series == 'gruen' %}<link rel="stylesheet" href="/assets/css/empire.css?v=20261220"><div class="th-grid">{% for card in line.collections %}{% include 'theatre-card.njk' %}{% endfor %}</div>{% else %}<div class="cl-grid">{% for card in line.collections %}{% set wide = card.books.length >= 8 %}{% include 'collection-card.njk' %}{% endfor %}</div>{% endif %}
+  {% if line.series == 'gruen' %}<link rel="stylesheet" href="/assets/css/empire.css?v=20261220b"><div class="th-grid">{% for card in line.collections %}{% include 'theatre-card.njk' %}{% endfor %}</div>{% else %}<div class="cl-grid">{% for card in line.collections %}{% set wide = card.books.length >= 8 %}{% include 'collection-card.njk' %}{% endfor %}</div>{% endif %}
 </div></section>
 <nav class="shell international-section collection-endnav" aria-label="Line navigation"><a class="text-link" href="{{ line.seriesUrl }}">← {{ line.seriesInfo.name.en }} Series: all lines</a><a class="text-link" href="/collections/westward/">Westward →</a></nav>
 {% endif %}
