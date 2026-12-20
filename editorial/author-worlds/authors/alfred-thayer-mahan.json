@@ -1,0 +1,343 @@
+{
+ "schema": "AETERNUS_AUTHOR_WORLD_V1",
+ "slug": "alfred-thayer-mahan",
+ "name": "Alfred Thayer Mahan",
+ "dates": "1840–1914",
+ "depth": "expanded",
+ "editionStatus": "IN_PREPARATION",
+ "scope": {
+  "de": false,
+  "en": true,
+  "legacyEn": false
+ },
+ "sources": [
+  {
+   "id": "BOSTON",
+   "title": "Captain A. T. Mahan, The Influence of Sea Power upon History, 1660–1783 (Boston: Little, Brown, and Company, 1890)",
+   "url": "https://archive.org/details/seanpowerinf00maha",
+   "note": "Title page, preface and text of the first edition.",
+   "checked": "2026-12-09"
+  },
+  {
+   "id": "MEMOIR",
+   "title": "A. T. Mahan, From Sail to Steam: Recollections of a Naval Life (1907)",
+   "url": "https://www.gutenberg.org/files/25122/25122-h/25122-h.htm",
+   "note": "The author’s own recollections: family, Annapolis, Lima, Newport and the writing of the book.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "USNI",
+   "title": "U.S. Naval Institute Proceedings, January–February 1915 · Alfred Thayer Mahan: In Memoriam",
+   "url": "https://www.usni.org/magazines/proceedings/1915/january/alfred-thayer-mahan-memoriam",
+   "note": "Record and principal services; academic honors.",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "MNW",
+   "title": "Allan Westcott (ed.), Mahan on Naval Warfare (Boston, 1918)",
+   "url": "https://www.gutenberg.org/files/72412/72412-h/72412-h.htm",
+   "note": "Appendix: chronological outline and academic honors, pp. 359–360.",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "AHA",
+   "title": "American Historical Association · Alfred Thayer Mahan",
+   "url": "https://www.historians.org/person/alfred-thayer-mahan/",
+   "note": "In Memoriam and bibliography.",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "RUSI",
+   "title": "Royal United Services Institute · Awards and Prizes",
+   "url": "https://www.rusi.org/about/our-purpose/rusi-awards-and-prizes",
+   "note": "Chesney Gold Medal.",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "DANFS",
+   "title": "Naval History and Heritage Command · Dictionary of American Naval Fighting Ships: Mahan I",
+   "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/m/mahan-i.html",
+   "note": "Life of the namesake; launch and commissioning of the destroyer.",
+   "checked": "2026-12-13"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "kind": "historical-fact",
+   "statement": "Born at West Point, New York, on 27 September 1840; died at the Naval Hospital, Washington, on 1 December 1914.",
+   "sources": [
+    "USNI",
+    "AHA"
+   ]
+  },
+  {
+   "id": "F2",
+   "kind": "historical-fact",
+   "statement": "Entered the United States Naval Academy in 1856 and graduated on 9 June 1859, second in a class of twenty.",
+   "sources": [
+    "USNI",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F3",
+   "kind": "historical-fact",
+   "statement": "Lieutenant 31 August 1861, lieutenant commander 7 June 1865, commander 20 November 1872, captain 23 September 1885; retired 17 November 1896; rear admiral on the retired list 29 June 1906.",
+   "sources": [
+    "USNI",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F4",
+   "kind": "historical-fact",
+   "statement": "Served on blockade in the Pocahontas, Seminole and James Adger during the Civil War and was present at the attack on Port Royal.",
+   "sources": [
+    "USNI",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F5",
+   "kind": "historical-fact",
+   "statement": "Commanded the Wachusett on the Pacific station from 1883 and formed the idea of his subject at Lima while reading Mommsen.",
+   "sources": [
+    "MEMOIR",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F6",
+   "kind": "historical-fact",
+   "statement": "President of the Naval War College, Newport, from 1886 to 1889 and from 1892 to 1893.",
+   "sources": [
+    "USNI",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F7",
+   "kind": "historical-fact",
+   "statement": "The Influence of Sea Power upon History, 1660–1783 was published at Boston by Little, Brown, and Company in May 1890.",
+   "sources": [
+    "BOSTON",
+    "MEMOIR"
+   ]
+  },
+  {
+   "id": "F8",
+   "kind": "historical-fact",
+   "statement": "Commanded the cruiser Chicago on the European station from 1893 to 1895.",
+   "sources": [
+    "USNI",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F9",
+   "kind": "historical-fact",
+   "statement": "Member of the Naval War Board in 1898 and delegate of the United States to the first Peace Conference at The Hague in 1899.",
+   "sources": [
+    "USNI",
+    "MNW"
+   ]
+  },
+  {
+   "id": "F10",
+   "kind": "historical-fact",
+   "statement": "First recipient of the Chesney Gold Medal of the Royal United Service Institution, London, in 1900.",
+   "sources": [
+    "RUSI",
+    "DANFS"
+   ]
+  },
+  {
+   "id": "F11",
+   "kind": "historical-fact",
+   "statement": "Honorary degrees of Oxford and Cambridge in 1894, Harvard in 1895, Yale in 1897, Columbia in 1900 and McGill in 1909.",
+   "sources": [
+    "MNW",
+    "USNI"
+   ]
+  },
+  {
+   "id": "F12",
+   "kind": "historical-fact",
+   "statement": "President of the American Historical Association for 1902.",
+   "sources": [
+    "AHA"
+   ]
+  }
+ ],
+ "uncertainties": [],
+ "interpretation": {
+  "kind": "historical-interpretation",
+  "fields": [
+   "orientation",
+   "literature"
+  ],
+  "note": "Derived from the author text of the AETERNUS edition."
+ },
+ "appraisal": {
+  "kind": "editorial-appraisal",
+  "fields": [
+   "tagline",
+   "bridge",
+   "legacy"
+  ],
+  "note": "Derived from the author text of the AETERNUS edition."
+ },
+ "locales": {
+  "en": {
+   "tagline": "Naval Officer, Historian and Strategist of the Sea.",
+   "intro": "Alfred Thayer Mahan spent forty years in the United States Navy, from the blockade of the Southern coast to the command of a cruiser in European waters. At Newport he wrote the book that taught the admiralties of the world to read their own history.",
+   "orientation": "His question came to him at Lima, in the library of the English Club, over a history of Rome: what had Hannibal lost because his enemy held the sea? From that thought he built an inquiry into the wars of England, Holland, France and Spain between 1660 and 1783, and into the position, coastline, population, national habit and government that make a people strong or weak upon the water.",
+   "origin": [
+    "He was born on 27 September 1840 at West Point on the Hudson, where his father, Dennis Hart Mahan, was professor of civil and military engineering at the United States Military Academy. The post lay isolated before the railroad came, and the boy remembered the first train he ever saw. After two years at Saint James School in Maryland and two at Columbia College in New York he resolved on the Navy. His father thought him better suited to a civil career but would not stand in his way. He entered the United States Naval Academy at Annapolis, Maryland, in 1856 and graduated on 9 June 1859, second in a class of twenty."
+   ],
+   "career": [
+    "The Civil War was for him what it was for most officers of the United States Navy: the blockade. He went to the attack on Port Royal Sound in the steam corvette Pocahontas in November 1861, rolled in the swell off Sabine Pass in the Seminole, and ended the war on the staff of Rear Admiral John Adolphus Bernard Dahlgren before the coast of South Carolina. He was a lieutenant before he was twenty-one and a lieutenant commander before he was twenty-five. The peace that followed was slower. The steam sloop Iroquois carried him by Cape Town, Aden and Bombay to Japan, where he saw the treaty ports opened at Kobe and Osaka; in the paddle steamer Wasp on the Río de la Plata he was once wedged into the caisson of a dry dock for ten days.",
+    "In September 1883 he took command of the Wachusett at Callao, the port of Lima. There a letter reached him from Commodore Stephen Bleecker Luce, founder of the Naval War College at Newport, Rhode Island, asking him to lecture on naval history and tactics. In 1886 he wrote his lectures and succeeded Luce as president of the college. He found it with little money and few friends, and kept it open. When the printed plans of the old battles would not agree with the written accounts, he cut out cardboard vessels, a different color for each navy, and moved them about on a sheet of drawing-paper until the picture agreed with the facts.",
+    "From 1893 to 1895 he commanded the cruiser Chicago on the European station, his last sea command. In England, where his books were widely read, Oxford and Cambridge gave him honorary degrees. He retired as a captain in 1896, sat on the Naval War Board during the war with Spain in 1898 and went to The Hague in 1899 as a delegate of the United States to the first Peace Conference. He was advanced to rear admiral on the retired list in 1906 and died at Washington on 1 December 1914."
+   ],
+   "literature": [
+    "The Influence of Sea Power upon History, 1660–1783 appeared at Boston in May 1890. It opens with the elements of sea power and then follows the fleets war by war: the Four Days’ Battle, Beachy Head and La Hougue, Quiberon Bay, Ushant, the Chesapeake, the Saints, and Suffren’s campaign off the coast of India. Mahan measured each battle by what it decided ashore, and he drew the movements of the ships so that a reader could follow the wind and the line.",
+    "He wished to be exact and lucid, and said that accuracy and correct conclusions came before every other motive. Two years later the sequel carried the inquiry through the wars of the French Revolution and Empire. The lives of Admiral David Glasgow Farragut and of Horatio, Lord Nelson, followed, and in 1911 a treatise on naval strategy; his recollections, From Sail to Steam, had appeared in 1907."
+   ],
+   "legacy": "Straits, harbors and narrow seas have kept their places on the chart since 1890. Mahan gave the reader a way of looking at them: who can pass, who can be stopped, and what a nation ashore owes to the ships it never sees.",
+   "bridge": "An English AETERNUS edition of The Influence of Sea Power upon History, 1660–1783 is in preparation: the complete text of the first Boston edition of 1890, with every battle plan redrawn and the maps drawn anew.",
+   "description": "Alfred Thayer Mahan (1840–1914), officer of the United States Navy, president of the Naval War College and author of The Influence of Sea Power upon History, 1660–1783.",
+   "claimRefs": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12"
+   ]
+  }
+ },
+ "rank": {
+  "en": "Rear Admiral Alfred Thayer Mahan, United States Navy"
+ },
+ "honours": [
+  {
+   "category": "academic",
+   "name": "Doctor of Civil Law, University of Oxford",
+   "year": "1894",
+   "sources": [
+    "MNW",
+    "USNI"
+   ]
+  },
+  {
+   "category": "academic",
+   "name": "Doctor of Laws, University of Cambridge",
+   "year": "1894",
+   "sources": [
+    "MNW",
+    "USNI"
+   ]
+  },
+  {
+   "category": "prize",
+   "name": "Chesney Gold Medal, Royal United Service Institution, London (first award)",
+   "year": "1900",
+   "sources": [
+    "RUSI",
+    "DANFS"
+   ]
+  },
+  {
+   "category": "academic",
+   "name": "President of the American Historical Association",
+   "year": "1902",
+   "sources": [
+    "AHA"
+   ]
+  }
+ ],
+ "image": {
+  "status": "not-available",
+  "reason": "No color portrait has yet been approved for this page."
+ },
+ "timeline": [
+  [
+   "1840",
+   "Born at West Point, New York",
+   null
+  ],
+  [
+   "1859",
+   "Graduated from the United States Naval Academy, second in a class of twenty",
+   null
+  ],
+  [
+   "1861",
+   "Attack on Port Royal Sound in the Pocahontas",
+   null
+  ],
+  [
+   "1867",
+   "In Japan with the steam sloop Iroquois",
+   null
+  ],
+  [
+   "1883",
+   "Command of the Wachusett on the Pacific station",
+   null
+  ],
+  [
+   "1886",
+   "President of the Naval War College, Newport",
+   null
+  ],
+  [
+   "1890",
+   "The Influence of Sea Power upon History, 1660–1783 published at Boston",
+   null
+  ],
+  [
+   "1893",
+   "Command of the cruiser Chicago, European station",
+   null
+  ],
+  [
+   "1899",
+   "Delegate to the first Peace Conference at The Hague",
+   null
+  ],
+  [
+   "1906",
+   "Rear Admiral on the retired list",
+   null
+  ],
+  [
+   "1914",
+   "Died at Washington on 1 December",
+   null
+  ]
+ ],
+ "places": [
+  {
+   "en": [
+    "Lima, Peru",
+    "In the English Club he took up Theodor Mommsen’s History of Rome and found the subject of his life’s work: control of the sea as a factor in history."
+   ]
+  },
+  {
+   "en": [
+    "Newport, Rhode Island",
+    "Seat of the Naval War College, where the lectures of 1886 became the book of 1890."
+   ]
+  }
+ ],
+ "connections": []
+}
