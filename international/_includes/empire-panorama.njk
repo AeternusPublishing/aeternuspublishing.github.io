@@ -1,0 +1,109 @@
+{% macro pano(img, w, h, alt, big, small) %}<img src="/assets/images/empire/{{ img }}-{{ big }}.webp" srcset="/assets/images/empire/{{ img }}-{{ small }}.webp {{ small }}w, /assets/images/empire/{{ img }}-{{ big }}.webp {{ big }}w" sizes="100vw" width="{{ w }}" height="{{ h }}" loading="lazy" decoding="async" alt="{{ alt }}">{% endmacro %}
+<link rel="stylesheet" href="/assets/css/empire.css?v=20261220">
+<div class="em">
+<header class="em-hero">
+  <img class="em-hero-img" src="/assets/images/empire/hero-2400.webp" srcset="/assets/images/empire/hero-1200.webp 1200w, /assets/images/empire/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1424" fetchpriority="high" alt="The defence of Rorke’s Drift in January 1879, painted by Alphonse-Marie-Adolphe de Neuville">
+  <div class="shell em-hero-in">
+    <nav class="collection-crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a><span aria-hidden="true">/</span><a href="{{ line.seriesUrl }}">{{ line.seriesInfo.name.en }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ line.title }}</span></nav>
+    <p class="em-eyebrow">{{ line.seriesInfo.name.en }} Series · {{ line.kicker }}</p>
+    <h1>To Command <span>and to Conquer</span></h1>
+    <p class="em-hero-lead">{{ line.tagline }}</p>
+    <p class="em-actions"><a class="em-btn" href="#the-name">Enter the story</a><a class="em-btn em-btn-line" href="#subseries">The six subseries</a></p>
+  </div>
+</header>
+
+<section class="em-name" id="the-name"><div class="shell">
+  <h2 class="em-center">What the name means</h2>
+  <div class="em-duo">
+    <div><h3>To command</h3><p>An empire is run by people who give orders and must answer for them: the Viceroy at his desk, the colonel on the pass, the magistrate alone in his district. They mapped, taxed, judged, built and wrote everything down.</p></div>
+    <div><h3>and to conquer</h3><p>None of it was given freely. Behind each order stood a victory, and behind each victory people who had lost their land, their king or their lives. We keep both words together, because the books do.</p></div>
+  </div>
+</div></section>
+
+<section class="em-figures" aria-label="The Empire in figures"><div class="shell">
+  <dl><div><dt>about 1600 to 1997</dt><dd>from the charter of the East India Company to the handover of Hong Kong</dd></div>
+  <div><dt>one quarter</dt><dd>of the land surface of the earth, around 1920</dd></div>
+  <div><dt>412 million</dt><dd>people under one crown in 1913, nearly one in four then living</dd></div>
+  <div><dt>56 nations</dt><dd>belong to the Commonwealth today, as equals and by choice</dd></div></dl>
+</div></section>
+
+<section class="em-band">
+  {{ pano('indiamen', 1920, 1222, 'A fleet of East Indiamen at sea, painted by Nicholas Pocock', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1600</p><h2>It began with ships and account books</h2><p>No one planned an empire. Merchants in London wanted pepper, cotton and tea, and the Queen gave them a charter. Settlers went west to Virginia, traders went east to India. Soldiers followed to guard the warehouses.</p></div></div></div>
+</section>
+
+<section class="em-split"><div class="shell em-split-in">
+  <figure>{{ pano('clive', 1920, 1496, 'Robert Clive meets Mir Jafar after the Battle of Plassey, painted by Francis Hayman', 1920, 960) }}<figcaption>Robert Clive meets Mir Jafar after Plassey. Francis Hayman, circa 1760.</figcaption></figure>
+  <div><p class="em-date">1757</p><h2>A company becomes a government</h2><p>On 23 June 1757 Robert Clive beat the Nawab of Bengal at Plassey, helped by a commander who changed sides. Eight years later the East India Company collected the taxes of one of the richest provinces in Asia.</p><p>For a century a board of directors in London ruled Indian millions, with an army of its own. After the great rising of 1857 the Crown took its place.</p></div>
+</div></section>
+
+<section class="em-two" aria-labelledby="two-sides"><div class="shell"><h2 id="two-sides" class="em-center">The splendour and the price</h2></div>
+  <div class="em-two-grid">
+    <article>{{ pano('durbar', 1200, 716, 'Elephants carry the Viceroy into Delhi in 1903, painted by Roderick Dempster MacKenzie', 1200, 800) }}<div><h3>The splendour</h3><p>For the Delhi Durbar of 1903 the Viceroy, George Nathaniel Curzon, rode through the city on an elephant, in honour of a king who had stayed at home. The Empire built railways, universities and courts of law, and carried one language round the world.</p></div></article>
+    <article>{{ pano('brookes', 1400, 1005, 'Plan of the slave ship Brookes, printed in London in 1789', 1400, 800) }}<div><h3>The price</h3><p>Before 1807 British ships carried more than three million Africans into slavery. This plan of the ship Brookes helped to end the trade. Later came the camps of the Boer War and, in April 1919, the shooting at Amritsar, where the official count alone was 379 dead.</p></div></article>
+  </div>
+</section>
+
+<section class="em-world" id="map"><div class="shell">
+  <div class="em-head"><h2>The map on the schoolroom wall</h2><p>The Empire in 1921, with its protectorates and mandates. Each number is a place in our books.</p><p class="em-swipe">Swipe the map to travel east.</p></div>
+</div>
+<div class="em-map-wrap">{% include 'empire-map.svg.njk' %}</div>
+<div class="shell">
+  <ol class="em-places">{% for p in empire.places %}<li id="place-{{ loop.index }}"><h3>{{ p.name }}</h3><p class="em-when">{{ p.when }}</p><p>{{ p.text }}</p><a href="{{ p.url }}">{{ p.book }}&nbsp;→</a></li>{% endfor %}</ol>
+  <p class="em-mapnote">Simplified, drawn on modern coastlines and borders. Coastlines: Natural Earth.</p>
+</div></section>
+
+<section class="em-band em-band-left">
+  {{ pano('remnants', 1920, 1097, 'William Brydon reaches Jalalabad on an exhausted horse, painted by Elizabeth Thompson, Lady Butler', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">January 1842</p><h2>It could also lose</h2><p>Some 4,500 soldiers and 12,000 followers left Kabul in the snow. A week later the surgeon William Brydon rode up to the fort at Jalalabad with the news. Others survived as prisoners, among them Lady Florentia Sale.</p><p><a class="em-link" href="/collections/green-series/to-command-and-to-conquer/indian-operations/">Read on in Indian Operations&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-dom" id="dominions"><div class="shell">
+  <div class="em-aus">
+    <div><img class="em-flag" src="/assets/images/empire/flag-au.webp" width="480" height="240" loading="lazy" decoding="async" alt="The first flag of Australia, with a six-pointed star"><p class="em-flagnote">The first Australian flag, flown from 3 September 1901. The great star had six points, one for each state. A seventh, for the territories, came in 1908.</p></div>
+    <div><p class="em-date">1901</p><h2>Australia, and the daughters of the Empire</h2><p>On 26 January 1788 Captain Arthur Phillip raised the flag at Sydney Cove, on land that had been lived on for tens of thousands of years. On 1 January 1901 six colonies became one Commonwealth. The Dominions governed themselves, sent their sons to the Empire’s wars and came home with a name of their own.</p><p><a class="em-link" href="/collections/green-series/to-command-and-to-conquer/the-dominions/">Read on in The Dominions&nbsp;→</a></p></div>
+  </div>
+  <div class="em-pair">
+    <figure>{{ pano('sydney', 1920, 1398, 'The flag is raised at Sydney Cove in January 1788, painted by Algernon Talmage', 1920, 960) }}<figcaption>Sydney Cove, 26 January 1788. Algernon Talmage, 1937.</figcaption></figure>
+    <figure>{{ pano('parliament', 1200, 718, 'Opening of the first Parliament of Australia in Melbourne, painted by Tom Roberts', 1200, 800) }}<figcaption>The first Parliament of Australia, Melbourne, 9 May 1901. Tom Roberts, 1903.</figcaption></figure>
+  </div>
+  <ul class="em-flags">{% for f in empire.flags %}<li><img src="/assets/images/empire/flag-{{ f.id }}.webp" width="480" height="240" loading="lazy" decoding="async" alt="{{ f.note }}"><h3>{{ f.name }}</h3><p class="em-when">{{ f.when }}</p><p>{{ f.text }}</p></li>{% endfor %}</ul>
+</div></section>
+
+<section class="em-people"><div class="shell">
+  <div class="em-head"><h2>Those who ruled, and those who refused</h2></div>
+  <div class="em-portraits">{% for p in empire.people %}<article><div class="em-face"><img src="/assets/images/empire/{{ p.img }}-800.webp" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async" alt="{{ p.name }}"></div><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3><p class="em-when">{{ p.role }}</p><p>{{ p.text }}</p></article>{% endfor %}</div>
+</div></section>
+
+<section class="em-band">
+  {{ pano('anzac', 1920, 1028, 'The landing at Anzac on Gallipoli in April 1915, painted by George Washington Lambert', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1914 to 1918</p><h2>The Empire goes to war</h2><p>About 1.3 million people served from India, 620,000 from Canada, over 410,000 from Australia and nearly 100,000 from New Zealand. On the slopes of Gallipoli Australians and New Zealanders also began to think of themselves as nations.</p><p><a class="em-link" href="/collections/green-series/to-command-and-to-conquer/imperial-campaigns/">Read on in Imperial Campaigns&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-churchill"><div class="shell em-ch-in">
+  <img src="/assets/images/empire/churchill-color-800.webp" width="800" height="1079" loading="lazy" decoding="async" alt="Winston Leonard Spencer Churchill as a second lieutenant of the 4th Hussars, 1895">
+  <div><p class="em-date">1895 to 1942</p><h2>Winston Leonard Spencer Churchill</h2><p>At twenty he was a second lieutenant of Hussars. He saw the Malakand in 1897 and rode with the 21st Lancers at Omdurman in 1898. In 1921 he became Colonial Secretary and helped to draw the new Middle East.</p><blockquote><p>He had not become the King’s First Minister “to preside over the liquidation of the British Empire”.</p><footer>Mansion House, London, 10 November 1942</footer></blockquote><p>Five years later India was free.</p></div>
+</div></section>
+
+<section class="em-split em-end"><div class="shell em-split-in">
+  <div><p class="em-date">Midnight, 14 to 15 August 1947</p><h2>The flag comes down</h2><p>Two world wars had drained Britain, and the peoples of the Empire no longer asked. In India Mohandas Karamchand Gandhi, a lawyer trained in London, had turned the Empire’s own claim to justice against it, without arms. While Jawaharlal Nehru spoke in New Delhi, India and Pakistan became independent.</p><p>Partition drove some ten million people from their homes; up to a million died. Within a generation most of the map had changed its colour.</p></div>
+  <figure>{{ pano('nehru-color', 1920, 1287, 'Jawaharlal Nehru speaks to the Constituent Assembly in New Delhi in August 1947', 1920, 960) }}<figcaption>Jawaharlal Nehru before the Constituent Assembly, New Delhi, August 1947.</figcaption></figure>
+</div></section>
+
+<section class="em-time" aria-labelledby="time-head"><div class="shell"><div class="em-head"><h2 id="time-head">Four centuries in fourteen steps</h2></div>
+  <ol>{% for t in empire.timeline %}<li><p class="em-year">{{ t[0] }}</p><h3>{{ t[1] }}</h3><p>{{ t[2] }}</p></li>{% endfor %}</ol>
+  <p class="em-more"><a class="em-link" href="/series/gruen/chronology/">The campaigns year by year, 1839 to 1918&nbsp;→</a><a class="em-link" href="/series/gruen/historical-background/">Historical background&nbsp;→</a></p>
+</div></section>
+
+<section class="em-legacy"><div class="shell">
+  <h2>What remains</h2>
+  <div class="em-legacy-in"><p>A language spoken on every continent, parliaments, courts, railways and cricket. And borders drawn in distant offices, whose quarrels still fill the news.</p><p>Most of the old colonies meet today in the Commonwealth: 56 countries with 2.8 billion people. The Empire itself survives in its records. Those who commanded wrote a great deal, often honestly, often blind to what they described. That is why we print them in full, with maps, notes and the voices around them.</p></div>
+</div></section>
+
+<section class="em-subs" id="subseries"><div class="shell">
+  <div class="em-head"><h2>Choose a theatre</h2><p>{{ line.intro }}</p></div>
+  <div class="th-grid">{% for card in line.collections %}{% include 'theatre-card.njk' %}{% endfor %}</div>
+  <p class="em-more"><a class="em-link" href="{{ line.seriesUrl }}">← {{ line.seriesInfo.name.en }} Series: all lines</a></p>
+  <details class="em-credits"><summary>Pictures and map</summary><dl>{% for c in empire.credits %}<div><dt>{{ c[0] }}</dt><dd>{{ c[1] }}</dd></div>{% endfor %}</dl></details>
+</div></section>
+</div>

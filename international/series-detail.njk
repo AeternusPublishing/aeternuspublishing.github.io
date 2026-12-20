@@ -12,6 +12,9 @@ eleventyComputed:
 ---
 <link rel="stylesheet" href="/assets/css/shelf.css">
 <div>
+{% if s.id == 'gruen' %}{% set collections = site.collections[s.id] %}{% include 'green-landing.njk' %}
+<section class="shell compact-section">
+{% else %}
 <header class="shell compact-section">
   <p><span class="series-dot" style="--series-color:{{ s.color }}"></span> {{ s.name.en }}</p>
   <h1>{{ s.label.en | plain }}</h1>
@@ -27,6 +30,7 @@ eleventyComputed:
   {% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p>{{ item.books.length }} titles</p></article>{% endfor %}
   </div>
   {% endif %}
+{% endif %}
   {% set works = s.id | seriesBooks | shelfBooks | seriesWorks %}
   {% if works.length %}
   <h2>Recent editions</h2>

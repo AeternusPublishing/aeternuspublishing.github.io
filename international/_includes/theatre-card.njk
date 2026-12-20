@@ -1,0 +1,11 @@
+{% set t = empire.theatres[card.id] %}<article class="th-card{% if card.inPreparation %} th-soon{% endif %}">
+  {% if t %}<a class="th-picture" href="{{ card.url }}" tabindex="-1" aria-hidden="true"><img src="/assets/images/empire/{{ t.img }}-{{ t.s or 960 }}.webp" width="{{ t.w }}" height="{{ t.h }}" loading="lazy" decoding="async" alt=""></a>{% endif %}
+  <div class="th-body">
+    <p class="th-nr"><span>{{ card.nr }}</span></p>
+    <h3><a href="{{ card.url }}">{{ card.title }}</a></h3>
+    {% if t %}<p class="th-line">{{ t.line }}</p>{% endif %}
+    <p class="th-region">{{ card.region }}</p>
+    {% if card.inPreparation %}<p class="th-text">In preparation.</p>{% else %}{% set coverBooks = card.books %}{% set coverMax = 4 %}{% include 'collection-covers.njk' %}{% endif %}
+    <a class="cl-go" href="{{ card.url }}">Open the subseries → <span>{{ card.books.length }} title{% if card.books.length != 1 %}s{% endif %}</span></a>
+  </div>
+</article>
