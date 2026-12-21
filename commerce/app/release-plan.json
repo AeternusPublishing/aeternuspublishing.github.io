@@ -66,9 +66,12 @@
     {
       "id": "mail_delivery",
       "owner": "operator",
-      "status": "MISSING",
-      "evidence": null,
-      "description": "Absender und Versanddienst konfigurieren; derzeit ausschließlich Outbox-Entwürfe."
+      "status": "VERIFIED",
+      "evidence": {
+        "path": "commerce/app/evidence/mail-delivery-verification.json",
+        "sha256": "67fe275253e0adc902a197326d97a819d9f9b1affde320171de863e3a1737237"
+      },
+      "description": "Produktions-SMTP am externen Posteingang geprüft. Bestelladresse als From und Reply-To, SPF/DKIM/DMARC PASS. Der Markt und der Kundenmailversand bleiben geschlossen."
     },
     {
       "id": "private_hosting",
