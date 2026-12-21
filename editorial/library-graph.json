@@ -3429,7 +3429,7 @@
         "de": "Skyscrapers and the Men Who Build Them (Annotated)",
         "en": "Skyscrapers and the Men Who Build Them (Annotated)"
       },
-      "author": "William A. Starrett",
+      "author": "William Aiken Starrett",
       "language": "en",
       "cover": "https://aeternuspublishing.com/assets/images/cover-was001-en-20261221.jpg",
       "url": {
@@ -4250,11 +4250,11 @@
       }
     },
     {
-      "id": "author:William A. Starrett",
+      "id": "author:William Aiken Starrett",
       "type": "author",
       "label": {
-        "de": "William A. Starrett",
-        "en": "William A. Starrett"
+        "de": "William Aiken Starrett",
+        "en": "William Aiken Starrett"
       }
     }
   ],
@@ -6097,7 +6097,7 @@
     },
     {
       "source": "book:en-william-a-starrett-skyscrapers-and-the-men-who-build-them",
-      "target": "author:William A. Starrett",
+      "target": "author:William Aiken Starrett",
       "type": "author"
     },
     {
