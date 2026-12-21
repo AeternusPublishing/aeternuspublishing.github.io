@@ -5,8 +5,10 @@
     "CBB_001_EN_PB",
     "CBB_001_EN_HC"
   ],
-  "pilot_selection_status": "CANDIDATES_NOT_RELEASED",
-  "initial_currency": "EUR",
+  "pilot_selection_status": "APPROVED",
+  "pilot_selection_decision": "decision_direktshop_pilot_cbb001_usa_preis_5prozent_unter_liste_20261210",
+  "pilot_market": "US",
+  "initial_currency": "USD",
   "provider_billing_currency": "EUR",
   "requirements": [
     {
@@ -83,7 +85,7 @@
       "owner": "operator",
       "status": "NOT_ENABLED",
       "evidence": null,
-      "description": "Separaten geprüften Produktionsbetrieb bauen; derzeit verweigert die Anwendung jeden Live-Modus."
+      "description": "Produktionskonfiguration ist vorhanden. Ausrollung, Remote-Migration, eingerichteter Zugriffsschutz und Gesamtprobe sind offen. Der US-Markt bleibt bis zum separaten Verlegerwort geschlossen."
     },
     {
       "id": "end_to_end",

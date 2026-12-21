@@ -1,9 +1,11 @@
 import {createService} from './service.mjs';
 import {verifyAccess} from './access.mjs';
 import {sendOutbox} from './mailer.mjs';
-// sandbox: the whole shop is private behind Cloudflare Access (only the signed Stripe webhook is open).
+import {servePrintAsset} from './print-assets.mjs';
+// The sandbox is private. Provider-specific routes check their signatures before any data access.
 // production: the shop and its customer API are public; /admin and /api/admin stay behind Access and the admin token.
-const isAdminPath = path => path === '/admin' || path.startsWith('/admin/') || path.startsWith('/api/admin/');
+const isAdminPath = path => ['/admin','/admin.html','/api/admin'].includes(path) ||
+  path.startsWith('/admin/') || path.startsWith('/api/admin/');
 export default {
   async scheduled(_controller,env,ctx) {
     const sandboxReady = env.MODE==='sandbox' && env.PRIVATE_DEPLOYMENT_VERIFIED==='true';
@@ -18,7 +20,15 @@ export default {
     if (!env.ACCESS_AUDIENCE || !env.ADMIN_TOKEN) return new Response('Private access configuration required',{status:503});
     if (!live && env.PRIVATE_DEPLOYMENT_VERIFIED !== 'true') return new Response('Private deployment not provisioned',{status:503});
     if (live && env.PRODUCTION_DEPLOYMENT_VERIFIED !== 'true') return new Response('Production deployment not provisioned',{status:503});
-    const path=new URL(request.url).pathname;
+    const rawPath=new URL(request.url).pathname;
+    if (/%(?:2f|5c|25)/i.test(rawPath)) return new Response('Not found',{status:404});
+    let path;
+    try {path=decodeURIComponent(rawPath);}
+    catch {return new Response('Not found',{status:404});}
+    if (/^\/+print-assets(?:\/|$)/i.test(path)) {
+      try {return await servePrintAsset(request,env);}
+      catch {return new Response('Not found',{status:404});}
+    }
     // The signed Stripe endpoint authenticates the raw body itself.
     const needsAccess = path !== '/api/webhooks/stripe' && (!live || isAdminPath(path));
     if (needsAccess && !await verifyAccess(request.headers.get('Cf-Access-Jwt-Assertion'),env)) return new Response('Private access required',{status:401});

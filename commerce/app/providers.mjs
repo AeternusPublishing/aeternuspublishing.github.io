@@ -1,6 +1,7 @@
 // Lulu request shapes: https://api.lulu.com/api-docs/openapi-specs/openapi_public.yml
 // MODE=sandbox: Stripe test keys and api.sandbox.lulu.com only.
 // MODE=production: Stripe live keys (sk_live_/rk_live_) and api.lulu.com only. Keys never mix across modes.
+import {luluAssetUrl} from './print-assets.mjs';
 export function cents(value) {
   if (!/^\d+(\.\d{1,2})?$/.test(String(value))) throw new Error('Invalid monetary amount');
   const [whole, fraction = ''] = String(value).split('.');
@@ -73,12 +74,17 @@ export function providers(env, fetcher = fetch) {
         success_url:`${origin}/shop/?order=${order.id}#status`, cancel_url:`${origin}/shop/?order=${order.id}#status`
       }, `checkout-${order.id}`);
     },
-    submit(order) {
+    async submit(order) {
+      const lineItems = await Promise.all(order.data.items.map(async item => {
+        const [cover,interior] = await Promise.all([
+          luluAssetUrl(item.print_assets.cover,env), luluAssetUrl(item.print_assets.interior,env)
+        ]);
+        return {external_id:item.sku,title:item.title,quantity:item.quantity,
+          printable_normalization:{pod_package_id:item.package,cover:{source_url:cover},interior:{source_url:interior}}};
+      }));
       return request('/print-jobs/', {contact_email:env.OPERATOR_EMAIL, external_id:order.id,
         production_delay:120, shipping_level:order.data.shipping_level, shipping_address:order.data.address,
-        line_items:order.data.items.map(i => ({external_id:i.sku, title:i.title, quantity:i.quantity,
-          printable_normalization:{pod_package_id:i.package,
-            cover:{source_url:i.print_assets.cover.url}, interior:{source_url:i.print_assets.interior.url}}}))});
+        line_items:lineItems});
     },
     getJob(id) {
       if (!/^\d+$/.test(String(id))) throw new Error('Invalid Lulu job id');
