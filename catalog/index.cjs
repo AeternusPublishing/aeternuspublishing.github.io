@@ -382,6 +382,14 @@ englishBooks.push(...scott.books);
 authorsEn.push(require('./jf001-author-20261111.cjs'));
 authorsEn.push(require('./wi001-author.cjs'));
 authorsEn.push(require('./wep001-author.cjs'));
+// Website reconciliation 2026-12-21 (Buchregister against both sites): editions LIVE or released
+// without a book page. Availability and buying routes follow the retail snapshot below.
+englishBooks.push(require('./tr004-en-20261221.json'));
+englishBooks.push(require('./tr011-en-20261221.json'));
+englishBooks.push(require('./wep001-en-20261221.json'));
+// WAS_001: author world from the editorial profile (sources opened 2026-12-21).
+authorsEn.push(require('./was001-author.cjs'));
+englishBooks.push(require('./was001-en-20261221.json'));
 require('./retail-state.cjs').apply(englishBooks);
 // Every cover-sync-<date>.json applies in date order; later syncs replace earlier covers.
 for (const file of require('fs').readdirSync(__dirname).filter(f => /^cover-sync-\d{8}\.json$/.test(f)).sort()) {

@@ -1,0 +1,68 @@
+{
+  "id": "en-william-a-starrett-skyscrapers-and-the-men-who-build-them",
+  "work_id": "WAS_001",
+  "language": "en",
+  "title": "Skyscrapers and the Men Who Build Them (Annotated)",
+  "subtitle": "",
+  "author": "william-a-starrett",
+  "authorName": "William Aiken Starrett",
+  "contributors": [],
+  "series": "blau",
+  "series_number": null,
+  "original_publication_year": 1928,
+  "isbn": {
+    "paperback": "9783676054102",
+    "hardcover": "9783676054119",
+    "ebook": "9783676054126"
+  },
+  "formats": {},
+  "description": {
+    "short": "What does it take to put a building a quarter of a mile into the air? In 1928 one of the men who knew best answered at length, for the layman.",
+    "long": "What does it take to put a building a quarter of a mile into the air? In 1928 one of the men who knew best answered at length, for the layman."
+  },
+  "publisherDescriptionHTML": "<ul><li>Illustrated: all 132 illustrations of the 1928 first edition</li><li>Glossary of building terms of the period</li><li>Persons in the Narrative: a register of persons</li><li>Publisher’s Note, Life in Record and Afterword</li></ul><p>What does it take to put a building a quarter of a mile into the air? In 1928 one of the men who knew best answered at length, for the layman.</p><p>Colonel William Aiken Starrett grew up in Chicago as the skeleton frame was being invented, learned the trade in Daniel Burnham’s circle, superintended the building of Washington’s Union Station, chaired the committee that organized the Army’s emergency construction in 1917, and raised steel-frame buildings in Tokyo before the great earthquake. In <em>Skyscrapers and the Men Who Build Them</em> he takes the reader through every stage of the work: the contract and the cost, demolition and shoring, caissons sunk to rock, steel from the open hearth to the derrick, granite and limestone from the quarry, brick and terra-cotta from the kiln, the mechanical plant, and the hiring and discipline of the men. He is equally exact about the zoning law that gave New York its setbacks, the labor wars of the building trades, and a contracting business in which half the firms failed in every five years.</p><p>Three years after the book appeared, Starrett’s firm completed the Empire State Building.</p><p>This AETERNUS edition presents the complete text of the 1928 first edition with all 132 original illustrations, a Publisher’s Note, an Afterword, a glossary of building terms of the period and a register of persons.</p>",
+  "cover": "/assets/images/cover-was001-en-20261221.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-william-a-starrett-skyscrapers-and-the-men-who-build-them/",
+  "authorUrl": "/authors/william-a-starrett/",
+  "seriesName": "BLUE SERIES",
+  "brandOnly": true,
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "9783676054102",
+      "links": [],
+      "pages": 468
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676054119",
+      "links": [],
+      "pages": 468
+    },
+    {
+      "label": "E-book",
+      "isbn": "9783676054126",
+      "links": []
+    }
+  ],
+  "provenance": "e-book cover of package EN_PAKET_V6_20261214 (released 2026-12-14); source sha256 eee8c5340d3d68ca2ff56429d8110680c91d149294a3a86f1921f7e9b1d030e8; texts from EN_PAKET_V6_20261214 metadata (ingram_hardcover.json); formats and ISBNs from Buchregister, read 2026-12-21. Signed claude_code K3.",
+  "original_title": "Skyscrapers and the Men Who Build Them"
+}
