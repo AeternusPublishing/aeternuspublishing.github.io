@@ -1,0 +1,11 @@
+/* Home: full-width feature band for a cross-series theme (21.12.2026) */
+.home-feature{position:relative;display:grid;min-height:min(78vh,760px);margin:56px 0 8px;isolation:isolate;overflow:hidden;background:#101a14;color:#fbf4e2}
+.home-feature-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;z-index:-2}
+.home-feature:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,19,14,.84) 0%,rgba(12,19,14,.55) 36%,rgba(12,19,14,.06) 64%,rgba(12,19,14,0) 100%)}
+.home-feature-in{align-self:center;padding-block:72px}
+.home-feature-eyebrow{margin:0;color:#f2dfae;font-size:15px;letter-spacing:.08em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.home-feature h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(2.6rem,6.6vw,5.8rem);line-height:1.02;margin:12px 0 18px;color:#fbf4e2;text-shadow:0 2px 26px rgba(0,0,0,.55)}
+.home-feature-lead{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.45;max-width:36ch;margin:0 0 28px;text-shadow:0 1px 14px rgba(0,0,0,.7)}
+.home-feature-btn{display:inline-block;padding:14px 24px;background:#c9a75a;color:#17271e;font-weight:600;text-decoration:none;border-radius:2px}
+.home-feature-btn:hover,.home-feature-btn:focus-visible{background:#e2c27a;color:#17271e}
+@media (max-width:700px){.home-feature{display:block;min-height:0}.home-feature-img{position:static;display:block;height:300px;object-position:58% 72%}.home-feature:after{display:none}.home-feature-in{padding-block:30px 40px}}
