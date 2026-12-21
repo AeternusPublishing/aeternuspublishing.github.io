@@ -1,0 +1,9 @@
+/* Westward: additions to empire.css for the cross-series theme page */
+.ww .ww-note{max-width:720px;margin:40px auto 0;color:var(--dim);font-size:1rem}
+.ww .em-hero h1{letter-spacing:.02em}
+.ww-head{padding-top:72px}
+.ww-head h2{font-family:'Fraunces',Georgia,serif;font-size:clamp(2rem,4vw,3rem);margin:0}
+.ww-credits{margin:8px 0 40px}
+.ww .em-text .em-link,.ww .em-two-grid .em-link,.ww .em-split .em-link{display:inline-block;margin:0 22px 10px 0}
+.ww .em-two-grid article:last-child .em-link{color:#17271e}
+.ww .em-two-grid article:last-child .em-link:hover{color:#7a5a1e}

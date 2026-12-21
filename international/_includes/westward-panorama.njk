@@ -1,0 +1,85 @@
+{% macro pano(img, w, h, alt, big, small) %}<img src="/assets/images/westward/{{ img }}-{{ big }}.webp" srcset="/assets/images/westward/{{ img }}-{{ small }}.webp {{ small }}w, /assets/images/westward/{{ img }}-{{ big }}.webp {{ big }}w" sizes="100vw" width="{{ w }}" height="{{ h }}" loading="lazy" decoding="async" alt="{{ alt }}">{% endmacro %}
+<link rel="stylesheet" href="/assets/css/empire.css?v=20261220b">
+<link rel="stylesheet" href="/assets/css/westward.css?v=20261221a">
+<div class="em ww">
+<header class="em-hero">
+  <img class="em-hero-img" src="/assets/images/westward/hero-2400.webp" srcset="/assets/images/westward/hero-1200.webp 1200w, /assets/images/westward/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1495" fetchpriority="high" alt="Settlers, wagons and riders cross the mountains towards the west, painted by Emanuel Gottlieb Leutze">
+  <div class="shell em-hero-in">
+    <nav class="collection-crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a><span aria-hidden="true">/</span><span aria-current="page">{{ theme.title }}</span></nav>
+    <p class="em-eyebrow">AETERNUS · Across the series</p>
+    <h1>Westward</h1>
+    <p class="em-hero-lead">{{ theme.subtitle }}: the forest, the river, the plains and the far north, in the books of those who crossed them.</p>
+    <p class="em-actions"><a class="em-btn" href="#the-name">Enter the story</a><a class="em-btn em-btn-line" href="#collections">The six collections</a></p>
+  </div>
+</header>
+
+<section class="em-name" id="the-name"><div class="shell">
+  <h2 class="em-center">What the name means</h2>
+  <div class="em-duo">
+    <div><h3>Westward</h3><p>“Westward the course of empire takes its way,” wrote George Berkeley, Bishop of Cloyne, in a poem on the planting of arts and learning in America. In 1861 Emanuel Gottlieb Leutze took the line as the title of his mural for the United States Capitol: a band of settlers reaching the crest of the mountains and looking out over the west.</p></div>
+    <div><h3>The frontier</h3><p>For three centuries the edge of settlement moved west, from the Atlantic forests to the Pacific. In 1890 the census reported that a frontier line could no longer be drawn. Three years later, in Chicago, the historian Frederick Jackson Turner argued that this moving frontier had made America what it was.</p></div>
+  </div>
+  <p class="em-center ww-note">Westward is not a series of its own. It gathers books from three AETERNUS series: the soldiers of the Green Series, the historians and storytellers of the Anthracite Series, the woodsmen and naturalists of the Amber Series.</p>
+</div></section>
+
+<section class="em-figures" aria-label="Westward in figures"><div class="shell">
+  <dl><div><dt>1775</dt><dd>Daniel Boone marks the Wilderness Road through the Cumberland Gap</dd></div>
+  <div><dt>1804 to 1806</dt><dd>Lewis and Clark cross the continent to the Pacific and return</dd></div>
+  <div><dt>160 acres</dt><dd>of public land for every settler under the Homestead Act of 1862</dd></div>
+  <div><dt>1,091</dt><dd>bison left alive in all North America on 1 January 1889, by William Temple Hornaday’s count</dd></div></dl>
+</div></section>
+
+<section class="em-band">
+  {{ pano('lasalle', 1920, 1297, 'La Salle and his men raise a cross at the mouth of the Mississippi before a gathering of Native people, painted by George Catlin', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1682</p><h2>The river and the lakes</h2><p>The first way west ran by water. French traders and priests followed the St. Lawrence to the Great Lakes and the lakes to the Mississippi. On 9 April 1682 René-Robert Cavelier, Sieur de La Salle, stood at the mouth of the river and claimed its whole basin for Louis XIV. Francis Parkman told the story of that empire, and of its end.</p><p><a class="em-link" href="/books/en-francis-parkman-the-discovery-of-the-great-west/">The Discovery of the Great West&nbsp;→</a> <a class="em-link" href="/books/en-francis-parkman-the-conspiracy-of-pontiac/">The Conspiracy of Pontiac&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-split"><div class="shell em-split-in">
+  <figure>{{ pano('mohicans', 1920, 1382, 'Cora kneels before the old chief Tamenund on a rock high above a wild valley, painted by Thomas Cole', 1920, 960) }}<figcaption>Scene from The Last of the Mohicans. Thomas Cole, 1827.</figcaption></figure>
+  <div><p class="em-date">1823 to 1841</p><h2>The forest</h2><p>James Fenimore Cooper grew up at the edge of the New York woods. In five novels he followed one man through them, the scout Natty Bumppo, called Leatherstocking, Hawkeye and the Pathfinder: from his youth on Lake Otsego to his death on the prairie beyond the Mississippi.</p><p>A year after The Last of the Mohicans appeared, the young painter Thomas Cole put one of its scenes on canvas. Forest, rock and sky are larger than the people in it.</p><p><a class="em-link" href="/collections/amber-series/leatherstocking-tales/">The Leatherstocking Tales&nbsp;→</a></p></div>
+</div></section>
+
+<section class="em-two" aria-labelledby="two-ways"><div class="shell"><h2 id="two-ways" class="em-center">Over the mountains, into the dark</h2></div>
+  <div class="em-two-grid">
+    <article>{{ pano('boone', 1920, 1375, 'Daniel Boone leads settlers, a woman on a white horse and their animals out of a dark mountain pass, painted by George Caleb Bingham', 1920, 960) }}<div><h3>The Cumberland Gap</h3><p>In 1775 Daniel Boone and a party of axemen marked a road through the Cumberland Gap into Kentucky. George Caleb Bingham painted him three quarters of a century later, leading families out of the mountains like a figure from the Bible.</p><p><a class="em-link" href="/books/en-james-hall-the-harpe-s-head-illustrated/">The Harpe’s Head, a tale of Kentucky&nbsp;→</a></p></div></article>
+    <article>{{ pano('deadtree', 1920, 1560, 'Broken dead trees on a dark rocky slope under a stormy sky, painted by Thomas Cole', 1920, 960) }}<div><h3>The dark woods</h3><p>The first American novelists found their terror not in castles but in the forest. Charles Brockden Brown sent Edgar Huntly sleepwalking into the wilderness of Pennsylvania in 1799; Robert Montgomery Bird gave Kentucky its avenger in Nick of the Woods in 1837.</p><p><a class="em-link" href="/collections/anthracite-series/american-frontier-gothic/">American Frontier Gothic&nbsp;→</a></p></div></article>
+  </div>
+</section>
+
+<section class="em-band em-band-left">
+  {{ pano('lewisclark', 1920, 1501, 'Lewis and Clark in canoes on the Columbia River meet Native people in a canoe, painted by Charles Marion Russell', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1804 to 1806</p><h2>To the Pacific</h2><p>In 1803 the United States bought Louisiana from France and doubled its size. Thomas Jefferson sent his secretary Meriwether Lewis and William Clark to see what he had bought. On 14 May 1804 their Corps of Discovery left Camp River Dubois on the Mississippi; in November 1805 it reached the Pacific at the mouth of the Columbia.</p></div></div></div>
+</section>
+
+<section class="em-split"><div class="shell em-split-in">
+  <div><p class="em-date">1846</p><h2>The plains</h2><p>By the 1840s the wagons were rolling to Oregon, more than two thousand miles from the Missouri. In 1846 a young Bostonian, Francis Parkman, rode out along the trail to live with the Oglala Lakota. His book of the journey appeared in 1849.</p><p>Albert Bierstadt painted the trail in 1869, the year the railroad crossed the continent: a long train of wagons, cattle and dust moving into the setting sun.</p><p><a class="em-link" href="/books/en-francis-parkman-edition-oregon-trail/">The Oregon Trail&nbsp;→</a> <a class="em-link" href="/collections/anthracite-series/parkman-france-and-england/">Parkman: France and England in North America&nbsp;→</a></p></div>
+  <figure>{{ pano('emigrants', 1500, 931, 'A long train of covered wagons and cattle crosses the plains towards a setting sun, painted by Albert Bierstadt', 1500, 960) }}<figcaption>Emigrants Crossing the Plains, or The Oregon Trail. Albert Bierstadt, 1869.</figcaption></figure>
+</div></section>
+
+<section class="em-band">
+  {{ pano('buffalo', 1920, 1132, 'A Native rider on a white horse fights a wounded bison bull among the dead herd on the plains, painted by Albert Bierstadt', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1889</p><h2>The animals</h2><p>The herds that covered the plains were shot out in a few years. On 1 January 1889 William Temple Hornaday of the Smithsonian counted 1,091 bison left alive in all North America, the captive animals and the herd in Yellowstone included. A year earlier Bierstadt had painted The Last of the Buffalo.</p><p>Ernest Thompson Seton grew up in Canada in those years and became the writer of the wild animals: not as game, but as lives with a story of their own.</p><p><a class="em-link" href="/collections/amber-series/seton-wild-animals/">Seton’s Wild Animals&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-two" aria-labelledby="two-woods"><div class="shell"><h2 id="two-woods" class="em-center">Woodcraft, and the last frontier</h2></div>
+  <div class="em-two-grid">
+    <article>{{ pano('guide', 1758, 1226, 'An old guide sits in a boat on dark still water under the trees of the Adirondacks, painted by Winslow Homer', 1758, 960) }}<div><h3>The northern woods</h3><p>When the frontier was gone, people went looking for the wilderness on purpose. William Henry Harrison Murray’s Adventures in the Wilderness of 1869 sent city people into the Adirondacks; George Washington Sears taught them to travel light in Woodcraft in 1884. Winslow Homer painted the guides who took them out.</p><p><a class="em-link" href="/collections/amber-series/woodcraft-and-wilderness/">Woodcraft &amp; Wilderness&nbsp;→</a></p></div></article>
+    <article>{{ pano('voyageurs', 985, 484, 'A large birchbark canoe with voyageurs and passengers glides past a waterfall below grey cliffs, painted by Frances Anne Hopkins', 985, 800) }}<div><h3>The far north</h3><p>In Canada the way west and north still ran by canoe. Frances Anne Hopkins painted the voyageurs in 1869. Elihu Stewart went down the Mackenzie to the Arctic in 1906, Seton crossed the Arctic prairies in 1907, and Grey Owl wrote of the men of the last frontier in 1931.</p><p><a class="em-link" href="/books/en-elihu-stewart-down-the-mackenzie-and-up-the-yukon-in-1906/">Down the Mackenzie and Up the Yukon in 1906&nbsp;→</a> <a class="em-link" href="/books/en-grey-owl-the-men-of-the-last-frontier/">The Men of the Last Frontier&nbsp;→</a></p></div></article>
+  </div>
+</section>
+
+<section class="em-people"><div class="shell">
+  <div class="em-head"><h2>Those who went, and those who wrote it down</h2></div>
+  <div class="em-portraits">{% for p in westward.people %}<article><div class="em-face"><img src="{{ p.src or ('/assets/images/westward/' + p.img + '-800.webp') }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async" alt="{{ p.alt or p.name }}"></div><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3><p class="em-when">{{ p.role }}</p><p>{{ p.text }}</p></article>{% endfor %}</div>
+</div></section>
+
+<section class="em-time" aria-labelledby="time-head"><div class="shell"><div class="em-head"><h2 id="time-head">Two and a half centuries in fifteen steps</h2></div>
+  <ol>{% for t in westward.timeline %}<li><p class="em-year">{{ t[0] }}</p><h3>{{ t[1] }}</h3><p>{{ t[2] }}</p></li>{% endfor %}</ol>
+  <p class="em-more"><a class="em-link" href="/collections/green-series/north-american-theatre/">The North American Theatre: the wars for the continent&nbsp;→</a></p>
+</div></section>
+
+<section class="em-legacy"><div class="shell">
+  <h2>What remains</h2>
+  <div class="em-legacy-in"><p>The road west was made by settlers, soldiers, traders and surveyors, and it was paid for by the nations who already lived there and by the animals of the plains. Both belong to the story, and the books on this page tell both.</p><p>Some were written by men who were there, some by novelists who grew up at the edge of the woods, some by naturalists who saw what was being lost. We print them in full, with the pictures and notes that bring them close again.</p></div>
+</div></section>
+</div>
