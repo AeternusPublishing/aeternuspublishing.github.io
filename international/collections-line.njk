@@ -12,7 +12,7 @@ eleventyComputed:
   title: "{{ line.title }} · {{ line.seriesInfo.name.en }} Series"
   description: "{{ line.tagline }} {{ line.intro }}"
 ---
-{% if line.id == 'to-command-and-to-conquer' %}{% include 'empire-panorama.njk' %}{% else %}
+{% if line.id == 'to-command-and-to-conquer' %}{% include 'empire-panorama.njk' %}{% elif line.id == 'north-american-theatre' %}{% include 'north-america-panorama.njk' %}{% else %}
 <div class="collection-hero cl-hero cl-hero-{{ line.series }}"><div class="shell collection-hero-inner">
   <nav class="collection-crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a><span aria-hidden="true">/</span><a href="{{ line.seriesUrl }}">{{ line.seriesInfo.name.en }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ line.title }}</span></nav>
   <p class="kicker light-kicker">{{ line.seriesInfo.name.en }} Series · {{ line.kicker }}</p>

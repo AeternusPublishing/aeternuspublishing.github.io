@@ -1,0 +1,117 @@
+{% macro pano(img, w, h, alt, big, small, dir='north-america') %}<img src="/assets/images/{{ dir }}/{{ img }}-{{ big }}.webp" srcset="/assets/images/{{ dir }}/{{ img }}-{{ small }}.webp {{ small }}w, /assets/images/{{ dir }}/{{ img }}-{{ big }}.webp {{ big }}w" sizes="100vw" width="{{ w }}" height="{{ h }}" loading="lazy" decoding="async" alt="{{ alt }}">{% endmacro %}
+<link rel="stylesheet" href="/assets/css/empire.css?v=20261220b">
+<link rel="stylesheet" href="/assets/css/north-america.css?v=20261221a">
+<div class="em na">
+<header class="em-hero">
+  <img class="em-hero-img" src="/assets/images/north-america/hero-2400.webp" srcset="/assets/images/north-america/hero-1200.webp 1200w, /assets/images/north-america/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1419" fetchpriority="high" alt="The third day at Gettysburg, 3 July 1863, after the painting by Thure de Thulstrup">
+  <div class="shell em-hero-in">
+    <nav class="collection-crumbs" aria-label="Breadcrumb"><a href="/collections/">Collections</a><span aria-hidden="true">/</span><a href="{{ line.seriesUrl }}">{{ line.seriesInfo.name.en }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ line.title }}</span></nav>
+    <p class="em-eyebrow">{{ line.seriesInfo.name.en }} Series · {{ line.kicker }}</p>
+    <h1>The North American <span>Theatre</span></h1>
+    <p class="em-hero-lead">{{ line.tagline }}</p>
+    <p class="em-actions"><a class="em-btn" href="#the-name">Enter the story</a><a class="em-btn em-btn-line" href="#subseries">The four subseries</a></p>
+  </div>
+</header>
+
+<section class="em-name" id="the-name"><div class="shell">
+  <h2 class="em-center">What the name means</h2>
+  <div class="em-duo">
+    <div><h3>A theatre of war</h3><p>Soldiers speak of a theatre when they mean the whole ground of a war: its rivers, roads, forts and distances. In North America the distances were the enemy as often as any army. Campaigns were won by whoever could feed his men, cross the river and reach the railway first.</p></div>
+    <div><h3>North America</h3><p>Not the edge of a European story, but a stage of its own. Three crowns fought over it, Native nations defended it, a young republic took it for itself and then almost broke apart. Our books follow that story from the forests of 1757 to the hills of Cuba in 1898.</p></div>
+  </div>
+</div></section>
+
+<section class="em-figures" aria-label="The North American Theatre in figures"><div class="shell">
+  <dl><div><dt>1607 to 1898</dt><dd>from the settlement at Jamestown to the charge up Kettle Hill</dd></div>
+  <div><dt>15 million dollars</dt><dd>bought Louisiana in 1803, some 828,000 square miles</dd></div>
+  <div><dt>at least 620,000</dt><dd>soldiers died in the Civil War; newer estimates reach about 750,000</dd></div>
+  <div><dt>nearly 4 million</dt><dd>people were held in slavery in 1860; by the end of 1865 all were free</dd></div></dl>
+</div></section>
+
+<section class="em-band">
+  {{ pano('wolfe', 1920, 1280, 'James Wolfe dies on the Plains of Abraham before Quebec, painted by Benjamin West', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1759</p><h2>A continent between three crowns</h2><p>France held the St. Lawrence and the Mississippi, Spain the south and west, Britain the Atlantic coast. Between them lived the Native nations, courted by all three. On 13 September 1759 James Wolfe and Louis-Joseph de Montcalm both fell on the Plains of Abraham before Quebec. Four years later France gave up the mainland.</p><p><a class="em-link" href="/books/en-james-fenimore-cooper-the-last-of-the-mohicans/">The Last of the Mohicans&nbsp;→</a> <a class="em-link" href="/books/en-francis-parkman-the-conspiracy-of-pontiac/">The Conspiracy of Pontiac&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-split"><div class="shell em-split-in">
+  <figure>{{ pano('yorktown', 1920, 1266, 'Charles Cornwallis’s army surrenders at Yorktown, painted by John Trumbull', 1920, 960) }}<figcaption>The British surrender at Yorktown, 19 October 1781. John Trumbull, 1820.</figcaption></figure>
+  <div><p class="em-date">1776 to 1783</p><h2>The colonies break away</h2><p>The war that ended French America left Britain in debt, and London asked the colonies to pay. Thirteen of them resisted and in July 1776 declared themselves independent.</p><p>The decisive campaign came in the South. The British took Charleston in May 1780, and Banastre Tarleton’s cavalry raided far and wide until it was beaten at Cowpens in January 1781. That autumn Charles Cornwallis was trapped at Yorktown between the Continental army, the French and the sea. The peace of 1783 recognised the United States.</p><p><a class="em-link" href="https://aeternus-verlag.de/buecher/geschichte-der-feldzuege-von-1780-und-1781/">Tarleton’s own account, in German&nbsp;→</a></p></div>
+</div></section>
+
+<section class="em-two" aria-labelledby="two-sides"><div class="shell"><h2 id="two-sides" class="em-center">Westward, and its price</h2></div>
+  <div class="em-two-grid">
+    <article>{{ pano('progress', 1920, 1429, 'A floating figure in white leads settlers, wagons, railways and the telegraph west, painted by John Gast', 1920, 960) }}<div><h3>Westward</h3><p>In 1803 the republic doubled in size with one purchase. Settlers, wagons, railways and the telegraph followed, and in 1872 John Gast painted it as a great figure in white leading the way west, stringing telegraph wire as she goes. On 10 May 1869 the rails from east and west met in Utah.</p><p><a class="em-link" href="/collections/westward/">Westward: books of the frontier&nbsp;→</a></p></div></article>
+    <article>{{ pano('catlin', 1149, 1400, 'Four Bears, second chief of the Mandan, in full dress, painted by George Catlin in 1832', 1149, 800) }}<div><h3>The price</h3><p>George Catlin painted Four Bears, a chief of the Mandan, in 1832. Five years later smallpox reached the villages on the Missouri, and as few as 125 Mandan survived. In 1830 Congress passed the Indian Removal Act; in 1838 the Cherokee were driven west on the Trail of Tears, where about 4,000 died.</p></div></article>
+  </div>
+</section>
+
+<section class="em-dom na-young"><div class="shell">
+  <div class="em-aus na-aus">
+    <div><p class="em-date">1812 and 1846</p><h2>A young republic goes to war</h2></div>
+    <div><p>In 1812 the United States declared war on Britain. American frigates won famous single fights at sea, and on Lake Erie Oliver Hazard Perry reported: “We have met the enemy and they are ours.” In 1846 the republic went to war with Mexico. Winfield Scott landed at Veracruz and fought his way up to Mexico City. By the peace of 1848 Mexico gave up more than half of its territory.</p><p><a class="em-link" href="/collections/green-series/north-american-theatre/wars-for-the-continent/">Read on in Wars for the Continent&nbsp;→</a></p></div>
+  </div>
+  <div class="em-pair">
+    <figure>{{ pano('constitution', 1920, 1482, 'The frigates Constitution and Guerriere in action in August 1812, painted by Thomas Birch', 1920, 960, 'empire') }}<figcaption>The Constitution and the Guerriere, 19 August 1812. Thomas Birch, circa 1813.</figcaption></figure>
+    <figure>{{ pano('mexico', 1920, 1248, 'Winfield Scott rides into the main square of Mexico City in September 1847, painted by Carl Nebel', 1920, 960) }}<figcaption>Winfield Scott enters Mexico City, September 1847. Carl Nebel, 1851.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="em-world" id="map"><div class="shell">
+  <div class="em-head"><h2>A continent on the eve of war</h2><p>North America in 1861, when eleven states had left the Union. Each number is a place in our books.</p><p class="em-swipe">Swipe the map to see the whole continent.</p></div>
+</div>
+<div class="em-map-wrap">{% include 'north-america-map.svg.njk' %}</div>
+<div class="shell">
+  <ul class="na-legend" aria-label="Map key">
+    <li><i class="na-k-un"></i>The Union</li><li><i class="na-k-bo"></i>Slave states that stayed in the Union</li><li><i class="na-k-cs"></i>The Confederacy</li><li><i class="na-k-te"></i>Territories of the United States</li><li><i class="na-k-br"></i>British North America</li><li><i class="na-k-ru"></i>Russian America, sold in 1867</li><li><i class="na-k-es"></i>Spanish Cuba and Puerto Rico</li>
+  </ul>
+  <ol class="em-places">{% for p in northAmerica.places %}<li id="place-{{ loop.index }}"><h3>{{ p.name }}</h3><p class="em-when">{{ p.when }}</p><p>{{ p.text }}</p><a href="{{ p.url }}">{{ p.book }}&nbsp;→</a></li>{% endfor %}</ol>
+  <p class="em-mapnote">Simplified, drawn on modern borders: West Virginia left Virginia in 1863, and many territories later became states under other borders. Coastlines and borders: Natural Earth.</p>
+</div></section>
+
+<section class="em-band em-band-left">
+  {{ pano('shiloh', 1920, 1232, 'Union and Confederate soldiers fight among the trees at Shiloh, after Thure de Thulstrup', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1861</p><h2>A house divided</h2><blockquote class="na-quote"><p>“A house divided against itself cannot stand.”</p><footer>Abraham Lincoln, Springfield, Illinois, 16 June 1858</footer></blockquote><p>On 12 April 1861 Confederate guns opened fire on Fort Sumter in Charleston harbour. Eleven states left the Union to keep slavery. Both sides expected a short war. At Shiloh in April 1862 the two armies lost more men in two days, killed, wounded and missing, than the Revolution, the War of 1812 and the Mexican War together.</p><p><a class="em-link" href="/collections/green-series/north-american-theatre/civil-war/">Read on in The Civil War&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-churchill"><div class="shell em-ch-in">
+  <img src="/assets/images/north-america/lincoln-color-800.webp" width="800" height="1031" loading="lazy" decoding="async" alt="Abraham Lincoln, photographed by Alexander Gardner in Washington on 8 November 1863">
+  <div><p class="em-date">1861 to 1865</p><h2>Abraham Lincoln</h2><p>Born in a log cabin in Kentucky in 1809, a country lawyer in Illinois, he was elected President in November 1860. In most of the South his name was not even on the ballot, and before he took office seven states had left the Union. He held the rest together through four years of war and turned it into a war to end slavery.</p><blockquote><p>“… that government of the people, by the people, for the people, shall not perish from the earth.”</p><footer>Gettysburg, Pennsylvania, 19 November 1863</footer></blockquote><p>On 15 April 1865, six days after Appomattox, he died of an assassin’s bullet.</p></div>
+</div></section>
+
+<section class="em-people"><div class="shell">
+  <div class="em-head"><h2>Those who led, and those who would not yield</h2></div>
+  <div class="em-portraits">{% for p in northAmerica.people %}<article><div class="em-face"><img src="{{ p.src or ('/assets/images/north-america/' + p.img + '-800.webp') }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy" decoding="async" alt="{{ p.alt or p.name }}"></div><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3><p class="em-when">{{ p.role }}</p><p>{{ p.text }}</p></article>{% endfor %}</div>
+</div></section>
+
+<section class="em-split"><div class="shell em-split-in">
+  <figure>{{ pano('sheridan', 1709, 1196, 'Philip Henry Sheridan rides along the line at Cedar Creek, after Thure de Thulstrup', 1920, 960, 'empire') }}<figcaption>Sheridan’s ride, Cedar Creek, 19 October 1864. After Thure de Thulstrup, 1886.</figcaption></figure>
+  <div><p class="em-date">1863 to 1865</p><h2>The war is decided</h2><p>On 1 January 1863 the Emancipation Proclamation took effect. In July the Confederacy was turned back at Gettysburg and lost Vicksburg on the Mississippi. In 1864 Ulysses S. Grant took command of all the Union armies and held on to Robert Edward Lee in Virginia, week after week.</p><p>Philip Henry Sheridan rode down the Shenandoah Valley, and in April 1865 his cavalry cut off Lee’s retreat. On 9 April Lee surrendered at Appomattox Court House. In December the Thirteenth Amendment ended slavery in the whole of the United States.</p><p><a class="em-link" href="/books/en-philip-h-sheridan-personal-memoirs-volume-i/">Personal Memoirs of P. H. Sheridan&nbsp;→</a></p></div>
+</div></section>
+
+<section class="em-band">
+  {{ pano('plains', 1920, 1119, 'Cavalry charges across the Southern Plains, painted by Frederic Sackrider Remington', 1920, 960) }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1874 to 1890</p><h2>The frontier closes</h2><p>In 1874 Texas raised the Frontier Battalion of the Texas Rangers. Two years later Lakota and Cheyenne warriors destroyed George Armstrong Custer and five companies of the 7th Cavalry at the Little Bighorn. The end came at Wounded Knee in December 1890, and in the same year the census found that a frontier line could no longer be drawn.</p><p><a class="em-link" href="/collections/green-series/north-american-theatre/frontier-and-rangers/">Read on in Frontier &amp; Rangers&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-split em-end"><div class="shell em-split-in">
+  <div><p class="em-date">1898</p><h2>The republic steps out</h2><p>On 15 February 1898 the battleship Maine blew up in Havana harbour. Two months later the United States was at war with Spain. On 1 July Theodore Roosevelt led his Rough Riders up Kettle Hill, beside the San Juan Heights before Santiago de Cuba.</p><p>In August Hawaii was annexed. By the Treaty of Paris in December Spain gave up Puerto Rico and Guam and sold the Philippines for 20 million dollars. A republic born in a war against an empire now held colonies of its own.</p><p><a class="em-link" href="/books/en-theodore-roosevelt-the-rough-riders-annotated/">The Rough Riders&nbsp;→</a></p></div>
+  <figure>{{ pano('sanjuan', 1551, 800, 'The Rough Riders charge up the hill at San Juan, painted by Frederic Sackrider Remington', 1564, 960) }}<figcaption>The charge at San Juan, 1 July 1898. Frederic Sackrider Remington, 1898.</figcaption></figure>
+</div></section>
+
+<section class="em-time" aria-labelledby="time-head"><div class="shell"><div class="em-head"><h2 id="time-head">Three centuries in sixteen steps</h2></div>
+  <ol>{% for t in northAmerica.timeline %}<li><p class="em-year">{{ t[0] }}</p><h3>{{ t[1] }}</h3><p>{{ t[2] }}</p></li>{% endfor %}</ol>
+  <p class="em-more"><a class="em-link" href="/collections/westward/">Westward: books of the frontier&nbsp;→</a><a class="em-link" href="/collections/green-series/to-command-and-to-conquer/">To Command and to Conquer: the British Empire&nbsp;→</a></p>
+</div></section>
+
+<section class="em-legacy"><div class="shell">
+  <h2>What remains</h2>
+  <div class="em-legacy-in"><p>A continent shared by three nations, borders that have stood for more than a century, and a war that Americans still argue about. Many of its battlefields are kept as national parks, and its monuments are still debated.</p><p>The men who fought wrote it down: generals in long memoirs, Rangers in plain prose, a young Theodore Roosevelt in a naval history that is still read. They saw a great deal and missed a great deal. That is why we print them in full, with maps, notes and the voices around them.</p></div>
+</div></section>
+
+<section class="em-subs" id="subseries"><div class="shell">
+  <div class="em-head"><h2>Choose a theatre</h2><p>{{ line.intro }}</p></div>
+  <div class="th-grid">{% for card in line.collections %}{% include 'theatre-card.njk' %}{% endfor %}</div>
+  <p class="em-more"><a class="em-link" href="{{ line.seriesUrl }}">← {{ line.seriesInfo.name.en }} Series: all lines</a></p>
+  <details class="em-credits"><summary>Pictures and map</summary><dl>{% for c in northAmerica.credits %}<div><dt>{{ c[0] }}</dt><dd>{{ c[1] }}</dd></div>{% endfor %}</dl></details>
+</div></section>
+</div>

@@ -1,0 +1,21 @@
+/* The North American Theatre: additions to empire.css (map classes, legend, quote) */
+.na-un{fill:#5a7fa8;stroke:#17271e;stroke-width:.6}
+.na-bo{fill:#93acc6;stroke:#17271e;stroke-width:.6}
+.na-cs{fill:#a89a7c;stroke:#17271e;stroke-width:.6}
+.na-te{fill:#3e5a73;stroke:#2a4258;stroke-width:.5}
+.na-ru{fill:#6f6585;stroke:#6f6585;stroke-width:.5}
+.na-es{fill:#9a7f45;stroke:#9a7f45;stroke-width:.5}
+.na-lake{fill:#17271e;stroke:none}
+.na-lbl text{font:600 13px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;fill:rgba(247,239,218,.78);text-anchor:middle;paint-order:stroke;stroke:rgba(16,26,20,.55);stroke-width:3px}
+.na-lbl .na-lc{fill:#1b241c;stroke:rgba(239,231,211,.35)}
+.na-legend{list-style:none;margin:28px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:14px;color:var(--dim)}
+.na-legend li{display:flex;align-items:center;gap:10px}
+.na-legend i{display:inline-block;width:22px;height:14px;border-radius:2px}
+.na-k-un{background:#5a7fa8}.na-k-bo{background:#93acc6}.na-k-cs{background:#a89a7c}.na-k-te{background:#3e5a73}.na-k-br{background:#b4533f}.na-k-ru{background:#6f6585}.na-k-es{background:#9a7f45}
+.na .na-quote{margin:4px 0 22px;padding:0}
+.na .na-quote p{font-family:'Fraunces',Georgia,serif;font-size:1.45rem;line-height:1.35;margin:0 0 6px}
+.na .na-quote footer{font-size:13px;color:var(--dim)}
+.na-aus{align-items:start}
+.na .em-band .em-link+.em-link{margin-left:22px}
+.em .na-map{max-width:1150px;margin-inline:auto}
+@media (max-width:760px){.em .na-map{width:780px;max-width:none}}
