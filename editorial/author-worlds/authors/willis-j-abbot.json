@@ -1,0 +1,236 @@
+{
+ "schema": "AETERNUS_AUTHOR_WORLD_V1",
+ "slug": "willis-j-abbot",
+ "name": "Willis John Abbot",
+ "dates": "1863–1934",
+ "depth": "compact",
+ "editionStatus": "IN_PREPARATION",
+ "scope": {
+  "de": false,
+  "en": true,
+  "legacyEn": false
+ },
+ "sources": [
+  {
+   "id": "LOC",
+   "title": "Willis J. Abbot, Panama and the Canal in Picture and Prose (London, New York, Toronto, Havana, Buenos Aires: Syndicate Publishing Company, 1913) · Library of Congress copy",
+   "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/panamacanalinpic01abbo/panamacanalinpic01abbo.pdf#page=13",
+   "note": "Title page (PDF page 13) and the author’s acknowledgements in the preface (PDF page 22).",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "BDA",
+   "title": "The Biographical Dictionary of America, volume 1 (1906), page 24 · Abbot, Willis John",
+   "url": "https://en.wikisource.org/wiki/Page:The_Biographical_Dictionary_of_America,_vol._01.djvu/24",
+   "note": "Birth, parents, degree of 1884, newspaper posts, the press bureau of 1900 and the books to 1902.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "ADAMS",
+   "title": "Oscar Fay Adams, A Dictionary of American Authors, fifth edition (Boston and New York: Houghton Mifflin Company, 1904)",
+   "url": "https://www.gutenberg.org/cache/epub/71324/pg71324-images.html",
+   "note": "Entry Abbot, Willis John: the Blue Jackets and Battle Fields books.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "PG",
+   "title": "The Political Graveyard · Abbot, Willis John (1863–1934)",
+   "url": "https://politicalgraveyard.com/bio/a-abbot.html",
+   "note": "Birth, death, the Democratic National Press Bureau and the editorship of The Christian Science Monitor.",
+   "checked": "2026-12-21"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "kind": "historical-fact",
+   "statement": "Born at New Haven, Connecticut, on 16 March 1863, the son of Waldo Abbot and Julia Holmes Abbot.",
+   "sources": [
+    "BDA",
+    "PG"
+   ]
+  },
+  {
+   "id": "F2",
+   "kind": "historical-fact",
+   "statement": "Bachelor of Laws of the University of Michigan, 1884.",
+   "sources": [
+    "BDA"
+   ]
+  },
+  {
+   "id": "F3",
+   "kind": "historical-fact",
+   "statement": "Managing editor and editor-in-chief of the Chicago Times; editorial writer for the New York Evening Journal.",
+   "sources": [
+    "BDA"
+   ]
+  },
+  {
+   "id": "F4",
+   "kind": "historical-fact",
+   "statement": "Directed the Democratic National Press Bureau in the presidential campaign of 1900.",
+   "sources": [
+    "BDA",
+    "PG"
+   ]
+  },
+  {
+   "id": "F5",
+   "kind": "historical-fact",
+   "statement": "Before 1904 he had published the Blue Jackets and Battle Fields books, a Naval History of the United States (1896) and American Merchant Ships and Sailors (1902).",
+   "sources": [
+    "BDA",
+    "ADAMS"
+   ]
+  },
+  {
+   "id": "F6",
+   "kind": "historical-fact",
+   "statement": "Panama and the Canal in Picture and Prose was published in 1913 by the Syndicate Publishing Company of London, New York, Toronto, Havana and Buenos Aires, in English and Spanish; the title page names him as author of The Story of Our Navy and American Merchant Ships and Sailors.",
+   "sources": [
+    "LOC"
+   ]
+  },
+  {
+   "id": "F7",
+   "kind": "historical-fact",
+   "statement": "In the preface he acknowledges the aid of Colonel Goethals, Chairman and Engineer in Chief, and Colonel Gorgas, Commissioner and Chief Sanitary Officer, and the personal and official introductions of the Secretary of War, Henry Lewis Stimson.",
+   "sources": [
+    "LOC"
+   ]
+  },
+  {
+   "id": "F8",
+   "kind": "historical-fact",
+   "statement": "Editor of The Christian Science Monitor from 1922 to 1927.",
+   "sources": [
+    "PG"
+   ]
+  },
+  {
+   "id": "F9",
+   "kind": "historical-fact",
+   "statement": "Died in 1934.",
+   "sources": [
+    "PG"
+   ]
+  }
+ ],
+ "uncertainties": [
+  {
+   "status": "EINGESCHRÄNKT",
+   "claim": "Day and place of death",
+   "decision": "The Political Graveyard gives 19 May 1934 at Brookline, Massachusetts. No obituary or official record has been read, so the page gives the year only."
+  },
+  {
+   "status": "OFFEN",
+   "claim": "Who’s Who in New York City and State (1904)",
+   "decision": "Named in the fact base of the edition as a second contemporary witness for the birth date and the newspaper posts; the online copy could not be opened on 21 December 2026 and is not cited."
+  }
+ ],
+ "interpretation": {
+  "kind": "historical-interpretation",
+  "fields": [
+   "orientation",
+   "literature"
+  ],
+  "note": "Derived from the author text of the AETERNUS edition."
+ },
+ "appraisal": {
+  "kind": "editorial-appraisal",
+  "fields": [
+   "tagline",
+   "bridge",
+   "legacy"
+  ],
+  "note": "Derived from the author text of the AETERNUS edition."
+ },
+ "locales": {
+  "en": {
+   "tagline": "Journalist, Editor and Historian of the Sea Services.",
+   "intro": "Willis John Abbot spent his working life in newspapers, from the editor’s desk of the Chicago Times to the editor’s chair of The Christian Science Monitor. Beside the daily paper he wrote histories of the navy and the merchant marine for the general reader, and in 1913 a book on the Isthmus of Panama while the canal was still being built.",
+   "orientation": "He went to the Isthmus as a guest. Colonel George Washington Goethals and Colonel William Crawford Gorgas gave him their aid, and the Secretary of War, Henry Lewis Stimson, gave him his introductions, but he held no post in the Canal Zone and owed the Isthmian Canal Commission nothing but thanks. He looked at the locks, the cut and the towns with a reporter’s eye, asked what the ground had been before the engineers came, and reckoned in miles, freights and costs.",
+   "origin": [
+    "He was born at New Haven, Connecticut, on 16 March 1863, the son of Waldo Abbot and Julia Holmes Abbot. He took the degree of Bachelor of Laws at the University of Michigan in 1884 and went into newspapers."
+   ],
+   "career": [
+    "On the Chicago Times he rose to managing editor and then to editor-in-chief; in New York he wrote editorials for the New York Evening Journal. In the presidential campaign of 1900 he directed the Democratic National Press Bureau.",
+    "From 1922 to 1927 the trade that had sent him to the Isthmus set him in the editor’s chair of The Christian Science Monitor. He died in 1934."
+   ],
+   "literature": [
+    "Most of his books concern ships and the men who served in them: the Blue Jackets books for young readers, a Naval History of the United States in 1896 and American Merchant Ships and Sailors in 1902, with the Battle Fields books beside them.",
+    "Panama and the Canal in Picture and Prose appeared in 1913 from the Syndicate Publishing Company of London, New York, Toronto, Havana and Buenos Aires, in English and in Spanish. Its title page names him as the author of The Story of Our Navy and American Merchant Ships and Sailors and announces the book as approved by leading officials connected with the great enterprise. He praised the engineers without reserve and judged plainly the diplomacy that had won the ground."
+   ],
+   "legacy": "The book stands at a seam in the history of the Isthmus. Written while the shovels were still at work, by a man who owed the Canal Zone nothing, it records the ground, the works and the costs before the first ship passed through.",
+   "bridge": "An English AETERNUS edition of Panama and the Canal in Picture and Prose (1913) is in preparation: the complete text of the first edition, with its photographs and their printed captions, its folding map of the Canal Zone and its tables of distances and expenditure.",
+   "description": "Willis John Abbot (1863–1934), American journalist, editor of The Christian Science Monitor and author of Panama and the Canal in Picture and Prose (1913).",
+   "claimRefs": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ]
+  }
+ },
+ "image": {
+  "status": "not-available",
+  "reason": "No color portrait has yet been approved for this page."
+ },
+ "timeline": [
+  [
+   "1863",
+   "Born at New Haven, Connecticut",
+   null
+  ],
+  [
+   "1884",
+   "Bachelor of Laws, University of Michigan",
+   null
+  ],
+  [
+   "1896",
+   "Naval History of the United States",
+   null
+  ],
+  [
+   "1900",
+   "Director of the Democratic National Press Bureau",
+   null
+  ],
+  [
+   "1902",
+   "American Merchant Ships and Sailors",
+   null
+  ],
+  [
+   "1913",
+   "Panama and the Canal in Picture and Prose, in English and Spanish",
+   null
+  ],
+  [
+   "1922",
+   "Editor of The Christian Science Monitor, until 1927",
+   null
+  ],
+  [
+   "1934",
+   "Died",
+   null
+  ]
+ ],
+ "places": [
+  {
+   "en": [
+    "Isthmus of Panama",
+    "Scene of the book of 1913, gathered with the aid of the officers of the Isthmian Canal Commission in the last years of construction."
+   ]
+  }
+ ],
+ "connections": []
+}
