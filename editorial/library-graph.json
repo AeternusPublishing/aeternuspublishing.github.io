@@ -3271,6 +3271,25 @@
       }
     },
     {
+      "id": "book:en-harriman-alaska-expedition-alaska-1899",
+      "type": "book",
+      "label": {
+        "de": "Alaska. The Harriman Alaska Expedition, 1899",
+        "en": "Alaska. The Harriman Alaska Expedition, 1899"
+      },
+      "author": "John Burroughs, John Muir, George Bird Grinnell and others",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-hae001-en-20261219.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-harriman-alaska-expedition-alaska-1899/",
+        "en": "https://aeternuspublishing.com/books/en-harriman-alaska-expedition-alaska-1899/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In the summer of 1899 a railroad man took the measure of the northernmost possession of the United States. Edward Henry Harriman paid for the ship, and Clinton Hart Merriam chose the company: geologists, botanists and zoologists from the federal bureaus and the universities, three painters and a photographer. These two volumes are the expedition’s own record: the voyage told by John Burroughs, the tidewater ice by John Muir, the peoples of the coast and the salmon trade by George Bird Grinnell."
+      }
+    },
+    {
       "id": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "type": "book",
       "label": {
@@ -3344,6 +3363,82 @@
       "summary": {
         "de": "",
         "en": "Scott recounts his campaign in Mexico and his later years in the United States Army."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-through-the-brazilian-wilderness",
+      "type": "book",
+      "label": {
+        "de": "Through the Brazilian Wilderness (Annotated)",
+        "en": "Through the Brazilian Wilderness (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-tr004-en-20261221.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-through-the-brazilian-wilderness/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-through-the-brazilian-wilderness/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Rondon, his son Kermit, Lieutenant João Lyra, ornithologist George K. Cherrie and a company of Brazilian paddlers and field men."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter",
+      "type": "book",
+      "label": {
+        "de": "Outdoor Pastimes of an American Hunter (Annotated)",
+        "en": "Outdoor Pastimes of an American Hunter (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-tr011-en-20261221.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Theodore Roosevelt wrote this book in the White House and dated its dedication there on October 2, 1905. It is the record of a hunter who measured as carefully as he rode: cougars run to bay in the cedar country of the White River in the winter of 1901, coyotes coursed with greyhounds on the Comanche pastures of Oklahoma, black bear followed through the spring snows of the Colorado Rockies in 1905, each kill weighed and set down."
+      }
+    },
+    {
+      "id": "book:en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+      "type": "book",
+      "label": {
+        "de": "Journal of a Voyage for the Discovery of a North-West Passage (Illustrated)",
+        "en": "Journal of a Voyage for the Discovery of a North-West Passage (Illustrated)"
+      },
+      "author": "William Edward Parry",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-wep001-en-20261221.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage/",
+        "en": "https://aeternuspublishing.com/books/en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In May 1819 two small ships of the Royal Navy, the bomb Hecla and the gun-brig Griper, sailed from the Thames with ninety-four men and provisions for two years. Their orders were to pass through Sir James Lancaster’s Sound, which John Ross had declared closed the year before, and to find a sea route to the Pacific north of America."
+      }
+    },
+    {
+      "id": "book:en-william-a-starrett-skyscrapers-and-the-men-who-build-them",
+      "type": "book",
+      "label": {
+        "de": "Skyscrapers and the Men Who Build Them (Annotated)",
+        "en": "Skyscrapers and the Men Who Build Them (Annotated)"
+      },
+      "author": "William A. Starrett",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-was001-en-20261221.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-william-a-starrett-skyscrapers-and-the-men-who-build-them/",
+        "en": "https://aeternuspublishing.com/books/en-william-a-starrett-skyscrapers-and-the-men-who-build-them/"
+      },
+      "summary": {
+        "de": "",
+        "en": "What does it take to put a building a quarter of a mile into the air? In 1928 one of the men who knew best answered at length, for the layman."
       }
     },
     {
@@ -4115,6 +4210,14 @@
       }
     },
     {
+      "id": "author:John Burroughs, John Muir, George Bird Grinnell and others",
+      "type": "author",
+      "label": {
+        "de": "John Burroughs, John Muir, George Bird Grinnell and others",
+        "en": "John Burroughs, John Muir, George Bird Grinnell and others"
+      }
+    },
+    {
       "id": "author:Arthur Campbell Yate",
       "type": "author",
       "label": {
@@ -4136,6 +4239,22 @@
       "label": {
         "de": "Winfield Scott",
         "en": "Winfield Scott"
+      }
+    },
+    {
+      "id": "author:William Edward Parry",
+      "type": "author",
+      "label": {
+        "de": "William Edward Parry",
+        "en": "William Edward Parry"
+      }
+    },
+    {
+      "id": "author:William A. Starrett",
+      "type": "author",
+      "label": {
+        "de": "William A. Starrett",
+        "en": "William A. Starrett"
       }
     }
   ],
@@ -4841,6 +4960,11 @@
       "type": "series"
     },
     {
+      "source": "book:en-harriman-alaska-expedition-alaska-1899",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
       "source": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "target": "series:gruen",
       "type": "series"
@@ -4858,6 +4982,26 @@
     {
       "source": "book:en-winfield-scott-memoirs-volume-ii",
       "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-through-the-brazilian-wilderness",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-william-a-starrett-skyscrapers-and-the-men-who-build-them",
+      "target": "series:blau",
       "type": "series"
     },
     {
@@ -5912,6 +6056,11 @@
       "type": "author"
     },
     {
+      "source": "book:en-harriman-alaska-expedition-alaska-1899",
+      "target": "author:John Burroughs, John Muir, George Bird Grinnell and others",
+      "type": "author"
+    },
+    {
       "source": "book:en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "target": "author:Arthur Campbell Yate",
       "type": "author"
@@ -5929,6 +6078,26 @@
     {
       "source": "book:en-winfield-scott-memoirs-volume-ii",
       "target": "author:Winfield Scott",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-through-the-brazilian-wilderness",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+      "target": "author:William Edward Parry",
+      "type": "author"
+    },
+    {
+      "source": "book:en-william-a-starrett-skyscrapers-and-the-men-who-build-them",
+      "target": "author:William A. Starrett",
       "type": "author"
     },
     {

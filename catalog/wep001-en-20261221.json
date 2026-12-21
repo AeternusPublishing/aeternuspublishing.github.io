@@ -1,0 +1,64 @@
+{
+  "id": "en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+  "work_id": "WEP_001",
+  "language": "en",
+  "title": "Journal of a Voyage for the Discovery of a North-West Passage (Illustrated)",
+  "subtitle": "From the Atlantic to the Pacific, Performed in the Years 1819–20, in His Majesty’s Ships Hecla and Griper",
+  "author": "william-edward-parry",
+  "authorName": "William Edward Parry",
+  "contributors": [],
+  "series": "gruen",
+  "series_number": null,
+  "original_publication_year": 1821,
+  "isbn": {
+    "paperback": "9783676052740",
+    "hardcover": "9783676052757",
+    "ebook": null
+  },
+  "formats": {},
+  "description": {
+    "short": "In May 1819 two small ships of the Royal Navy, the bomb Hecla and the gun-brig Griper, sailed from the Thames with ninety-four men and provisions for two years. Their orders were to pass through Sir James Lancaster’s Sound, which John Ross had declared closed the year before, and to find a sea route to the Pacific north of America.",
+    "long": "In May 1819 two small ships of the Royal Navy, the bomb Hecla and the gun-brig Griper, sailed from the Thames with ninety-four men and provisions for two years. Their orders were to pass through Sir James Lancaster’s Sound, which John Ross had declared closed the year before, and to find a sea route to the Pacific north of America."
+  },
+  "publisherDescriptionHTML": "<ul><li>Text of 1821</li><li>20 Plates and Charts</li><li>Glossary</li><li>Chronology</li></ul><p>In May 1819 two small ships of the Royal Navy, the bomb <i>Hecla</i> and the gun-brig <i>Griper</i>, sailed from the Thames with ninety-four men and provisions for two years. Their orders were to pass through Sir James Lancaster’s Sound, which John Ross had declared closed the year before, and to find a sea route to the Pacific north of America.</p><p>Lieutenant William Edward Parry found the Sound open, crossed the meridian of 110° W on 4 September 1819 and earned the parliamentary reward of £5,000. At Melville Island the ice closed. The crews cut a canal two miles long into Winter Harbour and lived there for ten months: ninety-six days without the sun, mercury frozen at fifty-five below, a fire in the house on shore, a theatre and a weekly newspaper, mustard and cress grown in the captain’s cabin. In August 1820 they reached 113° 46′ W, the farthest west yet attained in the Polar Sea north of America, and turned home with ninety-three of the ninety-four men.</p><p>Parry’s <i>Journal</i>, published by John Murray in 1821, set the method for a generation of Arctic voyages. This edition gives the Journal as printed in 1821, with the Introduction, the Official Instructions, the prose of the scientific Appendix and the twenty plates and charts; the numerical tables of the Appendix are omitted. A Publisher’s Note, a biography with the full record of Parry’s service and honours, a register of the men of the expedition, a chronology, a glossary and an afterword accompany the text.</p>",
+  "cover": "/assets/images/cover-wep001-en-20261221.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage/",
+  "authorUrl": "/authors/william-edward-parry/",
+  "seriesName": "GREEN SERIES",
+  "brandOnly": true,
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "9783676052740",
+      "links": [],
+      "pages": 508
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676052757",
+      "links": [],
+      "pages": 508
+    }
+  ],
+  "provenance": "e-book cover of WEP_001_EN_EBOOK_NACHZUG_V1; source sha256 9c12565ab91409e0d0c9321c52f5508195d6919bb357785c32a686d6aa3b45d9; texts from UPLOADPAKET_EN_INGRAM_HC_V20_GELENK_20261118 metadata (ingram_hardcover.json); formats and ISBNs from Buchregister, read 2026-12-21. Signed claude_code K3.",
+  "seriesColor": "#3b3f23",
+  "original_title": "Journal of a Voyage for the Discovery of a North-West Passage from the Atlantic to the Pacific"
+}

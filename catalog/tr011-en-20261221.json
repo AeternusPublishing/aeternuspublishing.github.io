@@ -1,0 +1,68 @@
+{
+  "id": "en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter",
+  "work_id": "TR_011",
+  "language": "en",
+  "title": "Outdoor Pastimes of an American Hunter (Annotated)",
+  "subtitle": "",
+  "author": "theodore-roosevelt",
+  "authorName": "Theodore Roosevelt",
+  "contributors": [],
+  "series": "anthrazit",
+  "series_number": null,
+  "original_publication_year": 1905,
+  "isbn": {
+    "paperback": "9783676054584",
+    "hardcover": "9783676054591",
+    "ebook": "9783676054607"
+  },
+  "formats": {},
+  "description": {
+    "short": "Theodore Roosevelt wrote this book in the White House and dated its dedication there on October 2, 1905. It is the record of a hunter who measured as carefully as he rode: cougars run to bay in the cedar country of the White River in the winter of 1901, coyotes coursed with greyhounds on the Comanche pastures of Oklahoma, black bear followed through the spring snows of the Colorado Rockies in 1905, each kill weighed and set down.",
+    "long": "Theodore Roosevelt wrote this book in the White House and dated its dedication there on October 2, 1905. It is the record of a hunter who measured as carefully as he rode: cougars run to bay in the cedar country of the White River in the winter of 1901, coyotes coursed with greyhounds on the Comanche pastures of Oklahoma, black bear followed through the spring snows of the Colorado Rockies in 1905, each kill weighed and set down."
+  },
+  "publisherDescriptionHTML": "<ul><li>Complete and unabridged text of the first edition of 1905</li><li>The frontispiece and all forty-eight plates, newly produced for this edition</li><li>Roosevelt’s dedication to John Burroughs, his footnotes and appendix</li><li>Publisher’s note, afterword, and an essay on Roosevelt and the public lands</li><li>Glossary, dramatis personae, and the author’s life with a painted portrait</li></ul><p>Theodore Roosevelt wrote this book in the White House and dated its dedication there on October 2, 1905. It is the record of a hunter who measured as carefully as he rode: cougars run to bay in the cedar country of the White River in the winter of 1901, coyotes coursed with greyhounds on the Comanche pastures of Oklahoma, black bear followed through the spring snows of the Colorado Rockies in 1905, each kill weighed and set down.</p><p>Around the hunts stand the natural histories of four great animals of the West, the prongbuck, the whitetail, the mule-deer, and the wapiti, and the chapter that carries the book’s argument: a ride through the Yellowstone Park with John Burroughs in April 1903, among elk in their thousands and mountain sheep that let a man sit within twenty yards, and the case for wilderness reserves and game laws enforced, so that wild land would remain open to every citizen and not only to the owners of private preserves. A survey of the classic books of the chase and a closing chapter on the birds, pets, and children of Sagamore Hill complete the volume.</p><p>This AETERNUS edition gives the complete text of the first edition, published in New York by Charles Scribner’s Sons in 1905, with the dedication, the appendix, the frontispiece, and the forty-eight plates, together with a publisher’s note, an afterword, an essay on Roosevelt and the public lands, an account of the author’s life with a painted portrait, a glossary, and a list of the men and hounds of the hunts.</p>",
+  "cover": "/assets/images/cover-tr011-en-20261221.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter/",
+  "authorUrl": "/authors/theodore-roosevelt/",
+  "seriesName": "ANTHRACITE SERIES",
+  "brandOnly": true,
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "9783676054584",
+      "links": [],
+      "pages": 436
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676054591",
+      "links": [],
+      "pages": 436
+    },
+    {
+      "label": "E-book",
+      "isbn": "9783676054607",
+      "links": []
+    }
+  ],
+  "provenance": "e-book cover of package PAKET_INGRAM_V10 (released 2026-12-14); source sha256 dd95e49e3f24843f8f3d2c7721a672588cec287018cbf627548a808f40446f3e; texts from PAKET_INGRAM_V10 metadata (ingram_hardcover.json); formats and ISBNs from Buchregister, read 2026-12-21. Signed claude_code K3.",
+  "original_title": "Outdoor Pastimes of an American Hunter"
+}

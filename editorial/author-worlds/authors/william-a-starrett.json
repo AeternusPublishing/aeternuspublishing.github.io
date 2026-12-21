@@ -1,0 +1,152 @@
+{
+ "schema": "AETERNUS_AUTHOR_WORLD_V1",
+ "slug": "william-a-starrett",
+ "name": "William Aiken Starrett",
+ "dates": "1877–1932",
+ "depth": "compact",
+ "editionStatus": "IN_PREPARATION",
+ "scope": {
+  "de": false,
+  "en": true,
+  "legacyEn": false
+ },
+ "sources": [
+  {
+   "id": "BOOK",
+   "title": "Colonel W. A. Starrett, Skyscrapers and the Men Who Build Them (New York: Charles Scribner’s Sons, 1928)",
+   "url": "https://archive.org/details/skyscrapersmenwh00star",
+   "note": "Title page and the author’s own account of Chicago, the George A. Fuller Company and Union Station, Washington.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "LOC",
+   "title": "Library of Congress Name Authority File · Starrett, William Aiken, 1877–1932",
+   "url": "https://id.loc.gov/authorities/names/no2021112640.html",
+   "note": "Authorised name form and life dates.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "AGC",
+   "title": "Associated General Contractors of America · Centennial: William A. Starrett (1932)",
+   "url": "https://centennial.agc.org/william-starrett-1932/",
+   "note": "Native of Kansas; president of the Starrett Corporation; construction of the Empire State Building; some 200 skyscrapers; president-elect of the Associated General Contractors of America at his death.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "MADISON",
+   "title": "Borough of Madison, New Jersey · Former Mayors",
+   "url": "https://www.rosenet.org/370/Former-Mayors",
+   "note": "Colonel William A. Starrett, mayor from 1 January 1920 to 31 December 1921.",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "WIKI",
+   "title": "William A. Starrett (encyclopaedia entry, citing The New York Times obituary of 27 March 1932)",
+   "url": "https://en.wikipedia.org/wiki/William_A._Starrett",
+   "note": "Day and place of birth and death.",
+   "checked": "2026-12-21"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "kind": "historical-fact",
+   "statement": "Born at Lawrence, Kansas, on 14 June 1877; died at Madison, New Jersey, on 25 March 1932.",
+   "sources": [
+    "LOC",
+    "WIKI",
+    "AGC"
+   ]
+  },
+  {
+   "id": "F2",
+   "kind": "historical-fact",
+   "statement": "Grew up in Chicago as the first skyscrapers rose and entered the George A. Fuller Company as an office boy.",
+   "sources": [
+    "BOOK"
+   ]
+  },
+  {
+   "id": "F3",
+   "kind": "historical-fact",
+   "statement": "Superintended the building of Union Station, Washington, for the Thompson-Starrett Company.",
+   "sources": [
+    "BOOK",
+    "AGC"
+   ]
+  },
+  {
+   "id": "F4",
+   "kind": "historical-fact",
+   "statement": "Mayor of the Borough of Madison, New Jersey, from 1920 to 1921.",
+   "sources": [
+    "MADISON"
+   ]
+  },
+  {
+   "id": "F5",
+   "kind": "historical-fact",
+   "statement": "As president of the Starrett Corporation he led the construction of the Empire State Building; some two hundred tall buildings stand to his firms’ name.",
+   "sources": [
+    "AGC"
+   ]
+  },
+  {
+   "id": "F6",
+   "kind": "historical-fact",
+   "statement": "Skyscrapers and the Men Who Build Them was published in 1928 under the name Colonel W. A. Starrett.",
+   "sources": [
+    "BOOK"
+   ]
+  }
+ ],
+ "uncertainties": [],
+ "interpretation": {
+  "kind": "historical-interpretation",
+  "fields": [
+   "orientation",
+   "literature"
+  ],
+  "note": "Derived from the author text of the AETERNUS edition."
+ },
+ "appraisal": {
+  "kind": "editorial-appraisal",
+  "fields": [
+   "tagline",
+   "bridge",
+   "legacy"
+  ],
+  "note": "Derived from the author text of the AETERNUS edition."
+ },
+ "image": {
+  "status": "not-available",
+  "reason": "No portrait has yet been approved for this page."
+ },
+ "locales": {
+  "en": {
+   "description": "William Aiken Starrett (1877–1932), builder of skyscrapers and author of Skyscrapers and the Men Who Build Them (1928): AETERNUS edition in the Blue Series.",
+   "tagline": "Builder, Engineer and Officer of Construction",
+   "intro": "William Aiken Starrett was born at Lawrence, Kansas, in 1877 and grew up in Chicago as the first skyscrapers rose. He spent his working life raising them, from Union Station in Washington to the towers of New York.",
+   "orientation": "Starrett wrote as a builder, not as an architect or a critic. His book follows the work from the excavation and the steel frame to the men who carried it out, and explains how a tall building was organised, financed and put up.",
+   "origin": [
+    "He entered the George A. Fuller Company in Chicago as an office boy and learned the trade on its building sites."
+   ],
+   "career": [
+    "For the Thompson-Starrett Company he superintended the building of Union Station in Washington. He served as mayor of the Borough of Madison, New Jersey, from 1920 to 1921, and as president of the Starrett Corporation he led the construction of the Empire State Building."
+   ],
+   "literature": [
+    "Skyscrapers and the Men Who Build Them appeared in 1928, at the height of the New York building boom, as a practical account of the craft by one of its leaders."
+   ],
+   "legacy": "Few of the men who built the American skyline wrote down how it was done. Starrett’s book is the record of a builder who knew every stage of the work.",
+   "bridge": "The AETERNUS edition follows the text of 1928 and adds a new apparatus.",
+   "claimRefs": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6"
+   ]
+  }
+ }
+}

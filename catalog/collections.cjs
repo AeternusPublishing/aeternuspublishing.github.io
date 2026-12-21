@@ -92,7 +92,8 @@ const definitions = [
   { series: green, line: empire, nr: 'IV', id: 'polar-world', title: 'The Polar World', public: true,
     region: 'Arctic Canada · the North-West Passage · Antarctica',
     intro: 'Expedition journals take readers from the search for the North-West Passage to the British expeditions in Antarctica.',
-    bookIds: ['en-john-franklin-narrative-of-a-journey-to-the-shores-of-the-polar-sea', 'en-robert-mcclure-the-discovery-of-the-north-west-passage',
+    bookIds: ['en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage',
+      'en-john-franklin-narrative-of-a-journey-to-the-shores-of-the-polar-sea', 'en-robert-mcclure-the-discovery-of-the-north-west-passage',
       'en-robert-falcon-scott-scotts-last-expedition-volume-i'] },
   { series: green, line: empire, nr: 'V', id: 'the-dominions', title: 'The Dominions', public: true,
     region: 'Canada · Australia',
@@ -214,7 +215,7 @@ const definitions = [
   // Blue Series
   { series: 'blau', id: 'titans-of-industry', title: 'Titans of Industry', public: true,
     intro: 'The builders of railways and industry, in their own words.',
-    bookIds: ['en-james-j-hill-highways-of-progress-illustrated'] },
+    bookIds: ['en-james-j-hill-highways-of-progress-illustrated', 'en-william-a-starrett-skyscrapers-and-the-men-who-build-them'] },
   { series: 'blau', id: 'money-and-markets', title: 'Money & Markets', public: true,
     intro: 'How the great exchanges of London, Paris and New York worked.',
     bookIds: ['en-george-rutledge-gibson-stock-exchanges'] }

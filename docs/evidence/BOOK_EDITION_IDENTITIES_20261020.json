@@ -6,6 +6,24 @@
   "scope": "Website verification evidence only; no new or changed ISBN assignments, book production or release decisions.",
   "visual_review": "85 front covers and 11 back covers: title, author, language and volume checked; JPEG/WebP variants compared. Back-cover ISBNs checked against format records.",
   "amazon_observations": {
+    "3676050525": {
+      "language": "de",
+      "isbn13": "9783676050524",
+      "work_id": "TAC_001_BAND_I",
+      "productform": "hardcover",
+      "url": "https://www.amazon.de/dp/3676050525",
+      "observed_utc": "2026-11-27T09:55:28.561657+00:00",
+      "evidence": "Amazon product page read 27.11.2026: Die Annalen: Band I: Tiberische Epoche, Bücher I-VI, Tacitus, Aeternus Verlag, Gebundene Ausgabe, Deutsch, 394 Seiten, ISBN-13 9783676050524."
+    },
+    "3676050533": {
+      "language": "de",
+      "isbn13": "9783676050531",
+      "work_id": "TAC_001_BAND_II",
+      "productform": "hardcover",
+      "url": "https://www.amazon.de/dp/3676050533",
+      "observed_utc": "2026-11-27T09:55:28.561657+00:00",
+      "evidence": "Amazon product page read 27.11.2026: Die Annalen: Band II: Klaudisch-Neronische Epoche, Bücher XI-XVI, Tacitus, Aeternus Verlag, Gebundene Ausgabe, Deutsch, 338 Seiten, ISBN-13 9783676050531."
+    },
     "3676051092": {
       "language": "de",
       "isbn13": "9783676051095",
@@ -113,24 +131,6 @@
       "url": "https://www.amazon.com/dp/B0HKNBL4CV",
       "observed_utc": "2026-10-20T09:13:14.837550+00:00",
       "evidence": "Amazon product page read in browser: title, publisher, language and ISBN where present"
-    },
-    "3676050525": {
-      "language": "de",
-      "isbn13": "9783676050524",
-      "work_id": "TAC_001_BAND_I",
-      "productform": "hardcover",
-      "url": "https://www.amazon.de/dp/3676050525",
-      "observed_utc": "2026-11-27T09:55:28.561657+00:00",
-      "evidence": "Amazon product page read 27.11.2026: Die Annalen: Band I: Tiberische Epoche, Bücher I-VI, Tacitus, Aeternus Verlag, Gebundene Ausgabe, Deutsch, 394 Seiten, ISBN-13 9783676050524."
-    },
-    "3676050533": {
-      "language": "de",
-      "isbn13": "9783676050531",
-      "work_id": "TAC_001_BAND_II",
-      "productform": "hardcover",
-      "url": "https://www.amazon.de/dp/3676050533",
-      "observed_utc": "2026-11-27T09:55:28.561657+00:00",
-      "evidence": "Amazon product page read 27.11.2026: Die Annalen: Band II: Klaudisch-Neronische Epoche, Bücher XI-XVI, Tacitus, Aeternus Verlag, Gebundene Ausgabe, Deutsch, 338 Seiten, ISBN-13 9783676050531."
     }
   },
   "pages": [
@@ -11789,6 +11789,243 @@
         "sha256": "e720cf16b28bbdb0a5424940e71ff3f5df74069ef210ff1d6d7bf89bb08a3d38"
       },
       "review_20261219": "Edition, forms and ISBNs matched against the book register (flagship: hardcover and e-book only); front taken from the checked-out package V4 and reviewed visually."
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-through-the-brazilian-wilderness",
+      "url": "/books/en-theodore-roosevelt-through-the-brazilian-wilderness/",
+      "title": "Through the Brazilian Wilderness (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-tr004-en-20261221.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-tr004-en-20261221.jpg",
+          "sha256": "1c9ef6639b391cdec9d2de93d8d7a3d9678f1fb905ca9ee7f3fb13d80fc15631"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676051712",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_004",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Through the Brazilian Wilderness (Annotated)",
+              "isbn13": "978-3-67605-171-2",
+              "isbn10": "3676051718",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261221",
+        "reason": "Website reconciliation against the Buchregister: edition LIVE or released without a book page. Front cover cut from the hash-bound print or e-book cover of the released package. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter",
+      "url": "/books/en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter/",
+      "title": "Outdoor Pastimes of an American Hunter (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-tr011-en-20261221.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-tr011-en-20261221.jpg",
+          "sha256": "5c329e34a6c27ecb3981692d58fa012f9e798912039e84d93f600ed946e430e8"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676054584",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_011",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Outdoor Pastimes of an American Hunter (Annotated)",
+              "isbn13": "978-3-67605-458-4",
+              "isbn10": "367605458X",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054591",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_011",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Outdoor Pastimes of an American Hunter (Annotated)",
+              "isbn13": "978-3-67605-459-1",
+              "isbn10": "3676054598",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054607",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_011",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Outdoor Pastimes of an American Hunter (Annotated)",
+              "isbn13": "978-3-67605-460-7",
+              "isbn10": "3676054601",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261221",
+        "reason": "Website reconciliation against the Buchregister: edition LIVE or released without a book page. Front cover cut from the hash-bound print or e-book cover of the released package. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-william-a-starrett-skyscrapers-and-the-men-who-build-them",
+      "url": "/books/en-william-a-starrett-skyscrapers-and-the-men-who-build-them/",
+      "title": "Skyscrapers and the Men Who Build Them (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-was001-en-20261221.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-was001-en-20261221.jpg",
+          "sha256": "53146594cf79fffc2eb2e6e57b6023e8c727e8e12a7bb4f93c37f6d53cbf48b1"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676054102",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WAS_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Skyscrapers and the Men Who Build Them (Annotated)",
+              "isbn13": "978-3-67605-410-2",
+              "isbn10": "3676054105",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054119",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WAS_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Skyscrapers and the Men Who Build Them (Annotated)",
+              "isbn13": "978-3-67605-411-9",
+              "isbn10": "3676054113",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054126",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WAS_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Skyscrapers and the Men Who Build Them (Annotated)",
+              "isbn13": "978-3-67605-412-6",
+              "isbn10": "3676054121",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261221",
+        "reason": "Website reconciliation against the Buchregister: edition LIVE or released without a book page. Front cover cut from the hash-bound print or e-book cover of the released package. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+      "url": "/books/en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage/",
+      "title": "Journal of a Voyage for the Discovery of a North-West Passage (Illustrated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-wep001-en-20261221.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-wep001-en-20261221.jpg",
+          "sha256": "52ee044c2f81f5cb63d1d444ed7d47f0eaa27a747c6dcda8c23dd71a7d97a087"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676052740",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WEP_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Journal of a Voyage for the Discovery of a North-West Passage (Illustrated)",
+              "isbn13": "978-3-67605-274-0",
+              "isbn10": "3676052749",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676052757",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WEP_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Journal of a Voyage for the Discovery of a North-West Passage (Illustrated)",
+              "isbn13": "978-3-67605-275-7",
+              "isbn10": "3676052757",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261221",
+        "reason": "Website reconciliation against the Buchregister: edition LIVE or released without a book page. Front cover cut from the hash-bound print or e-book cover of the released package. Signed claude_code K3."
+      }
     }
   ],
   "additional_pages": [

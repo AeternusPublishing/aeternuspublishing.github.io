@@ -1,0 +1,57 @@
+{
+  "id": "en-theodore-roosevelt-through-the-brazilian-wilderness",
+  "work_id": "TR_004",
+  "language": "en",
+  "title": "Through the Brazilian Wilderness (Annotated)",
+  "subtitle": "",
+  "author": "theodore-roosevelt",
+  "authorName": "Theodore Roosevelt",
+  "contributors": [],
+  "series": "anthrazit",
+  "series_number": null,
+  "original_publication_year": 1914,
+  "isbn": {
+    "paperback": null,
+    "hardcover": "9783676051712",
+    "ebook": null
+  },
+  "formats": {},
+  "description": {
+    "short": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Rondon, his son Kermit, Lieutenant João Lyra, ornithologist George K. Cherrie and a company of Brazilian paddlers and field men.",
+    "long": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Rondon, his son Kermit, Lieutenant João Lyra, ornithologist George K. Cherrie and a company of Brazilian paddlers and field men."
+  },
+  "publisherDescriptionHTML": "<ul><li>Complete text of the 1914 first edition, with Roosevelt’s three appendices</li><li>The photographic plates and the index of the 1914 edition</li><li>Publisher’s foreword, final afterword and a note on the text</li><li>Profiles of Rondon, Kermit Roosevelt and George K. Cherrie</li><li>The route of the expedition and how an unknown river was measured</li><li>Glossary of persons, places, and terms</li></ul><p>Theodore Roosevelt’s <i>Through the Brazilian Wilderness</i> is one of the great exploration narratives of the early twentieth century.</p><p>Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Rondon, his son Kermit, Lieutenant João Lyra, ornithologist George K. Cherrie and a company of Brazilian paddlers and field men.</p><p>The expedition combined geography and natural history. Rondon and Lyra surveyed the river; Kermit assisted the measurements and performed essential rope and canoe work; Cherrie and other naturalists continued zoological collecting. Meanwhile the river imposed a steadily increasing cost in rapids, portages, canoe losses, hunger, fever, injury and death.</p><p>By the end of the sixty-day canoe journey, the party had established the relationship of a major river system previously unresolved on contemporary maps and carried its measurements back into the geographical record.</p><p>The AETERNUS edition restores Roosevelt’s work as both literature and expedition document, with an extensive new apparatus covering the expedition’s composition, route, surveying method, named participants, natural-history work, losses, geographical achievement and the Brazilian exploration program led by Rondon.</p>",
+  "cover": "/assets/images/cover-tr004-en-20261221.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "AVAILABLE",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-theodore-roosevelt-through-the-brazilian-wilderness/",
+  "authorUrl": "/authors/theodore-roosevelt/",
+  "seriesName": "ANTHRACITE SERIES",
+  "brandOnly": true,
+  "retailer_formats": [
+    {
+      "label": "Hardcover",
+      "isbn": "9783676051712",
+      "links": [],
+      "pages": 546
+    }
+  ],
+  "provenance": "front panel of the Ingram hardcover cover 9783676051712_cov.pdf (relaunch package UPLOADPAKET_INGRAM_HC_GELENK_20261127), cropped at trim; source sha256 4eeb463f89e66b163e512622c69b02379880bede4e54e4158a4d9da0cf8f00b2; texts from UPLOADPAKET_INGRAM_HC_GELENK_20261127 metadata (ingram_hardcover.json); formats and ISBNs from Buchregister, read 2026-12-21. Signed claude_code K3.",
+  "original_title": "Through the Brazilian Wilderness"
+}
