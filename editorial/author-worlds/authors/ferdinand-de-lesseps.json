@@ -1,0 +1,325 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "ferdinand-de-lesseps",
+  "name": "Ferdinand de Lesseps",
+  "dates": "1805–1894",
+  "depth": "compact",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "KING",
+      "title": "Ferdinand de Lesseps, The Suez Canal: Letters and Documents Descriptive of its Rise and Progress in 1854–1856, translated by N. D’Anvers (London: Henry S. King and Co., 1876)",
+      "url": "https://archive.org/details/suezcanalletters00lessiala",
+      "note": "Title page and text of the first English edition; the opening letter of 1852.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "AF",
+      "title": "Académie française · Les immortels: Ferdinand de Lesseps",
+      "url": "https://www.academie-francaise.fr/les-immortels/ferdinand-de-lesseps",
+      "note": "Birth, death, Legion of Honour, Académie des sciences, election to the Académie française, the Panama judgment.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "LAROUSSE",
+      "title": "Encyclopédie Larousse · Ferdinand Marie, vicomte de Lesseps",
+      "url": "https://www.larousse.fr/encyclopedie/personnage/Ferdinand_Marie_vicomte_de_Lesseps/129627",
+      "note": "Consulate at Cairo, concession of 1854, opening of the canal, the Panama company and its failure.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "GEL",
+      "title": "Grande Encyclopédie Larousse · Lesseps (Ferdinand Marie, vicomte de)",
+      "url": "https://www.larousse.fr/archives/grande-encyclopedie/page/7953",
+      "note": "The mission to Rome in 1849 and its disavowal.",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "GAZETTE",
+      "title": "The London Gazette, issue 23648, 23 August 1870, page 3911",
+      "url": "https://www.thegazette.co.uk/London/issue/23648/page/3911",
+      "note": "India Office notice of 19 August 1870: Honorary Knight Grand Commander of the Most Exalted Order of the Star of India.",
+      "checked": "2026-12-11"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Born at Versailles on 19 November 1805; died on 7 December 1894.",
+      "sources": [
+        "AF"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Consul of France at Cairo in 1833.",
+      "sources": [
+        "LAROUSSE"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Sent on a mission to Rome during the French intervention of 1849 and disowned by his Government.",
+      "sources": [
+        "GEL"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "In the opening letter of the collection, written in 1852, he calls his scheme for a canal through the Isthmus of Suez still a mere dream.",
+      "sources": [
+        "KING"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "Obtained the act of concession for the canal in November 1854.",
+      "sources": [
+        "LAROUSSE"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "The canal was opened on 17 November 1869.",
+      "sources": [
+        "LAROUSSE"
+      ]
+    },
+    {
+      "id": "F7",
+      "kind": "historical-fact",
+      "statement": "Grand Cross of the Legion of Honour, 1869.",
+      "sources": [
+        "AF"
+      ]
+    },
+    {
+      "id": "F8",
+      "kind": "historical-fact",
+      "statement": "Appointed Honorary Knight Grand Commander of the Most Exalted Order of the Star of India by India Office notice of 19 August 1870.",
+      "sources": [
+        "GAZETTE"
+      ]
+    },
+    {
+      "id": "F9",
+      "kind": "historical-fact",
+      "statement": "Elected to the Académie des sciences in 1873 and to the Académie française on 21 February 1884.",
+      "sources": [
+        "AF"
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "historical-fact",
+      "statement": "Founded a company for a canal at Panama in 1880; it failed in 1889.",
+      "sources": [
+        "LAROUSSE"
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "historical-fact",
+      "statement": "Condemned in his absence to five years’ imprisonment in the Panama affair; on account of his age and health the judgment was never served on him.",
+      "sources": [
+        "AF"
+      ]
+    },
+    {
+      "id": "F12",
+      "kind": "historical-fact",
+      "statement": "The English translation of his Suez letters by N. D’Anvers was published in London by Henry S. King and Co. in 1876.",
+      "sources": [
+        "KING"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Diplomatist and Promoter of the Suez Canal.",
+      "intro": "Ferdinand de Lesseps was a consul of France before he was anything else. Egypt made him: at Cairo in the 1830s he came to know the country and the prince who would later rule it, and twenty years afterwards he returned with a single purpose, to cut the Isthmus of Suez and join the Mediterranean to the Red Sea.",
+      "orientation": "His letters of 1854 to 1856 show the work before the work: the journeys with the Viceroy across the desert, the engineers’ surveys, the long contest of argument at Constantinople, London and Paris. The canal had first to be won on paper, in concessions, memoranda and public opinion, and Lesseps wrote his way through every one of those fronts himself.",
+      "origin": [
+        "He was born at Versailles on 19 November 1805, into a family of French consuls, and was bred to the same service. In 1833 he was consul at Cairo, and there, in the years of Mohammed Ali, he formed the friendship with the young Mohammed Said on which everything afterwards turned."
+      ],
+      "career": [
+        "After posts in Europe he was sent to Rome in 1849, during the French intervention, and was disowned by his Government for what he had done there. He left the service. In 1852 he set down his plan for a maritime canal through the Isthmus of Suez and called it, in his own words, still a mere dream.",
+        "When Mohammed Said became Viceroy of Egypt, Lesseps went to him at once. The act of concession followed in November 1854. The canal was opened on 17 November 1869. France made him a Grand Cross of the Legion of Honour in the year of the opening, and in August 1870 he was appointed an Honorary Knight Grand Commander of the Most Exalted Order of the Star of India. The Académie des sciences elected him in 1873, the Académie française on 21 February 1884.",
+        "He then attempted the same feat at Panama. The company he founded in 1880 failed in 1889, and in the proceedings that followed he was condemned in his absence to five years’ imprisonment; on account of his age and health the judgment was never served on him. He died on 7 December 1894."
+      ],
+      "literature": [
+        "The Suez Canal: Letters and Documents Descriptive of its Rise and Progress in 1854–1856 appeared in London in 1876, in the English translation of N. D’Anvers, published by Henry S. King and Co. It gathers the journal letters, memoranda and official papers of the decisive years, from the first concession to the verdict of the International Commission.",
+        "The book is the founder’s own account, written as the events happened and printed while the canal was already carrying the trade of the world."
+      ],
+      "legacy": "The canal Lesseps promoted has changed the map of trade and power since 1869: the shortest sea route between Europe and Asia passes through it to this day. His letters show how such a route was argued into being, one government and one objection at a time.",
+      "bridge": "An English AETERNUS edition of The Suez Canal: Letters and Documents Descriptive of its Rise and Progress in 1854–1856 is in preparation: the complete text of the first London edition of 1876, with an introduction, a glossary, a list of persons and a newly drawn map of the Isthmus of Suez.",
+      "description": "Ferdinand de Lesseps (1805–1894), consul of France, promoter of the Suez Canal and member of the Académie française, and his letters on the rise of the canal, 1854–1856.",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Ferdinand de Lesseps, Grand Cross of the Legion of Honour"
+  },
+  "honours": [
+    {
+      "category": "order",
+      "name": "Grand Cross of the Legion of Honour",
+      "year": "1869",
+      "sources": [
+        "AF"
+      ]
+    },
+    {
+      "category": "order",
+      "name": "Honorary Knight Grand Commander of the Most Exalted Order of the Star of India",
+      "year": "1870",
+      "sources": [
+        "GAZETTE"
+      ]
+    },
+    {
+      "category": "academic",
+      "name": "Member of the Académie des sciences",
+      "year": "1873",
+      "sources": [
+        "AF"
+      ]
+    },
+    {
+      "category": "academic",
+      "name": "Member of the Académie française",
+      "year": "1884",
+      "sources": [
+        "AF"
+      ]
+    }
+  ],
+  "image": {
+    "status": "not-available",
+    "reason": "No color portrait has yet been approved for this page."
+  },
+  "timeline": [
+    [
+      "1805",
+      "Born at Versailles",
+      null
+    ],
+    [
+      "1833",
+      "Consul of France at Cairo",
+      null
+    ],
+    [
+      "1849",
+      "Mission to Rome; disowned by his Government",
+      null
+    ],
+    [
+      "1852",
+      "Sets down his plan for a canal through the Isthmus of Suez",
+      null
+    ],
+    [
+      "1854",
+      "Act of concession from the Viceroy of Egypt",
+      null
+    ],
+    [
+      "1869",
+      "Opening of the Suez Canal, 17 November; Grand Cross of the Legion of Honour",
+      null
+    ],
+    [
+      "1870",
+      "Honorary Knight Grand Commander of the Most Exalted Order of the Star of India",
+      null
+    ],
+    [
+      "1873",
+      "Elected to the Académie des sciences",
+      null
+    ],
+    [
+      "1876",
+      "The Suez letters published in English in London",
+      null
+    ],
+    [
+      "1880",
+      "Founds the company for a canal at Panama",
+      null
+    ],
+    [
+      "1884",
+      "Elected to the Académie française, 21 February",
+      null
+    ],
+    [
+      "1889",
+      "Failure of the Panama company",
+      null
+    ],
+    [
+      "1894",
+      "Died, 7 December",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "Cairo, Egypt",
+        "Here, as consul of France from 1833, he came to know the country and the prince whose friendship opened the way to the concession of 1854."
+      ]
+    },
+    {
+      "en": [
+        "Isthmus of Suez",
+        "The neck of land between the Mediterranean and the Red Sea, crossed by the canal opened on 17 November 1869."
+      ]
+    }
+  ],
+  "connections": []
+}
