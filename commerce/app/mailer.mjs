@@ -98,7 +98,21 @@ export async function sendSetupMailProbe(env, {connect} = {}) {
       env.SMTP_HOST !== 'smtp.gmail.com' || env.SMTP_PORT !== '465' ||
       env.SMTP_USER !== 'kontakt@aeternus-verlag.de' || !env.SMTP_PASSWORD) return;
 
-  const probe = await env.DB.prepare("SELECT id FROM mail_setup_probes WHERE status='PENDING' ORDER BY created LIMIT 1").first();
+  const externalId = env.MAIL_SETUP_EXTERNAL_ID;
+  const externalRecipient = env.MAIL_SETUP_EXTERNAL_RECIPIENT;
+  let recipient = inbox;
+  let probe;
+  if (externalId || externalRecipient) {
+    if (!/^external-[a-z0-9-]{8,48}$/.test(externalId || '') ||
+        !/^[a-z0-9][a-z0-9._+-]{0,63}@[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i.test(externalRecipient || '') ||
+        /@(?:aeternuspublishing\.com|aeternus-verlag\.de)$/i.test(externalRecipient)) return;
+    probe = await env.DB.prepare("SELECT id FROM mail_setup_probes WHERE id=? AND status='PENDING'").bind(externalId).first();
+    recipient = externalRecipient;
+  } else {
+    probe = await env.DB.prepare(
+      "SELECT id FROM mail_setup_probes WHERE status='PENDING' AND id NOT LIKE 'external-%' ORDER BY created LIMIT 1"
+    ).first();
+  }
   if (!probe) return;
   const claim = await env.DB.prepare("UPDATE mail_setup_probes SET status='SENDING' WHERE id=? AND status='PENDING'").bind(probe.id).run();
   if (claim.meta.changes !== 1) return;
@@ -108,10 +122,11 @@ export async function sendSetupMailProbe(env, {connect} = {}) {
   let smtpCode = null;
   try {
     session = await openSmtp(env, connect);
-    const message = buildMessage({from: env.MAIL_FROM, to: inbox, replyTo: inbox,
+    const message = buildMessage({from: env.MAIL_FROM, to: recipient, replyTo: inbox,
       subject: `AETERNUS Webshop - SMTP-Probe ${probe.id}`,
-      text: 'Interne Versandprobe des geschlossenen Verlags-Webshops.'});
-    await session.send(message, env.MAIL_FROM, inbox);
+      text: 'Technische Versandprobe des geschlossenen AETERNUS-Webshops.'});
+    await session.send(message, env.MAIL_FROM, recipient);
+    smtpCode = 250;
   } catch (error) {
     status = 'FAILED';
     if (Number.isInteger(error.code) && error.code >= 400 && error.code <= 599) smtpCode = error.code;

@@ -130,3 +130,25 @@ test('failed setup authentication is recorded by SMTP code and never retried aut
   assert.equal(smtp.sessions.length, 1);
   db.close();
 });
+
+test('external SMTP probe requires its bound recipient and specific pending row', async () => {
+  const db = database();
+  const row = db.prepare("INSERT INTO mail_setup_probes (id,created,status) VALUES (?, '2026-12-21', 'PENDING')");
+  row.bind('external-fixture-a').execute();
+  row.bind('external-fixture-b').execute();
+  const smtp = fakeSmtp();
+  const setup = probeEnv(db);
+  const external = {...setup, MAIL_SETUP_EXTERNAL_ID:'external-fixture-b', MAIL_SETUP_EXTERNAL_RECIPIENT:'test@example.com'};
+  await sendSetupMailProbe(setup, {connect:smtp.connect});
+  await sendSetupMailProbe({...external, MAIL_SETUP_EXTERNAL_RECIPIENT:'orders@aeternuspublishing.com'}, {connect:smtp.connect});
+  await sendSetupMailProbe({...external, MAIL_SETUP_EXTERNAL_RECIPIENT:'test@example.com\r\nBcc: other@example.com'}, {connect:smtp.connect});
+  await sendSetupMailProbe({...external, PRODUCTION_DEPLOYMENT_VERIFIED:'true'}, {connect:smtp.connect});
+  assert.equal(smtp.sessions.length, 0);
+  await Promise.all([sendSetupMailProbe(external, {connect:smtp.connect}), sendSetupMailProbe(external, {connect:smtp.connect})]);
+  assert.equal(smtp.sessions.length, 1);
+  assert.ok(smtp.log.includes('RCPT TO:<test@example.com>'));
+  assert.match(smtp.log.find(line => line.startsWith('From:')), /Reply-To: <orders@aeternuspublishing\.com>\r\n/);
+  const records = (await db.prepare("SELECT status,smtp_code FROM mail_setup_probes ORDER BY id").all()).results;
+  assert.deepEqual(records.map(r => [r.status,r.smtp_code]), [['PENDING',null],['SENT',250]]);
+  db.close();
+});
