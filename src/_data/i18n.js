@@ -1736,3 +1736,61 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
     }
   ]
 });
+
+// JJH_001 DE, Nachtrag 21.12.2026 (Buchregister: KDP-Hardcover LIVE seit 03.11.2026, ASIN 367605122X;
+// Ingram-Taschenbuch LIVE seit 22.10.2026). Verlinkt wird nur die beobachtete Hardcover-ASIN.
+// Das E-Book ist freigegeben, aber nicht hochgeladen und steht deshalb nicht in der Liste.
+module.exports.seriesItems.find(series => series.slug === "blau").authors.push({
+  name: "James J. Hill",
+  slug: "james-j-hill",
+  landingUrl: { de: "/autoren/james-j-hill/", en: "https://aeternuspublishing.com/authors/james-j-hill/" },
+  bio: {
+    de: "James Jerome Hill trieb von Saint Paul aus die Great Northern Railway über die nördlichen Ebenen und die Rocky Mountains bis an den Puget Sound. Amerika nannte ihn den „Empire Builder“.",
+    en: "From Saint Paul, James Jerome Hill drove the Great Northern Railway across the northern plains and the Rocky Mountains to Puget Sound. America called him the Empire Builder."
+  },
+  books: [
+    {
+      cover: "cover-strassen-des-fortschritts-hill-de",
+      isbn: "978-3-67605-122-4",
+      isbns: { paperback: "978-3-67605-121-7", hardcover: "978-3-67605-122-4" },
+      asin: { hardcover: "367605122X" },
+      pricesEur: { paperback: "19,99", hardcover: "27,99" },
+      pages: 364,
+      amazonUrl: "https://www.amazon.de/dp/367605122X",
+      originalTitle: "Highways of Progress, 1910",
+      title: { de: "Straßen des Fortschritts (Übersetzt)", en: "Straßen des Fortschritts (German edition)" },
+      desc: {
+        de: "Die erste große Bewegung nach Westen ging über Pfade, Flüsse und Wagenstraßen. Die nächste legte Stahl über den Kontinent. Vollständige deutsche Übersetzung nach der Erstausgabe von 1910, mit elf neuen Tafeln.",
+        en: "The first great movement west went by trails, rivers and wagon roads. The next laid steel across the continent. Complete German translation of the 1910 first edition, with eleven new plates."
+      }
+    }
+  ]
+});
+
+// RK_S001 DE, Nachtrag 21.12.2026 (Buchregister: Kindle-E-Book LIVE seit 05.12.2026, ASIN B0HS4LBBCH).
+// Das farbige Ingram-Hardcover (978-3-67605-061-6) ist eingereicht und noch ohne Kaufweg.
+module.exports.seriesItems.find(series => series.slug === "bernstein").authors.push({
+  name: "Rudyard Kipling",
+  slug: "rudyard-kipling",
+  landingUrl: { de: "/autoren/rudyard-kipling/", en: "https://aeternuspublishing.com/authors/rudyard-kipling/" },
+  bio: {
+    de: "Joseph Rudyard Kipling schrieb die beiden Dschungelbücher 1894 und 1895 in Vermont, aus der Erinnerung an die Wälder Indiens. 1907 erhielt er den Nobelpreis für Literatur.",
+    en: "Joseph Rudyard Kipling wrote the two Jungle Books in Vermont in 1894 and 1895, from memories of the forests of India. In 1907 he received the Nobel Prize in Literature."
+  },
+  books: [
+    {
+      cover: "cover-dschungelbuch-kipling",
+      isbn: "978-3-67605-061-6",
+      isbns: { hardcover: "978-3-67605-061-6" },
+      asin: { ebook: "B0HS4LBBCH" },
+      pricesEur: { ebook: "10,99" },
+      pages: 378,
+      originalTitle: "The Jungle Book, 1894 · The Second Jungle Book, 1895",
+      title: { de: "Das Dschungelbuch (Illustriert)", en: "Das Dschungelbuch (German edition)" },
+      desc: {
+        de: "Beide Dschungelbücher in einem Band: alle fünfzehn Erzählungen, sämtliche Gedichte und Gesänge, Kiplings Vorrede von 1894, in neuer deutscher Übertragung und großformatig illustriert.",
+        en: "Both Jungle Books in one volume: all fifteen stories, every poem and song, and Kipling's preface of 1894, in a new German translation with large illustrations."
+      }
+    }
+  ]
+});

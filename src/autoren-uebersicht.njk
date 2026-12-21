@@ -1,15 +1,31 @@
 ---
 layout: editorial-base.njk
 title: "Autoren · AETERNUS Verlag"
-description: "Die Autoren des AETERNUS Verlags und ihre Werke."
+description: "Die Autoren des AETERNUS Verlags: Soldaten, Entdecker, Naturforscher, Erzähler und Zeugen ihrer Zeit, nach Reihen geordnet."
 lang: de
 permalink: /autoren/index.html
 ---
-<main id="main" class="shell catalogue-page">
-  <div class="catalogue-heading"><h1>Autoren</h1></div>
-  <ul class="author-index">
-    {% for author in authorsDe | sort(attribute="name") %}
-    <li><a href="/autoren/{{ author.slug }}/">{{ author.name | safe }}</a></li>
-    {% endfor %}
-  </ul>
+<link rel="stylesheet" href="/assets/css/autoren-index.css?v=20261221">
+<main id="main" class="shell catalogue-page ai-page">
+  <div class="catalogue-heading ai-head">
+    <h1>Autoren</h1>
+    <p>{{ autorenIndex.count }} Autoren des AETERNUS-Programms: Soldaten, Entdecker, Naturforscher, Erzähler und Zeugen ihrer Zeit.</p>
+  </div>
+  <nav class="ai-jump" aria-label="Nach Reihen springen">
+    {%- for g in autorenIndex.groups %}<a href="#reihe-{{ g.slug }}"><span class="series-dot" style="--series-color:{{ g.color }}"></span>{{ g.name }} <small>{{ g.authors.length }}</small></a>{% endfor %}
+  </nav>
+  {%- for g in autorenIndex.groups %}
+  <section class="ai-group" id="reihe-{{ g.slug }}" aria-labelledby="ai-{{ g.slug }}">
+    <h2 id="ai-{{ g.slug }}"><span class="series-dot" style="--series-color:{{ g.color }}"></span>{{ g.name }} <span class="ai-label">{{ g.label }}</span></h2>
+    <ul class="ai-grid">
+    {%- for a in g.authors %}
+      <li><a class="ai-card" href="{{ a.url }}">
+        <span class="ai-portrait">{% if a.portrait %}<img src="{{ a.portrait | thumb(320) }}" width="320" height="400" loading="lazy" decoding="async" alt="">{% else %}<span class="ai-monogram" aria-hidden="true">{{ a.monogram }}</span>{% endif %}</span>
+        <span class="ai-name">{{ a.name }}</span>
+        <span class="ai-meta">{{ a.dates }}{% if a.germanEditions %} · {{ a.germanEditions }} {% if a.germanEditions == 1 %}deutsche Ausgabe{% else %}deutsche Ausgaben{% endif %}{% elif a.englishEditions %} · englische Ausgabe{% endif %}</span>
+      </a></li>
+    {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
 </main>

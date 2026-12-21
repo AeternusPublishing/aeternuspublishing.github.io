@@ -1,0 +1,67 @@
+---
+layout: editorial-base.njk
+title: "Westwärts · Vom Atlantik zum Pazifik · AETERNUS Verlag"
+description: "Einen Kontinent durchqueren: durch die endlosen Wälder, die großen Ströme hinab, über Ebenen und Gebirge bis an den Pazifik. Die Bücher des Westens im AETERNUS Verlag."
+lang: de
+permalink: /westwaerts/index.html
+---
+{#- Deutsche Fassung des Themas „Westward“ (21.12.2026). Jede Sachangabe ist in
+    editorial/westward-panorama/SOURCES.md belegt; die Bilder sind dieselben wie auf
+    aeternuspublishing.com/collections/westward/. Verlinkt werden nur deutsche Ausgaben. -#}
+{%- set ww = [
+  { img: 'lakes', w: 1920, h: 1499, alt: 'Ein klarer Bergsee mit Tipis am Ufer und Reitern am Wasser, dahinter Schneegipfel', kicker: '1682', h2: 'Auf dem Wasser ins Herz des Kontinents', text: 'Der erste Weg nach Westen führte über das Wasser. Französische Händler und Missionare folgten dem Sankt-Lorenz-Strom zu den Großen Seen und von den Seen zum Mississippi. Am 9. April 1682 stand René-Robert Cavelier, Sieur de La Salle, an der Mündung des Stroms und nahm sein ganzes Becken für Ludwig XIV. in Besitz.', books: [] },
+  { img: 'portage', w: 1792, h: 1350, alt: 'Zwei Männer tragen ein Kanu und Packen über einen dunklen Waldpfad', kicker: '1775', h2: 'Über die Berge, in das Dunkel', text: '1775 schlugen Daniel Boone und ein Trupp Axtmänner einen Weg durch den Cumberland Gap nach Kentucky. Hinter ihnen kamen die Familien, das Vieh und die Wagen: ein ganzes Volk, das über die Berge in den Westen strömte. Die ersten Erzähler Amerikas fanden ihr Grauen nicht in Burgen, sondern im Wald: 1837 gab Robert Montgomery Bird Kentucky seinen Rächer, den Waldteufel.', books: ['der-waldteufel'] },
+  { img: 'rockies', w: 1920, h: 1536, alt: 'Ein Zug berittener Männer mit Packpferden durchquert einen Fluss in einem weiten Tal der Rocky Mountains', kicker: '1804 bis 1806', h2: 'Einen Kontinent durchqueren', text: '1803 kauften die Vereinigten Staaten Louisiana von Frankreich und verdoppelten ihr Gebiet. Thomas Jefferson schickte seinen Sekretär Meriwether Lewis und William Clark, um zu sehen, was er gekauft hatte. Am 14. Mai 1804 verließ ihr Corps of Discovery das Camp River Dubois am Mississippi; im November 1805 erreichte es, über die Ebenen und die Rocky Mountains, an der Mündung des Columbia den Pazifik. Theodore Roosevelt schrieb die Geschichte dieser Grenzwelt jenseits der Alleghenies.', books: ['die-eroberung-des-westens-band-i', 'die-eroberung-des-westens-band-ii', 'die-eroberung-des-westens-band-iii', 'die-eroberung-des-westens-band-iv'] },
+  { img: 'wagons', w: 1920, h: 1499, alt: 'Lange Züge von Planwagen ziehen über eine goldene Ebene, drei Männer schauen von einer Anhöhe zu', kicker: '1846', h2: 'Die großen Ebenen', text: 'In den 1840er Jahren rollten die Wagen nach Oregon, mehr als zweitausend Meilen vom Missouri entfernt. 1846 ritt ein junger Bostoner, Francis Parkman, den Trail hinaus, um bei den Oglala Lakota zu leben; sein Buch der Reise erschien 1849. 1869 überquerte die Eisenbahn den Kontinent, und die langen Züge aus Wagen, Vieh und Staub wurden Erinnerung. Die nächste Generation legte Stahl über das Land: James Jerome Hill führte die Great Northern Railway bis an den Puget Sound.', books: ['der-oregon-trail', 'strassen-des-fortschritts-uebersetzt'] },
+  { img: 'fort', w: 1920, h: 1536, alt: 'Reiter vor einem Pelzhandelsfort auf der offenen Ebene unter einem gewaltigen Gewitterhimmel', kicker: '1889', h2: 'Die verschwindenden Herden', text: 'Die Herden, die die Ebenen bedeckt hatten, wurden in wenigen Jahren zusammengeschossen. Am 1. Januar 1889 zählte William Temple Hornaday von der Smithsonian Institution noch 1.091 lebende Bisons in ganz Nordamerika, die gefangenen Tiere und die Herde im Yellowstone eingerechnet. Ernest Thompson Seton wuchs in diesen Jahren in Kanada auf und wurde zum Dichter der wilden Tiere: nicht als Jagdwild, sondern als Leben mit einer eigenen Geschichte.', books: ['wilde-tiere-die-ich-kannte', 'wahb-lebensgeschichte-eines-grizzlybaeren', 'monarch'] },
+  { img: 'canoe', w: 1792, h: 1300, alt: 'Ein Waldläufer paddelt ein Birkenrindenkanu über einen nebligen See unter dunklen Kiefern', kicker: '1884', h2: 'Die nördlichen Wälder', text: 'Als die Grenze verschwunden war, suchten die Menschen die Wildnis mit Absicht auf. William Henry Harrison Murray schickte 1869 die Städter in die Adirondacks; George Washington Sears lehrte sie 1884 in seinem Waldhandwerk, mit leichtem Gepäck zu reisen und mehr zu sehen. Seton gab einer ganzen Generation das Buch des Waldhandwerks in die Hand.', books: ['waldhandwerk', 'das-buch-des-waldhandwerks-und-der-indianerweisheit-band-i', 'das-buch-des-waldhandwerks-und-der-indianerweisheit-band-ii'] },
+  { img: 'post', w: 1200, h: 960, alt: 'Ein Boot kommt einen breiten Strom herab, vorbei an einem Handelsposten am Fuß roter Klippen', kicker: '1907', h2: 'Der hohe Norden', text: 'In Kanada führte der Weg nach Westen und Norden noch immer im Kanu. Über Tausende Meilen von Seen und Flüssen trugen die Pelzbrigaden den Handel in den Nordwesten. 1907 durchquerte Ernest Thompson Seton die arktischen Prärien, auf der Suche nach dem Karibu.', books: ['die-arktischen-praerien'] }
+] -%}
+<link rel="stylesheet" href="/assets/css/westwaerts.css?v=20261221">
+<main id="main" class="wwd">
+<section class="wwd-hero">
+  <img src="/assets/images/westward/hero-2400.webp" srcset="/assets/images/westward/hero-1200.webp 1200w, /assets/images/westward/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1495" fetchpriority="high" alt="Drei Trapper auf einer Anhöhe sehen einem Wagenzug nach, der unter einer gewaltigen Sommerwolke über die Ebene nach Westen zieht">
+  <div class="shell wwd-hero-in">
+    <p class="wwd-eyebrow">Vom Atlantik zum Pazifik</p>
+    <h1>Westwärts</h1>
+    <p class="wwd-lead">Einen Kontinent durchqueren: durch die endlosen Wälder, die großen Ströme hinab, über die Ebenen und die Gebirge bis an den Pazifik und in den hohen Norden. Die Geschichte des Westens, erzählt von denen, die den Weg gegangen sind.</p>
+    <p><a class="wwd-btn" href="#reise">Die Reise beginnen&nbsp;→</a></p>
+  </div>
+</section>
+<section class="shell wwd-intro">
+  <div>
+    <h2>Die Worte hinter dem Namen</h2>
+    <p>„Westward the course of empire takes its way“, nach Westen nimmt das Reich seinen Lauf: So schrieb George Berkeley, Bischof von Cloyne, in einem Gedicht über die Pflanzung von Kunst und Gelehrsamkeit in Amerika. 1861 machte Emanuel Gottlieb Leutze die Zeile zum Titel seines Wandbildes für das Kapitol der Vereinigten Staaten: Siedler, die den Kamm der Berge erreichen und hinaus in den Westen blicken.</p>
+  </div>
+  <div>
+    <h2>Die Grenze</h2>
+    <p>Drei Jahrhunderte lang wanderte der Saum der Besiedlung nach Westen, von den Wäldern am Atlantik bis an den Pazifik. 1890 meldete die Volkszählung, dass sich keine Grenzlinie mehr ziehen lasse. Drei Jahre später erklärte der Historiker Frederick Jackson Turner in Chicago, diese wandernde Grenze habe Amerika zu dem gemacht, was es war.</p>
+    <p class="wwd-note">Westwärts ist keine eigene Reihe. Es versammelt Bücher aus drei AETERNUS-Reihen: die Historiker und Erzähler der Reihe Anthrazit, die Waldläufer und Naturforscher der Reihe Bernstein und die Erbauer der Reihe Blau.</p>
+  </div>
+</section>
+<div id="reise">
+{%- for st in ww %}
+<section class="wwd-station{% if loop.index is even %} wwd-flip{% endif %}">
+  <figure class="wwd-pic"><img src="/assets/images/westward/{{ st.img }}-960.webp" srcset="/assets/images/westward/{{ st.img }}-960.webp 960w, /assets/images/westward/{{ st.img }}-{{ st.w }}.webp {{ st.w }}w" sizes="(max-width: 900px) 100vw, 60vw" width="{{ st.w }}" height="{{ st.h }}" loading="lazy" decoding="async" alt="{{ st.alt }}"></figure>
+  <div class="wwd-text">
+    <p class="wwd-kicker">{{ st.kicker }}</p>
+    <h2>{{ st.h2 }}</h2>
+    <p>{{ st.text }}</p>
+    {%- if st.books.length %}
+    <ul class="wwd-books">
+    {%- for id in st.books %}{% for b in catalogue.books %}{% if b.id == id %}
+      <li><a href="{{ b.url }}"><img src="/assets/images/{{ b.cover }}-fallback.jpg" width="400" height="600" loading="lazy" decoding="async" alt=""><span>{{ b.title }}</span><small>{{ b.author }}</small></a></li>
+    {%- endif %}{% endfor %}{% endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</section>
+{%- endfor %}
+</div>
+<section class="shell wwd-end">
+  <h2>Was bleibt</h2>
+  <p>Den Weg nach Westen bahnten Siedler, Soldaten, Händler und Landvermesser, und bezahlt haben ihn die Völker, die schon dort lebten, und die Tiere der Ebenen. Beides gehört zu dieser Geschichte, und die Bücher auf dieser Seite erzählen beides. Manche schrieben Männer, die dabei waren, manche Erzähler, die am Rand der Wälder aufwuchsen, manche Naturforscher, die sahen, was verloren ging. Wir drucken sie vollständig, mit den Bildern und Erläuterungen, die sie wieder nahe bringen.</p>
+  <p class="wwd-links"><a class="text-link" href="/buecher/">Alle Bücher →</a><a class="text-link" href="/reihen/gruen/">Die Grüne Reihe: The North American Theatre →</a><a class="text-link" href="https://aeternuspublishing.com/collections/westward/" lang="en">Westward in English ↗</a></p>
+  <p class="wwd-credit">Alle Landschaftsbilder dieser Seite wurden für den Verlag neu geschaffen.</p>
+</section>
+</main>
