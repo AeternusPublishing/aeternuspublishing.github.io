@@ -48,17 +48,8 @@ module.exports = {
     { img: 'roosevelt-color', w: 690, h: 960, name: 'Theodore Roosevelt', role: 'Colonel of the Rough Riders · President 1901–1909', text: 'He wrote the history of the naval war of 1812 at twenty-three and led a regiment up Kettle Hill at thirty-nine.', url: '/authors/theodore-roosevelt/' }
   ],
   credits: [
-    ['Battle of Gettysburg', 'Thure de Thulstrup, chromolithograph by L. Prang and Company, Boston, 1887. Library of Congress.'],
-    ['The Death of General Wolfe', 'Benjamin West, 1770. National Gallery of Canada, Ottawa.'],
-    ['Surrender of Lord Cornwallis', 'John Trumbull, 1820. United States Capitol, Washington.'],
-    ['American Progress', 'John Gast, 1872. Autry Museum of the American West, Los Angeles.'],
+    ['Scenes', 'Gettysburg, Quebec, Yorktown, the railroad across the prairie, the frigates of 1812, Mexico City, Shiloh, the Shenandoah Valley, the Southern Plains, the Texas Rangers and the San Juan Heights were newly produced for the publisher.'],
     ['Four Bears, Second Chief of the Mandan', 'George Catlin, 1832. Smithsonian American Art Museum, Washington.'],
-    ['The Constitution and the Guerriere', 'Thomas Birch, circa 1813.'],
-    ['General Scott’s Entrance into Mexico', 'Carl Nebel, 1851.'],
-    ['Sheridan’s Ride', 'After Thure de Thulstrup, 1886. Library of Congress.'],
-    ['Battle of Shiloh', 'Thure de Thulstrup, chromolithograph by L. Prang and Company, Boston, 1888. Library of Congress.'],
-    ['Cavalry Charge on the Southern Plains', 'Frederic Sackrider Remington, 1907. Metropolitan Museum of Art, New York.'],
-    ['Charge of the Rough Riders at San Juan Hill', 'Frederic Sackrider Remington, 1898. Library of Congress.'],
     ['George Washington', 'Gilbert Stuart, 1803. Clark Art Institute, Williamstown.'],
     ['Abraham Lincoln', 'Photograph by Alexander Gardner, Washington, 8 November 1863. Newly coloured.'],
     ['Frederick Douglass', 'Photograph, circa 1879. Newly coloured.'],
