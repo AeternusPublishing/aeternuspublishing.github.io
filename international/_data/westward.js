@@ -29,16 +29,7 @@ module.exports = {
     ['1931', 'The last frontier', 'Grey Owl publishes The Men of the Last Frontier.']
   ],
   credits: [
-    ['A wagon caravan on the plains', 'Newly produced for the publisher; the cover of The American Fur Trade of the Far West, Volume III.'],
-    ['La Salle Claiming Louisiana for France, 9 April 1682', 'George Catlin, 1847 to 1848. National Gallery of Art, Washington.'],
-    ['Scene from The Last of the Mohicans', 'Thomas Cole, 1827.'],
-    ['Daniel Boone Escorting Settlers through the Cumberland Gap', 'George Caleb Bingham, 1851 to 1852. Mildred Lane Kemper Art Museum, Washington University in St. Louis.'],
-    ['Landscape with Tree Trunks', 'Thomas Cole, 1828. Museum of Art, Rhode Island School of Design, Providence.'],
-    ['Lewis and Clark on the Lower Columbia', 'Charles Marion Russell, 1905. Amon Carter Museum of American Art, Fort Worth.'],
-    ['Emigrants Crossing the Plains, or The Oregon Trail', 'Albert Bierstadt, 1869. Butler Institute of American Art, Youngstown.'],
-    ['The Last of the Buffalo', 'Albert Bierstadt, 1888. National Gallery of Art, Washington.'],
-    ['The Guide', 'Winslow Homer, 1889. Portland Museum of Art, Maine.'],
-    ['Canoe Manned by Voyageurs Passing a Waterfall', 'Frances Anne Hopkins, 1869. Library and Archives Canada, Ottawa.'],
+    ['Landscapes', 'All landscape pictures on this page were newly produced for the publisher, in the cover work for Hiram Martin Chittenden, The American Fur Trade of the Far West; Ernest Thompson Seton, Woodcraft; and Grey Owl, The Men of the Last Frontier.'],
     ['Daniel Boone', 'Chester Harding, 1820. National Portrait Gallery, Smithsonian Institution, Washington.'],
     ['Meriwether Lewis and William Clark', 'Charles Willson Peale, about 1807 and 1810. Independence National Historical Park, Philadelphia.'],
     ['Author portraits', 'From the AETERNUS author pages; sources are given there.']

@@ -8,6 +8,38 @@ Retrieved 21 December 2026. All paintings are public domain (George Catlin: CC0,
   - `hero-1200.webp` sha256 `53a9ff4f0a4398753276fa7f1c15c6b7793198974b8561ae1d86a6a4d0ca31f4`
   - `hero-2400.webp` sha256 `35a57255788611c3f86be57f85e05ebfa77dd3f20e0d304d85bc49a23aacd5c2`
   - previously Leutze, Westward the Course of Empire Takes Its Way (mural study), Wikimedia Commons, raw sha256 `3f9768d397b5d9542798bc801e701c894d2dbf77f3bbc4f0bf7870b360f2429d`; replaced
+
+- Since 21 December 2026 (publisher's instruction: no paintings as page pictures; modern compositions, wide and epic) the nine paintings (La Salle, Mohicans, Boone, dead tree, Lewis and Clark, emigrants, buffalo, guide, voyageurs) are replaced by pictures newly produced for the publisher. Their earlier sources are kept below for the record.
+- **lakes**: `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/gross/001_E_x2.png` sha256 `ad7e812a7ff4734fb7599298ba345400f5b02c82dda63437a1995ffbf5dcd60e`
+  - `lakes-1920.webp` sha256 `9d7aa4d4c7c3317eea647f53273fed87a617be952b075b98a131dc9cb546ef01`
+  - `lakes-960.webp` sha256 `162cbe2e41fb6a53cf77e61cd148ff1ab67cfc34ff34adbddbc3e776a08d1a9f`
+- **camp**: `E:/AETERNUS/Arbeitsdaten/ETS011_UMSCHLAG_WILDNIS_20261207/MJ_C/ETS011_C_BAND_II_MJ_3906ddbd_2304x2048.png` sha256 `5255152deac29c7b4babc15b40d06211a66dc7766babc09f044392e34294a331`, crop [0, 200, 2304, 1900]
+  - `camp-1920.webp` sha256 `f78e242b888dcd76830d7f4b3fb52fb3c546bd7005d64fff0bda17fb09f89d74`
+  - `camp-960.webp` sha256 `f7161d567344b1f9579fe5e8f0ada17948a2c08eab8eab1818c541d1b53df4db`
+- **pass**: `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/mj/hmc_mj_trapper_c.png` sha256 `4c86e2ffb69889511fe37fe0fa6c0e20dd7f084dac692f45227fa4400f51dc27`
+  - `pass-1200.webp` sha256 `ac386ee32ed8c76d26f2ed0ff86fedfa360933aafcab1e756b25e708cb755e27`
+  - `pass-960.webp` sha256 `e7d662d84fee8846c9e1453e06cbdd2d254f60ec1e0d1ab3daff8249123dd9b2`
+- **portage**: `C:/AETERNUS/02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/ASB_GREY_OWL_BELANEY/02_WERKE/AB_001_MEN_OF_THE_LAST_FRONTIER_1931/07_UMSCHLAG_EN/01_MOTIVENTWURF_MJ_20261008/AB001_MJ_C3_PORTAGE_UPSCALE_87bc3b59-63b8-4376-bb34-431eb1e85bd5.png` sha256 `76c97c6557321ffaec031ac15c27a4a5bb5c370a124493ee2c80516013f4e9da`, crop [0, 1000, 1792, 2350]
+  - `portage-1792.webp` sha256 `287cbe2c1cd309833e78651e8137e8004dcba04f7802cdd368b42420c3679d0c`
+  - `portage-960.webp` sha256 `73f8180a9eabf4b2881d3d0689c4f649f0ff7f66dc849c25fdce1dc0019d177b`
+- **rockies**: `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/gross/mj_trapper_b_x4.png` sha256 `2fe13eb49015b2d5f90a12d50e7de2bb0febec4aecb8f784a3d733868a538345`
+  - `rockies-1920.webp` sha256 `7214d9097af9f37e24f7044e8dfb53e11b266e58a6e04fd361e89b68c28ed2c3`
+  - `rockies-960.webp` sha256 `97676508750de20c0c5a1e06cde9ca442db04c305f6a1cba14f503453e601867`
+- **wagons**: `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/gross/001_F_x2.png` sha256 `3c4a5e901155cf911c83e0f5660cc1ae6b9cfa10d61da704f38395890b089903`
+  - `wagons-1920.webp` sha256 `fb4ec6bf8dfab122067007a72f7fa11ac0fcfc88f149bac3ccff1e63c8ba64b9`
+  - `wagons-960.webp` sha256 `1db2d37c8c416cc810869e550914ce3eeab26cbaafe93fb4d985979e26a56419`
+- **fort**: `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/gross/mj_union_a_x4.png` sha256 `692e54c4115ac2cbda452efd669818a89fd556a44977bc1bc694971300174536`
+  - `fort-1920.webp` sha256 `ab023fbe2d0ae13ce98ca754bc6d8752969b3d8cf0133277cf581a6ca5744fb3`
+  - `fort-960.webp` sha256 `ad3a380c7868dc1dd7da8f0a4443c7630d9f99f226989d460fc26363b468887f`
+- **canoe**: `C:/AETERNUS/02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/ASB_GREY_OWL_BELANEY/02_WERKE/AB_001_MEN_OF_THE_LAST_FRONTIER_1931/07_UMSCHLAG_EN/01_MOTIVENTWURF_MJ_20261008/AB001_MJ_B2_KANU_UPSCALE_08ef694c-3bb9-4682-994a-fc04a4bb4408.png` sha256 `85b146e09fc6738f9e46569a2cb076308c5be1b530c28f8e57a32118547e5979`, crop [0, 1050, 1792, 2350]
+  - `canoe-1792.webp` sha256 `38ec7323b2fc3d7a665d1005eda3089c936cfc67e8970ee51f7635b14dd04060`
+  - `canoe-960.webp` sha256 `9ea54f6f15f5ebce06570abfc8dcbcb7730ac2dd3d86cc110991a0f080287002`
+- **post**: `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/mj/hmc_mj_union_c.png` sha256 `d616c2c54ec87975e9957b19b048744886e19d42d4dc5e75e98584bd7f84cbb8`
+  - `post-1200.webp` sha256 `d26b40c2dc468ab4c01e914a4856aefea51f122fec8ab9d1e1f3451953153be4`
+  - `post-960.webp` sha256 `0b37bfd3668df98894fa0a18cd8a55ce10bded647a2f9eb3a14920b1dca5234e`
+
+### Replaced paintings (record)
+
 - **mohicans**: Thomas Cole - Scene from “The Last of the Mohicans” (1827).jpg · https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Scene_from_%E2%80%9CThe_Last_of_the_Mohicans%E2%80%9D_(1827).jpg · licence Public domain · raw sha256 `244fae68f4fa06fe8c969df278e097b9be81f87b299b98bac972f2d718a0190b`
   - `mohicans-1920.webp` sha256 `a2a0d3857a11a64f7ab4503c4a82dc1250346fede4ab0f34c0a68de6bd6a7e80`
   - `mohicans-960.webp` sha256 `17c5c8f81cf89932857495f37f4280b4d797c6c315d68ea55a291e56ac2a41a0`
@@ -42,7 +74,7 @@ Retrieved 21 December 2026. All paintings are public domain (George Catlin: CC0,
 - **clark**: William Clark-Charles Willson Peale.jpg · https://commons.wikimedia.org/wiki/File:William_Clark-Charles_Willson_Peale.jpg · licence Public domain · raw sha256 `a21bc4caee6c7c7b1b933cf07bd30b49c22fda2e6ead9efe139e3741a1bdf9ca`
   - `clark-800.webp` sha256 `628c3a1c777418045751bdd3f162f7ae3f049bcf144dd65f3035279a699bc33a`
 
-Crops: La Salle (Catlin) trimmed to the painted field without frame or mount; William Clark trimmed inside the painted oval.
+Former crops: La Salle (Catlin) trimmed to the painted field without frame or mount; William Clark trimmed inside the painted oval.
 
 ## Facts
 
