@@ -39,7 +39,7 @@
     "PRIVACY_URL": "https://aeternuspublishing.com/privacy/",
     "ACCESS_ALLOWED_EMAILS": "kontakt@aeternus-verlag.de",
     "ACCESS_ISSUER": "https://quiet-meadow-ff04.cloudflareaccess.com",
-    "ACCESS_AUDIENCE": "SET_AFTER_ACCESS_APPLICATION_FOR_ADMIN",
+    "ACCESS_AUDIENCE": "68a3889c8da7f090dc20322edced1569cf4b2b10a0eba7657ef4b8d76d4068e0",
     "LULU_ACCOUNT_CURRENCY": "EUR",
     "FX_BUFFER_BPS": "500",
     "MIN_MARGIN_CENTS": "100",
