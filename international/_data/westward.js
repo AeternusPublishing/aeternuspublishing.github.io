@@ -29,7 +29,7 @@ module.exports = {
     ['1931', 'The last frontier', 'Grey Owl publishes The Men of the Last Frontier.']
   ],
   credits: [
-    ['Westward the Course of Empire Takes Its Way', 'Emanuel Gottlieb Leutze, study for the mural in the United States Capitol, 1861. Smithsonian American Art Museum, Washington.'],
+    ['A wagon caravan on the plains', 'Newly produced for the publisher; the cover of The American Fur Trade of the Far West, Volume III.'],
     ['La Salle Claiming Louisiana for France, 9 April 1682', 'George Catlin, 1847 to 1848. National Gallery of Art, Washington.'],
     ['Scene from The Last of the Mohicans', 'Thomas Cole, 1827.'],
     ['Daniel Boone Escorting Settlers through the Cumberland Gap', 'George Caleb Bingham, 1851 to 1852. Mildred Lane Kemper Art Museum, Washington University in St. Louis.'],

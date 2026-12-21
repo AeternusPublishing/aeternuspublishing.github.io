@@ -4,9 +4,10 @@ Retrieved 21 December 2026. All paintings are public domain (George Catlin: CC0,
 
 ## Pictures
 
-- **hero**: Emanuel Gottlieb Leutze - Westward the Course of Empire Takes Its Way (mural study, U.S. Capitol) - Google Art Project.jpg · https://commons.wikimedia.org/wiki/File:Emanuel_Gottlieb_Leutze_-_Westward_the_Course_of_Empire_Takes_Its_Way_(mural_study,_U.S._Capitol)_-_Google_Art_Project.jpg · licence Public domain · raw sha256 `3f9768d397b5d9542798bc801e701c894d2dbf77f3bbc4f0bf7870b360f2429d`
-  - `hero-1200.webp` sha256 `5c156fb33a0fdc6bb618df0556188216d718eb00154fa205b512202ca5cc1d9b`
-  - `hero-2400.webp` sha256 `1cf509a7cae1bf7bbc88a7645d33135cf3ed3651c2ea688187d0723d797d6673`
+- **hero** (since 21 December 2026, publisher's instruction: website pictures as modern compositions or sharp real photographs, not paintings): cover motif of HMC_001 Volume III, wagon caravan on the plains, newly produced for the publisher (decision_hmc001_umschlag_endgueltig_fort_union_fassung_a_trapperzug_karawane_20261219) · raw `E:/AETERNUS/Arbeitsdaten/HMC_UMSCHLAG_SCHAUPLAETZE_20261219/gross/mj_santafe_b_x4.png` sha256 `bc90cd925f3e47f20f0278958b775142403b0402529bc70f2606a14a6ed1cfa0`, cropped 4800 x 2990 from y 520
+  - `hero-1200.webp` sha256 `53a9ff4f0a4398753276fa7f1c15c6b7793198974b8561ae1d86a6a4d0ca31f4`
+  - `hero-2400.webp` sha256 `35a57255788611c3f86be57f85e05ebfa77dd3f20e0d304d85bc49a23aacd5c2`
+  - previously Leutze, Westward the Course of Empire Takes Its Way (mural study), Wikimedia Commons, raw sha256 `3f9768d397b5d9542798bc801e701c894d2dbf77f3bbc4f0bf7870b360f2429d`; replaced
 - **mohicans**: Thomas Cole - Scene from “The Last of the Mohicans” (1827).jpg · https://commons.wikimedia.org/wiki/File:Thomas_Cole_-_Scene_from_%E2%80%9CThe_Last_of_the_Mohicans%E2%80%9D_(1827).jpg · licence Public domain · raw sha256 `244fae68f4fa06fe8c969df278e097b9be81f87b299b98bac972f2d718a0190b`
   - `mohicans-1920.webp` sha256 `a2a0d3857a11a64f7ab4503c4a82dc1250346fede4ab0f34c0a68de6bd6a7e80`
   - `mohicans-960.webp` sha256 `17c5c8f81cf89932857495f37f4280b4d797c6c315d68ea55a291e56ac2a41a0`
@@ -41,7 +42,7 @@ Retrieved 21 December 2026. All paintings are public domain (George Catlin: CC0,
 - **clark**: William Clark-Charles Willson Peale.jpg · https://commons.wikimedia.org/wiki/File:William_Clark-Charles_Willson_Peale.jpg · licence Public domain · raw sha256 `a21bc4caee6c7c7b1b933cf07bd30b49c22fda2e6ead9efe139e3741a1bdf9ca`
   - `clark-800.webp` sha256 `628c3a1c777418045751bdd3f162f7ae3f049bcf144dd65f3035279a699bc33a`
 
-Crops: hero (Leutze study) and La Salle (Catlin) trimmed to the painted field without frame or mount; William Clark trimmed inside the painted oval.
+Crops: La Salle (Catlin) trimmed to the painted field without frame or mount; William Clark trimmed inside the painted oval.
 
 ## Facts
 
