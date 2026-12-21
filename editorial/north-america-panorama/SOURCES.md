@@ -44,8 +44,43 @@ Working record for `/collections/green-series/north-american-theatre/`. Compiled
 | Washington commissioned 19 June 1775, resigned 23 December 1783 | guides.loc.gov |
 
 The map shows North America in 1861 on modern borders (Natural Earth 1:50m admin-0, admin-1 and lakes). It is simplified and says so.
+| Yorktown 19 October 1781: the British column marched out along the Hampton road between the American and French lines | nps.gov/parkhistory/online_books/hh/14/hh14b7.htm; nps.gov/york/learn/historyculture/siegetimeline.htm (21 December 2026) |
+| Constitution and Guerriere 19 August 1812: Guerriere dismasted; Constitution earned the name Old Ironsides | history.navy.mil (USS Constitution, brief history); nps.gov/articles/old-ironsides.htm (21 December 2026) |
+| Scott’s entry into the central plaza of Mexico City, 14 September 1847 | collections.library.yale.edu/catalog/2016147 (Baillie lithograph, 1848); history.com, 14 September (21 December 2026) |
+| Sheridan’s Shenandoah Valley campaign, autumn 1864 | nps.gov/cebe (Cedar Creek and Belle Grove) |
 
 ## Pictures
+
+### Since 21 December 2026: scenes newly produced for the publisher
+
+Publisher’s instruction of 21 December 2026: no paintings as page pictures; modern compositions or sharp real photographs, wide and epic. The paintings listed below are replaced and kept here for the record only. Portraits of real persons stay. Each scene was made in Midjourney (version 9, raw) for the publisher on 21 December 2026; raw files in `E:/AETERNUS/Arbeitsdaten/WEB_MJ_ARCHIV_20261221/voll/`.
+
+- **hero**: Gettysburg, 3 July 1863 (4x enlargement of grid job f718a7a9, image 2) · job `bea767d6-b69e-4bce-85d4-9775fab8d3ad` image 0 · raw sha256 `d4b2f692b2af9a99631e3d836c44426a141a3b5b9d144b1573519db0e50a7c40`
+  - `hero-2400.webp` sha256 `abbcfee90d9702192b0cb78c6471adee8034894621ebf9fcc3f8d3026e53a539`
+  - `hero-1200.webp` sha256 `9c38468d0d3b3498eb37425ec6db734d65035861d22bc1f4c3da4ee21cbe225d`
+- **quebec**: Plains of Abraham, 13 September 1759 · job `467929f8-b923-4373-b0c2-6e1985faa329` image 1 · raw sha256 `5df221a592580a8e819e960fdf2db6872886389eacdf70b450783a6eead50d6e`
+  - `quebec-1920.webp` sha256 `e4e865698aabfc406ab2b3ca47cc78bb85453b8ec745a402389c1f148f85b211`
+  - `quebec-960.webp` sha256 `0248638655e66e953934615724e4aa65b4c7a9e661e6d580010d6aae70c8f695`
+- **yorktown**: Yorktown, 19 October 1781 · job `81f642a5-0d7c-4de1-bd4a-df7a14c755f9` image 1 · raw sha256 `cecf48c6fc67ca3a8d8e031a7954a72966fac702b8473c897790bc1c56afbd49`
+  - `yorktown-1920.webp` sha256 `2ec613c182afed1f0a78b2f6e4f4d530d881dd71cf1792509434f99d2590c13f`
+  - `yorktown-960.webp` sha256 `5b6bf2e47084e141b4e5bf0e874e41661dd0269ad728b622e0a0742e5e365acd`
+- **railroad**: Railroad across the prairie, 1869 · job `b00d7261-5f41-4c2c-904c-604b93d7162f` image 1 · raw sha256 `b96717a77a03bfdebf37b6d496f17bf2ae98f6c1ae88dccc86d34c7c396e4bbe`
+  - `railroad-1920.webp` sha256 `13c97764439159d96686ff608e3c4ed3a0c8377ed09fcee46e12485bae51991f`
+  - `railroad-960.webp` sha256 `0260abc4c7ff1dec64b9a9083be18ac7d17538415d487fe4d781a6ed6b9d5375`
+- **mexico**: Mexico City, 14 September 1847 · job `5e9a8f42-89da-4a64-b413-fa4b6d8e1c64` image 1 · raw sha256 `f6b20b3772f025c488d6a0db11aecfa27ea54b06fa4f8feef8d0ed5a34e0903f`
+  - `mexico-1920.webp` sha256 `f3a8c86a57182a67ffb6dd3e8c3e80f651bc9071b477aced0b157968d37fe867`
+  - `mexico-960.webp` sha256 `4c9d4eed0aa7c058866a81fcf88643bc1164a378d945843505362acd69fd64df`
+- **shiloh**: Shiloh, April 1862 · job `5666f16c-d5bb-48f2-89d6-c18e0e3e4273` image 2 · raw sha256 `ff319708cc5ff178e60f2847a61a3c8fcf2d39877f334926af04f56e25e3fc03`
+  - `shiloh-1920.webp` sha256 `a16d6bf1497ae0bb43eebdccb358e68794fa3fa4cdfead77dd04cdaeaa26d58b`
+  - `shiloh-960.webp` sha256 `707cc2d1a201aedace462e6a949c6df2744716b28c542a590d145d7ed3c8f305`
+- **plains**: Cavalry on the Southern Plains, 1874 · job `5727b050-a286-47b0-838a-b0a5f7ab69aa` image 1 · raw sha256 `edf32f9dd5988ee7485516f673b7ab4168a17fe79cff59a6f65103365338cc83`
+  - `plains-1920.webp` sha256 `f5166200322adf8d6bf63a172cebbc615bd129eab529ea67d6d9d207d7ac8a72`
+  - `plains-960.webp` sha256 `a6691000a042e8a81eccb665e1a00f9ba3ab1f37689d237cbc3e337386b87224`
+- **sanjuan**: San Juan Heights, 1 July 1898 · job `e314d6ea-a43a-4fe7-8a47-50924f88c6bd` image 0 · raw sha256 `92c3fa8c751abb1691d6385657b48e40065b764a12f37e7f753c8b4e91cbe398`
+  - `sanjuan-1564.webp` sha256 `849041edc80f52a8a3a4c897b2ed81186b1e3e3d3fddedfc6a2c0a80a9affee7`
+  - `sanjuan-960.webp` sha256 `51935229cc38aea4520d08274d5ab71d8a63cc763d8021e26f57371c16b1342b`
+
+### Earlier sources (replaced paintings, for the record)
 
 All public domain. Downloaded from Wikimedia Commons; the page names the holding institution, never Wikimedia.
 

@@ -6,7 +6,7 @@
   <p class="gl-intro">{{ site.seriesIntroductions[s.id] }}</p>
 </div></header>
 <nav class="gl-doors" aria-label="Lines of the Green Series">{% for line in collections.lines %}{% if line.collections.length %}
-  <a class="gl-door" href="#{{ line.id }}"><img src="/assets/images/empire/{% if line.id == 'to-command-and-to-conquer' %}hero-1200{% else %}sheridan-1920{% endif %}.webp" width="1200" height="712" alt=""{% if loop.first %} fetchpriority="high"{% endif %}><span class="gl-door-in"><span class="em-eyebrow">{{ line.kicker }}</span><strong>{{ line.title }}</strong><span>{{ line.tagline }}</span><em>{{ line.collections.length }} subseries</em></span></a>{% endif %}{% endfor %}
+  <a class="gl-door" href="#{{ line.id }}"><img src="/assets/images/{% if line.id == 'to-command-and-to-conquer' %}empire/hero-1200{% else %}north-america/hero-1200{% endif %}.webp" width="1200" height="712" alt=""{% if loop.first %} fetchpriority="high"{% endif %}><span class="gl-door-in"><span class="em-eyebrow">{{ line.kicker }}</span><strong>{{ line.title }}</strong><span>{{ line.tagline }}</span><em>{{ line.collections.length }} subseries</em></span></a>{% endif %}{% endfor %}
 </nav>
 <h2 class="gl-sr">Lines and collections</h2>
 {% for line in collections.lines %}{% if line.collections.length %}

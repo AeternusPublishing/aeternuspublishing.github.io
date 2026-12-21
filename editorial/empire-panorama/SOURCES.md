@@ -28,8 +28,61 @@ Working record for `/collections/green-series/to-command-and-to-conquer/`. Compi
 | Commonwealth: 56 countries, 2.8 billion people | thecommonwealth.org |
 
 The map shows the Empire in 1921 on modern borders (Natural Earth). It is simplified and says so.
+| Charter of the East India Company, 31 December 1600 | bl.uk (India Office Records: East India Company) |
+| Plassey, 23 June 1757: Clive’s force of about 3,000 held a mango grove | nam.ac.uk (Battle of Plassey) |
+| First Parliament of Australia opened in the Royal Exhibition Building, Melbourne, 9 May 1901 | peo.gov.au; aph.gov.au |
+| Anzac landing at dawn, 25 April 1915 | awm.gov.au |
 
 ## Pictures
+
+### Since 21 December 2026: scenes newly produced for the publisher
+
+Publisher’s instruction of 21 December 2026: no paintings as page pictures; modern compositions or sharp real photographs, wide and epic. The paintings listed below are replaced and kept here for the record only. Portraits of real persons stay. Each scene was made in Midjourney (version 9, raw) for the publisher on 21 December 2026; raw files in `E:/AETERNUS/Arbeitsdaten/WEB_MJ_ARCHIV_20261221/voll/`.
+
+- **hero**: Rorke’s Drift at dusk, 22 January 1879 (4x enlargement of grid job 2bc59b7e, image 0) · job `8583c26e-5ef1-4944-ae98-0d12f7271083` image 0 · raw sha256 `fc88281809edf0029bfe2741288731c01be635f60f985afc39e0ca1fd5637e20`
+  - `hero-2400.webp` sha256 `e2328bc37f49b93e9e13722554b048539dba79ff36cf9e202f4fae8a871c9f95`
+  - `hero-1200.webp` sha256 `3168217a2b713f792b81a9d85b1c2c39968ad4e6a131f67d434cb6302ba932ae`
+- **indiamen**: East India Company fleet under sail · job `91694f36-7b56-42b6-a853-63b32e5e5bec` image 2 · raw sha256 `9afa1625e5a35a457be8473d6a8261ef36f04e90c7c3af2b9763be1352dae2cd`
+  - `indiamen-1920.webp` sha256 `101508bafed20483305b272a902d0a03537e777f39474a4e182328dacd1a0830`
+  - `indiamen-960.webp` sha256 `ca483ae36be5cdbfb3c2d647472ee8ddef541686e11d3109412a80ecf010b3aa`
+- **plassey**: Plassey, 23 June 1757 · job `d1827821-554d-47a7-82b4-575afc3c16cf` image 2 · raw sha256 `3017158203c17c4174b4ad43f486dc6e9f014adc19f2a1690a975dde71372fe1`
+  - `plassey-1920.webp` sha256 `eb6f73fd7173d614d6dcad9c7b87d810163216f07b47991ca8d29f3f3bbed9f0`
+  - `plassey-960.webp` sha256 `e68c3515b4183f121d6c1811c5dd69ff89b4ca292fdc2e880df2f8ba62eb507e`
+- **durbar**: State entry, Delhi, December 1902 · job `59dec93a-6074-4e73-a171-aaa3e598087b` image 1 · raw sha256 `c25992fa298c3daee160a8c4aebbbe1112bcdd1e8d8a7d2003ba1f6dd4255138`
+  - `durbar-1200.webp` sha256 `c53959c215d91447d78e4c8421cab7e4ab1102655e5565f6add14700335b124d`
+  - `durbar-800.webp` sha256 `4b919c37dafa15eca0acbbdbaf9eab71fb7838c0ee44775b87222d947cae35a0`
+- **retreat**: Retreat from Kabul, January 1842 · job `e05d7370-79a4-47f5-b1e0-75680588df61` image 0 · raw sha256 `157feea52d30f7a5e230518659aa8c5352b89f29bc4ed88f5ac172d787f7e9e3`
+  - `retreat-1920.webp` sha256 `a470f8e6b89adc01cc50c7430112f96b96e7f042733017c6e7350ec5c6b177c3`
+  - `retreat-960.webp` sha256 `4ee2e9c6b39bd64b37bde28cc1a7a3d31f4a471d6cabadd0ef6bdaa5028fdfbd`
+- **sydney**: Sydney Cove, 26 January 1788 · job `5641ebd2-bd77-42ae-a960-affb28849102` image 2 · raw sha256 `53bf84cdfaee303b61b3fed94cde3323b49df7fe47f7baddc901e52b91593824`
+  - `sydney-1920.webp` sha256 `c915c8e12e854b58ab9b5ce0cf69cd47fe767afcbe537d6f1c0da5279d0b3776`
+  - `sydney-960.webp` sha256 `1fd776a7b1ac201f0178d88581bb2ee75067f5397d6ca4fe37aeccdae3d81872`
+- **parliament**: Royal Exhibition Building, Melbourne, 9 May 1901 · job `3e3641b9-e73d-4a4a-be60-c05f80c8e03a` image 1 · raw sha256 `a33bc9bcd70cadf185a2e5e365a1fcd6f631f1bacfe9f1d2f14baf3b580d0dbc`
+  - `parliament-1200.webp` sha256 `8ee70e464475abd06b677bd975bec41cc57d5c139541869184553bbaf6111e4c`
+  - `parliament-800.webp` sha256 `c0481d2db2fc65a29de22bfe67e137a571500e4082c7408bfce40d1da0946fe7`
+- **anzac**: Anzac Cove, 25 April 1915 · job `62d58636-9c43-4a6f-b4c2-44cf19e05920` image 1 · raw sha256 `6deb50ac031005ff2fe5920a8eb0b842434b4cfa3d868d7aeb7969b4a2b02936`
+  - `anzac-1920.webp` sha256 `7811d36e4cfef36d38044a0e85ae5856b3ba318eb1c36459f628d436c04279a5`
+  - `anzac-960.webp` sha256 `8e043c419e6fc6f72aed1bf4885286c124bc7a318fd3be7df726e4558d718610`
+- **samarkand**: Registan, Samarkand (tile Geostrategic Works) · job `08f432ae-3151-43f2-85de-384928516822` image 0 · raw sha256 `13f565b96b3d091c81a10183d91c20978fdd414b6aa3afcbc9082a2bca380508`
+  - `samarkand-1920.webp` sha256 `58d8897f59c7d046c07cf2944d3ebc69b97349dd7f458f617da2a52cbef9292d`
+  - `samarkand-960.webp` sha256 `36837d89327d72928b10b2068d4a6b45089278d9b40e13a0043a14b265d671c4`
+- **lancers**: Omdurman, 2 September 1898 (tile Imperial Campaigns) · job `aa61092e-a07d-4a1c-bd48-38ea61ffe019` image 2 · raw sha256 `eb36c71f5e96eac319b8e2f99fd1a87e63a398c2da11f7b4cf07c304e0be2869`
+  - `lancers-1200.webp` sha256 `506bb23fdeb0062862d4f4e80345d08fc60bf48383a329282e298f14f509a8e7`
+  - `lancers-800.webp` sha256 `5e0b3deb4af0eaa3b37cab99953ef5c487cce636227799c521efee6b82ccee6f`
+- **kangchenjunga**: Kangchenjunga from Darjeeling (tile Imperial Expeditions) · job `c57615bb-1a88-47f1-9cd3-d47ca56c5ec6` image 0 · raw sha256 `3bed2b230b65d6adb3fe3845fed485b1ab27cf7744adca4db8f121d63bd4ab93`
+  - `kangchenjunga-1920.webp` sha256 `1b6a476f902c2e9acbdd985b9438bca5b75297ea4e5915910b8033028f0923bb`
+  - `kangchenjunga-960.webp` sha256 `1efe642a059bb27809d920c60d1e5f0a5cb469ee81c4557d287f52a3c069d117`
+- **rangers**: Texas Rangers, West Texas (tile Frontier and Rangers) · job `8fffa990-bd1a-45a2-a1a8-867666197b96` image 1 · raw sha256 `51f9d210fa866095be82fae39ab9865ec3c43c1aec5f98a5150e6e601fc31bc5`
+  - `rangers-1920.webp` sha256 `d847692686e5824154a914d15e8da0ffdbfa15155514b680c90d6a9cfceb79b9`
+  - `rangers-960.webp` sha256 `43bfa5fa251268c24a24d7b169d658f7198c0def0b21c9104711b33006f197bb`
+- **constitution**: Constitution and Guerriere, 19 August 1812 (also North America page) · job `48d91434-62a4-4f4b-ac57-0d7adbb4ed21` image 1 · raw sha256 `b25a923bfc6602dfae0915e1d79463316801b14923da531c0d0dd30dbf8213ed`
+  - `constitution-1920.webp` sha256 `d4e98f96de74fc75448e0087bd4a2677adc48503fcb67e329ce5dcb059e54cdc`
+  - `constitution-960.webp` sha256 `0bcdb17cb4974e26b96cfdbfffe22614b665f179be9f6ccafa5f15c795abebeb`
+- **shenandoah**: Union cavalry, Shenandoah Valley, 1864 (also North America page) · job `5d09d021-b831-4c1f-b74c-798a561fd6de` image 3 · raw sha256 `d657d81fb1f0f497160263fa57db2beb0d5289744eb3c6d5c8e1bf062f0b6b1a`
+  - `shenandoah-1920.webp` sha256 `e20846a2f9721dd2b1f856cad940b87182fc9cc94487002bc42833cbb01eba1d`
+  - `shenandoah-960.webp` sha256 `cb69047fb04806b9541421735f685375d2fc7df04c4e4cd95b09d978f292082d`
+
+### Earlier sources (replaced paintings, for the record)
 
 | File | Artist | Date | Licence stated | Page | sha256 of the source file |
 |---|---|---|---|---|---|
