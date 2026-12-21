@@ -22,7 +22,7 @@
     "LIVE_COUNTRIES": "",
     "LIVE_PILOT_ONLY": "true",
     "AUTO_FULFILLMENT": "false",
-    "MAIL_READY": "false",
+    "MAIL_READY": "true",
     // Mail: Google Workspace SMTP, login kontakt@ with app password (secret SMTP_PASSWORD);
     // customers only see the anglo shop address orders@aeternuspublishing.com (Workspace domain alias, "send as").
     "SMTP_HOST": "smtp.gmail.com",
