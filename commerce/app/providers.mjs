@@ -65,6 +65,8 @@ export function providers(env, fetcher = fetch) {
     checkout(order, origin) {
       return stripe('checkout/sessions', {
         mode:'payment', client_reference_id:order.id, customer_email:order.data.email,
+        // The US pilot quotes, charges and reconciles the same amount in USD.
+        ...(env.LIVE_PILOT_ONLY === 'true' ? {'adaptive_pricing[enabled]':'false'} : {}),
         'metadata[order_id]':order.id, 'payment_intent_data[metadata][order_id]':order.id,
         'line_items[0][price_data][currency]':order.data.currency.toLowerCase(),
         'line_items[0][price_data][unit_amount]':String(order.data.total),
