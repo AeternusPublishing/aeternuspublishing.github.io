@@ -1,0 +1,17 @@
+/* Grüne Reihe: zwei Bildtüren für die Linien (21.12.2026) */
+.gl-doors{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:8px 0 18px}
+.gl-door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:520px;overflow:hidden;isolation:isolate;background:#101a14;color:#fbf4e2}
+.gl-door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+.gl-door:hover img{transform:scale(1.03)}
+.gl-door:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,16,12,0) 0%,rgba(10,16,12,.35) 38%,rgba(10,16,12,.9) 100%)}
+.gl-door-in{padding:28px 28px 26px}
+.gl-door-sub{margin:0;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#f2dfae}
+.gl-door h3{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.05;margin:6px 0 10px;color:#fbf4e2}
+.gl-door p{margin:0 0 14px;line-height:1.5;max-width:42ch}
+.gl-door ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid rgba(242,223,174,.35);columns:2;column-gap:20px}
+.gl-door li{break-inside:avoid;margin:0 0 6px;font-size:.95rem}
+.gl-door li a{color:#fbf4e2;text-decoration:underline;text-decoration-color:rgba(242,223,174,.5);text-underline-offset:3px}
+.gl-door li a:hover{color:#f2dfae}
+.gl-door li span{opacity:.7;font-size:.8rem;white-space:nowrap}
+.gl-more{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 28px}
+@media (max-width:900px){.gl-doors{grid-template-columns:1fr}.gl-door{min-height:460px}.gl-door ul{columns:1}}

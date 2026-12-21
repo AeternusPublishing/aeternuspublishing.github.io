@@ -12026,6 +12026,128 @@
         "date": "20261221",
         "reason": "Website reconciliation against the Buchregister: edition LIVE or released without a book page. Front cover cut from the hash-bound print or e-book cover of the released package. Signed claude_code K3."
       }
+    },
+    {
+      "site": "de",
+      "id": "strassen-des-fortschritts-uebersetzt",
+      "url": "/buecher/strassen-des-fortschritts-uebersetzt/",
+      "title": "Straßen des Fortschritts (Übersetzt)",
+      "language": "de",
+      "primary_isbn13": "9783676051224",
+      "front_url": "/assets/images/cover-strassen-des-fortschritts-hill-de-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-strassen-des-fortschritts-hill-de.webp",
+          "sha256": "60b523c6ea039c1e26dd8867425f19a66a3e17cfc388ea46bb0347caeb718bcb"
+        },
+        {
+          "path": "src/assets/images/cover-strassen-des-fortschritts-hill-de-fallback.jpg",
+          "sha256": "a009c458ae9e6fa7f0692fedbd7c3c7d0ac0ca6b68ba07ff947251c0fbfa42dd"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Taschenbuch",
+          "productform": "taschenbuch",
+          "isbn13": "9783676051217",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_id": "JJH_001",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "isbn13": "978-3-67605-121-7",
+              "plattform": "INGRAM",
+              "status": "LIVE",
+              "version": "INGRAM_EPROOF_FREIGABE_20261022"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676051224",
+          "tokens": [
+            "367605122X"
+          ],
+          "register_evidence": [
+            {
+              "werk_id": "JJH_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "isbn13": "978-3-67605-122-4",
+              "plattform": "KDP",
+              "isbn10": "367605122X",
+              "asin": "367605122X",
+              "status": "LIVE",
+              "version": "V8_20261021_LIVE_20261103"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package": "KDP HC_362_20261018_V5",
+        "file": "BUILD/89e5d744/cover.pdf (Vorderseite, Beschnitt)",
+        "note": "Vorderseite am Bild geprüft 21.12.2026: Titel, Autor, Ausgabe"
+      }
+    },
+    {
+      "site": "de",
+      "id": "das-dschungelbuch-illustriert",
+      "url": "/buecher/das-dschungelbuch-illustriert/",
+      "title": "Das Dschungelbuch (Illustriert)",
+      "language": "de",
+      "primary_isbn13": "9783676050616",
+      "front_url": "/assets/images/cover-dschungelbuch-kipling-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-dschungelbuch-kipling.webp",
+          "sha256": "fac1a2eab35cb2c8c8a28a25d9d3205c8ebbb6f01725507b859f12b4a7083ea3"
+        },
+        {
+          "path": "src/assets/images/cover-dschungelbuch-kipling-fallback.jpg",
+          "sha256": "92327a0bfc610e37c01514055380fd0cc5d7b70911ab1efaa6fc4a1aaf2ee969"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": null,
+          "tokens": [
+            "B0HS4LBBCH"
+          ],
+          "register_evidence": [
+            {
+              "werk_id": "RK_S001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "isbn13": null,
+              "plattform": "KDP",
+              "asin": "B0HS4LBBCH",
+              "status": "LIVE",
+              "version": "V20261118_EINGEREICHT_20261118T092904Z_LIVE_K1_20261205"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676050616",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_id": "RK_S001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "isbn13": "9783676050616",
+              "plattform": "INGRAM",
+              "status": "EINGEREICHT",
+              "version": "V20261118_EINGEREICHT_20261118T071019Z"
+            }
+          ]
+        }
+      ]
     }
   ],
   "additional_pages": [

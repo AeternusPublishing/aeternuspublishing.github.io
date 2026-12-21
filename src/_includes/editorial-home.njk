@@ -1,10 +1,11 @@
 <main id="main">
 <link rel="stylesheet" href="/assets/css/shelf.css">
-<section class="compact-hero">
-  <img src="/assets/editorial/hero-library-800.webp" width="800" height="450" alt="" fetchpriority="high">
+<link rel="stylesheet" href="/assets/css/home-feature.css?v=20261221-de">
+<section class="compact-hero home-hero-de">
+  <img src="{{ '/assets/images/hero-library.jpg' | thumb(1600) }}" width="1600" height="900" alt="" fetchpriority="high">
   <div class="shell">
     <h1>Literatur, die bleibt.</h1>
-    <p>Klassiker und historische Stimmen in sorgfältig erarbeiteten Ausgaben.</p>
+    <p>Stimmen aus einer anderen Zeit, Bücher für die unsere: Klassiker und historische Zeugnisse in sorgfältig erarbeiteten Ausgaben.</p>
     <a class="button gold-button" href="/buecher/">Bücher entdecken →</a>
   </div>
 </section>
@@ -19,6 +20,15 @@
   {% endfor %}
   </div>
 </section>
+<section class="home-feature" aria-labelledby="home-westwaerts">
+  <img class="home-feature-img" src="/assets/images/westward/hero-2400.webp" srcset="/assets/images/westward/hero-1200.webp 1200w, /assets/images/westward/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1495" loading="lazy" decoding="async" alt="Drei Trapper auf einer Anhöhe sehen einem Wagenzug nach, der unter einer gewaltigen Sommerwolke über die Ebene nach Westen zieht">
+  <div class="shell home-feature-in">
+    <p class="home-feature-eyebrow">Vom Atlantik zum Pazifik</p>
+    <h2 id="home-westwaerts">Westwärts</h2>
+    <p class="home-feature-lead">Einen Kontinent durchqueren: durch die endlosen Wälder, die großen Ströme hinab, über Ebenen und Gebirge bis an den Pazifik. Die Geschichte des Westens, erzählt von denen, die den Weg gegangen sind.</p>
+    <p><a class="home-feature-btn" href="/westwaerts/">Die Reise beginnen&nbsp;→</a></p>
+  </div>
+</section>
 <section class="shell compact-section" id="aktuelle-ausgaben">
   <h2>Neu im Programm</h2>
   <div class="compact-grid">
@@ -31,20 +41,31 @@
     </article>
   {% endfor %}
   </div>
+  <p class="home-more"><a class="text-link" href="/buecher/">Alle {{ catalogue.books.length }} Ausgaben →</a></p>
+</section>
+<section class="home-feature" aria-labelledby="home-gruen">
+  <img class="home-feature-img home-feature-img-empire" src="/assets/images/empire/hero-2400.webp" srcset="/assets/images/empire/hero-1200.webp 1200w, /assets/images/empire/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1424" loading="lazy" decoding="async" alt="Rorke’s Drift in der Abenddämmerung des 22. Januar 1879: die Missionsstation brennt unter dem Hügel, während die Regimenter der Zulu heranrücken">
+  <div class="shell home-feature-in">
+    <p class="home-feature-eyebrow">Die Grüne Reihe · To Command and to Conquer</p>
+    <h2 id="home-gruen">Feldzüge und Grenzräume</h2>
+    <p class="home-feature-lead">Von den Pässen Afghanistans bis an den Nil, von der Goldküste bis ins ewige Eis: die Feldzüge, Expeditionen und Grenzkriege des Empire, erzählt von denen, die dabei waren.</p>
+    <p><a class="home-feature-btn" href="/reihen/gruen/">Zur Grünen Reihe&nbsp;→</a></p>
+  </div>
 </section>
 <section class="shell compact-section">
   <h2>Autoren</h2>
-  <ul class="compact-authors">
-  {% for author in catalogue.books | newest | shelfAuthors %}
-    <li><a href="{{ author.url }}">{{ author.name | safe }}</a></li>
-  {% endfor %}
-    <li><a href="/autoren/">Alle Autoren →</a></li>
+  <ul class="home-portraits">
+  {%- for slug in ['ernest-thompson-seton', 'theodore-roosevelt', 'robert-baden-powell', 'rudyard-kipling', 'francis-parkman', 'james-j-hill', 'felix-salten', 'johanna-spyri'] %}
+    {%- set world = slug | authorWorld('de') %}
+    <li><a href="/autoren/{{ slug }}/">{% if world.portrait %}<img src="{{ world.portrait.file | thumb(320) }}" width="320" height="400" loading="lazy" decoding="async" alt="">{% endif %}<span>{{ world.name }}</span><small>{{ world.dates }}</small></a></li>
+  {%- endfor %}
   </ul>
+  <p class="home-more"><a class="text-link" href="/autoren/">Alle Autoren →</a></p>
 </section>
 <section class="shell compact-section" id="anspruch">
   <h2>Wie wir arbeiten</h2>
   <p>Jede Ausgabe beginnt bei der Originalquelle. Wo die Ausgabe es verlangt, erschließen wir historische Sprache für heutige Leser. Bilder und Erläuterungen helfen, die Werke aus ihrer Zeit zu verstehen.</p>
-  <p><a class="text-link" href="/verlag/">Über den Verlag →</a> · <a class="text-link" href="/kosmos/">Geografische Weltkarte →</a></p>
+  <p><a class="text-link" href="/verlag/">Über den Verlag →</a> · <a class="text-link" href="/westwaerts/">Westwärts →</a> · <a class="text-link" href="/kosmos/">Geografische Weltkarte →</a></p>
   <p><a href="{{ catalogue.spotlight.url }}#leseprobe">Eine erste Leseprobe →</a></p>
 </section>
 </main>

@@ -1528,7 +1528,7 @@ module.exports.push({
   "dates": "1865–1936",
   "seriesClass": "series-amber",
   "preview": true,
-  "previewBanner": "Druckdaten abgeschlossen · Veröffentlichung in Vorbereitung",
+  "previewBanner": "Als E-Book lieferbar · farbiges Hardcover in Vorbereitung",
   "sampleLabel": "Zur Ausgabe",
   "portrait": {
     "file": "portrait-kipling",
@@ -1574,8 +1574,8 @@ module.exports.push({
   "facts": [
     ["Reihe", "Bernsteinlinie · Säule V"],
     ["Textgrundlage", "<i>The Jungle Book</i> (1894) und <i>The Second Jungle Book</i> (1895)"],
-    ["Ausgabe", "376 Seiten · Frontispiz, großformatige Bildtafeln und historisches Autorenporträt"],
-    ["ISBN", "Paperback 978-3-67605-043-2 · Hardcover 978-3-67605-044-9"]
+    ["Ausgabe", "378 Seiten · Frontispiz, großformatige Bildtafeln und historisches Autorenporträt"],
+    ["Lieferbar", "E-Book (Kindle) · farbiges Hardcover 978-3-67605-061-6 in Vorbereitung"]
   ],
   "worksKicker": "Im Programm",
   "worksTitle": "Das Dschungelbuch",
@@ -1584,14 +1584,14 @@ module.exports.push({
   "books": [
     {
       "cover": { "img": "cover-dschungelbuch-kipling" },
-      "meta": "Illustrierte Gesamtausgabe · 1894/1895 · 376 Seiten",
+      "meta": "Illustrierte Gesamtausgabe · 1894/1895 · 378 Seiten",
       "title": "Das Dschungelbuch",
       "subtitle": "Illustrierte Gesamtausgabe",
       "modal": {
-        "metadata": "AETERNUS Verlag · 376 Seiten · Paperback und Hardcover",
+        "metadata": "AETERNUS Verlag · 378 Seiten · E-Book, farbiges Hardcover in Vorbereitung",
         "summary": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat bestehen ihre je eigene Prüfung um Leben, Zugehörigkeit und Schicksal.",
         "sample": "Vollständig neu ins Deutsche übertragen: alle fünfzehn Erzählungen, Gedichte, Lieder und Gesänge sowie Kiplings Vorrede von 1894 und die abweichenden Passagen der amerikanischen Parallelausgabe.",
-        "status": "Druckdaten abgeschlossen · Bestelllinks folgen nach Freischaltung"
+        "status": "Als E-Book lieferbar"
       }
     }
   ]

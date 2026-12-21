@@ -1,0 +1,19 @@
+/* Autorenübersicht mit Porträts (21.12.2026) */
+.ai-head p{max-width:52ch;font-size:1.1rem;line-height:1.6;margin:.4rem 0 0}
+.ai-jump{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 10px;margin:24px 0 8px;padding:12px 0;background:rgb(248,241,227);border-bottom:1px solid rgba(31,28,23,.14)}
+.ai-jump a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid rgba(31,28,23,.2);border-radius:999px;font-size:.85rem;letter-spacing:.06em;text-decoration:none;color:inherit}
+.ai-jump a:hover,.ai-jump a:focus-visible{border-color:currentColor}
+.ai-jump small{opacity:.6}
+.ai-group{padding-top:36px;scroll-margin-top:72px}
+.ai-group h2{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 12px;font-size:clamp(1.5rem,2.6vw,2rem);margin:0 0 20px}
+.ai-label{font-family:var(--font-sans,system-ui);font-size:.95rem;letter-spacing:0;opacity:.7}
+.ai-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:26px 20px;list-style:none;margin:0;padding:0}
+.ai-card{display:block;color:inherit;text-decoration:none}
+.ai-portrait{display:block;aspect-ratio:4/5;overflow:hidden;background:#e6dcc6}
+.ai-portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform .25s ease}
+.ai-card:hover img,.ai-card:focus-visible img{transform:scale(1.04)}
+.ai-monogram{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-family:'Fraunces',Georgia,serif;font-size:2.6rem;letter-spacing:.06em;color:#8a6a24;background:linear-gradient(160deg,#efe6d2,#ddd0b3)}
+.ai-name{display:block;margin-top:10px;font-family:'Fraunces',Georgia,serif;font-size:1.02rem;line-height:1.25}
+.ai-meta{display:block;margin-top:3px;font-size:.8rem;line-height:1.35;opacity:.7}
+.ai-page{padding-bottom:72px}
+@media (max-width:600px){.ai-grid{grid-template-columns:repeat(2,1fr);gap:20px 14px}.ai-jump{position:static}}
