@@ -20,6 +20,7 @@
     "MODE": "production",
     "PRODUCTION_DEPLOYMENT_VERIFIED": "false",
     "LIVE_COUNTRIES": "",
+    "LIVE_PILOT_ONLY": "true",
     "AUTO_FULFILLMENT": "false",
     "MAIL_READY": "false",
     // Mail: Google Workspace SMTP, login kontakt@ with app password (secret SMTP_PASSWORD);

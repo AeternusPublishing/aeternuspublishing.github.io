@@ -1,6 +1,6 @@
 // Lulu request shapes: https://api.lulu.com/api-docs/openapi-specs/openapi_public.yml
 // MODE=sandbox: Stripe test keys and api.sandbox.lulu.com only.
-// MODE=production: Stripe live keys (sk_live_/rk_live_) and api.lulu.com only. Keys never mix across modes.
+// MODE=production: restricted Stripe live keys and api.lulu.com only. Keys never mix across modes.
 import {luluAssetUrl} from './print-assets.mjs';
 export function cents(value) {
   if (!/^\d+(\.\d{1,2})?$/.test(String(value))) throw new Error('Invalid monetary amount');
@@ -16,7 +16,7 @@ async function checked(response) {
 export function providers(env, fetcher = fetch) {
   if (!['sandbox','production'].includes(env.MODE)) throw new Error('Sandbox or production provider mode required');
   const live = env.MODE === 'production';
-  const keyMatches = key => live ? /^(sk|rk)_live_/.test(key || '') : (key || '').startsWith('sk_test_');
+  const keyMatches = key => live ? (key || '').startsWith('rk_live_') : (key || '').startsWith('sk_test_');
   const keyMessage = live ? 'Stripe live key required' : 'Stripe test key required';
   if (env.STRIPE_KEY && !keyMatches(env.STRIPE_KEY)) throw new Error(keyMessage);
   const lulu = live ? 'https://api.lulu.com' : 'https://api.sandbox.lulu.com';

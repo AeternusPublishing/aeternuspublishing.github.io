@@ -1,5 +1,6 @@
 import catalog from './catalog.json' with {type:'json'};
 import readiness from './readiness.json' with {type:'json'};
+import releasePlan from './release-plan.json' with {type:'json'};
 import {providers} from './providers.mjs';
 import {productFindings} from './product-check.mjs';
 import {renderMessage} from './messages.mjs';
@@ -37,10 +38,13 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   if (live) for (const name of ['SELLER_NAME','SELLER_ADDRESS','OPERATOR_EMAIL','TERMS_URL','WITHDRAWAL_URL'])
     assert(typeof env[name] === 'string' && env[name].trim(), `Production configuration missing: ${name}`, 503);
   const provider = suppliedProvider || (!simulation ? providers(env) : null);
-  const keyPattern = live ? /^(sk|rk)_live_/ : /^sk_test_/;
+  const keyPattern = live ? /^rk_live_/ : /^sk_test_/;
   const sessionPrefix = live ? 'cs_live_' : 'cs_test_';
-  // Markets are opened one by one by the publisher (LIVE_COUNTRIES); building production opens nothing.
-  const openMarkets = () => live ? String(env.LIVE_COUNTRIES || '').split(',').map(x => x.trim().toUpperCase()).filter(x => readiness.countries[x]) : Object.keys(readiness.countries);
+  const pilot = live && env.LIVE_PILOT_ONLY === 'true';
+  const offeredItems = pilot ? suppliedCatalog.items.filter(item => releasePlan.pilot_skus.includes(item.sku)) : suppliedCatalog.items;
+  // The pilot requires both a released plan and the publisher's matching market setting.
+  const openMarkets = () => live ? String(env.LIVE_COUNTRIES || '').split(',').map(x => x.trim().toUpperCase())
+    .filter(x => readiness.countries[x] && (!pilot || (releasePlan.live_enabled && x === releasePlan.pilot_market))) : Object.keys(readiness.countries);
   const counted = ['PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION','SHIPPED','DELIVERED','REFUND_PENDING'];
   // Sales limits per market (tax thresholds): SALES_LIMIT_<CC> gross cents in market currency over a rolling 365 days,
   // optional SALES_LIMIT_COUNT_<CC>. For US the limit applies per state (economic nexus).
@@ -93,7 +97,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     const seen = new Set();
     const items = body.items.map(line => {
       assert(!seen.has(line.sku), 'Duplicate cart line'); seen.add(line.sku);
-      const book = suppliedCatalog.items.find(i => i.sku === line.sku);
+      const book = offeredItems.find(i => i.sku === line.sku);
       assert(book && Number.isInteger(line.quantity) && line.quantity >= 1 && line.quantity <= 10, 'Invalid product or quantity');
       if (!simulation) {
         assert(productFindings(book,currency).length===0,'Product print evidence or approval missing',409);
@@ -240,6 +244,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     return {request_id:id,received:true};
   }
   async function refund(order, body) {
+    assert(!live,'Production refunds are handled in the Stripe dashboard',409);
     assert(Number.isInteger(body.amount) && body.amount > 0 && body.amount <= order.data.total-order.refunded,'Refund exceeds remaining payment',409);
     assert(['PAID','REFUNDED'].includes(order.status),'Printing has begun or payment is unconfirmed; resolve manually',409);
     assert(/^[a-zA-Z0-9_-]{8,80}$/.test(body.request_id || ''),'Stable refund request id required');
@@ -286,7 +291,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
         assert(safeEqual(request.headers.get('Authorization') || '',`Bearer ${env.ADMIN_TOKEN}`),'Administrative login required',401);
       }
       if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,readiness.countries[c]])),
-        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null}:null,items:catalog.items.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
+        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
       if (path === '/api/quote' && request.method === 'POST') return json(await quote(await request.json()),201);
       if (path === '/api/webhooks/stripe' && request.method === 'POST') {
         assert(!simulation,'External webhooks disabled in simulation',403);
