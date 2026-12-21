@@ -119,6 +119,7 @@ test('sales limit per US state warns once at 80 % and stops new orders before th
 
 test('providers: production uses api.lulu.com and live keys only; sandbox never accepts live keys',async()=>{
   assert.throws(()=>providers({MODE:'production',STRIPE_KEY:'sk_test_fixture'}),/live key/);
+  assert.throws(()=>providers({MODE:'production',STRIPE_KEY:'sk_live_fixture'}),/live key/);
   assert.throws(()=>providers({MODE:'sandbox',STRIPE_KEY:'rk_live_fixture'}),/test key/);
   const urls=[];
   const client=providers({MODE:'production',STRIPE_KEY:'rk_live_fixture',LULU_CLIENT_KEY:'k',LULU_CLIENT_SECRET:'s',LULU_ACCOUNT_CURRENCY:'EUR'},async url=>{
@@ -129,6 +130,34 @@ test('providers: production uses api.lulu.com and live keys only; sandbox never 
   const result=await client.quote([{pages:200,package:'p',quantity:1}],{country_code:'US',state_code:'NY'},'USD','MAIL');
   assert.deepEqual([result.cost_cents,result.cost_currency],[725,'EUR']);
   assert.ok(urls.every(u=>new URL(u).origin==='https://api.lulu.com'));
+});
+
+test('US pilot exposes only its two books and cannot open before a released pilot plan', async () => {
+  const db = database();
+  const calls = [];
+  const svc = createService(productionEnv({DB:db,LIVE_PILOT_ONLY:'true',LIVE_COUNTRIES:'US,CA'}),stub(calls));
+  const response = await call(svc,'/api/catalog');
+  const productList = await response.json();
+  assert.deepEqual(productList.items.map(item => [item.sku,item.prices.USD]).sort(),
+    [['CBB_001_EN_HC',2749],['CBB_001_EN_PB',1899]]);
+  assert.equal(productList.live_enabled,false);
+  assert.deepEqual(productList.countries,{});
+  await assert.rejects(() => svc.quote(order()), /Direct sales are not open/);
+  assert.deepEqual(calls,[]);
+  db.close();
+});
+
+test('a live refund leaves the captured order unchanged for manual Stripe handling', async () => {
+  const {service:svc,db} = service();
+  const q = await payFor(svc,usAddress());
+  const before = await svc.get(q.id);
+  await assert.rejects(() => svc.refund(before,{amount:100,request_id:'manual-live-refund'}),
+    /Stripe dashboard/);
+  const after = await svc.get(q.id);
+  assert.equal(after.status,'PAID');
+  assert.equal(after.refunded,0);
+  assert.deepEqual((await db.prepare("SELECT id FROM requests WHERE order_id=?").bind(q.id).all()).results,[]);
+  db.close();
 });
 
 test('production worker: shop public, administration behind Access, nothing before provisioning',async()=>{
