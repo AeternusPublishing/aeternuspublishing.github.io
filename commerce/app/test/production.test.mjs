@@ -160,6 +160,19 @@ test('a live refund leaves the captured order unchanged for manual Stripe handli
   db.close();
 });
 
+test('US pilot fixes the charge to its quoted currency regardless of Stripe settings', async () => {
+  for (const [mode, key] of [['production','rk_live_fixture'], ['sandbox','sk_test_fixture']]) {
+    const client = providers({MODE:mode, STRIPE_KEY:key, LIVE_PILOT_ONLY:'true'}, async (url, request) => {
+      assert.equal(url, 'https://api.stripe.com/v1/checkout/sessions');
+      assert.equal(request.body.get('adaptive_pricing[enabled]'), 'false');
+      assert.equal(request.body.get('line_items[0][price_data][currency]'), 'usd');
+      assert.equal(request.body.get('line_items[0][price_data][unit_amount]'), '2498');
+      return Response.json({id:'checkout-fixture'});
+    });
+    await client.checkout({id:'pilot-fixture', data:{email:'reader@example.invalid', currency:'USD', total:2498, language:'en'}}, origin);
+  }
+});
+
 test('production worker: shop public, administration behind Access, nothing before provisioning',async()=>{
   const {default:worker}=await import('../worker.mjs');
   const env={...productionEnv(),ACCESS_AUDIENCE:'aud',ACCESS_ISSUER:'https://test.cloudflareaccess.com',ACCESS_ALLOWED_EMAILS:'operator@example.invalid',
