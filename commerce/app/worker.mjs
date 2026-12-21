@@ -1,6 +1,6 @@
 import {createService} from './service.mjs';
 import {verifyAccess} from './access.mjs';
-import {sendOutbox} from './mailer.mjs';
+import {sendOutbox, sendSetupMailProbe} from './mailer.mjs';
 import {servePrintAsset} from './print-assets.mjs';
 // The sandbox is private. Provider-specific routes check their signatures before any data access.
 // production: the shop and its customer API are public; /admin and /api/admin stay behind Access and the admin token.
@@ -13,6 +13,7 @@ export default {
     if((sandboxReady || productionReady) && env.AUTO_FULFILLMENT==='true')ctx.waitUntil(createService(env).processQueue());
     // Queued messages go out on every run once mail is configured (MAIL_READY + SMTP secret).
     if(sandboxReady || productionReady)ctx.waitUntil(sendOutbox(env).catch(()=>null));
+    if(env.MODE==='production' && !productionReady)ctx.waitUntil(sendSetupMailProbe(env));
   },
   async fetch(request,env) {
     const live = env.MODE === 'production';

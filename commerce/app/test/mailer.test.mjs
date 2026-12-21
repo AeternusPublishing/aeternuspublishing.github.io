@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {database} from '../local-db.mjs';
-import {buildMessage, sendOutbox} from '../mailer.mjs';
+import {buildMessage, sendOutbox, sendSetupMailProbe} from '../mailer.mjs';
 
 const env = db => ({DB: db, MAIL_READY: 'true', SMTP_USER: 'kontakt@aeternus-verlag.de', SMTP_PASSWORD: 'app-password',
   MAIL_FROM: 'AETERNUS <orders@aeternuspublishing.com>', CUSTOMER_EMAIL: 'orders@aeternuspublishing.com'});
@@ -93,4 +93,40 @@ test('refused login stops the run after the first message', async () => {
   const result = await sendOutbox(env(db), {connect: fakeSmtp({authCode: 535}).connect});
   assert.deepEqual(result, {sent: 0, failed: 1});
   assert.deepEqual(await statuses(db), ['RETRY_1', 'PREVIEW', 'PREVIEW']);
+});
+
+const probeEnv = db => ({...env(db), MODE:'production', PRODUCTION_DEPLOYMENT_VERIFIED:'false', LIVE_COUNTRIES:'',
+  AUTO_FULFILLMENT:'false', MAIL_READY:'false', SMTP_HOST:'smtp.gmail.com', SMTP_PORT:'465', SMTP_PASSWORD:'abcd efgh ijkl mnop'});
+
+test('one marked setup probe sends only to the publisher alias and leaves customer outbox closed', async () => {
+  const db = database(); queue(db, 1);
+  db.prepare("INSERT INTO mail_setup_probes (id,created,status) VALUES ('probe1','2026-12-21','PENDING')").execute();
+  const smtp = fakeSmtp();
+  const setup = probeEnv(db);
+  await sendSetupMailProbe({...setup, LIVE_COUNTRIES:'US'}, {connect:smtp.connect});
+  await sendSetupMailProbe({...setup, CUSTOMER_EMAIL:'elsewhere@example.com'}, {connect:smtp.connect});
+  assert.equal(smtp.sessions.length, 0);
+  await Promise.all([sendSetupMailProbe(setup, {connect:smtp.connect}), sendSetupMailProbe(setup, {connect:smtp.connect})]);
+  await sendSetupMailProbe(setup, {connect:smtp.connect});
+  assert.equal(smtp.sessions.length, 1);
+  assert.ok(smtp.log.includes('RCPT TO:<orders@aeternuspublishing.com>'));
+  assert.ok(smtp.log.includes(btoa('abcdefghijklmnop')));
+  assert.match(smtp.log.find(line => line.startsWith('From:')),
+    /Reply-To: <orders@aeternuspublishing\.com>\r\n/);
+  assert.deepEqual(await statuses(db), ['PREVIEW']);
+  assert.equal((await db.prepare("SELECT status FROM mail_setup_probes WHERE id='probe1'").first()).status, 'SENT');
+  db.close();
+});
+
+test('failed setup authentication is recorded by SMTP code and never retried automatically', async () => {
+  const db = database();
+  db.prepare("INSERT INTO mail_setup_probes (id,created,status) VALUES ('probe1','2026-12-21','PENDING')").execute();
+  const smtp = fakeSmtp({authCode:535});
+  await sendSetupMailProbe(probeEnv(db), {connect:smtp.connect});
+  await sendSetupMailProbe(probeEnv(db), {connect:smtp.connect});
+  const row = await db.prepare("SELECT status,smtp_code FROM mail_setup_probes WHERE id='probe1'").first();
+  assert.equal(row.status, 'FAILED');
+  assert.equal(row.smtp_code, 535);
+  assert.equal(smtp.sessions.length, 1);
+  db.close();
 });
