@@ -349,6 +349,15 @@ englishBooks.push(require('./ets011-en-band1-20261210.json'));
     brandOnly: true, books: [], portrait: {modern: false}, editionStatus: world.editionStatus,
     editorialDraft: false, preparationNote: en.bridge});
 }
+// ATM_001: Mahan author page (QR target of the hardcover); the edition follows with its release.
+{
+  const world = require('../editorial/author-worlds/authors/alfred-thayer-mahan.json');
+  const en = world.locales.en;
+  authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
+    intro: en.intro, metaDescription: en.description, eyebrow: 'AETERNUS',
+    brandOnly: true, books: [], portrait: {modern: false}, editionStatus: world.editionStatus,
+    editorialDraft: false, preparationNote: en.bridge});
+}
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
 
