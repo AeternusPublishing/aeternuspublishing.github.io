@@ -59,11 +59,19 @@ export async function openSmtp(env, connect = defaultConnect) {
     if (!expected.includes(answer.code)) throw Object.assign(new Error(`SMTP ${answer.code}`), {code: answer.code});
     return answer;
   }
-  await command(null, [220]);
-  await command(`EHLO ${env.SMTP_HELO || 'shop.aeternuspublishing.com'}`, [250]);
-  await command('AUTH LOGIN', [334]);
-  await command(b64(env.SMTP_USER), [334]);
-  await command(b64(env.SMTP_PASSWORD), [235]);
+  try {
+    await command(null, [220]);
+    await command(`EHLO ${env.SMTP_HELO || 'shop.aeternuspublishing.com'}`, [250]);
+    await command('AUTH LOGIN', [334]);
+    await command(b64(env.SMTP_USER), [334]);
+    const password = (env.SMTP_HOST || 'smtp.gmail.com') === 'smtp.gmail.com'
+      ? env.SMTP_PASSWORD.replace(/^([a-z]{4}) ([a-z]{4}) ([a-z]{4}) ([a-z]{4})$/i, '$1$2$3$4')
+      : env.SMTP_PASSWORD;
+    await command(b64(password), [235]);
+  } catch (error) {
+    try { await socket.close(); } catch {}
+    throw error;
+  }
   return {
     async send(message, from, to) {
       await command(`MAIL FROM:<${addressOf(from)}>`, [250]);
@@ -80,6 +88,40 @@ export async function openSmtp(env, connect = defaultConnect) {
 
 export function mailConfigured(env) {
   return env.MAIL_READY === 'true' && Boolean(env.SMTP_USER && env.SMTP_PASSWORD && env.MAIL_FROM);
+}
+
+export async function sendSetupMailProbe(env, {connect} = {}) {
+  const inbox = 'orders@aeternuspublishing.com';
+  if (env.MODE !== 'production' || env.PRODUCTION_DEPLOYMENT_VERIFIED !== 'false' ||
+      env.LIVE_COUNTRIES !== '' || env.AUTO_FULFILLMENT !== 'false' || env.MAIL_READY !== 'false' ||
+      env.CUSTOMER_EMAIL !== inbox || addressOf(env.MAIL_FROM || '') !== inbox ||
+      env.SMTP_HOST !== 'smtp.gmail.com' || env.SMTP_PORT !== '465' ||
+      env.SMTP_USER !== 'kontakt@aeternus-verlag.de' || !env.SMTP_PASSWORD) return;
+
+  const probe = await env.DB.prepare("SELECT id FROM mail_setup_probes WHERE status='PENDING' ORDER BY created LIMIT 1").first();
+  if (!probe) return;
+  const claim = await env.DB.prepare("UPDATE mail_setup_probes SET status='SENDING' WHERE id=? AND status='PENDING'").bind(probe.id).run();
+  if (claim.meta.changes !== 1) return;
+
+  let session;
+  let status = 'SENT';
+  let smtpCode = null;
+  try {
+    session = await openSmtp(env, connect);
+    const message = buildMessage({from: env.MAIL_FROM, to: inbox, replyTo: inbox,
+      subject: `AETERNUS Webshop - SMTP-Probe ${probe.id}`,
+      text: 'Interne Versandprobe des geschlossenen Verlags-Webshops.'});
+    await session.send(message, env.MAIL_FROM, inbox);
+  } catch (error) {
+    status = 'FAILED';
+    if (Number.isInteger(error.code) && error.code >= 400 && error.code <= 599) smtpCode = error.code;
+  }
+  try {
+    await env.DB.prepare('UPDATE mail_setup_probes SET status=?,smtp_code=?,finished=? WHERE id=?')
+      .bind(status, smtpCode, new Date().toISOString(), probe.id).run();
+  } finally {
+    if (session) await session.close();
+  }
 }
 
 export async function sendOutbox(env, {connect, limit = 20} = {}) {
