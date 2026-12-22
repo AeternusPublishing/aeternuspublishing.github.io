@@ -1,0 +1,259 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "watkin-tench",
+  "name": "Watkin Tench",
+  "dates": "1758/59–1833",
+  "depth": "compact",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "ADB",
+      "title": "Australian Dictionary of Biography · Tench, Watkin (1758–1833)",
+      "url": "https://adb.anu.edu.au/biography/tench-watkin-2719",
+      "note": "Birth at Chester, Marine service, the First Fleet, the explorations, later career and death.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "GUTENBERG",
+      "title": "Watkin Tench, A Narrative of the Expedition to Botany Bay (1789) and A Complete Account of the Settlement at Port Jackson (1793), Project Gutenberg Australia",
+      "url": "https://gutenberg.net.au/ebooks12/1204171h.html",
+      "note": "The two narratives; the dates of residence and the preface of 1793.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "NMMC",
+      "title": "National Museum of the Royal Navy · Watkin Tench: officer of marines and author",
+      "url": "https://nmmc.co.uk/2026/07/watkin-tench-officer-of-marines-and-author/",
+      "note": "Service at sea, captivity in 1794 and the command at Plymouth.",
+      "checked": "2026-12-22"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Born at Chester between May 1758 and May 1759, son of Fisher Tench, dancing master and keeper of a boarding school.",
+      "sources": [
+        "ADB"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Commissioned second lieutenant in His Majesty’s Marine Forces on 25 January 1776.",
+      "sources": [
+        "ADB"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Three months a prisoner of war in Maryland after the Mermaid was driven ashore on the American coast in 1778.",
+      "sources": [
+        "ADB"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "Sailed in the Charlotte on 13 May 1787 and reached Botany Bay on 20 January 1788 with the Marine battalion of the First Fleet.",
+      "sources": [
+        "ADB",
+        "GUTENBERG"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "Resided at Port Jackson from 20 January 1788 until 18 December 1791.",
+      "sources": [
+        "GUTENBERG"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "Led the march westward in June 1789 that reached the river named the Nepean.",
+      "sources": [
+        "ADB",
+        "GUTENBERG"
+      ]
+    },
+    {
+      "id": "F7",
+      "kind": "historical-fact",
+      "statement": "His Narrative of the Expedition to Botany Bay was published in London by John Debrett in 1789.",
+      "sources": [
+        "ADB",
+        "GUTENBERG"
+      ]
+    },
+    {
+      "id": "F8",
+      "kind": "historical-fact",
+      "statement": "A Complete Account of the Settlement at Port Jackson was published in London in 1793.",
+      "sources": [
+        "ADB",
+        "GUTENBERG"
+      ]
+    },
+    {
+      "id": "F9",
+      "kind": "historical-fact",
+      "statement": "Taken prisoner in November 1794 when the Alexander, seventy-four guns, fell to three French ships of the line.",
+      "sources": [
+        "ADB",
+        "NMMC"
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "historical-fact",
+      "statement": "Commandant of the Plymouth Division of the Royal Marines and lieutenant-general in the Army by brevet in July 1821.",
+      "sources": [
+        "ADB",
+        "NMMC"
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "historical-fact",
+      "statement": "Died at Devonport on 7 May 1833.",
+      "sources": [
+        "ADB"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Officer of Marines, Explorer and Chronicler of the First Settlement.",
+      "intro": "Watkin Tench went to the end of the known world with a sword and a pen. A captain-lieutenant of Marines, he sailed with the First Fleet to Botany Bay in 1787 and wrote, from the edge of a continent no European had settled, the first full accounts of the colony that became Australia.",
+      "orientation": "He saw everything first and wrote it down at once: the landing at Sydney Cove, the hunger of the early years, the march west to the river the Governor named the Nepean, the long and uneasy meeting with the people of the land. His curiosity was his compass; in his own words, a new country was to an active mind an inexhaustible source of curiosity and speculation.",
+      "origin": [
+        "He was born at Chester between May 1758 and May 1759, the son of Fisher Tench, a dancing master who kept a boarding school in the city. On 25 January 1776 he was commissioned second lieutenant in His Majesty’s Marine Forces, and the war in America took him to sea at once; when the Mermaid was driven ashore on the American coast in 1778 he spent three months a prisoner in Maryland."
+      ],
+      "career": [
+        "Peace put him on half-pay, and the Government was then fitting out a fleet to found a colony at Botany Bay. Tench volunteered. He sailed in the Charlotte on 13 May 1787 and came to Botany Bay on 20 January 1788, one of the four officers commanding the companies of the Marine battalion. He lived at Port Jackson until 18 December 1791, commanded the outpost at Rose Hill, explored towards the mountains with his friend Second Lieutenant William Dawes and led the march of June 1789 that struck the Nepean.",
+        "War with France called him back to sea. In November 1794 three French seventy-fours took the Alexander, and he spent some six months a prisoner in France. He rose through the brevets, commanded the Plymouth Division of the Royal Marines and was made lieutenant-general in the Army in July 1821. He died at Devonport on 7 May 1833."
+      ],
+      "literature": [
+        "A Narrative of the Expedition to Botany Bay was written in the first months at Sydney Cove and published in London by John Debrett in 1789. A Complete Account of the Settlement at Port Jackson followed in 1793 and carried the story of the colony to the end of 1791.",
+        "Together the two books are the clearest eyewitness record of the founding years of New South Wales, written by an officer who read Milton and Voltaire and looked at a strange land without contempt."
+      ],
+      "legacy": "Every history of the founding of Australia returns to Tench. His two narratives are where the colony first speaks in a living voice: observant, humane, and honest about hunger, failure and violence alike.",
+      "bridge": "An English AETERNUS edition of Botany Bay and Port Jackson is in preparation: both narratives of 1789 and 1793 complete, with a publisher’s note, an author profile, an afterword, a glossary, a list of persons and a newly drawn map.",
+      "description": "Watkin Tench (1758/59–1833), officer of Marines of the First Fleet, explorer of New South Wales and author of the first full accounts of the settlement at Botany Bay and Port Jackson.",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Lieutenant-General Watkin Tench, Royal Marines"
+  },
+  "honours": [],
+  "image": {
+    "status": "not-available",
+    "reason": "No colour portrait has yet been approved for this page."
+  },
+  "timeline": [
+    [
+      "1776",
+      "Commissioned second lieutenant of Marines, 25 January",
+      null
+    ],
+    [
+      "1778",
+      "Prisoner of war in Maryland",
+      null
+    ],
+    [
+      "1787",
+      "Sails with the First Fleet in the Charlotte, 13 May",
+      null
+    ],
+    [
+      "1788",
+      "Arrives at Botany Bay, 20 January",
+      null
+    ],
+    [
+      "1789",
+      "March westward to the Nepean; the Narrative published in London",
+      null
+    ],
+    [
+      "1791",
+      "Leaves Port Jackson, 18 December",
+      null
+    ],
+    [
+      "1793",
+      "A Complete Account of the Settlement at Port Jackson published",
+      null
+    ],
+    [
+      "1794",
+      "Taken prisoner when the Alexander falls to the French",
+      null
+    ],
+    [
+      "1821",
+      "Lieutenant-general by brevet",
+      null
+    ],
+    [
+      "1833",
+      "Died at Devonport, 7 May",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "Sydney Cove, Port Jackson",
+        "The harbour where the First Fleet landed in January 1788 and where Tench lived until December 1791."
+      ]
+    },
+    {
+      "en": [
+        "Nepean River",
+        "Reached by the march westward that Tench led in June 1789."
+      ]
+    }
+  ],
+  "connections": []
+}
