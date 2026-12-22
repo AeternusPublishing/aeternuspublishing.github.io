@@ -175,3 +175,21 @@ if (authorGrid && authorFilters) {
   sort.addEventListener('change', order);
   authorFilters.hidden = false;
 }
+
+// In their own words (Empire panorama): self-running slider, pauses on hover and focus, still under reduced motion.
+(function () {
+  var root = document.querySelector('.em-vx');
+  if (!root) return;
+  var slides = root.querySelectorAll('.em-vx-slide'), dots = root.querySelectorAll('.em-vx-dots button'), i = 0, timer = null;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(n) {
+    slides[i].classList.remove('is-on'); slides[i].setAttribute('aria-hidden', 'true'); dots[i].removeAttribute('aria-current');
+    i = n; slides[i].classList.add('is-on'); slides[i].removeAttribute('aria-hidden'); dots[i].setAttribute('aria-current', 'true');
+  }
+  function stop() { if (timer) clearInterval(timer); timer = null; }
+  function run() { stop(); if (!still) timer = setInterval(function () { go((i + 1) % slides.length); }, 7000); }
+  dots.forEach(function (b, n) { b.addEventListener('click', function () { go(n); run(); }); });
+  root.addEventListener('mouseenter', stop); root.addEventListener('mouseleave', run);
+  root.addEventListener('focusin', stop); root.addEventListener('focusout', run);
+  run();
+})();
