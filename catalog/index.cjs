@@ -433,6 +433,8 @@ for (const book of englishBooks) {
   if (m) book.seriesName = m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() + ' Series';
 }
 require('./read-alongside.cjs').apply(englishBooks);
+// The series colour always comes from the series list, so no edition record can miss it.
+for (const book of englishBooks) book.seriesColor ||= series.find(line => line.id === book.series)?.color;
 const collectionArchitecture = collectionModel.bind(englishBooks, german.books, series);
 
 function directShopUrl(book, language, settings = commerce) {
