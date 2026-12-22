@@ -227,3 +227,24 @@
   .em-flags li:last-child img{grid-row:1/5}
   .gl-door:after{background:linear-gradient(180deg,rgba(12,19,14,0) 5%,rgba(12,19,14,.82) 50%,rgba(12,19,14,.95) 100%)}
 }
+
+/* In their own words: self-running slider of original dedications and lines, cut from the scanned pages (22.12.2026). */
+.em-vx{background:var(--night);padding:72px 0 64px;overflow:hidden}
+.em-vx .em-vx-label{display:block;max-width:none;margin-inline:auto;text-align:center;letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+.em-vx-stage{position:relative;height:clamp(300px,40vw,440px);margin-top:28px}
+.em-vx-slide{position:absolute;inset:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;opacity:0;transform:translateY(10px);transition:opacity 1.4s ease,transform 1.4s ease;pointer-events:none}
+.em-vx-slide.is-on{opacity:1;transform:none;pointer-events:auto}
+.em-vx-paper{max-width:100%;background:#efe6d2;transform:rotate(-1deg);box-shadow:0 26px 50px -22px rgba(0,0,0,.8),0 2px 5px rgba(0,0,0,.45)}
+.em-vx-paper img{display:block;width:auto;height:auto;max-width:min(680px,100%);max-height:clamp(190px,27vw,300px)}
+.em-vx-hamilton .em-vx-paper{transform:rotate(.8deg);-webkit-mask:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+.em-vx-duke .em-vx-paper{transform:rotate(-.5deg)}
+.em-vx-duke .em-vx-paper img{max-height:clamp(220px,31vw,340px)}
+.em-vx-kitchener .em-vx-paper{transform:rotate(1deg)}
+.em-vx-slide figcaption{text-align:center;display:grid;gap:4px}
+.em-vx-slide figcaption a{font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:1.15rem;color:#f7efda;border-bottom:1px solid rgba(201,174,116,.5);padding-bottom:2px;justify-self:center}
+.em-vx-slide figcaption a:hover{color:var(--brass)}
+.em-vx-slide figcaption span{font:400 13px/1.5 var(--sans);color:var(--dim)}
+.em-vx-dots{display:flex;justify-content:center;gap:10px;margin-top:26px}
+.em-vx-dots button{width:30px;height:24px;border:0;padding:0;background:linear-gradient(#4a5248,#4a5248) center/100% 2px no-repeat;cursor:pointer}
+.em-vx-dots button[aria-current]{background-image:linear-gradient(var(--brass),var(--brass))}
+@media (prefers-reduced-motion:reduce){.em-vx-slide{transition:none}}

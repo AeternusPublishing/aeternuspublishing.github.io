@@ -1,5 +1,5 @@
 {% macro pano(img, w, h, alt, big, small) %}<img src="/assets/images/empire/{{ img }}-{{ big }}.webp" srcset="/assets/images/empire/{{ img }}-{{ small }}.webp {{ small }}w, /assets/images/empire/{{ img }}-{{ big }}.webp {{ big }}w" sizes="100vw" width="{{ w }}" height="{{ h }}" loading="lazy" decoding="async" alt="{{ alt }}">{% endmacro %}
-<link rel="stylesheet" href="/assets/css/empire.css?v=20261220b">
+<link rel="stylesheet" href="/assets/css/empire.css?v=20261222-vx">
 <div class="em">
 <header class="em-hero">
   <img class="em-hero-img" src="/assets/images/empire/hero-2400.webp" srcset="/assets/images/empire/hero-1200.webp 1200w, /assets/images/empire/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1424" fetchpriority="high" alt="Rorke’s Drift at dusk on 22 January 1879: the mission station burns beneath the hill as the Zulu regiments close in">
@@ -43,6 +43,29 @@
     <article>{{ pano('brookes', 1400, 1005, 'Plan of the slave ship Brookes, printed in London in 1789', 1400, 800) }}<div><h3>The price</h3><p>Before 1807 British ships carried more than three million Africans into slavery. This plan of the ship Brookes helped to end the trade. Later came the camps of the Boer War and, in April 1919, the shooting at Amritsar, where the official count alone was 379 dead.</p></div></article>
   </div>
 </section>
+
+<section class="em-vx" aria-roledescription="carousel" aria-label="In their own words"><div class="shell">
+  <p class="em-eyebrow em-vx-label">In their own words</p>
+  <div class="em-vx-stage">
+    <figure class="em-vx-slide is-on em-vx-roberts">
+      <div class="em-vx-paper"><img src="/assets/images/empire/voice-roberts.webp" width="1400" height="696" alt="To the country to which I am so proud of belonging, to the army to which I am so deeply indebted, and to my wife, without whose loving help my ‘Forty-one years in India’ could not be the happy retrospect it is, I dedicate this book." loading="lazy" decoding="async"></div>
+      <figcaption><a href="/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i/">Forty-One Years in India</a><span>Field Marshal Frederick Sleigh Roberts, Lord Roberts of Kandahar, 1897</span></figcaption>
+    </figure>
+    <figure class="em-vx-slide em-vx-hamilton" aria-hidden="true">
+      <div class="em-vx-paper"><img src="/assets/images/empire/voice-hamilton.webp" width="1230" height="592" alt="Here I write, think, have my being. To-morrow night where shall we be? Well; what then; what of the worst? At least we shall have lived, acted, dared. We are half way through; we shall not look back." loading="lazy" decoding="async"></div>
+      <figcaption><a href="/books/en-ian-hamilton-gallipoli-diary-volume-i/">Gallipoli Diary</a><span>General Sir Ian Hamilton, the evening of the landing, 25 April 1915</span></figcaption>
+    </figure>
+    <figure class="em-vx-slide em-vx-duke" aria-hidden="true">
+      <div class="em-vx-paper"><img src="/assets/images/empire/voice-duke.webp" width="1050" height="1290" alt="To the memory of two brave soldiers, Lieutenant-Colonel Brownlow, commanding the 72nd Highlanders, killed in action on 1 September 1880 at the Battle of Kandahar, and Brevet-Major John Cook, V.C., 5th Gurkhas, Punjab Frontier Force, mortally wounded on the Takht-i-Shah height, Kabul, 12 December 1879." loading="lazy" decoding="async"></div>
+      <figcaption><a href="/books/en-joshua-duke-recollections-of-the-kabul-campaign-1879-1880/">Recollections of the Kabul Campaign</a><span>Joshua Duke, Bengal Medical Service, 1883</span></figcaption>
+    </figure>
+    <figure class="em-vx-slide em-vx-kitchener" aria-hidden="true">
+      <div class="em-vx-paper"><img src="/assets/images/empire/voice-kitchener.webp" width="1050" height="645" alt="To those valiant and victorious armies, created by the forceful genius of a wise and faithful soldier, and perpetually associated with his name, these volumes are respectfully and reverently dedicated." loading="lazy" decoding="async"></div>
+      <figcaption><a href="/books/en-george-arthur-life-of-lord-kitchener-volume-i/">Life of Lord Kitchener</a><span>Sir George Arthur, 1920</span></figcaption>
+    </figure>
+  </div>
+  <div class="em-vx-dots"><button type="button" aria-label="Forty-One Years in India" aria-current="true"></button><button type="button" aria-label="Gallipoli Diary"></button><button type="button" aria-label="Recollections of the Kabul Campaign"></button><button type="button" aria-label="Life of Lord Kitchener"></button></div>
+</div></section>
 
 <section class="em-world" id="map"><div class="shell">
   <div class="em-head"><h2>The map on the schoolroom wall</h2><p>The Empire in 1921, with its protectorates and mandates. Each number is a place in our books.</p><p class="em-swipe">Swipe the map to travel east.</p></div>
