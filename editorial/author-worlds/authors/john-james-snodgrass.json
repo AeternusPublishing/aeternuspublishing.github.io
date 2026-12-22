@@ -1,0 +1,206 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "john-james-snodgrass",
+  "name": "John James Snodgrass",
+  "dates": "1796–1841",
+  "depth": "compact",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "MURRAY",
+      "title": "Major Snodgrass, Narrative of the Burmese War (London: John Murray, 1827)",
+      "url": "https://archive.org/details/narrativeburmes00snodgoog",
+      "note": "Title page and text of the first edition.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "GM",
+      "title": "The Gentleman’s Magazine, vol. 107 (1841), p. 207: obituary of Lieutenant-Colonel Snodgrass",
+      "url": "https://books.google.com/books?id=IGUdAQAAMAAJ&pg=PA207",
+      "note": "Service in the 52nd Light Infantry, the Peninsula and Waterloo, the 38th Regiment and the post of military secretary.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "WIKI",
+      "title": "Wikipedia · John James Snodgrass",
+      "url": "https://en.wikipedia.org/wiki/John_James_Snodgrass",
+      "note": "Dates of birth and death, Paisley and Halifax; used together with the obituary.",
+      "checked": "2026-12-22"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Born at Paisley on 22 October 1796; died at Halifax, Nova Scotia, on 14 January 1841.",
+      "sources": [
+        "WIKI"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Served as ensign and lieutenant in the 52nd Light Infantry in the last campaigns of the Peninsular War and at Waterloo.",
+      "sources": [
+        "GM",
+        "WIKI"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Joined the 38th Regiment in 1821 and became military secretary to Sir Archibald Campbell.",
+      "sources": [
+        "GM",
+        "WIKI"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "Served in the First Anglo-Burmese War as military secretary and assistant political agent in Ava.",
+      "sources": [
+        "MURRAY",
+        "WIKI"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "Narrative of the Burmese War was published in London by John Murray in 1827.",
+      "sources": [
+        "MURRAY"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "Spent the last years of his life in Nova Scotia, where he died and is buried at Halifax.",
+      "sources": [
+        "WIKI"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Light Infantryman, Staff Officer and Witness of the War in Ava.",
+      "intro": "John James Snodgrass learned war in the light infantry of the Peninsula and at Waterloo, and saw his greatest campaign from the side of its commander. As military secretary to Sir Archibald Campbell he went up the Irrawaddy with the army that broke the Burmese Empire, and he wrote its history while the dispatches were still fresh.",
+      "orientation": "Orders, reports and the correspondence with the court of Ava passed through his hands. He carried the dispatch of the great victory before Rangoon in December 1824 and the papers of the preliminary treaty in January 1826; on the long voyage home from Bengal he wrote the narrative of the whole campaign, from the landing at Rangoon in May 1824 to the peace of Yandaboo.",
+      "origin": [
+        "He was born at Paisley on 22 October 1796, a son of the Reverend John Snodgrass, minister of the Middle Parish of the town. In 1813 he entered the 52nd (Oxfordshire) Light Infantry as an ensign and fought with it through the last campaigns of the Peninsula, in the Pyrenees, on the Nivelle and the Nive, at Orthes and Toulouse; in 1815 he stood with his regiment at Waterloo."
+      ],
+      "career": [
+        "In 1821 he came back from half-pay as adjutant of the 38th (1st Staffordshire) Regiment of Foot under Sir Archibald Campbell, and at Berhampore in Bengal he married the colonel’s eldest daughter. When Campbell was named to command the expedition against the Burmese Empire, Snodgrass sailed with him in 1824 as aide-de-camp and military secretary, and at the close of the war served also as assistant political agent in Ava.",
+        "Promotion followed: major in 1826, lieutenant-colonel in 1833. He followed Campbell once more to New Brunswick, and in September 1834 became Deputy Quartermaster-General in Nova Scotia. He died at Halifax on 14 January 1841 and was buried there with military honours."
+      ],
+      "literature": [
+        "Narrative of the Burmese War was published in London by John Murray in 1827, a year after the treaty of Yandaboo. It follows Campbell’s army from the stockades of Rangoon through the monsoon and the river war to the gates of Ava, and closes with an appendix of official papers ending in the treaty of peace.",
+        "It is the account of the first war fought by British and Indian troops in the country of the Irrawaddy, written by the officer who stood closest to its commander."
+      ],
+      "legacy": "The war Snodgrass described opened Burma to the British Empire and set the course of three Anglo-Burmese wars. His narrative remains the inside view of that first campaign: precise, fluent, and written by the man who carried its dispatches.",
+      "bridge": "An English AETERNUS edition of Narrative of the Burmese War is in preparation: the complete text and appendix of the first edition of 1827, with an author profile, an afterword, a list of persons, a chronology, a glossary and a newly drawn map of the Burmese Empire.",
+      "description": "Major John James Snodgrass (1796–1841), veteran of the Peninsula and Waterloo, military secretary to Sir Archibald Campbell and author of the Narrative of the Burmese War of 1827.",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Major John James Snodgrass"
+  },
+  "honours": [],
+  "image": {
+    "status": "not-available",
+    "reason": "No colour portrait has yet been approved for this page."
+  },
+  "timeline": [
+    [
+      "1796",
+      "Born at Paisley, 22 October",
+      null
+    ],
+    [
+      "1813",
+      "Ensign in the 52nd Light Infantry",
+      null
+    ],
+    [
+      "1815",
+      "At Waterloo with the 52nd",
+      null
+    ],
+    [
+      "1821",
+      "Joins the 38th Regiment",
+      null
+    ],
+    [
+      "1824",
+      "Sails for Rangoon as military secretary to Sir Archibald Campbell",
+      null
+    ],
+    [
+      "1826",
+      "Treaty of Yandaboo; major",
+      null
+    ],
+    [
+      "1827",
+      "Narrative of the Burmese War published in London",
+      null
+    ],
+    [
+      "1834",
+      "Deputy Quartermaster-General in Nova Scotia",
+      null
+    ],
+    [
+      "1841",
+      "Died at Halifax, Nova Scotia, 14 January",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "Rangoon",
+        "Where the expedition landed in May 1824 and fought its first great battles."
+      ]
+    },
+    {
+      "en": [
+        "Halifax, Nova Scotia",
+        "Where he served his last years and is buried."
+      ]
+    }
+  ],
+  "connections": []
+}

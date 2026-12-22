@@ -1,0 +1,203 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "lawrence-shadwell",
+  "name": "Lawrence Shadwell",
+  "dates": "1823–1887",
+  "depth": "compact",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "IA",
+      "title": "Lieutenant-General Shadwell, The Life of Colin Campbell, Lord Clyde, vol. I (Edinburgh and London: William Blackwood and Sons, 1881)",
+      "url": "https://archive.org/details/lifecolincampbe01shadgoog",
+      "note": "Title page, prefaces of Henry Eyre and of the author, and the service at Campbell’s side.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "DNB",
+      "title": "Dictionary of National Biography · Shadwell, Lancelot, paragraph on Lawrence Shadwell",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Shadwell,_Lancelot",
+      "note": "Dates of life and promotion to general on 1 July 1881.",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "NLS",
+      "title": "War Services of General Officers, Army List, National Library of Scotland",
+      "url": "https://deriv.nls.uk/dcn23/1059/9117/105991174.23.pdf#page=25",
+      "note": "Service as aide-de-camp to Sir Colin Campbell, 1854.",
+      "checked": "2026-12-22"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Born in 1823; died in 1887; a professional officer of the British Army.",
+      "sources": [
+        "DNB"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Served many years in the same regiment as Colin Campbell and was with him in China in 1842 and on his staff in the Punjab campaign of 1848–49.",
+      "sources": [
+        "IA"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Went to the East in 1854 as aide-de-camp to Sir Colin Campbell, as Captain Shadwell of the 19th Regiment.",
+      "sources": [
+        "IA",
+        "NLS"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "Campbell’s trustees confided his papers to Shadwell for the biography.",
+      "sources": [
+        "IA"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "The title page of 1881 names him Lieutenant-General Shadwell, Companion of the Most Honourable Order of the Bath.",
+      "sources": [
+        "IA"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "Promoted general on 1 July 1881.",
+      "sources": [
+        "DNB"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Soldier of the Line, Staff Officer and Biographer of his Chief.",
+      "intro": "Lawrence Shadwell rode beside one of the great soldiers of the Victorian age and then gave him back to his country in a book. He served with Field Marshal Colin Campbell, Lord Clyde, in China, in the Punjab and in the Crimea, and when Campbell died his papers were placed in Shadwell’s hands.",
+      "orientation": "He wrote as a witness and as a keeper of trust. For the first half of the career he had been there; for the Mutiny, the crown of it all, he built the narrative from letters, journals, reports and the testimony of those who had followed Campbell to Lucknow.",
+      "origin": [
+        "He was born in 1823 and spent his working life as a professional officer of the British Army, for many years in the same regiment as Colin Campbell. In 1842 he went with him to the war in China and was present at Chin-kiang-foo and before Nanking."
+      ],
+      "career": [
+        "Six years later he was on Campbell’s staff in the Punjab, at Chillianwala and at Gujrat. When Campbell sailed for the East in 1854 to take up the Highland Brigade, Captain Shadwell of the 19th Regiment went with him as aide-de-camp. At the Alma, when Campbell’s charger was shot through the heart, it was Shadwell’s horse he mounted, and Shadwell was on his staff again before Balaklava.",
+        "He did not follow his chief to India in 1857. After Campbell’s death in 1863 the trustees confided his papers to Shadwell, and he signed his preface at Reading on 1 September 1880. On 1 July 1881, the year of publication, he was promoted general. He died in 1887."
+      ],
+      "literature": [
+        "The Life of Colin Campbell, Lord Clyde appeared in two volumes in 1881, published by William Blackwood and Sons of Edinburgh and London. General Henry Eyre, who had served with both men, wrote its opening preface and judged Shadwell better qualified than any man he knew to set their old chief before his countrymen.",
+        "It draws on Campbell’s own journals and letters and follows him from Glasgow and the breach of San Sebastian to Westminster Abbey."
+      ],
+      "legacy": "Campbell’s life is the story of a carpenter’s son from Glasgow who became Field Marshal and Lord Clyde, and Shadwell’s two volumes are its foundation. Every later biography stands on the papers he was trusted to set in order.",
+      "bridge": "An English AETERNUS edition of The Life of Colin Campbell, Lord Clyde is in preparation in two volumes: the complete text of the first edition of 1881, with a publisher’s note, an author profile, an afterword, an order of battle, a list of persons and a glossary.",
+      "description": "General Lawrence Shadwell (1823–1887), aide-de-camp to Sir Colin Campbell in the Crimea and author of The Life of Colin Campbell, Lord Clyde (1881).",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ]
+    }
+  },
+  "rank": {
+    "en": "General Lawrence Shadwell, Companion of the Most Honourable Order of the Bath"
+  },
+  "honours": [
+    {
+      "category": "order",
+      "name": "Companion of the Most Honourable Order of the Bath",
+      "year": "by 1881",
+      "sources": [
+        "IA"
+      ]
+    }
+  ],
+  "image": {
+    "status": "not-available",
+    "reason": "No colour portrait has yet been approved for this page."
+  },
+  "timeline": [
+    [
+      "1823",
+      "Born",
+      null
+    ],
+    [
+      "1842",
+      "With Colin Campbell in the war in China",
+      null
+    ],
+    [
+      "1849",
+      "On Campbell’s staff in the Punjab, at Chillianwala and Gujrat",
+      null
+    ],
+    [
+      "1854",
+      "Aide-de-camp to Sir Colin Campbell at the Alma and before Balaklava",
+      null
+    ],
+    [
+      "1863",
+      "Campbell’s papers confided to him",
+      null
+    ],
+    [
+      "1881",
+      "The Life of Colin Campbell, Lord Clyde published; promoted general, 1 July",
+      null
+    ],
+    [
+      "1887",
+      "Died",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "The Alma, Crimea",
+        "Where Shadwell gave his horse to Campbell on 20 September 1854."
+      ]
+    },
+    {
+      "en": [
+        "Reading, Berkshire",
+        "Where he signed the preface of his biography on 1 September 1880."
+      ]
+    }
+  ],
+  "connections": []
+}
