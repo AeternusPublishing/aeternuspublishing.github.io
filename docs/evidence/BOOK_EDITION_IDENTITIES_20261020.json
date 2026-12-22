@@ -12718,6 +12718,1246 @@
           ]
         }
       ]
+    },
+    {
+      "site": "en",
+      "id": "en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "url": "/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/",
+      "title": "The Influence of Sea Power upon History (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history-trade-20261223.jpg",
+          "sha256": "352c4a23079009d89a65d83435bf3ca2bb064475040f1671d7e86b6c11516db5"
+        },
+        {
+          "path": "src/assets/images/cover-en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history-trade-20261223.webp",
+          "sha256": "7e4d21e9836a73762677a23e27d91bc10b01608fc2c5a4ac3b831996bd4394f7"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054041",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ATM_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The Influence of Sea Power upon History (Annotated)",
+              "isbn13": "978-3-67605-404-1",
+              "isbn10": "3676054040",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054058",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ATM_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The Influence of Sea Power upon History (Annotated): 1660–1783",
+              "isbn13": "978-3-67605-405-8",
+              "isbn10": "3676054059",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "url": "/books/en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879/",
+      "title": "Colonel Gordon in Central Africa, 1874–1879 (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879-trade-20261223.jpg",
+          "sha256": "f88197e9ff599b3329f84d9de2bbf62d423dac7e370cf0ba1b66b82eb99fabd6"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879-trade-20261223.webp",
+          "sha256": "dc78043d33849575af9ba2952242a79b02491e45ea3ba37288a5e20cc0aab5a8"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676054614",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "CGG_002",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Colonel Gordon in Central Africa, 1874–1879",
+              "isbn13": "978-3-67605-461-4",
+              "isbn10": "367605461X",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054621",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "CGG_002",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Colonel Gordon in Central Africa, 1874–1879",
+              "isbn13": "978-3-67605-462-1",
+              "isbn10": "3676054628",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054638",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "CGG_002",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Colonel Gordon in Central Africa, 1874–1879",
+              "isbn13": "978-3-67605-463-8",
+              "isbn10": "3676054636",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "url": "/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/",
+      "title": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii-trade-20261223.jpg",
+          "sha256": "2f9aab27fdb1dbd781979be272c44fa7ad9d7f5533c381d23b8844d10cc73963"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii-trade-20261223.webp",
+          "sha256": "64184c14b105a1159b9f6c514f44848c3f2a834cf7a4680823bd3850e237134f"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676053044",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ETS_011_BAND_II",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+              "isbn13": "978-3-67605-304-4",
+              "isbn10": "3676053044",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676053051",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ETS_011_BAND_II",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+              "isbn13": "978-3-67605-305-1",
+              "isbn10": "3676053052",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii",
+      "url": "/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii/",
+      "title": "From Midshipman to Field Marshal, Volume II (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii-trade-20261223.jpg",
+          "sha256": "d1041692c74b0ad9f7e20e54dd4cb9c03df36152eca98d610e1e17274edc2261"
+        },
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii-trade-20261223.webp",
+          "sha256": "a22566811742a95e08a616892fbc3102a1b13bf29a317921a07df46e8f3cf3a0"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676053396",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "EW_001_BAND_2",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "From Midshipman to Field Marshal, Volume II",
+              "isbn13": "978-3-67605-339-6",
+              "isbn10": "3676053397",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676053402",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "EW_001_BAND_2",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "From Midshipman to Field Marshal, Volume II",
+              "isbn13": "978-3-67605-340-2",
+              "isbn10": "3676053400",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676053419",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "EW_001_BAND_2",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "From Midshipman to Field Marshal, Volume II (Annotated)",
+              "isbn13": "978-3-67605-341-9",
+              "isbn10": "3676053419",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "url": "/books/en-henry-creswicke-rawlinson-england-and-russia-in-the-east/",
+      "title": "England and Russia in the East (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-henry-creswicke-rawlinson-england-and-russia-in-the-east-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-henry-creswicke-rawlinson-england-and-russia-in-the-east-trade-20261223.jpg",
+          "sha256": "013839b9e0fe7e2700cabaef8189bcb2e3cad5fbcf24e6bf56a683c8da9d0255"
+        },
+        {
+          "path": "src/assets/images/cover-en-henry-creswicke-rawlinson-england-and-russia-in-the-east-trade-20261223.webp",
+          "sha256": "5c2f2dd060920ca7a6f96843e957aeb8c63eb03701597af809c9dcf36ec7d490"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676052498",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HCR_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "England and Russia in the East (Annotated)",
+              "isbn13": "978-3-67605-249-8",
+              "isbn10": "3676052498",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Clothbound",
+          "isbn13": "9783676053082",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HCR_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "England and Russia in the East (Annotated)",
+              "isbn13": "978-3-67605-308-2",
+              "isbn10": "3676053087",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i",
+      "url": "/books/en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i/",
+      "title": "Narrative of the Campaign of the Army of the Indus, Volume I (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i-trade-20261223.jpg",
+          "sha256": "6554f3cc96f2fc0ea33cc4749f08543d653013ee8633f50e660d869070bb9130"
+        },
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i-trade-20261223.webp",
+          "sha256": "34fab51cf22ce280d10acb52503622d5566576ab74027da6404f1d852954bdd4"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676052955",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "RHK_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Narrative of the Campaign of the Army of the Indus (Annotated)",
+              "isbn13": "978-3-67605-295-5",
+              "isbn10": "3676052951",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676052962",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "RHK_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Narrative of the Campaign of the Army of the Indus (Annotated)",
+              "isbn13": "978-3-67605-296-2",
+              "isbn10": "367605296X",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii",
+      "url": "/books/en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii/",
+      "title": "Narrative of the Campaign of the Army of the Indus, Volume II (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii-trade-20261223.jpg",
+          "sha256": "ae01ca19d7600a4652ad6c4bce9887dfc3441131236d6898c2448ecaf22e0618"
+        },
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii-trade-20261223.webp",
+          "sha256": "fd1a1eadd748d9efbe390803429681c3ff1db902a1d301d28199134c75b32de8"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676052979",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "RHK_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Narrative of the Campaign of the Army of the Indus (Annotated)",
+              "isbn13": "978-3-67605-297-9",
+              "isbn10": "3676052978",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676052986",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "RHK_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Narrative of the Campaign of the Army of the Indus (Annotated)",
+              "isbn13": "978-3-67605-298-6",
+              "isbn10": "3676052986",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-african-game-trails",
+      "url": "/books/en-theodore-roosevelt-african-game-trails/",
+      "title": "African Game Trails (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-theodore-roosevelt-african-game-trails-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-african-game-trails-trade-20261223.jpg",
+          "sha256": "a660fe1a3a704b0996edcef92fcc8a94c4e1b8d2fd575217c614e91ba9f6889b"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-african-game-trails-trade-20261223.webp",
+          "sha256": "515e2be273c21399956b3dbfb0216d9f58e6859f7813eab06219840fce217e56"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676052993",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_003",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "African Game Trails (Annotated)",
+              "isbn13": "978-3-67605-299-3",
+              "isbn10": "3676052994",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676053006",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_003",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "African Game Trails (Annotated)",
+              "isbn13": "978-3-67605-300-6",
+              "isbn10": "3676053001",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676053013",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "TR_003",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "African Game Trails (Annotated)",
+              "isbn13": "978-3-67605-301-3",
+              "isbn10": "367605301X",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-warren-hastings-miller-camp-craft",
+      "url": "/books/en-warren-hastings-miller-camp-craft/",
+      "title": "Camp Craft (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-warren-hastings-miller-camp-craft-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-warren-hastings-miller-camp-craft-trade-20261223.jpg",
+          "sha256": "328b96f6a9f608884bc56b5514c8c6961e551f9460b9275cb490df02c11fc4f0"
+        },
+        {
+          "path": "src/assets/images/cover-en-warren-hastings-miller-camp-craft-trade-20261223.webp",
+          "sha256": "878c1de8e1f8a757c63bd32046c3e0467eae89abd0d932a46417e03a0f3c35e7"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676052641",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WHMILL_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Camp Craft (Annotated)",
+              "isbn13": "978-3-67605-264-1",
+              "isbn10": "3676052641",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676052658",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WHMILL_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Camp Craft (Annotated)",
+              "isbn13": "978-3-67605-265-8",
+              "isbn10": "367605265X",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-washington-irving-old-christmas",
+      "url": "/books/en-washington-irving-old-christmas/",
+      "title": "Old Christmas (Illustrated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-washington-irving-old-christmas-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-washington-irving-old-christmas-trade-20261223.jpg",
+          "sha256": "253147a50ac3869e4d40bc7344c29e5f621a05a2bdc837f6dae748a7c2d1c404"
+        },
+        {
+          "path": "src/assets/images/cover-en-washington-irving-old-christmas-trade-20261223.webp",
+          "sha256": "0d93f05b577a321149b93764655c805bbd642fdf2c8199a14b3dcab369a31b2d"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676052337",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WI_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Old Christmas",
+              "isbn13": "978-3-67605-233-7",
+              "isbn10": "3676052331",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676052344",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WI_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Old Christmas (Illustrated)",
+              "isbn13": "978-3-67605-234-4",
+              "isbn10": "367605234X",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-william-birdwood-in-my-time",
+      "url": "/books/en-william-birdwood-in-my-time/",
+      "title": "In My Time (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-william-birdwood-in-my-time-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-in-my-time-trade-20261223.jpg",
+          "sha256": "23405b81a5f460705601b355be3ab367f4229920c2bfad0f3764b85cc712dd73"
+        },
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-in-my-time-trade-20261223.webp",
+          "sha256": "1b8be07991e9316f276129028a4d4cfc6b0bb03e49aad8d17fbdc050820d004e"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676053099",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WRB_002",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "In My Time (Annotated)",
+              "isbn13": "978-3-67605-309-9",
+              "isbn10": "3676053095",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676053105",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WRB_002",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "In My Time (Annotated)",
+              "isbn13": "978-3-67605-310-5",
+              "isbn10": "3676053109",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-watkin-tench-botany-bay-and-port-jackson",
+      "url": "/books/en-watkin-tench-botany-bay-and-port-jackson/",
+      "title": "Botany Bay and Port Jackson (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-watkin-tench-botany-bay-and-port-jackson-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-watkin-tench-botany-bay-and-port-jackson-trade-20261223.jpg",
+          "sha256": "a7a6ad9edb626ec5862a4016133c2a18134618dd8f7c43f36f03f063c4163a8b"
+        },
+        {
+          "path": "src/assets/images/cover-en-watkin-tench-botany-bay-and-port-jackson-trade-20261223.webp",
+          "sha256": "1ab857bcb7c96cbbcec3311d7187ffae24e6fecbfe0f8ce82fc1d6293cf0b066"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676055505",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WTE_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Botany Bay and Port Jackson (Annotated)",
+              "isbn13": "978-3-67605-550-5",
+              "isbn10": "3676055500",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676055512",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WTE_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Botany Bay and Port Jackson (Annotated)",
+              "isbn13": "978-3-67605-551-2",
+              "isbn10": "3676055519",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676055529",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WTE_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Botany Bay and Port Jackson (Annotated)",
+              "isbn13": "978-3-67605-552-9",
+              "isbn10": "3676055527",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i",
+      "url": "/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i/",
+      "title": "The American Fur Trade of the Far West, Volume I (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i-trade-20261223.jpg",
+          "sha256": "3eab19e7e03ebbf223793223eb90e5079b685b8f50e820f595827e9dda717b92"
+        },
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i-trade-20261223.webp",
+          "sha256": "9927241be44da30716d7ca2186215a8825eaaba0f72bbd5f3a0c887d0d8b7c1c"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676054423",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_1",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "The American Fur Trade of the Far West, Volume I",
+              "isbn13": "978-3-67605-442-3",
+              "isbn10": "3676054423",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054430",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_1",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The American Fur Trade of the Far West, Volume I",
+              "isbn13": "978-3-67605-443-0",
+              "isbn10": "3676054431",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054447",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_1",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The American Fur Trade of the Far West, Volume I",
+              "isbn13": "978-3-67605-444-7",
+              "isbn10": "367605444X",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii",
+      "url": "/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii/",
+      "title": "The American Fur Trade of the Far West, Volume II (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii-trade-20261223.jpg",
+          "sha256": "935fcdc65ba7d43b44ed2e5c64db738b84b87dfb158fcd01098e937a67052439"
+        },
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii-trade-20261223.webp",
+          "sha256": "04a61afe25b3e0834c2073f1ea76ca70c69aa590c6a056253fc65ee5f93b42b3"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676054454",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_2",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "The American Fur Trade of the Far West, Volume II",
+              "isbn13": "978-3-67605-445-4",
+              "isbn10": "3676054458",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054461",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_2",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The American Fur Trade of the Far West, Volume II",
+              "isbn13": "978-3-67605-446-1",
+              "isbn10": "3676054466",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054478",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_2",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The American Fur Trade of the Far West, Volume II",
+              "isbn13": "978-3-67605-447-8",
+              "isbn10": "3676054474",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii",
+      "url": "/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii/",
+      "title": "The American Fur Trade of the Far West, Volume III (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii-trade-20261223.jpg",
+          "sha256": "4058ad7ae328af6ac3e105c9d79755005335a5c2f8387575f80749b8807bc072"
+        },
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii-trade-20261223.webp",
+          "sha256": "69e1608f4ace73e8c2ef4ced3acc495e115d5af567dc11f522573615e467c18d"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676054485",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_3",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "The American Fur Trade of the Far West, Volume III",
+              "isbn13": "978-3-67605-448-5",
+              "isbn10": "3676054482",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676054492",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_3",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The American Fur Trade of the Far West, Volume III",
+              "isbn13": "978-3-67605-449-2",
+              "isbn10": "3676054490",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054508",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "HMC_001_BAND_3",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The American Fur Trade of the Far West, Volume III",
+              "isbn13": "978-3-67605-450-8",
+              "isbn10": "3676054504",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-i",
+      "url": "/books/en-theodore-roosevelt-the-winning-of-the-west-volume-i/",
+      "title": "The Winning of the West, Volume I (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-i-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-i-trade-20261223.jpg",
+          "sha256": "8144a4199d3f932e82f712c2121b0c39f16a04e176a1b4af216c4dc167debf6f"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-i-trade-20261223.webp",
+          "sha256": "e9f82df9eb42dc1a59b883c6fa5ba9a6c9849993249cf2f099f4f4e7dad404c1"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676050197",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_I",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-019-7",
+              "isbn10": "3676050193",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054546",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_I",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-454-6",
+              "isbn10": "3676054547",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-ii",
+      "url": "/books/en-theodore-roosevelt-the-winning-of-the-west-volume-ii/",
+      "title": "The Winning of the West, Volume II (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-ii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-ii-trade-20261223.jpg",
+          "sha256": "9a671bfcabfc91bdd8bb84f9dea195e46391be7ce1a28b7437740b19af2081d1"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-ii-trade-20261223.webp",
+          "sha256": "13dbe89b0873fce7520a211a88668e7baf11a5fd1b87760c8aee5394a6303df2"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676050203",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_II",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-020-3",
+              "isbn10": "3676050207",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054553",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_II",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-455-3",
+              "isbn10": "3676054555",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-iii",
+      "url": "/books/en-theodore-roosevelt-the-winning-of-the-west-volume-iii/",
+      "title": "The Winning of the West, Volume III (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iii-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iii-trade-20261223.jpg",
+          "sha256": "215567071f6c4d6d1a5b6ca0f3642e29e4533b0d750efb5f6024c71043755d60"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iii-trade-20261223.webp",
+          "sha256": "f78cc3ea8af1c111b95e2c30aca3eaafa6b268884f3b285d8d3cb3b485b41812"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676050210",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_III",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-021-0",
+              "isbn10": "3676050215",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054560",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_III",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-456-0",
+              "isbn10": "3676054563",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-iv",
+      "url": "/books/en-theodore-roosevelt-the-winning-of-the-west-volume-iv/",
+      "title": "The Winning of the West, Volume IV (Annotated)",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": "/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iv-trade-20261223.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iv-trade-20261223.jpg",
+          "sha256": "69e1cbd4c372aa35a53e0e2dff2698c1be1764373fcef76b2098f333bbc9f522"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iv-trade-20261223.webp",
+          "sha256": "0e511802dffcaa3b26780a2c2b6a9a237db1de64e02d934935f0bcda85af0db3"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676050227",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_IV",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-022-7",
+              "isbn10": "3676050223",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-book",
+          "isbn13": "9783676054577",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WOTW_EN_VOL_IV",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "The Winning of the West (Annotated)",
+              "isbn13": "978-3-67605-457-7",
+              "isbn10": "3676054571",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "binding": {
+        "date": "20261223",
+        "reason": "Night reconciliation against the Buchregister: edition released without a book page. Language and product form read from the register event of each ISBN; front cover rendered from the hash-verified register cover PDF. Signed claude_code K3."
+      }
     }
   ],
   "additional_pages": [
