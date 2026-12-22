@@ -986,7 +986,7 @@ module.exports = {
                 hardcover: "978-3-912883-28-2"
               },
               pages: 521,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "9,99", paperback: "19,99", hardcover: "29,99" },
               asin: { ebook: "B0HHZ3YXK4", paperback: "3912883270", hardcover: "3912883289" },
               amazonUrl: "https://www.amazon.de/dp/3912883289",
               originalTitle: "Two Little Savages, 1903",
@@ -1006,7 +1006,7 @@ module.exports = {
                 hardcover: "978-3-912883-31-2"
               },
               pages: 509,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "11,99", paperback: "19,00", hardcover: "29,00" },
               asin: { ebook: "B0HGB7B1XX", paperback: "3912883300", hardcover: "3912883319" },
               amazonUrl: "https://www.amazon.de/dp/3912883300",
               originalTitle: "Rolf in the Woods, 1911",
@@ -1026,7 +1026,7 @@ module.exports = {
                 hardcover: "978-3-912883-34-3"
               },
               pages: 498,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "11,99", paperback: "19,00", hardcover: "29,00" },
               asin: { ebook: "B0HGBBG94N", paperback: "3912883335", hardcover: "3912883343" },
               amazonUrl: "https://www.amazon.de/dp/3912883335",
               originalTitle: "The Arctic Prairies, 1911",

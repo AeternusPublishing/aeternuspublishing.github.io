@@ -17,7 +17,8 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AETERNUS = os.environ.get('AETERNUS_ROOT', 'C:/AETERNUS')
 REGISTER = os.path.join(AETERNUS, '00_BUCHREGISTER', 'BUCHREGISTER.ndjson')
-PRIORITY = {'LIVE': 4, 'EINGEREICHT': 3, 'HOCHGELADEN': 2, 'FREIGEGEBEN': 1}
+# A submitted relaunch replaces the older LIVE state at the retailer, so both rank equal and the newer one wins.
+PRIORITY = {'LIVE': 4, 'EINGEREICHT': 4, 'HOCHGELADEN': 2, 'FREIGEGEBEN': 1}
 BLEED = 9.0  # 0.125 in, Ingram and KDP print covers
 TRIM_WIDTH = {648: 432, 612: 396, 720: 504, 576: 360, 792: 612, 684: 432}  # trim height pt -> trim width pt
 WIDTH = 900

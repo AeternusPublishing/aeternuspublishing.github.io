@@ -121,7 +121,7 @@ module.exports = [
         "title": "Zwei kleine Wilde",
         "subtitle": "Die Abenteuer zweier Knaben, die als Indianer lebten und das Waldläuferhandwerk lernten",
         "modal": {
-          "metadata": "521 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "521 Seiten · eBook 9,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
           "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft — in einer umfangreich illustrierten Neuausgabe.",
           "sample": "Was als Spiel beginnt, wird zur Schule der Aufmerksamkeit: Spuren, Wetter und Gelände geben die Aufgaben vor.",
           "amazon": "https://www.amazon.de/dp/3912883289"
@@ -135,7 +135,7 @@ module.exports = [
         "title": "Rolf in der Wildnis",
         "subtitle": "Ein epischer Wildnisroman über Freundschaft, Spurenlesen und Selbstständigkeit",
         "modal": {
-          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,00 € · Hardcover 29,00 €",
           "summary": "Rolf flieht vor seinem trunksüchtigen Onkel in die Wälder von Vermont. An der Seite Quonabs und des Hundes Skookum lernt er Spurenlesen, Kanubau und das Überleben in der Wildnis.",
           "sample": "Was als Flucht beginnt, wird zu einer Schule der Aufmerksamkeit, Selbstständigkeit und Freundschaft — bis Rolf als Kundschafter in den Krieg von 1812 zieht.",
           "amazon": "https://www.amazon.de/dp/3912883300"
@@ -149,7 +149,7 @@ module.exports = [
         "title": "Die arktischen Prärien",
         "subtitle": "Zweitausend Meilen im Kanu auf der Suche nach dem Karibu",
         "modal": {
-          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,00 € · Hardcover 29,00 €",
           "summary": "Setons sechsmonatige Reise in den kanadischen Norden verbindet Feldtagebuch, Tierbeobachtung, Kartierung und Begegnungen entlang der Handelsrouten.",
           "sample": "Hinter den letzten Handelsposten öffnet sich ein Land, in dem Entfernung wieder in Wochen, Wetterwechseln und Flussbiegungen gemessen wird.",
           "amazon": "https://www.amazon.de/s?k=9783912883336"
@@ -894,7 +894,7 @@ module.exports = [
           {
             "name": "E-Book",
             "isbn": "978-3-67605-026-5",
-            "price": "10,99 €",
+            "price": "9,99 €",
             "links": []
           }
         ]
