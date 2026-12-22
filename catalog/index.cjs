@@ -408,6 +408,8 @@ englishBooks.push(require('./wep001-en-20261221.json'));
 // WAS_001: author world from the editorial profile (sources opened 2026-12-21).
 authorsEn.push(require('./was001-author.cjs'));
 englishBooks.push(require('./was001-en-20261221.json'));
+// Editions released since the last reconciliation, without buying routes until observed live.
+englishBooks.push(...require('./releases-en-20261223.json'));
 require('./retail-state.cjs').apply(englishBooks);
 // Every cover-sync-<date>.json applies in date order; later syncs replace earlier covers.
 for (const file of require('fs').readdirSync(__dirname).filter(f => /^cover-sync-\d{8}\.json$/.test(f)).sort()) {
@@ -430,6 +432,7 @@ for (const book of englishBooks) {
   const m = typeof book.seriesName === 'string' && book.seriesName.trim().match(SERIES_LINE);
   if (m) book.seriesName = m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() + ' Series';
 }
+require('./read-alongside.cjs').apply(englishBooks);
 const collectionArchitecture = collectionModel.bind(englishBooks, german.books, series);
 
 function directShopUrl(book, language, settings = commerce) {

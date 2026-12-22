@@ -1,0 +1,335 @@
+{
+ "note": "Curated, symmetric cross-references between editions. Each needs a specific shared subject; volumes of one work are linked automatically.",
+ "relations": [
+  [
+   "en-lady-florentia-sale-a-journal-of-the-disasters-in-affghanistan",
+   "en-george-robert-gleig-sales-brigade-in-afghanistan-illustrated",
+   "The First Afghan War from both sides of the siege: Lady Sale in captivity, her husband’s brigade holding Jellalabad."
+  ],
+  [
+   "en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii",
+   "en-lady-florentia-sale-a-journal-of-the-disasters-in-affghanistan",
+   "The same war at its two ends: the occupation of Kabul in 1839 and the disaster of 1841 and 1842."
+  ],
+  [
+   "en-joshua-duke-recollections-of-the-kabul-campaign-1879-1880",
+   "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii",
+   "The Kabul campaign of 1879 and 1880, seen by a surgeon and by the general who commanded it."
+  ],
+  [
+   "en-charles-metcalfe-macgregor-life-and-opinions-volume-ii",
+   "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii",
+   "MacGregor served as chief of staff to Roberts in Afghanistan."
+  ],
+  [
+   "en-younghusband-the-relief-of-chitral",
+   "en-edward-frederick-knight-where-three-empires-meet",
+   "The Gilgit frontier in the 1890s: the Hunza-Nagar campaign and the relief of Chitral."
+  ],
+  [
+   "en-younghusband-the-relief-of-chitral",
+   "en-george-john-younghusband-indian-frontier-warfare",
+   "George John Younghusband on frontier war: the campaign narrative and the study of its methods."
+  ],
+  [
+   "en-henry-doveton-hutchinson-the-campaign-in-tirah",
+   "en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+   "The Tirah expedition of 1897 and 1898 in two contemporary accounts."
+  ],
+  [
+   "en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+   "en-henry-doveton-hutchinson-the-campaign-in-tirah",
+   "One regiment’s record beside the history of the whole Tirah expedition."
+  ],
+  [
+   "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+   "en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+   "Haughton of the 36th Sikhs fell in the Tirah campaign that Shadwell describes."
+  ],
+  [
+   "en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
+   "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+   "Two regiments on the same frontier in 1897 and 1898: the Derbyshires and the 36th Sikhs."
+  ],
+  [
+   "en-charles-metcalfe-macgregor-the-defence-of-india",
+   "en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+   "Two British strategists on the Russian advance in Central Asia and the security of India."
+  ],
+  [
+   "en-charles-metcalfe-macgregor-the-defence-of-india",
+   "en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+   "The Russian advance in Central Asia, weighed by a staff officer and seen from the railway by Curzon."
+  ],
+  [
+   "en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+   "en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+   "Curzon’s two great journeys of 1888 to 1890: the Transcaspian railway and Persia."
+  ],
+  [
+   "en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+   "en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+   "Persia between two empires, by a former envoy at Teheran and by the future Viceroy."
+  ],
+  [
+   "en-charles-metcalfe-macgregor-wanderings-in-balochistan",
+   "en-charles-metcalfe-macgregor-the-defence-of-india",
+   "MacGregor the explorer of the frontier routes and MacGregor the strategist who judged them."
+  ],
+  [
+   "en-owen-tudor-burne-clyde-and-strathnairn",
+   "en-lionel-james-trotter-the-life-of-john-nicholson",
+   "The rising of 1857: Nicholson before Delhi, Clyde and Strathnairn in the campaigns that followed."
+  ],
+  [
+   "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i",
+   "en-lionel-james-trotter-the-life-of-john-nicholson",
+   "Roberts served under Nicholson in 1857 and remembered him all his life."
+  ],
+  [
+   "en-charles-william-wilson-from-korti-to-khartum-illustrated",
+   "en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+   "Gordon’s first years in the Sudan and the attempt to reach him at Khartoum in 1885."
+  ],
+  [
+   "en-charles-william-wilson-from-korti-to-khartum-illustrated",
+   "en-george-warrington-steevens-with-kitchener-to-khartum-annotated",
+   "Two roads to Khartoum: the relief that came too late in 1885 and the campaign of 1898."
+  ],
+  [
+   "en-george-warrington-steevens-with-kitchener-to-khartum-annotated",
+   "en-george-arthur-life-of-lord-kitchener-volume-i",
+   "The Sudan campaign of 1898, by the correspondent in the field and by the authorised biographer."
+  ],
+  [
+   "en-charles-vere-ferrers-townshend-my-campaign-in-mesopotamia-annotated",
+   "en-charles-edward-callwell-the-life-of-sir-stanley-maude",
+   "Mesopotamia 1915 to 1917: Townshend’s advance and surrender at Kut, Maude’s march to Baghdad."
+  ],
+  [
+   "en-ian-hamilton-gallipoli-diary-volume-i",
+   "en-william-birdwood-khaki-and-gown",
+   "Gallipoli 1915, by the Commander-in-Chief and by the general who led the Anzacs."
+  ],
+  [
+   "en-william-birdwood-khaki-and-gown",
+   "en-william-birdwood-in-my-time",
+   "Birdwood’s autobiography and his later book of anecdotes and old comrades."
+  ],
+  [
+   "en-george-arthur-life-of-lord-kitchener-volume-iii",
+   "en-william-robertson-from-private-to-field-marshal",
+   "The War Office in 1915 and 1916: Kitchener as Secretary of State, Robertson as Chief of the Imperial General Staff."
+  ],
+  [
+   "en-robert-baden-powell-the-downfall-of-prempeh",
+   "en-robert-baden-powell-the-matabele-campaign-1896",
+   "Baden-Powell’s two African campaigns of 1895 and 1896."
+  ],
+  [
+   "en-robert-baden-powell-the-downfall-of-prempeh",
+   "en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+   "Ashanti twice over: Wood in the war of 1873 and 1874, Baden-Powell in the expedition of 1895 and 1896."
+  ],
+  [
+   "en-robert-baden-powell-aids-to-scouting",
+   "en-robert-baden-powell-scouting-for-boys",
+   "From the soldier’s manual to the handbook for boys: Baden-Powell on scouting."
+  ],
+  [
+   "en-robert-baden-powell-scouting-for-boys",
+   "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+   "Two founders of outdoor education for the young: Baden-Powell and Seton."
+  ],
+  [
+   "en-warren-hastings-miller-camp-craft",
+   "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+   "Seton wrote the introduction to Miller’s Camp Craft."
+  ],
+  [
+   "en-george-washington-sears-woodcraft-illustrated",
+   "en-warren-hastings-miller-camp-craft",
+   "Travelling light: Sears and Miller on the equipment of the camp."
+  ],
+  [
+   "en-george-washington-sears-woodcraft-illustrated",
+   "en-william-henry-harrison-murray-adventures-in-the-wilderness",
+   "The Adirondacks by canoe and guide-boat: Sears and Murray."
+  ],
+  [
+   "en-daniel-carter-beard-shelters-shacks-and-shanties-illustrated",
+   "en-daniel-carter-beard-the-american-boys-handy-book",
+   "Two practical books by Daniel Carter Beard."
+  ],
+  [
+   "en-ernest-thompson-seton-edition-two-little-savages",
+   "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i",
+   "Seton’s woodcraft as a story and as a handbook."
+  ],
+  [
+   "en-ernest-thompson-seton-edition-two-little-savages",
+   "en-ernest-thompson-seton-edition-rolf",
+   "Seton’s two great novels of boyhood in the woods."
+  ],
+  [
+   "en-ernest-thompson-seton-edition-two-little-savages",
+   "en-richard-jefferies-edition-bevis",
+   "Boyhood out of doors, in Ontario and in Wiltshire."
+  ],
+  [
+   "en-ernest-thompson-seton-edition-arctic-prairies",
+   "en-elihu-stewart-down-the-mackenzie-and-up-the-yukon-in-1906",
+   "Down the northern rivers in successive summers: Stewart in 1906, Seton in 1907."
+  ],
+  [
+   "en-tappan-adney-the-klondike-stampede",
+   "en-samuel-benfield-steele-forty-years-in-canada",
+   "The gold rush in the Yukon, by a correspondent on the trail and by the officer who policed it."
+  ],
+  [
+   "en-tappan-adney-the-klondike-stampede",
+   "en-harriman-alaska-expedition-alaska-1899",
+   "Alaska and the Yukon at the end of the century: the gold seekers and the scientists."
+  ],
+  [
+   "en-napoleon-augustus-jennings-a-texas-ranger-annotated",
+   "en-james-b-gillett-six-years-with-the-texas-rangers-illustrated",
+   "Two Texas Rangers of the 1870s tell their own story."
+  ],
+  [
+   "en-francis-parkman-edition-oregon-trail",
+   "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i",
+   "The Oregon Trail and the fur trade that opened it."
+  ],
+  [
+   "en-francis-parkman-the-discovery-of-the-great-west",
+   "en-francis-parkman-the-conspiracy-of-pontiac",
+   "Two parts of Parkman’s history of the struggle for North America."
+  ],
+  [
+   "en-robert-montgomery-bird-edition-nick",
+   "en-james-hall-the-harpe-s-head-illustrated",
+   "Kentucky in its lawless years, in two early frontier novels."
+  ],
+  [
+   "en-robert-montgomery-bird-edition-nick",
+   "en-theodore-roosevelt-the-winning-of-the-west-volume-ii",
+   "Kentucky in the 1780s, in Bird’s novel and Roosevelt’s history."
+  ],
+  [
+   "en-robert-montgomery-bird-edition-nick",
+   "en-robert-montgomery-bird-edition-hawks",
+   "Two frontier novels by Robert Montgomery Bird."
+  ],
+  [
+   "en-charles-brockden-brown-edgar-huntly-illustrated",
+   "en-charles-brockden-brown-wieland-illustrated",
+   "The two novels with which Charles Brockden Brown founded American Gothic."
+  ],
+  [
+   "en-edgar-allan-poe-tales",
+   "en-charles-brockden-brown-wieland-illustrated",
+   "American Gothic, from Brown to Poe."
+  ],
+  [
+   "en-william-gilmore-simms-the-yemassee-annotated",
+   "en-james-fenimore-cooper-the-last-of-the-mohicans",
+   "The colonial wars in American romance: Simms in Carolina, Cooper on the northern lakes."
+  ],
+  [
+   "en-theodore-roosevelt-the-naval-war-of-1812",
+   "en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+   "Two American classics of naval history, by Roosevelt and by Mahan."
+  ],
+  [
+   "en-theodore-roosevelt-the-naval-war-of-1812",
+   "en-winfield-scott-memoirs-volume-i",
+   "The War of 1812 at sea and on land."
+  ],
+  [
+   "en-theodore-roosevelt-through-the-brazilian-wilderness",
+   "en-theodore-roosevelt-african-game-trails",
+   "Roosevelt’s two great expeditions after the presidency: East Africa and the River of Doubt."
+  ],
+  [
+   "en-theodore-roosevelt-outdoor-pastimes-of-an-american-hunter",
+   "en-theodore-roosevelt-african-game-trails",
+   "Roosevelt the hunter-naturalist, at home and in Africa."
+  ],
+  [
+   "en-melliss-lion-hunting-in-somali-land-annotated",
+   "en-theodore-roosevelt-african-game-trails",
+   "Lion country in East Africa, by Melliss and by Roosevelt."
+  ],
+  [
+   "en-h-rider-haggard-king-solomons-mines",
+   "en-h-rider-haggard-allan-quatermain",
+   "Allan Quatermain’s first journey and its sequel."
+  ],
+  [
+   "en-h-rider-haggard-allan-quatermain",
+   "en-h-rider-haggard-nada-the-lily",
+   "Umslopogaas appears in both: the old warrior and the story of his youth."
+  ],
+  [
+   "en-h-rider-haggard-she",
+   "en-h-rider-haggard-ayesha",
+   "She and its sequel, eighteen years later."
+  ],
+  [
+   "en-arthur-conan-doyle-the-white-company-volume-i",
+   "en-arthur-conan-doyle-sir-nigel",
+   "Sir Nigel tells the youth of the knight who leads the White Company."
+  ],
+  [
+   "en-richard-jefferies-edition-bevis",
+   "en-richard-jefferies-wood-magic",
+   "The same boy, Bevis, in both books by Richard Jefferies."
+  ],
+  [
+   "en-richard-jefferies-edition-bevis",
+   "en-richard-jefferies-the-gamekeeper-at-home",
+   "Jefferies’ Wiltshire countryside, as novel and as observation."
+  ],
+  [
+   "en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated",
+   "en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated",
+   "Seton’s two lives of great bears."
+  ],
+  [
+   "en-ernest-thompson-seton-wild-animals-i-have-known-annotated",
+   "en-ernest-thompson-seton-lives-of-the-hunted-annotated",
+   "Seton’s first two collections of animal biographies."
+  ],
+  [
+   "en-ernest-thompson-seton-lives-of-the-hunted-annotated",
+   "en-ernest-thompson-seton-animal-heroes-annotated",
+   "Two collections of Seton’s animal stories."
+  ],
+  [
+   "en-john-conolly-the-treatment-of-the-insane-without-mechanical-restraints",
+   "en-philippe-pinel-a-treatise-on-insanity",
+   "The reform of the asylum, from Pinel in Paris to Conolly at Hanwell."
+  ],
+  [
+   "en-charles-dickens-the-haunted-man-and-the-ghosts-bargain",
+   "en-washington-irving-old-christmas",
+   "Christmas in two moods: Irving’s English country house and the last of Dickens’s Christmas Books."
+  ],
+  [
+   "en-john-franklin-narrative-of-a-journey-to-the-shores-of-the-polar-sea",
+   "en-robert-mcclure-the-discovery-of-the-north-west-passage",
+   "Franklin’s first overland journey, and McClure’s voyage in search of the lost Franklin expedition."
+  ],
+  [
+   "en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+   "en-robert-mcclure-the-discovery-of-the-north-west-passage",
+   "The passage sought by Parry in 1819 and completed by McClure’s party on the ice."
+  ],
+  [
+   "en-john-franklin-narrative-of-a-journey-to-the-shores-of-the-polar-sea",
+   "en-william-edward-parry-journal-of-a-voyage-for-the-discovery-of-a-north-west-passage",
+   "Set out in the same year, 1819: Parry by sea, Franklin by land."
+  ]
+ ]
+}

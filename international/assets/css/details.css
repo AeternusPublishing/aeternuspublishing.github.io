@@ -6,3 +6,6 @@
 
 /* Phone: labels stay legible, long series names stay inside their tile. */
 @media(max-width:640px){body .kicker,body .kicker.light-kicker,.book-caption .kicker,.book-caption .text-link,.text-link,.breadcrumb a,.detail-facts dt,dt,.site-footer h2,footer h2{font-size:11px!important}.kicker{letter-spacing:.1em}.series-panel-illustrated h2{font-size:1.2rem;letter-spacing:0}}
+/* Read alongside: related editions with the reason for the pairing. */
+.alongside-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 30px}.alongside-list li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start}.alongside-cover img{display:block;width:84px;height:auto;box-shadow:0 4px 12px rgba(0,0,0,.22)}.alongside-list h3{font-size:1.12rem;line-height:1.25;margin:0 0 4px}.alongside-list h3 a{text-decoration:none}.alongside-list h3 a:hover{text-decoration:underline;text-underline-offset:3px}.alongside-list p{margin:0;font-size:14px;line-height:1.55}.alongside-list .book-author{font-size:12px;margin-bottom:6px;color:#746b59}
+@media(max-width:900px){.alongside-list{grid-template-columns:1fr}}
