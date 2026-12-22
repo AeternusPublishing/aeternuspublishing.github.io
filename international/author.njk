@@ -18,7 +18,8 @@ eleventyComputed:
 {% set world = author.slug | authorWorld("en") %}
 {% set worldEnglishBooks = author.slug | worldEnglishBooks %}
 {% set furtherEditions = world.slug | wildernessFurtherEditions %}
-{% set booksHeading = "English-language editions" if world.wilderness else ("English editions in preparation" if author.editionStatus == "IN_PREPARATION" else ("English-language editions" if worldEnglishBooks.length else "German-language editions")) %}
+{% set anyAvailable = false %}{% for item in worldEnglishBooks %}{% if item.availability == "AVAILABLE" %}{% set anyAvailable = true %}{% endif %}{% endfor %}
+{% set booksHeading = "English-language editions" if world.wilderness else ("English editions in preparation" if author.editionStatus == "IN_PREPARATION" and not anyAvailable else ("English-language editions" if worldEnglishBooks.length else "German-language editions")) %}
 {% set seriesName = (worldEnglishBooks[0].seriesName if worldEnglishBooks.length else "") | lower | replace(" series", "") %}
 <div class="author-page aw-page">
 <section class="shell aw-hero{% if not world.portrait %} aw-no-portrait{% endif %}" data-author-world="{{ world.slug }}" data-depth="{{ world.depth }}">

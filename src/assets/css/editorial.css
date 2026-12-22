@@ -11,7 +11,7 @@ img{display:block;max-width:100%;height:auto}
 picture{display:block}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-family:var(--serif);font-weight:400;hyphens:auto}
-h1,h2,h3,p,a{overflow-wrap:anywhere}
+h1,h2,h3,p,a{overflow-wrap:anywhere}h1,h2,h3{hyphens:auto}
 h1,h2{letter-spacing:-.045em;line-height:1.07;text-wrap:balance}
 h2{font-size:clamp(32px,3.6vw,51px)}
 em{font-weight:400}
@@ -261,3 +261,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 /* Author portraits on book pages use the same colour-preserving treatment. */
 .author-note img{width:min(30%,300px);height:auto;object-fit:contain;filter:none;flex-shrink:0}@media(max-width:700px){.author-note{flex-direction:column}.author-note img{width:min(100%,320px);align-self:center}}
 .series-intro-portrait{min-height:620px}.series-intro-portrait>img{left:50%;width:50%;object-fit:contain;opacity:.7}.series-intro-portrait>.shell>h1,.series-intro-portrait>.shell>p{max-width:48%}@media(max-width:700px){.series-intro-portrait>img{left:0;width:100%;opacity:.25}.series-intro-portrait>.shell>h1,.series-intro-portrait>.shell>p{max-width:100%}}
+
+/* Phone: labels stay legible. */
+@media(max-width:640px){body .kicker,.book-caption .kicker,.book-caption .text-link,dt,footer h2{font-size:11px!important}.book-caption .kicker{letter-spacing:.06em}}
