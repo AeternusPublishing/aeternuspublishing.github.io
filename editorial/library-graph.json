@@ -5866,6 +5866,31 @@
     },
     {
       "source": "theme:great-game",
+      "target": "book:en-charles-metcalfe-macgregor-the-defence-of-india",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-lady-florentia-sale-a-journal-of-the-disasters-in-affghanistan",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
       "target": "theme:north-west-frontier",
       "type": "related"
     },
@@ -5881,8 +5906,53 @@
     },
     {
       "source": "theme:north-west-frontier",
+      "target": "book:en-younghusband-the-relief-of-chitral",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-henry-doveton-hutchinson-the-campaign-in-tirah",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-george-john-younghusband-indian-frontier-warfare",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-edward-frederick-knight-where-three-empires-meet",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
       "target": "theme:survey-intelligence",
       "type": "related"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "type": "context"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-charles-william-wilson-from-korti-to-khartum-illustrated",
+      "type": "context"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-george-warrington-steevens-with-kitchener-to-khartum-annotated",
+      "type": "context"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-george-arthur-life-of-lord-kitchener-volume-i",
+      "type": "context"
     },
     {
       "source": "theme:sudan-nile",
@@ -5896,6 +5966,16 @@
     },
     {
       "source": "theme:west-africa-ashanti",
+      "target": "book:en-robert-baden-powell-the-downfall-of-prempeh",
+      "type": "context"
+    },
+    {
+      "source": "theme:west-africa-ashanti",
+      "target": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "type": "context"
+    },
+    {
+      "source": "theme:west-africa-ashanti",
       "target": "theme:abyssinian-expedition",
       "type": "related"
     },
@@ -5903,6 +5983,16 @@
       "source": "theme:abyssinian-expedition",
       "target": "theme:survey-intelligence",
       "type": "related"
+    },
+    {
+      "source": "theme:survey-intelligence",
+      "target": "book:en-charles-metcalfe-macgregor-wanderings-in-balochistan",
+      "type": "context"
+    },
+    {
+      "source": "theme:survey-intelligence",
+      "target": "book:en-robert-baden-powell-aids-to-scouting",
+      "type": "context"
     },
     {
       "source": "book:de:der-waldteufel",
