@@ -34,7 +34,7 @@ eleventyComputed:
     <p class="aw-lede">{{ world.tagline }}</p>
     <p class="aw-intro">{{ world.intro }}</p>
     <dl class="aw-facts">
-      <div><dt>Editions</dt><dd>{% if worldEnglishBooks.length %}<a href="#works">{{ worldEnglishBooks.length }} in English</a>{% elif author.editionStatus == "IN_PREPARATION" %}In preparation{% else %}<a href="#works">German editions</a>{% endif %}</dd></div>
+      <div><dt>Editions</dt><dd>{% if worldEnglishBooks.length %}<a href="#works">{{ worldEnglishBooks.length }} in English</a>{% elif author.editionStatus == "IN_PREPARATION" or author.editionStatus == "AWAITING_LIVE" %}In preparation{% else %}<a href="#works">German editions</a>{% endif %}</dd></div>
       {% if seriesName %}<div><dt>Series</dt><dd><span class="series-dot" style="--series-color:{{ worldEnglishBooks[0].seriesColor }}"></span>{{ seriesName | capitalize }}</dd></div>{% endif %}
       {% if world.honours.length %}<div><dt>Honours</dt><dd><a href="#honours">{{ world.honours.length }}</a></dd></div>{% endif %}
     </dl>
