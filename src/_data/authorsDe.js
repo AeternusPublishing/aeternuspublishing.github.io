@@ -2016,7 +2016,7 @@ module.exports.push({
   },
   "eyebrow": "Bernstein · Jugend & Abenteuer",
   "tagline": "Ein Leben auf Wanderschaft, und in der Mitte eine kleine Biene.",
-  "intro": "Waldemar Bonsels war Kaufmann, Missionar, Verleger und Wanderer, bevor er 1912 in Oberschleißheim bei München „Die Biene Maja und ihre Abenteuer“ schrieb. Sechs Jahre später stand das Buch in der fünfzigsten Auflage.",
+  "intro": "Waldemar Bonsels war Missionskaufmann, Verleger und Wanderer, bevor er 1912 in Oberschleißheim bei München „Die Biene Maja und ihre Abenteuer“ schrieb. Sechs Jahre später stand das Buch in der fünfzigsten Auflage.",
   "metaDescription": "Waldemar Bonsels (1880–1952): Leben zwischen Lübeck, Südindien, München und dem Starnberger See, und „Die Biene Maja und ihre Abenteuer“ von 1912 ungekürzt bei AETERNUS.",
   "ogDescription": "Leben und Werk von Waldemar Bonsels.",
   "bioKicker": "Biografie",
