@@ -1197,6 +1197,43 @@ module.exports = {
           ]
         },
         {
+          "name": "Waldemar Bonsels",
+          "slug": "waldemar-bonsels",
+          "landingUrl": {
+            "de": "/autoren/waldemar-bonsels/",
+            "en": "/autoren/waldemar-bonsels/"
+          },
+          "bio": {
+            "de": "Waldemar Bonsels schrieb 1912 in Oberschleißheim „Die Biene Maja und ihre Abenteuer“. Die AETERNUS-Ausgabe bringt den ungekürzten Text nach dem Druck von 1919.",
+            "en": "Waldemar Bonsels wrote Die Biene Maja und ihre Abenteuer at Oberschleissheim in 1912. German edition in preparation."
+          },
+          "books": [
+            {
+              "cover": "cover-bonsels-biene-maja",
+              "title": {
+                "de": "Die Biene Maja und ihre Abenteuer",
+                "en": "Die Biene Maja und ihre Abenteuer (German edition)"
+              },
+              "originalTitle": "Die Biene Maja und ihre Abenteuer, Berlin 1912",
+              "desc": {
+                "de": "Ungekürzter Text nach dem Druck von 1919, mit Frontispiz, siebzehn Bildtafeln und editorischem Apparat. In Vorbereitung.",
+                "en": "Complete German text after the 1919 printing. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 162,
+              "isbn": "978-3-67605-591-8",
+              "isbns": {
+                "paperback": "978-3-67605-591-8",
+                "hardcover": "978-3-67605-592-5",
+                "ebook": "978-3-67605-593-2"
+              }
+            }
+          ]
+        },
+        {
           // Märchenlinie (21.09.2026): Die Schreckensmärchen Band I-III sind bei KDP live, standen
           // aber in keinem Buchkatalog. Eine eigene Autorenseite gibt es (noch) nicht, weil im Haus
           // kein gemeinfreies Porträt liegt; die Märchenlinien-Seite dient als Autorenseite.
