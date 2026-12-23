@@ -10537,11 +10537,11 @@
       "assets": [
         {
           "path": "src/assets/images/cover-bonsels-biene-maja.webp",
-          "sha256": "9d5e4bc89a6c4c9803c3cfad8325b203c51f465f4ca3f6c0e750794a880c1ebc"
+          "sha256": "b6f3f03188b513a4dee6b85d3cd371876903ff000390672f84485fff6cf14378"
         },
         {
           "path": "src/assets/images/cover-bonsels-biene-maja-fallback.jpg",
-          "sha256": "f292dc8f58760c83014e2b636825bbd36c64b6e57a518d82eb582c5ea4be4809"
+          "sha256": "2473e165e897952610fe965462fc7d04c2ec6b408dbd626ee531c3c2eceb7069"
         }
       ],
       "formats": [
