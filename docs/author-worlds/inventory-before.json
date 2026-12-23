@@ -7426,7 +7426,7 @@
       "name": "Johanna Spyri",
       "scope": {
         "de": true,
-        "en": false,
+        "en": true,
         "legacyEn": false
       },
       "existingPortraits": [
