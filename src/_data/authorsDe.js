@@ -2007,7 +2007,7 @@ module.exports.push({
   "preview": false,
   "portrait": {
     "file": "portrait-bonsels",
-    "alt": "Waldemar Bonsels, Photographie von Grete Kolliner, 1923"
+    "alt": "Waldemar Bonsels, Photographie von Alexander Binder, Berlin, um 1925"
   },
   "schema": {
     "birthDate": "1880-02-21",

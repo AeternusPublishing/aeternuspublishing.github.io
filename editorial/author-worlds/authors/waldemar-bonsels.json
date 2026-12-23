@@ -141,17 +141,17 @@
     "status": "verified",
     "file": "/assets/images/portrait-bonsels.webp",
     "caption": {
-      "de": "Waldemar Bonsels. Photographie von Grete Kolliner, veröffentlicht 1923.",
-      "en": "Waldemar Bonsels. Photograph by Grete Kolliner, published 1923."
+      "de": "Waldemar Bonsels in Berlin, um 1925. Photographie von Alexander Binder.",
+      "en": "Waldemar Bonsels in Berlin, circa 1925. Photograph by Alexander Binder."
     },
     "approval": {
       "date": "2026-12-23",
       "authority": "decision_global_zusatzbilder_freie_lizenz_pauschal_motiv_scharf_sauber_gpt_werkzeug_20261124 (Autorenbild WBO_001)",
-      "sha256": "3b15321dce17c0157edfe11818a848c479d89019e9e6fa67120408830325f126"
+      "sha256": "8d99a8a0b79a6a4e6d9b74dcb2be363628738f622a995b5dbade3dff6e6bfb33"
     },
-    "rights": "Photograph by Grete Kolliner (1892–1933), Berliner Illustrirte Zeitung, 23 February 1923; public domain.",
-    "provenance": "https://commons.wikimedia.org/wiki/File:Waldemar_Bonsels.jpg (original sha256 ed07fb6bce46e6551c58857f3fe302218722a2a50d115423723eb155a64bfc0d)",
-    "processing": "Deterministic local cleanup (crop, denoise, Lanczos, unsharp mask); no generative step. Black and white; colourisation not done."
+    "rights": "Photograph by Alexander Binder (1888–1929), Berlin, circa 1925; public domain (photographer died 1929).",
+    "provenance": "https://waldemar-bonsels-stiftung.de/wp-content/uploads/2022/07/Waldemar-Bonsels-Berlin-um-1925-Fotograf-Alex-BInder-WB_F_449_1_1a.jpg (Waldemar-Bonsels-Stiftung, Nachlass WB_F_449_1_1a; original sha256 c5667e6bc37e30dc1e9a50f17a50e2475406bf3e67c21d41e971e6f828d6d815)",
+    "processing": "Restored and sharpened with the GPT image tool from the foundation scan, identity checked against the original; small details of the hands differ from the print. Black and white; colourisation not done."
   },
   "timeline": [
     [
