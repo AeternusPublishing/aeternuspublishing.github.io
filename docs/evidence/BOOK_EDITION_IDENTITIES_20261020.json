@@ -10527,6 +10527,79 @@
       }
     },
     {
+      "site": "de",
+      "id": "die-biene-maja-und-ihre-abenteuer",
+      "url": "/buecher/die-biene-maja-und-ihre-abenteuer/",
+      "title": "Die Biene Maja und ihre Abenteuer",
+      "language": "de",
+      "primary_isbn13": "9783676055918",
+      "front_url": "/assets/images/cover-bonsels-biene-maja-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-bonsels-biene-maja.webp",
+          "sha256": "9d5e4bc89a6c4c9803c3cfad8325b203c51f465f4ca3f6c0e750794a880c1ebc"
+        },
+        {
+          "path": "src/assets/images/cover-bonsels-biene-maja-fallback.jpg",
+          "sha256": "f292dc8f58760c83014e2b636825bbd36c64b6e57a518d82eb582c5ea4be4809"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676055932",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WBO_001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Die Biene Maja und ihre Abenteuer",
+              "isbn13": "978-3-67605-593-2",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676055918",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WBO_001",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Die Biene Maja und ihre Abenteuer",
+              "isbn13": "978-3-67605-591-8",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676055925",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "WBO_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Die Biene Maja und ihre Abenteuer",
+              "isbn13": "978-3-67605-592-5",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "b7d8336a0e48af4ca22182618919ea0bf845b04d9c4688e4823da1716607ee11",
+        "package_evidence": "Front board rendered from the KDP paperback cover.pdf R7 (not yet released)."
+      }
+    },
+    {
       "site": "en",
       "id": "en-william-birdwood-khaki-and-gown",
       "language": "en",
