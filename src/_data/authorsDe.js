@@ -121,7 +121,7 @@ module.exports = [
         "title": "Zwei kleine Wilde",
         "subtitle": "Die Abenteuer zweier Knaben, die als Indianer lebten und das Waldläuferhandwerk lernten",
         "modal": {
-          "metadata": "521 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "521 Seiten · eBook 9,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
           "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft — in einer umfangreich illustrierten Neuausgabe.",
           "sample": "Was als Spiel beginnt, wird zur Schule der Aufmerksamkeit: Spuren, Wetter und Gelände geben die Aufgaben vor.",
           "amazon": "https://www.amazon.de/dp/3912883289"
@@ -135,7 +135,7 @@ module.exports = [
         "title": "Rolf in der Wildnis",
         "subtitle": "Ein epischer Wildnisroman über Freundschaft, Spurenlesen und Selbstständigkeit",
         "modal": {
-          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,00 € · Hardcover 29,00 €",
           "summary": "Rolf flieht vor seinem trunksüchtigen Onkel in die Wälder von Vermont. An der Seite Quonabs und des Hundes Skookum lernt er Spurenlesen, Kanubau und das Überleben in der Wildnis.",
           "sample": "Was als Flucht beginnt, wird zu einer Schule der Aufmerksamkeit, Selbstständigkeit und Freundschaft — bis Rolf als Kundschafter in den Krieg von 1812 zieht.",
           "amazon": "https://www.amazon.de/dp/3912883300"
@@ -149,7 +149,7 @@ module.exports = [
         "title": "Die arktischen Prärien",
         "subtitle": "Zweitausend Meilen im Kanu auf der Suche nach dem Karibu",
         "modal": {
-          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,00 € · Hardcover 29,00 €",
           "summary": "Setons sechsmonatige Reise in den kanadischen Norden verbindet Feldtagebuch, Tierbeobachtung, Kartierung und Begegnungen entlang der Handelsrouten.",
           "sample": "Hinter den letzten Handelsposten öffnet sich ein Land, in dem Entfernung wieder in Wochen, Wetterwechseln und Flussbiegungen gemessen wird.",
           "amazon": "https://www.amazon.de/s?k=9783912883336"
@@ -261,7 +261,7 @@ module.exports = [
         "title": "Der Waldteufel",
         "subtitle": "Eine Erzählung aus Kentucky",
         "modal": {
-          "metadata": "AETERNUS Verlag · Deutsch · Illustriert · Überarbeitetes Hardcover: 478 Seiten, in KDP-Prüfung · E-Book-Aktualisierung folgt",
+          "metadata": "AETERNUS Verlag · Deutsch · Illustriert · Hardcover mit 478 Seiten",
           "summary": "Kentucky, 1782. Eine Reisegesellschaft gerät in einen Wald, in dem der Name Jibbenainosay Angst verbreitet. Ihr Führer Nathan Slaughter scheint als Quäker jeder Gewalt abzuschwören. Doch je größer die Gefahr wird, desto rätselhafter erscheint er. Bird verbindet das Grenzabenteuer mit einer Geschichte um verborgene Identität und Vergeltung.",
           "sample": "Vollständige deutsche Übersetzung mit Illustrationen und editorischem Begleitmaterial. Birds Darstellung der Grenzkriege und seine feindseligen Bilder indigener Menschen werden als Teil der historischen Perspektive des Romans lesbar gemacht.",
           "amazon": "#edition-nick"
@@ -894,7 +894,7 @@ module.exports = [
           {
             "name": "E-Book",
             "isbn": "978-3-67605-026-5",
-            "price": "10,99 €",
+            "price": "9,99 €",
             "links": []
           }
         ]
@@ -1025,7 +1025,7 @@ module.exports = [
       ],
       [
         "Stand",
-        "Bei KDP eingereicht · Bestelllinks folgen nach Freischaltung"
+        "Demnächst erhältlich"
       ]
     ],
     "worksKicker": "Im Programm",
@@ -1224,7 +1224,7 @@ module.exports.push({
   },
   "modal": {
     "metadata": "248 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 25,00 €",
-    "summary": "Das düstere Vermächtnis des großen Wald-Epos Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
+    "summary": "Das düstere Vermächtnis des großen Wald-Epos. Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
     "sample": "Deutscher Originaltext mit sechs Bildtafeln, Verlagsvorwort und Nachwort. E-Book 9,99 € (ISBN 978-3-67605-003-6) · Paperback 14,99 € (ISBN 978-3-67605-004-3) · Hardcover 25,00 € (ISBN 978-3-67605-005-0). Druckausgaben: 248 Seiten. Deutsche Endpreise.",
     "amazon": "https://www.amazon.de/dp/3676050045"
   }
@@ -1232,7 +1232,7 @@ module.exports.push({
     {
       "title": "Bambi",
       "subtitle": "Eine Lebensgeschichte aus dem Walde",
-      "meta": "AETERNUS-Ausgabe in Vorbereitung",
+      "meta": "Tierroman · Deutscher Originaltext",
       "cover": {
         "img": "cover-bambi-salten"
       },
@@ -1369,7 +1369,7 @@ module.exports.push({
   "dates": "1754–1833",
   "seriesClass": "",
   "preview": true,
-  "previewStatus": "Vollständige Neuübersetzung · Veröffentlichung in Vorbereitung",
+  "previewStatus": "Vollständige Neuübersetzung",
   "sampleLabel": "Zur Ausgabe",
   "portrait": {
     "file": "portrait-tarleton",
@@ -1427,14 +1427,14 @@ module.exports.push({
     {
       "title": "Geschichte der Feldzüge von 1780 und 1781",
       "subtitle": "in den südlichen Provinzen Nordamerikas",
-      "meta": "Grüne Reihe · 524 Seiten · In Vorbereitung",
+      "meta": "Grüne Reihe · 548 Seiten",
       "cover": {
         "img": "cover-tarleton"
       },
       "modal": {
-        "metadata": "Vollständige Neuübersetzung · Veröffentlichung in Vorbereitung",
+        "metadata": "Vollständige Neuübersetzung",
         "summary": "Im Pulverdampf der Karolinas: das Protokoll eines unerbittlichen Feldzugs. Tarletons Bericht dokumentiert Gefechte, Eilmärsche und Befehle – ohne Schonung des Gegners und ohne Schonung des eigenen Oberbefehlshabers Lord Cornwallis.",
-        "sample": "E-Book ISBN 978-3-912883-72-5 · Paperback ISBN 978-3-912883-70-1 · Hardcover ISBN 978-3-912883-71-8. Die Freischaltung bei Amazon steht noch aus."
+        "sample": "E-Book ISBN 978-3-912883-72-5 · Paperback ISBN 978-3-912883-70-1 · Hardcover ISBN 978-3-912883-71-8."
       }
     }
   ]
@@ -1622,7 +1622,7 @@ module.exports.push({
   "dates": "1793–1868",
   "seriesClass": "series-anthracite",
   "preview": true,
-  "previewBanner": "Verlagsfreigegeben · KDP-Einreichung wird vorbereitet",
+  "previewBanner": "Demnächst erhältlich",
   "sampleLabel": "Zur Ausgabe",
   "portrait": {
     "file": "portrait-hall",
@@ -1692,7 +1692,7 @@ module.exports.push({
         "metadata": "AETERNUS Verlag · 298 Seiten · E-Book, Taschenbuch und Hardcover",
         "summary": "Wo die Zivilisation endet, herrscht das Gesetz des Urwalds. Die Gebrüder Harpe ziehen eine Spur aus Feuer und Mord durch die Ansiedlungen der Pioniere – und die Jagd durch die Wildnis am Ohio wird zum unerbittlichen Kampf um Leben und Vernichtung.",
         "sample": "Ungekürzte Neuausgabe mit Frontispiz und neun Tafeln, Verlagsvorwort, Autorenporträt, historischem Nachwort, Anhang zur Textgrundlage und Übersetzung sowie einem Glossar mit 34 Stichworten.",
-        "status": "Verlagsfreigegeben · Bestelllinks folgen nach Freischaltung"
+        "status": "Demnächst erhältlich"
       }
     }
   ]

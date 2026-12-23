@@ -11,6 +11,7 @@ const path = require('path');
 const REGISTER = process.env.AETERNUS_BUCHREGISTER || 'C:/AETERNUS/00_BUCHREGISTER/BUCHREGISTER.ndjson';
 const CATALOG = path.join(__dirname, '..', 'catalog');
 const date = (process.argv[2] || new Date().toISOString().slice(0, 10));
+const AT_RETAILER = new Set(['LIVE', 'EINGEREICHT']);
 const OFF_SALE = new Set(['ZURUECKGEZOGEN', 'BLOCKIERT']);
 const digits = v => String(v || '').replace(/[^0-9X]/gi, '');
 const hyphenate = d => d.length === 13 ? `${d.slice(0, 3)}-${d.slice(3, 4)}-${d.slice(4, 9)}-${d.slice(9, 12)}-${d.slice(12)}` : d;
@@ -39,8 +40,12 @@ for (const [key, list] of groups) {
   const latest = list[list.length - 1];
   if (OFF_SALE.has(latest.status)) continue;
   const last = live[live.length - 1];
-  const withPrice = [...list].reverse().find(e => e.preis);
-  const withPages = [...list].reverse().find(e => e.seitenzahl);
+  // Price and page count come only from what the retailer holds: a LIVE or submitted state.
+  // A built or approved revision that was never submitted must not reach the page
+  // (older rows without any retailer figure fall back to the newest recorded one).
+  const held = list.filter(e => AT_RETAILER.has(e.status));
+  const withPrice = [...held].reverse().find(e => e.preis) || [...list].reverse().find(e => e.preis);
+  const withPages = [...held].reverse().find(e => e.seitenzahl) || [...list].reverse().find(e => e.seitenzahl);
   const [betrag, waehrung] = String((withPrice || {}).preis || '').split(/\s+/);
   const d = key.split('|')[0];
   records.push({

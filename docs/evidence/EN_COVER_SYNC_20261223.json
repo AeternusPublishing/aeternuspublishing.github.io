@@ -1,0 +1,786 @@
+{
+  "schema": "AETERNUS_WEB_COVER_SYNC_V1",
+  "date": "20261223",
+  "sources": [
+    {
+      "id": "en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "title": "The Influence of Sea Power upon History (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\ATM001_ABSCHLUSS_20261213\\paket\\PROBE_V7C\\ATM001_EN_INGRAM_HC\\INGRAM\\9783676054041_cov.pdf",
+      "source_sha256": "409764379f2495434dabef2aa19794b4e1fd23abb9e8b100a6f3bc020770b33c",
+      "register_event": "ATM_001|en|ingram_hardcover|FREIGABE_ATM001_EN_INGRAM_HC",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-21T10:54:52Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        764.074951171875,
+        90.02032470703125,
+        1206.074951171875,
+        753.1403045654297
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history-trade-20261223.jpg",
+          "sha256": "352c4a23079009d89a65d83435bf3ca2bb064475040f1671d7e86b6c11516db5",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history-trade-20261223.webp",
+          "sha256": "7e4d21e9836a73762677a23e27d91bc10b01608fc2c5a4ac3b831996bd4394f7",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "title": "Colonel Gordon in Central Africa, 1874–1879 (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\CGG_002_PAKET_20261219\\PAKET_INGRAM_V5\\INGRAM\\9783676054614_cov.pdf",
+      "source_sha256": "3d9ecc5f56b72e77738885a5191ba9ffd9f601d5f6ae40d1e1ffa26704cf10ac",
+      "register_event": "CGG_CHARLES_GEORGE_GORDON/CGG_002|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V5",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-19T18:56:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879-trade-20261223.jpg",
+          "sha256": "f88197e9ff599b3329f84d9de2bbf62d423dac7e370cf0ba1b66b82eb99fabd6",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879-trade-20261223.webp",
+          "sha256": "dc78043d33849575af9ba2952242a79b02491e45ea3ba37288a5e20cc0aab5a8",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "title": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\_CB\\ets011-en-runde2-20261204\\PAKET\\UPLOADPAKET_ETS011_EN_BAND_II_KDP_R17\\ETS011_EN_BAND_II_KDP_TASCHENBUCH_UMSCHLAG_436.pdf",
+      "source_sha256": "139574a171260b97a081c104cb5d7fe380eae82aaa18348114bfd6aed05a0f0b",
+      "register_event": "ETS_011_BAND_II|en|kdp_paperback|FREIGABE_UPLOADPAKET_ETS011_EN_BAND_II_KDP_R17",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-14T10:16:55Z",
+      "page_pt": [
+        960.47998046875,
+        666.0
+      ],
+      "front_clip_pt": [
+        519.47998046875,
+        9.0,
+        951.47998046875,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii-trade-20261223.jpg",
+          "sha256": "2f9aab27fdb1dbd781979be272c44fa7ad9d7f5533c381d23b8844d10cc73963",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii-trade-20261223.webp",
+          "sha256": "64184c14b105a1159b9f6c514f44848c3f2a834cf7a4680823bd3850e237134f",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii",
+      "title": "From Midshipman to Field Marshal, Volume II (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\EW_001_BAND_II_HC_V5_20261214\\KETTE_B2\\PAKET\\EW001_EN_BAND_II_V2\\INGRAM\\9783676053396_cov.pdf",
+      "source_sha256": "74c5644cdabf722b653ebc191383eaad9e56294c91ca219807545271424bb1d2",
+      "register_event": "EW_001_BAND_2|en|ingram_paperback|FREIGABE_EW001_EN_BAND_II_V2",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-15T07:09:46Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii-trade-20261223.jpg",
+          "sha256": "d1041692c74b0ad9f7e20e54dd4cb9c03df36152eca98d610e1e17274edc2261",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii-trade-20261223.webp",
+          "sha256": "a22566811742a95e08a616892fbc3102a1b13bf29a317921a07df46e8f3cf3a0",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "title": "England and Russia in the East (Annotated)",
+      "current": null,
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/HCR_HENRY_CRESWICKE_RAWLINSON/02_WERKE/HCR_001_ENGLAND_AND_RUSSIA_IN_THE_EAST_1875/08_SATZ/SATZ_ROYAL_V1_20261121/KETTE_V23/PAKET/INGRAM/9783676052498_cov.pdf",
+      "source_sha256": "50d51ca72f5d0890caa3dcd82e16c5b021d04b7fc3ea4eb6f643c6e9fef13bae",
+      "register_event": "HCR_001|en|ingram_hardcover|CSS9867765_PILOT_EINGEREICHT_20261124",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-24T13:13:13Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        764.074951171875,
+        90.02032470703125,
+        1206.074951171875,
+        753.1403045654297
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-henry-creswicke-rawlinson-england-and-russia-in-the-east-trade-20261223.jpg",
+          "sha256": "013839b9e0fe7e2700cabaef8189bcb2e3cad5fbcf24e6bf56a683c8da9d0255",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-henry-creswicke-rawlinson-england-and-russia-in-the-east-trade-20261223.webp",
+          "sha256": "5c2f2dd060920ca7a6f96843e957aeb8c63eb03701597af809c9dcf36ec7d490",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i",
+      "title": "Narrative of the Campaign of the Army of the Indus, Volume I (Annotated)",
+      "current": null,
+      "source": "C:/AETERNUS/02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/RHK_RICHARD_HARTLEY_KENNEDY/02_WERKE/RHK_001_NARRATIVE_CAMPAIGN_ARMY_OF_THE_INDUS_1840/07_EXPORT/CHECKOUT_RHK001_B1_INGRAM_20261119B/INGRAM/9783676052955_cov.pdf",
+      "source_sha256": "6157fcaf2f0c41d4adb49090e297b6e8a0806c6505aafe733316c991e97fdad6",
+      "register_event": "RHK_001|en|ingram_paperback|B1_20261119B_EINGEREICHT_20261119T161045Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-19T16:10:45Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i-trade-20261223.jpg",
+          "sha256": "6554f3cc96f2fc0ea33cc4749f08543d653013ee8633f50e660d869070bb9130",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i-trade-20261223.webp",
+          "sha256": "34fab51cf22ce280d10acb52503622d5566576ab74027da6404f1d852954bdd4",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii",
+      "title": "Narrative of the Campaign of the Army of the Indus, Volume II (Annotated)",
+      "current": null,
+      "source": "C:/AETERNUS/02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/RHK_RICHARD_HARTLEY_KENNEDY/02_WERKE/RHK_001_NARRATIVE_CAMPAIGN_ARMY_OF_THE_INDUS_1840/07_EXPORT/CHECKOUT_RHK001_B2_INGRAM_20261119B/INGRAM/9783676052979_cov.pdf",
+      "source_sha256": "4203473b537e8c0a50cc9c9b920abe5ad17b36700b45726e5d72889d0ac6ebe7",
+      "register_event": "RHK_001|en|ingram_paperback|B2_20261119B_EINGEREICHT_20261119T163938Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-19T16:39:38Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii-trade-20261223.jpg",
+          "sha256": "ae01ca19d7600a4652ad6c4bce9887dfc3441131236d6898c2448ecaf22e0618",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii-trade-20261223.webp",
+          "sha256": "fd1a1eadd748d9efbe390803429681c3ff1db902a1d301d28199134c75b32de8",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-theodore-roosevelt-african-game-trails",
+      "title": "African Game Trails (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\TR_003_SATZ_20261214\\EN_PAKET_20261214_V7\\INGRAM\\9783676052993_cov.pdf",
+      "source_sha256": "ffc9532be2b01a8d810ccc256a0309906906c01817207b5cb7ff492b641964e7",
+      "register_event": "TR_003|en|ingram_paperback|FREIGABE_EN_PAKET_20261214_V7",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-14T14:27:07Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-african-game-trails-trade-20261223.jpg",
+          "sha256": "a660fe1a3a704b0996edcef92fcc8a94c4e1b8d2fd575217c614e91ba9f6889b",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-african-game-trails-trade-20261223.webp",
+          "sha256": "515e2be273c21399956b3dbfb0216d9f58e6859f7813eab06219840fce217e56",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-warren-hastings-miller-camp-craft",
+      "title": "Camp Craft (Annotated)",
+      "current": null,
+      "source": "C:/AETERNUS/_STAGING_OUTDOOR_CLASSICS_PILLAR_PENDING/MILLER/02_WERKE/WHMILL_001_CAMP_CRAFT_1915/07_EXPORT/PAKET_INGRAM_PB_V6_20261113/INGRAM/9783676052641_cov.pdf",
+      "source_sha256": "00fe0568c4eff623634d676c354e3685a5676ebe1b7304fc3a83eb6751e32ec8",
+      "register_event": "WHMILL_001|en|ingram_paperback|V6_EINGEREICHT_20261113T173221Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-13T17:32:21.2242490Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-warren-hastings-miller-camp-craft-trade-20261223.jpg",
+          "sha256": "328b96f6a9f608884bc56b5514c8c6961e551f9460b9275cb490df02c11fc4f0",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-warren-hastings-miller-camp-craft-trade-20261223.webp",
+          "sha256": "878c1de8e1f8a757c63bd32046c3e0467eae89abd0d932a46417e03a0f3c35e7",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-washington-irving-old-christmas",
+      "title": "Old Christmas (Illustrated)",
+      "current": null,
+      "source": "01_SAEULE_I_ANTHRAZIT_WELTLITERATUR/WI_WASHINGTON_IRVING/02_WERKE/WI_001_OLD_CHRISTMAS_1876/09_HANDEL/EN_INGRAM_20261111_V6D/INGRAM/9783676052337_cov.pdf",
+      "source_sha256": "58732db209d2ae4a85a8f220be548487bac280d3c3d3253a57552e764655128a",
+      "register_event": "WI_001|en|ingram_paperback|V6D_EINGEREICHT_20261111T185122Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-11T18:51:22.0655095+00:00",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-washington-irving-old-christmas-trade-20261223.jpg",
+          "sha256": "253147a50ac3869e4d40bc7344c29e5f621a05a2bdc837f6dae748a7c2d1c404",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-washington-irving-old-christmas-trade-20261223.webp",
+          "sha256": "0d93f05b577a321149b93764655c805bbd642fdf2c8199a14b3dcab369a31b2d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-william-birdwood-in-my-time",
+      "title": "In My Time (Annotated)",
+      "current": null,
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/WRB_WILLIAM_RIDDELL_BIRDWOOD/02_WERKE/WRB_002_IN_MY_TIME/10_UEBERGABE/UPLOADPAKET_V8_EN_INGRAM_PB_HC_20261123/INGRAM/9783676053099_cov.pdf",
+      "source_sha256": "6e8cc80002c9c5c030dbe353e314c3bec16fc2e5db9c3e082baaa5dacc2922e9",
+      "register_event": "WRB_002|en|ingram_paperback|UPLOAD_V8_20261123_EINGEREICHT_20261123T123432Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-23T12:34:32Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-in-my-time-trade-20261223.jpg",
+          "sha256": "23405b81a5f460705601b355be3ab367f4229920c2bfad0f3764b85cc712dd73",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-in-my-time-trade-20261223.webp",
+          "sha256": "1b8be07991e9316f276129028a4d4cfc6b0bb03e49aad8d17fbdc050820d004e",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-watkin-tench-botany-bay-and-port-jackson",
+      "title": "Botany Bay and Port Jackson (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\WTE_001_TENCH_20261214\\PAKET_V10D_NEUMOTIV\\UPLOADPAKET_WTE001_EN_INGRAM_EBOOK_V10D\\INGRAM\\9783676055505_cov.pdf",
+      "source_sha256": "6cb4ac85bdf1962baaaf947a82d7700979e0f3766308457432cfc3121c5760e7",
+      "register_event": "WTE_001|en|ingram_paperback|FREIGABE_UPLOADPAKET_WTE001_EN_INGRAM_EBOOK_V10D",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-22T16:28:45Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-watkin-tench-botany-bay-and-port-jackson-trade-20261223.jpg",
+          "sha256": "a7a6ad9edb626ec5862a4016133c2a18134618dd8f7c43f36f03f063c4163a8b",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-watkin-tench-botany-bay-and-port-jackson-trade-20261223.webp",
+          "sha256": "1ab857bcb7c96cbbcec3311d7187ffae24e6fecbfe0f8ce82fc1d6293cf0b066",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i",
+      "title": "The American Fur Trade of the Far West, Volume I (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HMC_001_PAKET_20261219\\BAND_1_INGRAM_V6\\INGRAM\\9783676054423_cov.pdf",
+      "source_sha256": "954f376c3dd9dff40a5b02b094481b2964aa7615b06b02543a35e5dae2768084",
+      "register_event": "HMC_001_BAND_1|en|ingram_paperback|FREIGABE_BAND_1_INGRAM_V6",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-21T21:31:30Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i-trade-20261223.jpg",
+          "sha256": "3eab19e7e03ebbf223793223eb90e5079b685b8f50e820f595827e9dda717b92",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i-trade-20261223.webp",
+          "sha256": "9927241be44da30716d7ca2186215a8825eaaba0f72bbd5f3a0c887d0d8b7c1c",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii",
+      "title": "The American Fur Trade of the Far West, Volume II (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HMC_001_PAKET_20261219\\BAND_2_INGRAM_V5\\INGRAM\\9783676054454_cov.pdf",
+      "source_sha256": "b4232a9972dd30eb83205fc6e9548ec2893924258404b828629ebd7f11abe098",
+      "register_event": "HMC_001_BAND_2|en|ingram_paperback|FREIGABE_BAND_2_INGRAM_V5",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-21T21:33:14Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii-trade-20261223.jpg",
+          "sha256": "935fcdc65ba7d43b44ed2e5c64db738b84b87dfb158fcd01098e937a67052439",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii-trade-20261223.webp",
+          "sha256": "04a61afe25b3e0834c2073f1ea76ca70c69aa590c6a056253fc65ee5f93b42b3",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii",
+      "title": "The American Fur Trade of the Far West, Volume III (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HMC_001_PAKET_20261219\\BAND_3_INGRAM_V5\\INGRAM\\9783676054485_cov.pdf",
+      "source_sha256": "988b8d18bd590ed64bbfe246baae9721b14c1a0478016b197fff20c73f8cffe6",
+      "register_event": "HMC_001_BAND_3|en|ingram_paperback|FREIGABE_BAND_3_INGRAM_V5",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-21T21:36:17Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii-trade-20261223.jpg",
+          "sha256": "4058ad7ae328af6ac3e105c9d79755005335a5c2f8387575f80749b8807bc072",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii-trade-20261223.webp",
+          "sha256": "69e1608f4ace73e8c2ef4ced3acc495e115d5af567dc11f522573615e467c18d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-i",
+      "title": "The Winning of the West, Volume I (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\WOTW_EN_RELAUNCH_20261213\\PAKETE_6\\WOTW_EN_I_V23_BERICHTIGT_20261222\\INGRAM\\9783676050197_cov.pdf",
+      "source_sha256": "583334378b2d05723af42e2edede02ca68b61c2c8480c6096eefe7386226b113",
+      "register_event": "WOTW_EN_VOL_I|en|ingram_hardcover|FREIGABE_WOTW_EN_I_V23_BERICHTIGT_20261222",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-22T16:10:48Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        774.074951171875,
+        90.02032470703125,
+        1206.074951171875,
+        738.0203094482422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-i-trade-20261223.jpg",
+          "sha256": "8144a4199d3f932e82f712c2121b0c39f16a04e176a1b4af216c4dc167debf6f",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-i-trade-20261223.webp",
+          "sha256": "e9f82df9eb42dc1a59b883c6fa5ba9a6c9849993249cf2f099f4f4e7dad404c1",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-ii",
+      "title": "The Winning of the West, Volume II (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\WOTW_EN_RELAUNCH_20261213\\PAKETE_6\\WOTW_EN_II_V23_BERICHTIGT_20261222\\INGRAM\\9783676050203_cov.pdf",
+      "source_sha256": "aecd5626fd95c5ddc366e9a3364f5412bf4255b8a8e5de19ce4bb97dc6b15489",
+      "register_event": "WOTW_EN_VOL_II|en|ingram_hardcover|FREIGABE_WOTW_EN_II_V23_BERICHTIGT_20261222",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-22T16:12:58Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        774.074951171875,
+        90.02032470703125,
+        1206.074951171875,
+        738.0203094482422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-ii-trade-20261223.jpg",
+          "sha256": "9a671bfcabfc91bdd8bb84f9dea195e46391be7ce1a28b7437740b19af2081d1",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-ii-trade-20261223.webp",
+          "sha256": "13dbe89b0873fce7520a211a88668e7baf11a5fd1b87760c8aee5394a6303df2",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-iii",
+      "title": "The Winning of the West, Volume III (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\WOTW_EN_RELAUNCH_20261213\\PAKETE_6\\WOTW_EN_III_V23_BERICHTIGT_20261222\\INGRAM\\9783676050210_cov.pdf",
+      "source_sha256": "c9dabf4f61df681a708c96606365de9bfacb45096ddd968e78fb30df7498445f",
+      "register_event": "WOTW_EN_VOL_III|en|ingram_hardcover|FREIGABE_WOTW_EN_III_V23_BERICHTIGT_20261222",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-22T16:15:50Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        774.074951171875,
+        90.02032470703125,
+        1206.074951171875,
+        738.0203094482422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iii-trade-20261223.jpg",
+          "sha256": "215567071f6c4d6d1a5b6ca0f3642e29e4533b0d750efb5f6024c71043755d60",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iii-trade-20261223.webp",
+          "sha256": "f78cc3ea8af1c111b95e2c30aca3eaafa6b268884f3b285d8d3cb3b485b41812",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-theodore-roosevelt-the-winning-of-the-west-volume-iv",
+      "title": "The Winning of the West, Volume IV (Annotated)",
+      "current": null,
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\WOTW_EN_RELAUNCH_20261213\\PAKETE_6\\WOTW_EN_IV_V23_BERICHTIGT_20261222\\INGRAM\\9783676050227_cov.pdf",
+      "source_sha256": "e5906d4d8b56df83b0d30b4ff7ce0b6ce2872c931459663de8874fb37192f86b",
+      "register_event": "WOTW_EN_VOL_IV|en|ingram_hardcover|FREIGABE_WOTW_EN_IV_V23_BERICHTIGT_20261222",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-22T16:18:36Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        774.074951171875,
+        90.02032470703125,
+        1206.074951171875,
+        738.0203094482422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iv-trade-20261223.jpg",
+          "sha256": "69e1cbd4c372aa35a53e0e2dff2698c1be1764373fcef76b2098f333bbc9f522",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iv-trade-20261223.webp",
+          "sha256": "0e511802dffcaa3b26780a2c2b6a9a237db1de64e02d934935f0bcda85af0db3",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    }
+  ],
+  "not_synced": []
+}

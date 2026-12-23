@@ -364,7 +364,7 @@ module.exports = {
               originalTitle: "Nick of the Woods, 1837",
               title: { de: "Der Waldteufel", en: "Nick of the Woods" },
               desc: {
-                de: "Vollständige deutsche Übersetzung, am Text der Erstausgabe von 1837 ergänzt, mit Frontispiz und zwölf Tafeln. Der Hardcover-Relaunch mit 478 Seiten ist in KDP-Prüfung; Taschenbuch und E-Book-Aktualisierung folgen.",
+                de: "Vollständige deutsche Übersetzung, am Text der Erstausgabe von 1837 ergänzt, mit Frontispiz und zwölf Tafeln.",
                 en: "A forgotten classic of American literature — presented complete, unabridged, and historically contextualized."
               }
             }
@@ -986,7 +986,7 @@ module.exports = {
                 hardcover: "978-3-912883-28-2"
               },
               pages: 521,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "9,99", paperback: "19,99", hardcover: "29,99" },
               asin: { ebook: "B0HHZ3YXK4", paperback: "3912883270", hardcover: "3912883289" },
               amazonUrl: "https://www.amazon.de/dp/3912883289",
               originalTitle: "Two Little Savages, 1903",
@@ -1006,7 +1006,7 @@ module.exports = {
                 hardcover: "978-3-912883-31-2"
               },
               pages: 509,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "11,99", paperback: "19,00", hardcover: "29,00" },
               asin: { ebook: "B0HGB7B1XX", paperback: "3912883300", hardcover: "3912883319" },
               amazonUrl: "https://www.amazon.de/dp/3912883300",
               originalTitle: "Rolf in the Woods, 1911",
@@ -1026,7 +1026,7 @@ module.exports = {
                 hardcover: "978-3-912883-34-3"
               },
               pages: 498,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "11,99", paperback: "19,00", hardcover: "29,00" },
               asin: { ebook: "B0HGBBG94N", paperback: "3912883335", hardcover: "3912883343" },
               amazonUrl: "https://www.amazon.de/dp/3912883335",
               originalTitle: "The Arctic Prairies, 1911",
@@ -1701,10 +1701,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band I", en: "The White Company · Volume I" },
       desc: {
-        de: "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort. Bei Ingram eingereicht; eProof ausstehend.",
-        en: "Out of the Cloister: Alleyne Edricson leaves Beaulieu and meets the men who will become his companions. Original English text, frontispiece, four plates, foreword and afterword. Submitted to IngramSpark; eProof pending."
+        de: "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort.",
+        en: "Out of the Cloister: Alleyne Edricson leaves Beaulieu and meets the men who will become his companions. Original English text, frontispiece, four plates, foreword and afterword."
       },
-      status: { de: "Bei Ingram eingereicht · eProof ausstehend", en: "Submitted to IngramSpark · eProof pending" }
+      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
     },
     {
       cover: "cover-white-company-vol-ii",
@@ -1715,10 +1715,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band II", en: "The White Company · Volume II" },
       desc: {
-        de: "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat. Bei Ingram eingereicht; eProof ausstehend.",
-        en: "Under the Banner: the company crosses the sea to Bordeaux and enters the world of the Black Prince. Original English text, frontispiece, four plates and editorial material. Submitted to IngramSpark; eProof pending."
+        de: "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat.",
+        en: "Under the Banner: the company crosses the sea to Bordeaux and enters the world of the Black Prince. Original English text, frontispiece, four plates and editorial material."
       },
-      status: { de: "Bei Ingram eingereicht · eProof ausstehend", en: "Submitted to IngramSpark · eProof pending" }
+      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
     },
     {
       cover: "cover-white-company-vol-iii",
@@ -1729,10 +1729,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band III", en: "The White Company · Volume III" },
       desc: {
-        de: "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays. Bei Ingram eingereicht; eProof ausstehend.",
-        en: "Beyond the Pyrenees: the road leads to the Castilian campaign and the company's final trial. Original English text, frontispiece, four plates and historical essays. Submitted to IngramSpark; eProof pending."
+        de: "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays.",
+        en: "Beyond the Pyrenees: the road leads to the Castilian campaign and the company's final trial. Original English text, frontispiece, four plates and historical essays."
       },
-      status: { de: "Bei Ingram eingereicht · eProof ausstehend", en: "Submitted to IngramSpark · eProof pending" }
+      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
     }
   ]
 });

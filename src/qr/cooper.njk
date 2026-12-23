@@ -1,0 +1,33 @@
+---
+layout: editorial-base.njk
+permalink: /qr/cooper/index.html
+eleventyExcludeFromCollections: true
+lang: de
+title: Die Lederstrumpf-Erzählungen · James Fenimore Cooper · AETERNUS VERLAG
+description: Die Lederstrumpf-Erzählungen von James Fenimore Cooper bei AETERNUS, die fünf Romane um Natty Bumppo in der Ordnung der Handlung.
+romane:
+  - { nr: I, titel: Der Wildtöter, original: The Deerslayer, jahr: 1841, cover: cover-coo001-en-ingram-hc-r6-20261024, id: the-deerslayer, text: "Der junge Natty Bumppo kommt mit seinem Freund Chingachgook in die unberührten Wälder um den See Glimmerglass." }
+  - { nr: II, titel: Der letzte Mohikaner, original: The Last of the Mohicans, jahr: 1826, cover: cover-coo002-en-ingram-hc-r6-20261024, id: the-last-of-the-mohicans, text: "1757: Während Briten und Franzosen um den Norden kämpfen, suchen die Töchter von Colonel Munro den Weg nach Fort William Henry." }
+  - { nr: III, titel: Der Pfadfinder, original: The Pathfinder, jahr: 1840, cover: cover-coo003-en-ingram-hc-r6-20261024, id: the-pathfinder, text: "Der Krieg zwischen Frankreich und England erreicht die Ufer und Gewässer des Ontariosees." }
+  - { nr: IV, titel: Die Ansiedler, original: The Pioneers, jahr: 1823, cover: cover-coo004-en-ingram-hc-r6-20261024, id: the-pioneers, text: "1793 weicht der alte Wald an den Quellen des Susquehanna den Feldern und dem Recht der Siedler. Der alte Jäger bleibt der Wildnis treu." }
+  - { nr: V, titel: Die Prärie, original: The Prairie, jahr: 1827, cover: cover-coo005-en-ingram-hc-r6-20261024, id: the-prairie, text: "Jenseits des Mississippi, im weiten Grasland, sucht der greise Trapper Zuflucht vor den vorrückenden Siedlungen." }
+---
+<main id="main" class="shell essay-page">
+  <header class="essay-heading">
+    <p class="kicker">James Fenimore Cooper · Bernstein-Reihe</p>
+    <h1>Die Lederstrumpf-<br><em>Erzählungen.</em></h1>
+    <p>Fünf Romane, ein Leben: Natty Bumppo vom jungen Jäger am Waldsee bis zum greisen Trapper auf der Prärie. Hier stehen sie in der Ordnung der Handlung. Cooper schrieb sie zwischen 1823 und 1841 in anderer Folge.</p>
+  </header>
+  <section class="detail-section" aria-labelledby="cooper-deutsch">
+    <div><p class="kicker">Deutsche Ausgabe</p><h2 id="cooper-deutsch">Neu übersetzt.</h2></div>
+    <div class="prose essay-body"><p>Die deutsche AETERNUS-Ausgabe der Lederstrumpf-Erzählungen ist in Vorbereitung. Die Bände werden auf dieser Seite vorgestellt, sobald sie erschienen sind.</p></div>
+  </section>
+  <section class="detail-section" aria-labelledby="cooper-englisch">
+    <div><p class="kicker">Englische Ausgabe</p><h2 id="cooper-englisch">Im Original<br><em>erschienen.</em></h2><p>Die fünf Bände im englischen Originaltext, gebunden.</p></div>
+    <ul class="qr-romane">
+      {% for r in romane %}<li><a href="https://aeternuspublishing.com/books/en-james-fenimore-cooper-{{ r.id }}/" hreflang="en" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/images/{{ r.cover }}.webp"><img src="/assets/images/{{ r.cover }}-fallback.jpg" alt="" width="400" height="600" loading="lazy"></picture></a><div><h3><a href="https://aeternuspublishing.com/books/en-james-fenimore-cooper-{{ r.id }}/" hreflang="en" lang="en">{{ r.original }}</a></h3><p class="qr-original">{{ r.nr }} · {{ r.titel }} · {{ r.jahr }}</p><p>{{ r.text }}</p></div></li>
+      {% endfor %}
+    </ul>
+  </section>
+  <div class="actions"><a class="button ink-button" href="/autoren/james-fenimore-cooper/">James Fenimore Cooper: Leben und Werk →</a><a class="text-link" href="/reihen/#bernstein">Die Bernstein-Reihe →</a></div>
+</main>

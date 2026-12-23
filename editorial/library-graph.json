@@ -528,6 +528,25 @@
       }
     },
     {
+      "id": "book:de:strassen-des-fortschritts-uebersetzt",
+      "type": "book",
+      "label": {
+        "de": "Straßen des Fortschritts (Übersetzt)",
+        "en": "Straßen des Fortschritts (Übersetzt)"
+      },
+      "author": "James J. Hill",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-strassen-des-fortschritts-hill-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/strassen-des-fortschritts-uebersetzt/",
+        "en": "https://aeternus-verlag.de/buecher/strassen-des-fortschritts-uebersetzt/"
+      },
+      "summary": {
+        "de": "Die erste große Bewegung nach Westen ging über Pfade, Flüsse und Wagenstraßen. Die nächste legte Stahl über den Kontinent. Vollständige deutsche Übersetzung nach der Erstausgabe von 1910, mit elf neuen Tafeln.",
+        "en": ""
+      }
+    },
+    {
       "id": "book:de:wilde-tiere-die-ich-kannte",
       "type": "book",
       "label": {
@@ -1000,7 +1019,7 @@
         "en": "https://aeternus-verlag.de/buecher/bambis-kinder/"
       },
       "summary": {
-        "de": "Das düstere Vermächtnis des großen Wald-Epos Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
+        "de": "Das düstere Vermächtnis des großen Wald-Epos. Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
         "en": ""
       },
       "geography": {
@@ -1056,7 +1075,7 @@
         "en": "https://aeternus-verlag.de/buecher/the-white-company-band-i/"
       },
       "summary": {
-        "de": "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort. Bei Ingram eingereicht; eProof ausstehend.",
+        "de": "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort.",
         "en": ""
       },
       "geography": {
@@ -1084,7 +1103,7 @@
         "en": "https://aeternus-verlag.de/buecher/the-white-company-band-ii/"
       },
       "summary": {
-        "de": "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat. Bei Ingram eingereicht; eProof ausstehend.",
+        "de": "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat.",
         "en": ""
       },
       "geography": {
@@ -1112,7 +1131,7 @@
         "en": "https://aeternus-verlag.de/buecher/the-white-company-band-iii/"
       },
       "summary": {
-        "de": "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays. Bei Ingram eingereicht; eProof ausstehend.",
+        "de": "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays.",
         "en": ""
       },
       "geography": {
@@ -1123,6 +1142,34 @@
         "region": "europe",
         "place": "Kastilien, Spanien",
         "source": "kosmosSelection:white-company-iii"
+      }
+    },
+    {
+      "id": "book:de:das-dschungelbuch-illustriert",
+      "type": "book",
+      "label": {
+        "de": "Das Dschungelbuch (Illustriert)",
+        "en": "Das Dschungelbuch (Illustriert)"
+      },
+      "author": "Rudyard Kipling",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-dschungelbuch-kipling.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/das-dschungelbuch-illustriert/",
+        "en": "https://aeternus-verlag.de/buecher/das-dschungelbuch-illustriert/"
+      },
+      "summary": {
+        "de": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat bestehen ihre je eigene Prüfung um Leben, Zugehörigkeit und Schicksal.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          79.1,
+          22.7
+        ],
+        "region": "asia",
+        "place": "Indien",
+        "source": "kosmosSelection:jungle"
       }
     },
     {
@@ -1783,7 +1830,7 @@
       },
       "author": "Sir Charles William Wilson",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cww001-en-r3g-20261111.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-william-wilson-from-korti-to-khartum-illustrated/",
         "en": "https://aeternuspublishing.com/books/en-charles-william-wilson-from-korti-to-khartum-illustrated/"
@@ -1821,7 +1868,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets001-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-wild-animals-i-have-known-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-wild-animals-i-have-known-annotated/"
@@ -1849,7 +1896,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets002-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated/"
@@ -1877,7 +1924,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets003-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-lives-of-the-hunted-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-lives-of-the-hunted-annotated/"
@@ -1933,7 +1980,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets007-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated/"
@@ -1999,7 +2046,7 @@
       },
       "author": "Arthur Conan Doyle",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-i/"
@@ -2018,7 +2065,7 @@
       },
       "author": "Arthur Conan Doyle",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-ii/"
@@ -2037,7 +2084,7 @@
       },
       "author": "Arthur Conan Doyle",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-iii/",
         "en": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-iii/"
@@ -2227,7 +2274,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-king-solomons-mines/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-king-solomons-mines/"
@@ -2255,7 +2302,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-allan-quatermain/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-allan-quatermain/"
@@ -2283,7 +2330,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-nada-the-lily/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-nada-the-lily/"
@@ -2311,7 +2358,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-she-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-she/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-she/"
@@ -2339,7 +2386,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-ayesha/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-ayesha/"
@@ -2443,7 +2490,7 @@
       },
       "author": "Charles John Melliss",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cjm001-en-v5-20261018.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-melliss-lion-hunting-in-somali-land-annotated/",
         "en": "https://aeternuspublishing.com/books/en-melliss-lion-hunting-in-somali-land-annotated/"
@@ -2481,7 +2528,7 @@
       },
       "author": "Robert Baden-Powell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-baden-powell-aids-to-scouting/",
         "en": "https://aeternuspublishing.com/books/en-robert-baden-powell-aids-to-scouting/"
@@ -2595,7 +2642,7 @@
       },
       "author": "Frederick Sleigh Roberts",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i/"
@@ -2614,7 +2661,7 @@
       },
       "author": "Frederick Sleigh Roberts",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii/"
@@ -2671,7 +2718,7 @@
       },
       "author": "Charles Metcalfe MacGregor",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-i/"
@@ -2690,7 +2737,7 @@
       },
       "author": "Charles Metcalfe MacGregor",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-ii/"
@@ -2785,7 +2832,7 @@
       },
       "author": "Robert Baden-Powell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-baden-powell-the-downfall-of-prempeh/",
         "en": "https://aeternuspublishing.com/books/en-robert-baden-powell-the-downfall-of-prempeh/"
@@ -2899,7 +2946,7 @@
       },
       "author": "Samuel Benfield Steele",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-sbs001-en-v19c-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-samuel-benfield-steele-forty-years-in-canada/",
         "en": "https://aeternuspublishing.com/books/en-samuel-benfield-steele-forty-years-in-canada/"
@@ -2975,7 +3022,7 @@
       },
       "author": "William Riddell Birdwood",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-william-birdwood-khaki-and-gown/",
         "en": "https://aeternuspublishing.com/books/en-william-birdwood-khaki-and-gown/"
@@ -2994,7 +3041,7 @@
       },
       "author": "Leonard Julius Shadwell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ljs001-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/",
         "en": "https://aeternuspublishing.com/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/"
@@ -3013,7 +3060,7 @@
       },
       "author": "Lionel James Trotter",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ljt001-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-lionel-james-trotter-the-life-of-john-nicholson/",
         "en": "https://aeternuspublishing.com/books/en-lionel-james-trotter-the-life-of-john-nicholson/"
@@ -3032,7 +3079,7 @@
       },
       "author": "Henry Evelyn Wood",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ew001-i-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/"
@@ -3070,7 +3117,7 @@
       },
       "author": "Philip Henry Sheridan",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-phs001-i-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-i/"
@@ -3089,7 +3136,7 @@
       },
       "author": "Philip Henry Sheridan",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-phs001-ii-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-ii/"
@@ -3127,7 +3174,7 @@
       },
       "author": "George John Younghusband",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-gjy002-en-20261210.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-george-john-younghusband-indian-frontier-warfare/",
         "en": "https://aeternuspublishing.com/books/en-george-john-younghusband-indian-frontier-warfare/"
@@ -3184,7 +3231,7 @@
       },
       "author": "Owen Tudor Burne",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-otb001-en-20261210.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-owen-tudor-burne-clyde-and-strathnairn/",
         "en": "https://aeternuspublishing.com/books/en-owen-tudor-burne-clyde-and-strathnairn/"
@@ -3222,7 +3269,7 @@
       },
       "author": "Robert Falcon Scott",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-rfs001-en-20261210.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/"
@@ -3298,7 +3345,7 @@
       },
       "author": "Arthur Campbell Yate",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-acy001-en-20261205-v2.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
         "en": "https://aeternuspublishing.com/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/"
@@ -3374,14 +3421,14 @@
       },
       "author": "Theodore Roosevelt",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-tr004-en-20261221.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-through-the-brazilian-wilderness/",
         "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-through-the-brazilian-wilderness/"
       },
       "summary": {
         "de": "",
-        "en": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Rondon, his son Kermit, Lieutenant João Lyra, ornithologist George K. Cherrie and a company of Brazilian paddlers and field men."
+        "en": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Mariano da Silva Rondon, his son Kermit Roosevelt, Lieutenant João Salustiano Lyra, the ornithologist George Kruck Cherrie and a company of Brazilian paddlers and field men."
       }
     },
     {
@@ -3442,6 +3489,367 @@
       }
     },
     {
+      "id": "book:en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "type": "book",
+      "label": {
+        "de": "The Influence of Sea Power upon History (Annotated)",
+        "en": "The Influence of Sea Power upon History (Annotated)"
+      },
+      "author": "Alfred Thayer Mahan",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/",
+        "en": "https://aeternuspublishing.com/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In the spring of 1890 a captain of the United States Navy, lately president of the Naval War College at Newport, published the lectures he had first conceived on a quiet station off the coast of Peru."
+      }
+    },
+    {
+      "id": "book:en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "type": "book",
+      "label": {
+        "de": "Colonel Gordon in Central Africa, 1874–1879 (Annotated)",
+        "en": "Colonel Gordon in Central Africa, 1874–1879 (Annotated)"
+      },
+      "author": "Charles George Gordon",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879/",
+        "en": "https://aeternuspublishing.com/books/en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In 1874 the Khedive of Egypt gave Colonel Charles George Gordon, Royal Engineers, a province that existed chiefly on paper: three garrisons on the upper Nile, a thousand miles of river above Khartoum, and a country in which the armed bands of the slave-traders outnumbered and outfought the Government."
+      }
+    },
+    {
+      "id": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+        "en": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)"
+      },
+      "author": "Ernest Thompson Seton",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Volume II of Ernest Thompson Seton’s The Book of Woodcraft and Indian Lore continues into camp management, cooking, games, woodland medicine, natural history, fungi, forestry, traditional crafts, and campfire narratives."
+      }
+    },
+    {
+      "id": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "From Midshipman to Field Marshal, Volume II (Annotated)",
+        "en": "From Midshipman to Field Marshal, Volume II (Annotated)"
+      },
+      "author": "Henry Evelyn Wood",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The second volume of Evelyn Wood’s autobiography begins with the Natal march of 1878 and follows the Zulu War, the Transvaal negotiations, service in Egypt, the Nile expedition and the British Army at home."
+      }
+    },
+    {
+      "id": "book:en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "type": "book",
+      "label": {
+        "de": "England and Russia in the East (Annotated)",
+        "en": "England and Russia in the East (Annotated)"
+      },
+      "author": "Henry Creswicke Rawlinson",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-henry-creswicke-rawlinson-england-and-russia-in-the-east-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-henry-creswicke-rawlinson-england-and-russia-in-the-east/",
+        "en": "https://aeternuspublishing.com/books/en-henry-creswicke-rawlinson-england-and-russia-in-the-east/"
+      },
+      "summary": {
+        "de": "",
+        "en": "First published by John Murray in London in 1875, England and Russia in the East examines the political and geographical conditions through which Russian expansion across Central Asia acquired increasing importance for the security of British India."
+      }
+    },
+    {
+      "id": "book:en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i",
+      "type": "book",
+      "label": {
+        "de": "Narrative of the Campaign of the Army of the Indus, Volume I (Annotated)",
+        "en": "Narrative of the Campaign of the Army of the Indus, Volume I (Annotated)"
+      },
+      "author": "Richard Hartley Kennedy",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "An important firsthand account of the British expedition into Afghanistan, written by the former chief of the medical staff of the Bombay Division of the Army of the Indus."
+      }
+    },
+    {
+      "id": "book:en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "Narrative of the Campaign of the Army of the Indus, Volume II (Annotated)",
+        "en": "Narrative of the Campaign of the Army of the Indus, Volume II (Annotated)"
+      },
+      "author": "Richard Hartley Kennedy",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The second volume of Kennedy's contemporary account of the expedition of 1838–1839, including the capture of Ghazni, the occupation of Kabul and the restoration of Shah Shuja."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-african-game-trails",
+      "type": "book",
+      "label": {
+        "de": "African Game Trails (Annotated)",
+        "en": "African Game Trails (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-african-game-trails-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-african-game-trails/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-african-game-trails/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In the spring of 1909, Theodore Roosevelt departed the presidency of the United States and embarked upon one of the most remarkable journeys of his life."
+      }
+    },
+    {
+      "id": "book:en-warren-hastings-miller-camp-craft",
+      "type": "book",
+      "label": {
+        "de": "Camp Craft (Annotated)",
+        "en": "Camp Craft (Annotated)"
+      },
+      "author": "Warren Hastings Miller",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-warren-hastings-miller-camp-craft-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-warren-hastings-miller-camp-craft/",
+        "en": "https://aeternuspublishing.com/books/en-warren-hastings-miller-camp-craft/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A sleeping-bag must pack as well as keep its owner warm. A cooking outfit must do more than fit inside itself. Sixteen chapters on tents, bedding, fires, meals and footwear."
+      }
+    },
+    {
+      "id": "book:en-washington-irving-old-christmas",
+      "type": "book",
+      "label": {
+        "de": "Old Christmas (Illustrated)",
+        "en": "Old Christmas (Illustrated)"
+      },
+      "author": "Washington Irving",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-washington-irving-old-christmas-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-washington-irving-old-christmas/",
+        "en": "https://aeternuspublishing.com/books/en-washington-irving-old-christmas/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Washington Irving’s Old Christmas brings together five connected sketches from The Sketch Book, first published in 1819–1820, in a graceful celebration of English Christmas traditions."
+      }
+    },
+    {
+      "id": "book:en-william-birdwood-in-my-time",
+      "type": "book",
+      "label": {
+        "de": "In My Time (Annotated)",
+        "en": "In My Time (Annotated)"
+      },
+      "author": "William Riddell Birdwood",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-william-birdwood-in-my-time-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-william-birdwood-in-my-time/",
+        "en": "https://aeternuspublishing.com/books/en-william-birdwood-in-my-time/"
+      },
+      "summary": {
+        "de": "",
+        "en": "William Riddell Birdwood was born at Kirkee in 1865 and joined the cavalry of British India in 1885. He served on the North-West Frontier and on Kitchener’s staff in South Africa."
+      }
+    },
+    {
+      "id": "book:en-watkin-tench-botany-bay-and-port-jackson",
+      "type": "book",
+      "label": {
+        "de": "Botany Bay and Port Jackson (Annotated)",
+        "en": "Botany Bay and Port Jackson (Annotated)"
+      },
+      "author": "Watkin Tench",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-watkin-tench-botany-bay-and-port-jackson-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-watkin-tench-botany-bay-and-port-jackson/",
+        "en": "https://aeternuspublishing.com/books/en-watkin-tench-botany-bay-and-port-jackson/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In the spring of 1787 a fleet of eleven ships sailed from Portsmouth for the far side of the world, to plant a British colony on a coast that Lieutenant James Cook had seen for eight days seventeen years before."
+      }
+    },
+    {
+      "id": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i",
+      "type": "book",
+      "label": {
+        "de": "The American Fur Trade of the Far West, Volume I (Annotated)",
+        "en": "The American Fur Trade of the Far West, Volume I (Annotated)"
+      },
+      "author": "Hiram Martin Chittenden",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Fur opened the American West a generation before the wagon trains."
+      }
+    },
+    {
+      "id": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "The American Fur Trade of the Far West, Volume II (Annotated)",
+        "en": "The American Fur Trade of the Far West, Volume II (Annotated)"
+      },
+      "author": "Hiram Martin Chittenden",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The second volume of Chittenden's history leaves the Missouri for the Santa Fe road, where Missouri traders drove their wagons across the plains to an old Spanish town and came back with silver and mules."
+      }
+    },
+    {
+      "id": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii",
+      "type": "book",
+      "label": {
+        "de": "The American Fur Trade of the Far West, Volume III (Annotated)",
+        "en": "The American Fur Trade of the Far West, Volume III (Annotated)"
+      },
+      "author": "Hiram Martin Chittenden",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii/",
+        "en": "https://aeternuspublishing.com/books/en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The original records behind Chittenden’s history: traders’ letters, a post journal, a steamboat’s log with the naturalist Audubon among the passengers, and a register of the trading posts of the trans-Mississippi West."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-i",
+      "type": "book",
+      "label": {
+        "de": "The Winning of the West, Volume I (Annotated)",
+        "en": "The Winning of the West, Volume I (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-i-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-i/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-i/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In 1769 the American settlements ended against the wall of the Alleghanies."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "The Winning of the West, Volume II (Annotated)",
+        "en": "The Winning of the West, Volume II (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-ii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In February 1779 George Rogers Clark led one hundred and seventy men out of Kaskaskia toward a British fort two hundred and forty miles away, across a country under flood."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-iii",
+      "type": "book",
+      "label": {
+        "de": "The Winning of the West, Volume III (Annotated)",
+        "en": "The Winning of the West, Volume III (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iii-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-iii/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-iii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "In 1784 the war with Britain was over, and nothing in the West was settled. The settlers beyond the mountains were bound to the Confederation by a thread. Spain held the mouth of their river."
+      }
+    },
+    {
+      "id": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-iv",
+      "type": "book",
+      "label": {
+        "de": "The Winning of the West, Volume IV (Annotated)",
+        "en": "The Winning of the West, Volume IV (Annotated)"
+      },
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-the-winning-of-the-west-volume-iv-trade-20261223.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-iv/",
+        "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-the-winning-of-the-west-volume-iv/"
+      },
+      "summary": {
+        "de": "",
+        "en": "On November 4, 1791, the Northwestern nations destroyed the army of the United States on a branch of the Wabash."
+      }
+    },
+    {
       "id": "book:atlas:hawks",
       "type": "book",
       "label": {
@@ -3467,34 +3875,6 @@
         "region": "north-america",
         "place": "Pennsylvania, USA",
         "source": "kosmosSelection:hawks"
-      }
-    },
-    {
-      "id": "book:atlas:jungle",
-      "type": "book",
-      "label": {
-        "de": "Das Dschungelbuch",
-        "en": "Das Dschungelbuch"
-      },
-      "author": "Rudyard Kipling",
-      "language": "de",
-      "cover": "https://aeternus-verlag.de/assets/images/cover-dschungelbuch-kipling.webp",
-      "url": {
-        "de": "https://aeternus-verlag.de/autoren/rudyard-kipling/#werke",
-        "en": "https://aeternus-verlag.de/autoren/rudyard-kipling/#werke"
-      },
-      "summary": {
-        "de": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat bestehen ihre je eigene Prüfung um Leben, Zugehörigkeit und Schicksal.",
-        "en": ""
-      },
-      "geography": {
-        "location": [
-          79.1,
-          22.7
-        ],
-        "region": "asia",
-        "place": "Indien",
-        "source": "kosmosSelection:jungle"
       }
     },
     {
@@ -3730,6 +4110,14 @@
       }
     },
     {
+      "id": "author:James J. Hill",
+      "type": "author",
+      "label": {
+        "de": "James J. Hill",
+        "en": "James J. Hill"
+      }
+    },
+    {
       "id": "author:Ernest Thompson Seton",
       "type": "author",
       "label": {
@@ -3802,6 +4190,14 @@
       }
     },
     {
+      "id": "author:Rudyard Kipling",
+      "type": "author",
+      "label": {
+        "de": "Rudyard Kipling",
+        "en": "Rudyard Kipling"
+      }
+    },
+    {
       "id": "author:Hans Jakob Christoffel von Grimmelshausen",
       "type": "author",
       "label": {
@@ -3815,14 +4211,6 @@
       "label": {
         "de": "Charles Dickens",
         "en": "Charles Dickens"
-      }
-    },
-    {
-      "id": "author:Rudyard Kipling",
-      "type": "author",
-      "label": {
-        "de": "Rudyard Kipling",
-        "en": "Rudyard Kipling"
       }
     },
     {
@@ -3903,14 +4291,6 @@
       "label": {
         "de": "James B. Gillett",
         "en": "James B. Gillett"
-      }
-    },
-    {
-      "id": "author:James J. Hill",
-      "type": "author",
-      "label": {
-        "de": "James J. Hill",
-        "en": "James J. Hill"
       }
     },
     {
@@ -4256,6 +4636,70 @@
         "de": "William Aiken Starrett",
         "en": "William Aiken Starrett"
       }
+    },
+    {
+      "id": "author:Alfred Thayer Mahan",
+      "type": "author",
+      "label": {
+        "de": "Alfred Thayer Mahan",
+        "en": "Alfred Thayer Mahan"
+      }
+    },
+    {
+      "id": "author:Charles George Gordon",
+      "type": "author",
+      "label": {
+        "de": "Charles George Gordon",
+        "en": "Charles George Gordon"
+      }
+    },
+    {
+      "id": "author:Henry Creswicke Rawlinson",
+      "type": "author",
+      "label": {
+        "de": "Henry Creswicke Rawlinson",
+        "en": "Henry Creswicke Rawlinson"
+      }
+    },
+    {
+      "id": "author:Richard Hartley Kennedy",
+      "type": "author",
+      "label": {
+        "de": "Richard Hartley Kennedy",
+        "en": "Richard Hartley Kennedy"
+      }
+    },
+    {
+      "id": "author:Warren Hastings Miller",
+      "type": "author",
+      "label": {
+        "de": "Warren Hastings Miller",
+        "en": "Warren Hastings Miller"
+      }
+    },
+    {
+      "id": "author:Washington Irving",
+      "type": "author",
+      "label": {
+        "de": "Washington Irving",
+        "en": "Washington Irving"
+      }
+    },
+    {
+      "id": "author:Watkin Tench",
+      "type": "author",
+      "label": {
+        "de": "Watkin Tench",
+        "en": "Watkin Tench"
+      }
+    },
+    {
+      "id": "author:Hiram Martin Chittenden",
+      "type": "author",
+      "label": {
+        "de": "Hiram Martin Chittenden",
+        "en": "Hiram Martin Chittenden"
+      }
     }
   ],
   "links": [
@@ -4336,6 +4780,11 @@
     },
     {
       "source": "book:de:lebenserinnerungen",
+      "target": "series:blau",
+      "type": "series"
+    },
+    {
+      "source": "book:de:strassen-des-fortschritts-uebersetzt",
       "target": "series:blau",
       "type": "series"
     },
@@ -4446,6 +4895,11 @@
     },
     {
       "source": "book:de:the-white-company-band-iii",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:de:das-dschungelbuch-illustriert",
       "target": "series:bernstein",
       "type": "series"
     },
@@ -5005,6 +5459,101 @@
       "type": "series"
     },
     {
+      "source": "book:en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-african-game-trails",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-warren-hastings-miller-camp-craft",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-washington-irving-old-christmas",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-william-birdwood-in-my-time",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-watkin-tench-botany-bay-and-port-jackson",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-i",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-ii",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-iii",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-iv",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
       "source": "book:de:scouting-for-boys-uebersetzt",
       "target": "book:de:waldhandwerk",
       "type": "curated",
@@ -5024,7 +5573,7 @@
     },
     {
       "source": "book:de:scouting-for-boys-uebersetzt",
-      "target": "book:atlas:jungle",
+      "target": "book:de:das-dschungelbuch-illustriert",
       "type": "curated",
       "label": {
         "de": "Die Wolfsmeute als Vorbild der Wölflingsarbeit",
@@ -5317,6 +5866,31 @@
     },
     {
       "source": "theme:great-game",
+      "target": "book:en-charles-metcalfe-macgregor-the-defence-of-india",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-george-nathaniel-curzon-russia-in-central-asia-in-1889",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
+      "target": "book:en-lady-florentia-sale-a-journal-of-the-disasters-in-affghanistan",
+      "type": "context"
+    },
+    {
+      "source": "theme:great-game",
       "target": "theme:north-west-frontier",
       "type": "related"
     },
@@ -5332,8 +5906,53 @@
     },
     {
       "source": "theme:north-west-frontier",
+      "target": "book:en-younghusband-the-relief-of-chitral",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-henry-doveton-hutchinson-the-campaign-in-tirah",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-george-john-younghusband-indian-frontier-warfare",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
+      "target": "book:en-edward-frederick-knight-where-three-empires-meet",
+      "type": "context"
+    },
+    {
+      "source": "theme:north-west-frontier",
       "target": "theme:survey-intelligence",
       "type": "related"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "type": "context"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-charles-william-wilson-from-korti-to-khartum-illustrated",
+      "type": "context"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-george-warrington-steevens-with-kitchener-to-khartum-annotated",
+      "type": "context"
+    },
+    {
+      "source": "theme:sudan-nile",
+      "target": "book:en-george-arthur-life-of-lord-kitchener-volume-i",
+      "type": "context"
     },
     {
       "source": "theme:sudan-nile",
@@ -5347,6 +5966,16 @@
     },
     {
       "source": "theme:west-africa-ashanti",
+      "target": "book:en-robert-baden-powell-the-downfall-of-prempeh",
+      "type": "context"
+    },
+    {
+      "source": "theme:west-africa-ashanti",
+      "target": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "type": "context"
+    },
+    {
+      "source": "theme:west-africa-ashanti",
       "target": "theme:abyssinian-expedition",
       "type": "related"
     },
@@ -5354,6 +5983,16 @@
       "source": "theme:abyssinian-expedition",
       "target": "theme:survey-intelligence",
       "type": "related"
+    },
+    {
+      "source": "theme:survey-intelligence",
+      "target": "book:en-charles-metcalfe-macgregor-wanderings-in-balochistan",
+      "type": "context"
+    },
+    {
+      "source": "theme:survey-intelligence",
+      "target": "book:en-robert-baden-powell-aids-to-scouting",
+      "type": "context"
     },
     {
       "source": "book:de:der-waldteufel",
@@ -5433,6 +6072,11 @@
     {
       "source": "book:de:lebenserinnerungen",
       "target": "author:Werner von Siemens",
+      "type": "author"
+    },
+    {
+      "source": "book:de:strassen-des-fortschritts-uebersetzt",
+      "target": "author:James J. Hill",
       "type": "author"
     },
     {
@@ -5543,6 +6187,11 @@
     {
       "source": "book:de:the-white-company-band-iii",
       "target": "author:Arthur Conan Doyle",
+      "type": "author"
+    },
+    {
+      "source": "book:de:das-dschungelbuch-illustriert",
+      "target": "author:Rudyard Kipling",
       "type": "author"
     },
     {
@@ -6101,13 +6750,103 @@
       "type": "author"
     },
     {
-      "source": "book:atlas:hawks",
-      "target": "author:Robert Montgomery Bird",
+      "source": "book:en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "target": "author:Alfred Thayer Mahan",
       "type": "author"
     },
     {
-      "source": "book:atlas:jungle",
-      "target": "author:Rudyard Kipling",
+      "source": "book:en-charles-george-gordon-colonel-gordon-in-central-africa-1874-1879",
+      "target": "author:Charles George Gordon",
+      "type": "author"
+    },
+    {
+      "source": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "target": "author:Ernest Thompson Seton",
+      "type": "author"
+    },
+    {
+      "source": "book:en-evelyn-wood-from-midshipman-to-field-marshal-volume-ii",
+      "target": "author:Henry Evelyn Wood",
+      "type": "author"
+    },
+    {
+      "source": "book:en-henry-creswicke-rawlinson-england-and-russia-in-the-east",
+      "target": "author:Henry Creswicke Rawlinson",
+      "type": "author"
+    },
+    {
+      "source": "book:en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-i",
+      "target": "author:Richard Hartley Kennedy",
+      "type": "author"
+    },
+    {
+      "source": "book:en-richard-hartley-kennedy-narrative-of-the-campaign-of-the-army-of-the-indus-volume-ii",
+      "target": "author:Richard Hartley Kennedy",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-african-game-trails",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:en-warren-hastings-miller-camp-craft",
+      "target": "author:Warren Hastings Miller",
+      "type": "author"
+    },
+    {
+      "source": "book:en-washington-irving-old-christmas",
+      "target": "author:Washington Irving",
+      "type": "author"
+    },
+    {
+      "source": "book:en-william-birdwood-in-my-time",
+      "target": "author:William Riddell Birdwood",
+      "type": "author"
+    },
+    {
+      "source": "book:en-watkin-tench-botany-bay-and-port-jackson",
+      "target": "author:Watkin Tench",
+      "type": "author"
+    },
+    {
+      "source": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-i",
+      "target": "author:Hiram Martin Chittenden",
+      "type": "author"
+    },
+    {
+      "source": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-ii",
+      "target": "author:Hiram Martin Chittenden",
+      "type": "author"
+    },
+    {
+      "source": "book:en-hiram-martin-chittenden-the-american-fur-trade-of-the-far-west-volume-iii",
+      "target": "author:Hiram Martin Chittenden",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-i",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-ii",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-iii",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:en-theodore-roosevelt-the-winning-of-the-west-volume-iv",
+      "target": "author:Theodore Roosevelt",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:hawks",
+      "target": "author:Robert Montgomery Bird",
       "type": "author"
     },
     {
@@ -6260,6 +6999,7 @@
     "book:atlas:tarleton": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
     "book:atlas:heidi": "book:de:heidi",
     "book:atlas:kim": "book:de:kim",
+    "book:atlas:jungle": "book:de:das-dschungelbuch-illustriert",
     "book:atlas:edgar-huntly": "book:en-charles-brockden-brown-edgar-huntly-illustrated",
     "book:atlas:shelters": "book:en-daniel-carter-beard-shelters-shacks-and-shanties-illustrated",
     "book:atlas:grimm": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",

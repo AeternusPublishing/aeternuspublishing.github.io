@@ -19,6 +19,7 @@ const BUILDS = [
 // Blocking: a red result fails the gate and, through the branch rule on main, blocks the merge.
 const BLOCKING = [
   ['text', node, ['scripts/check-text.cjs']],
+  ['public wording', node, ['scripts/check-public-wording.cjs']],
   ['author order', node, ['scripts/check-author-order.cjs']],
   ['author worlds (DE+EN)', node, ['scripts/check-author-worlds.cjs']],
   ['edition languages', node, ['scripts/check-edition-languages.cjs']],
