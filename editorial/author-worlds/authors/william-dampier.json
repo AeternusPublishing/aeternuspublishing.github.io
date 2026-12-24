@@ -1,0 +1,316 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "william-dampier",
+  "name": "William Dampier",
+  "dates": "1651–1715",
+  "depth": "compact",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "NVR",
+      "title": "William Dampier, A New Voyage Round the World (London: James Knapton, 1697)",
+      "url": "https://archive.org/details/cihm_34672",
+      "note": "First edition: the voyage of 1679 to 1691 in Dampier’s own account.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "NMA",
+      "title": "National Museum of Australia: Arrival of English explorer William Dampier",
+      "url": "https://www.nma.gov.au/defining-moments/resources/arrival-of-english-explorer-william-dampier",
+      "note": "Marriage, landfall in King Sound in 1688, Shark Bay in 1699, three voyages round the world, later readers.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "WAM",
+      "title": "Western Australian Museum: Dampier, the aftermath",
+      "url": "https://museum.wa.gov.au/research/research-areas/maritime-archaeology/treasures-from-the-deep/dampier/aftermath/index.html",
+      "note": "Voyage with Woodes Rogers, will of November 1714 and death in the following March.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ODNB",
+      "title": "Oxford Dictionary of National Biography: Dampier, William (abstract)",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579964513",
+      "note": "Baptism, apprenticeship to the sea and early service.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "NPGA",
+      "title": "National Portrait Gallery, Canberra: William Dampier",
+      "url": "https://portrait.gov.au/people/william-dampier-1651",
+      "note": "Command of the Roebuck and her loss at Ascension.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "TAMU",
+      "title": "Texas A&M University, OAKTrust: dissertation on Dampier",
+      "url": "https://oaktrust.library.tamu.edu/server/api/core/bitstreams/8fabf4e9-baee-4199-9fc1-403017d4f9de/content",
+      "note": "Command of the St George, captivity and return in June 1707.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "NPG",
+      "title": "National Portrait Gallery, London: William Dampier",
+      "url": "https://www.npg.org.uk/collections/search/person/mp01176/william-dampier",
+      "note": "Portrait by Thomas Murray; influence on Gulliver’s Travels.",
+      "checked": "2026-12-21"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Baptised at East Coker, Somerset, on 5 September 1651 according to the Oxford Dictionary of National Biography; apprenticed to the sea, sailed in the John and Martha in 1671 and 1672 and served in the Royal Prince in 1673.",
+      "sources": [
+        "ODNB"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Married Judith in Dorset in 1678; sailed for Jamaica early in 1679.",
+      "sources": [
+        "NMA",
+        "NVR"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Landed on the Isthmus near Golden Island on 5 April 1680 with a company of three to four hundred men by his own count; recrossed the Isthmus on foot in May 1681.",
+      "sources": [
+        "NVR"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "Sailed from Virginia on 23 August 1683 under Captain Cook; left Cape Corrientes for Guam on 31 March 1686 in company with Captain Swan of the Cygnet.",
+      "sources": [
+        "NVR"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "The Cygnet reached King Sound, near the present Broome, in January 1688; her crew are counted as the first Britons on the Australian mainland.",
+      "sources": [
+        "NMA",
+        "NVR"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "Put out from the Nicobar Islands for Achin on 15 May 1688 in an outrigger canoe with seven companions; anchored in the Downs on 16 September 1691.",
+      "sources": [
+        "NVR"
+      ]
+    },
+    {
+      "id": "F7",
+      "kind": "historical-fact",
+      "statement": "A New Voyage Round the World was printed in London for James Knapton in 1697.",
+      "sources": [
+        "NVR"
+      ]
+    },
+    {
+      "id": "F8",
+      "kind": "historical-fact",
+      "statement": "Commanded the Roebuck from January 1699; landed at Dirk Hartog Island on 6 August 1699; the ship was lost at Ascension on the passage home.",
+      "sources": [
+        "NMA",
+        "NPGA"
+      ]
+    },
+    {
+      "id": "F9",
+      "kind": "historical-fact",
+      "statement": "Commanded the St George in 1703 and was home in June 1707 after captivity in the Dutch East Indies.",
+      "sources": [
+        "TAMU"
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "historical-fact",
+      "statement": "Sailed on 2 August 1708 as Pilot for the South Seas under Captain Woodes Rogers; Alexander Selkirk was taken off Juan Fernández early in 1709; the voyage came home in October 1711.",
+      "sources": [
+        "WAM"
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "historical-fact",
+      "statement": "Made his will in November 1714 and died in the following March; counted as the first person to sail round the world three times.",
+      "sources": [
+        "WAM",
+        "NMA"
+      ]
+    },
+    {
+      "id": "F12",
+      "kind": "historical-fact",
+      "statement": "The National Museum of Australia names James Cook, Matthew Flinders, Alexander von Humboldt and Charles Darwin among his readers; the National Portrait Gallery, London, names his voyages as an influence on Gulliver’s Travels.",
+      "sources": [
+        "NMA",
+        "NPG"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRÄNKT",
+      "claim": "Date of birth",
+      "decision": "The Oxford Dictionary of National Biography gives the baptism of 5 September 1651; the older Dictionary of National Biography gives 8 June 1652, and two boys of the name were baptised at East Coker a year apart. The page follows 1651 and speaks of the baptism, not the birth."
+    },
+    {
+      "status": "OFFEN",
+      "claim": "Family name of his wife Judith",
+      "decision": "The opened source gives only the first name; the page does the same."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the author text and the publisher’s note of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Seaman, Buccaneer and Author.",
+      "intro": "He carried his journal across the Isthmus of Darien in a joint of bamboo, stopped at both ends with wax, and swam the rivers with it. William Dampier left England early in 1679 and saw the Downs again on 16 September 1691. Between the two lay the coasts of Spanish America, the whole width of the Pacific, the shore of New Holland and a gale off Sumatra in an open canoe.",
+      "orientation": "He went out with buccaneers, and looked about him as few of them did. While his companions counted silver, Dampier wrote down winds and currents, harbours and soundings, plants, beasts and peoples. The treasure fleet escaped them. The journal came home.",
+      "origin": [
+        "The parish of East Coker in Somerset baptised a William Dampier on 5 September 1651. He was apprenticed to the sea, sailed in the John and Martha in 1671 and 1672, and served in the Royal Prince in 1673. By his own account he spent about three years cutting logwood in the Bay of Campeachy.",
+        "In 1678, in Dorset, he married a wife named Judith. Early in the next year he took passage for Jamaica, and he did not see England again for twelve years."
+      ],
+      "career": [
+        "On 5 April 1680 he landed on the Isthmus with a company of buccaneers and crossed to the South Sea. A year later he came back over the mountains on foot with a small party, through deep rivers and with the rains coming on. In August 1683 he sailed again, from Virginia, and by Cape Horn. In May 1685 he was in the Bay of Panama when the Spanish fleet stood in sight, fourteen sail, and the great stroke of the buccaneers failed.",
+        "On 31 March 1686 Captain Swan’s Cygnet and her bark left the coast of Mexico for Guam, with maize for less than sixty days. The ship went on to Mindanao, and without her captain to New Holland; in January 1688 she lay in King Sound, near the present Broome. At the Nicobar Islands Dampier went ashore, and on 15 May 1688 put out for Achin with seven companions in an outrigger canoe. The storm that met them he ranked above every other danger of his life.",
+        "The book of 1697 gave him a ship of the King. In 1699 he commanded the Roebuck, landed at Dirk Hartog Island at the entrance of Shark Bay on 6 August, and lost her at Ascension on the passage home. In 1703 he took the St George to the South Sea. In 1708 he sailed once more, as Pilot for the South Seas under Captain Woodes Rogers, in the voyage that took Alexander Selkirk off Juan Fernández. He made his will in November 1714 and died in the following March, the first person known to have sailed round the world three times."
+      ],
+      "literature": [
+        "A New Voyage Round the World was printed in London for James Knapton in 1697, with maps. It is a sea journal that stops to look: at the coconut palm and the breadfruit of Guam, the tides of a strange coast, the way a Moskito man strikes a turtle. Dampier says what he saw, what he was told, and which was which.",
+        "Voyages and Descriptions followed in 1699, and after it the account of the voyage to New Holland in the Roebuck."
+      ],
+      "legacy": "James Cook, Matthew Flinders, Alexander von Humboldt and Charles Darwin are named among his readers, and the National Portrait Gallery in London counts his voyages among the sources of Gulliver’s Travels. Spain kept her silver. England gained a seaman’s record of three oceans.",
+      "bridge": "The AETERNUS edition of A New Voyage Round the World is in preparation: the complete text of the first edition of 1697, carefully modernised in spelling and punctuation, with the original maps, an account of the author, dramatis personae and a glossary.",
+      "description": "William Dampier (1651–1715), seaman, buccaneer and author of A New Voyage Round the World, who sailed round the world three times and landed in New Holland in 1688.",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    }
+  },
+  "honours": [],
+  "image": {
+    "status": "not-available",
+    "reason": "No colour portrait has yet been approved for this page."
+  },
+  "timeline": [
+    [
+      "1651",
+      "Baptised at East Coker, Somerset, 5 September",
+      null
+    ],
+    [
+      "1679",
+      "Sails for Jamaica",
+      null
+    ],
+    [
+      "1680",
+      "Crosses the Isthmus of Darien with the buccaneers",
+      null
+    ],
+    [
+      "1686",
+      "Leaves Cape Corrientes for Guam, 31 March",
+      null
+    ],
+    [
+      "1688",
+      "In King Sound, New Holland, from January; in an open canoe to Achin in May",
+      null
+    ],
+    [
+      "1691",
+      "Anchors in the Downs, 16 September",
+      null
+    ],
+    [
+      "1697",
+      "A New Voyage Round the World published in London",
+      null
+    ],
+    [
+      "1699",
+      "Commands the Roebuck; lands at Dirk Hartog Island, 6 August",
+      null
+    ],
+    [
+      "1703",
+      "Takes the St George to the South Sea",
+      null
+    ],
+    [
+      "1708–1711",
+      "Pilot for the South Seas under Captain Woodes Rogers",
+      null
+    ],
+    [
+      "1715",
+      "Dies in March",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "The Isthmus of Darien",
+        "Crossed on foot in 1680, and again in May 1681 with the rains coming on."
+      ]
+    },
+    {
+      "en": [
+        "King Sound, near the present Broome",
+        "Where the Cygnet lay in January 1688."
+      ]
+    },
+    {
+      "en": [
+        "The sea between Nicobar and Sumatra",
+        "Crossed in May 1688 by eight men in an outrigger canoe."
+      ]
+    }
+  ],
+  "connections": []
+}
