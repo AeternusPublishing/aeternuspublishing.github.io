@@ -1,0 +1,286 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "henry-morton-stanley",
+  "name": "Henry Morton Stanley",
+  "dates": "1841–1904",
+  "depth": "compact",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "DWB",
+      "title": "Dictionary of Welsh Biography: Stanley, (Sir) Henry Morton (1841–1904), explorer",
+      "url": "https://biography.wales/article/s-STAN-MOR-1841",
+      "note": "Origin, adopted name, war service, newspaper work, honours, death and burial at Pirbright.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "DNB",
+      "title": "Dictionary of National Biography, 1912 supplement: Stanley, Henry Morton",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1912_supplement/Stanley,_Henry_Morton",
+      "note": "Career, Berlin Conference, Congo and Emin Pasha Expedition.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "NPG",
+      "title": "National Portrait Gallery, London: Sir Henry Morton Stanley, biography",
+      "url": "https://www.npg.org.uk/collections/search/personExtended/mp04254/sir-henry-morton-stanley?tab=biography",
+      "note": "Chronology of the life and the expeditions.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "NLW",
+      "title": "National Library of Wales: Henry Morton Stanley",
+      "url": "https://www.library.wales/discover-learn/digital-exhibitions/pictures/portraits/sitters",
+      "note": "Born John Rowlands in Denbigh, North Wales, in 1841.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "TDC",
+      "title": "Henry Morton Stanley, Through the Dark Continent, two volumes (London: Sampson Low, Marston, Searle & Rivington, 1878)",
+      "url": "https://archive.org/details/throughdarkconti1878stan1",
+      "note": "First edition: preface, explanation and text of the Anglo-American Expedition of 1874 to 1877.",
+      "checked": "2026-12-21"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical-fact",
+      "statement": "Born John Rowlands at Denbigh, North Wales, in 1841; part of his childhood was spent in the workhouse at St Asaph; in America he took the name of the merchant Henry Stanley, who had befriended him.",
+      "sources": [
+        "DWB",
+        "NLW"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "historical-fact",
+      "statement": "Served in the Confederate Army and later in the American navy; afterwards newspaper reporter in Asia Minor, Abyssinia and Spain.",
+      "sources": [
+        "DWB"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical-fact",
+      "statement": "Met David Livingstone at Ujiji on Lake Tanganika in 1871 on commission of The New York Herald.",
+      "sources": [
+        "DWB",
+        "NPG",
+        "TDC"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical-fact",
+      "statement": "Led the Anglo-American Expedition from 1874 to 1877 from Zanzibar round Lake Victoria and Lake Tanganika and down the Livingstone, or Congo, to the Atlantic; it left Bagamoyo on 17 November 1874 and reached Boma in August 1877.",
+      "sources": [
+        "TDC",
+        "DNB"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical-fact",
+      "statement": "Through the Dark Continent was published in London in two volumes in 1878; its preface is dated 27 May 1878.",
+      "sources": [
+        "TDC"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical-fact",
+      "statement": "Worked on the Congo from 1879 to 1884 in the service of Leopold II, King of the Belgians, and attended the Berlin Conference as geographical and technical expert of the American delegation.",
+      "sources": [
+        "NPG",
+        "DNB"
+      ]
+    },
+    {
+      "id": "F7",
+      "kind": "historical-fact",
+      "statement": "Led the Emin Pasha Expedition from 1887 to 1889.",
+      "sources": [
+        "NPG",
+        "DNB"
+      ]
+    },
+    {
+      "id": "F8",
+      "kind": "historical-fact",
+      "statement": "Elected to Parliament for North Lambeth in 1895; Knight Grand Cross of the Most Honourable Order of the Bath in 1899.",
+      "sources": [
+        "DWB",
+        "DNB"
+      ]
+    },
+    {
+      "id": "F9",
+      "kind": "historical-fact",
+      "statement": "Died in London in May 1904; burial in Westminster Abbey was refused by the dean, and he lies in the churchyard of Pirbright, Surrey.",
+      "sources": [
+        "DWB",
+        "NPG"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "OFFEN",
+      "claim": "Day and month of birth",
+      "decision": "The authorities agree on 1841 and on Denbigh; the page names only the year."
+    },
+    {
+      "status": "EINGESCHRÄNKT",
+      "claim": "Day of death",
+      "decision": "The Dictionary of National Biography and the National Portrait Gallery differ on the day; the page names only May 1904."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Derived from the author text and the prefatory notes of the AETERNUS edition."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "legacy"
+    ],
+    "note": "Derived from the author text of the AETERNUS edition."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Explorer, Correspondent and Commander of the Anglo-American Expedition.",
+      "intro": "In 1874 the heart of Africa was a white space upon the map. Henry Morton Stanley marched into it from the shore of the Indian Ocean with a boat carried in sections on the shoulders of his men, sailed round the two great lakes, and gave himself to a river of which no one could tell him where it ended. Nine hundred and ninety-nine days after leaving Zanzibar he stood upon the coast of the Atlantic, and the white space had a river in it.",
+      "orientation": "He was a boy from a Welsh workhouse, a soldier of the American Civil War, a newspaper man who had found David Livingstone when the world had given him up. What he took up in 1874 was the dead man’s unfinished question: whether the mighty Lualaba, flowing north through the forests of Manyema, was the Nile, the Niger or the Congo.",
+      "origin": [
+        "He was born at Denbigh in North Wales in 1841, and the name he was given was John Rowlands. Part of his childhood was spent in the workhouse at St Asaph. He sailed from Liverpool to America, was befriended there by a merchant named Henry Stanley, and called himself after him.",
+        "America gave him war before it gave him a profession. He joined the Confederate Army, served later in the American navy, and came out of both a newspaper man, who carried his notebook to Asia Minor, to Abyssinia and to Spain."
+      ],
+      "career": [
+        "In 1871 the errand of The New York Herald carried him from Zanzibar to the eastern shore of Lake Tanganika, and at Ujiji he met David Livingstone. Three years later he helped to carry Livingstone’s coffin in Westminster Abbey, and resolved to complete what the dead man had begun.",
+        "The Anglo-American Expedition marched from Bagamoyo on 17 November 1874. It circled the Victoria Nyanza and Lake Tanganika, crossed Manyema to Nyangwé, and there took to the canoes. Through the great forest, past cataract after cataract, the river bore them north across the Equator, westward, and down through its last gorges to the sea. In August 1877 the survivors came in at Boma. Of the four Europeans who had set out, Stanley alone returned.",
+        "The river did not let him go. From 1879 to 1884 he worked on the Congo in the service of Leopold II, King of the Belgians; from 1887 to 1889 he led the Emin Pasha Expedition across the continent once more. In 1895 he was elected to Parliament for North Lambeth, and in 1899 the boy from the workhouse of St Asaph became a Knight Grand Cross of the Most Honourable Order of the Bath. He died in London in May 1904 and lies in the churchyard of Pirbright in Surrey."
+      ],
+      "literature": [
+        "Through the Dark Continent appeared in London in 1878, in two volumes with maps and engravings. It is march and voyage, court and battlefield, famine and flood: the audiences of Mtesa, Emperor of Uganda, the drums along the Lualaba, the slow agony of the falls, and at the end a letter sent ahead to strangers at Boma to beg for bread.",
+        "Before it stands How I Found Livingstone, the book of the meeting at Ujiji; after it In Darkest Africa, the book of the great forest and the relief of Emin Pasha."
+      ],
+      "legacy": "Upon the great sheet of 1878 a single river runs from Nyangwé to the ocean, and every name upon its banks was carried out by the men and women of his canoes. Few books of travel hold so large a piece of the earth, and few were bought at such a price.",
+      "bridge": "The AETERNUS edition of Through the Dark Continent is in preparation: the complete text of the first edition of 1878 in two volumes, with the original engravings and maps, the full appendix and index, an account of the author, a glossary, dramatis personae and itinerary.",
+      "description": "Sir Henry Morton Stanley (1841–1904), explorer and correspondent, who found David Livingstone at Ujiji and followed the Congo to the Atlantic; author of Through the Dark Continent.",
+      "claimRefs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ]
+    }
+  },
+  "rank": {
+    "en": "Sir Henry Morton Stanley, Knight Grand Cross of the Most Honourable Order of the Bath"
+  },
+  "honours": [
+    {
+      "category": "order",
+      "name": "Knight Grand Cross of the Most Honourable Order of the Bath",
+      "year": "1899",
+      "sources": [
+        "DWB",
+        "DNB"
+      ]
+    }
+  ],
+  "image": {
+    "status": "not-available",
+    "reason": "No colour portrait has yet been approved for this page."
+  },
+  "timeline": [
+    [
+      "1841",
+      "Born at Denbigh, North Wales, as John Rowlands",
+      null
+    ],
+    [
+      "1871",
+      "Meets David Livingstone at Ujiji",
+      null
+    ],
+    [
+      "1874",
+      "Marches from Bagamoyo with the Anglo-American Expedition, 17 November",
+      null
+    ],
+    [
+      "1877",
+      "Reaches Boma, near the mouth of the Congo, in August",
+      null
+    ],
+    [
+      "1878",
+      "Through the Dark Continent published in London",
+      null
+    ],
+    [
+      "1879–1884",
+      "On the Congo in the service of Leopold II, King of the Belgians",
+      null
+    ],
+    [
+      "1887–1889",
+      "Leads the Emin Pasha Expedition",
+      null
+    ],
+    [
+      "1895",
+      "Member of Parliament for North Lambeth",
+      null
+    ],
+    [
+      "1899",
+      "Knight Grand Cross of the Most Honourable Order of the Bath",
+      null
+    ],
+    [
+      "1904",
+      "Dies in London in May; buried at Pirbright, Surrey",
+      null
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "Ujiji, Lake Tanganika",
+        "Where he met David Livingstone in 1871, and from which he set out in 1876 for the unknown west."
+      ]
+    },
+    {
+      "en": [
+        "Nyangwé, on the Lualaba",
+        "The last known town, where the expedition committed itself to the river."
+      ]
+    },
+    {
+      "en": [
+        "Boma, near the mouth of the Congo",
+        "Where the march across the continent ended in August 1877."
+      ]
+    }
+  ],
+  "connections": []
+}
