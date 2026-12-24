@@ -6,7 +6,7 @@
   "depth": "compact",
   "scope": {
     "de": true,
-    "en": false,
+    "en": true,
     "legacyEn": false
   },
   "sources": [
@@ -135,6 +135,34 @@
         "F06",
         "F07"
       ]
+    },
+    "en": {
+      "tagline": "A life of leaving, and at the centre of it a small bee.",
+      "intro": "Waldemar Bonsels was a mission merchant, a publisher and a wanderer before he wrote Die Biene Maja und ihre Abenteuer at Oberschleißheim outside Munich, published in 1912. By 1918 the book was in its fiftieth edition.",
+      "orientation": "His road ran from Ahrensburg by way of Bielefeld, Basel and southern India to Munich and Lake Starnberg. The success of the bee carried his life; the work that came after stood in her shadow.",
+      "origin": [
+        "Jakob Ernst Waldemar Bonsels was born on 21 February 1880 at Ahrensburg in Holstein. The family moved to Berlin in 1884, to Kiel in 1890 and to Lübeck in 1893; it was a Pietist household. In 1897 he left his Lübeck grammar school without a certificate and went to Bielefeld, to learn the merchant’s trade in the König weaving mill."
+      ],
+      "career": [
+        "In 1900 he was with the Doering printing works in Karlsruhe, in 1902 with Hugo Moder, a publisher of art prints in Stuttgart. In 1903 he trained as a mission merchant at Bethel near Bielefeld, in Basel and in London, and the Basel Mission sent him out to Cannanore in southern India, the present Kannur. By 1904 he had resigned, and had said why in print.",
+        "That same year he founded the publishing house E. W. Bonsels & Co. in Munich with Hans Brandenburg, Bernd Isemann and Carl Strauss. In 1911 he moved to Oberschleißheim. From the proceeds of the bee he bought, after the First World War, the villa of the painter Gyula Benczúr at Ambach on Lake Starnberg; his summers he spent on Capri.",
+        "After 1933 his books, except Die Biene Maja and Himmelsvolk, stood on the blacklists for lending and public libraries. His name soon vanished from the lists, and he was admitted to the Reich Chamber of Literature. He was never a member of the National Socialist German Workers’ Party. In articles, and in his novel Dositos, he took antisemitic positions. He died at Ambach on 31 July 1952."
+      ],
+      "literature": [
+        "Die Biene Maja und ihre Abenteuer was published in 1912 by Schuster & Loeffler in Berlin. Maja leaves the hive too soon, flies too far and comes to know beetles, spiders, dragonflies and human beings, until in the fortress of the hornets she learns what threatens her people. Himmelsvolk (1915) is counted as its companion volume; Indienfahrt (1916) draws on the years in southern India."
+      ],
+      "legacy": "Bonsels did not write a textbook about bees but a book about courage, curiosity and coming home. Long before cartoons and songs made Maja a character, she was a story, closely observed and told with the seriousness of an adventure novel.",
+      "bridge": "Forthcoming: the AETERNUS edition in English, complete and unabridged, newly translated from the German text of 1919. With a frontispiece and seventeen plates.",
+      "description": "Waldemar Bonsels (1880–1952): mission merchant, publisher and wanderer, author of Die Biene Maja und ihre Abenteuer (1912), and the forthcoming AETERNUS edition in English.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ]
     }
   },
   "image": {
@@ -156,42 +184,42 @@
   "timeline": [
     [
       "1880",
-      "",
+      "Born at Ahrensburg, Holstein",
       "Geburt in Ahrensburg"
     ],
     [
       "1903",
-      "",
+      "Mission merchant at Cannanore, southern India",
       "Missionskaufmann in Cannanore, Südindien"
     ],
     [
       "1904",
-      "",
+      "Publishing house E. W. Bonsels & Co., Munich",
       "Verlag E. W. Bonsels & Co., München"
     ],
     [
       "1911",
-      "",
+      "Moves to Oberschleißheim",
       "Umzug nach Oberschleißheim"
     ],
     [
       "1912",
-      "",
+      "Die Biene Maja und ihre Abenteuer",
       "„Die Biene Maja und ihre Abenteuer“"
     ],
     [
       "1915",
-      "",
+      "Himmelsvolk",
       "„Himmelsvolk“"
     ],
     [
       "1916",
-      "",
+      "Indienfahrt",
       "„Indienfahrt“"
     ],
     [
       "1952",
-      "",
+      "Dies at Ambach on Lake Starnberg",
       "Tod in Ambach am Starnberger See"
     ]
   ],
@@ -200,12 +228,20 @@
       "de": [
         "Oberschleißheim",
         "Hier entstand 1911/12 „Die Biene Maja und ihre Abenteuer“."
+      ],
+      "en": [
+        "Oberschleißheim",
+        "Here, in 1911 and 1912, he wrote Die Biene Maja und ihre Abenteuer."
       ]
     },
     {
       "de": [
         "Ambach am Starnberger See",
         "Wohnsitz seit der Zeit nach dem Ersten Weltkrieg; hier starb Bonsels 1952."
+      ],
+      "en": [
+        "Ambach on Lake Starnberg",
+        "His home from the years after the First World War; Bonsels died here in 1952."
       ]
     }
   ]
