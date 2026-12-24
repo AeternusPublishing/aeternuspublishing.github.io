@@ -29,9 +29,10 @@
       "paths": [
         "es/index.html",
         "es/bernal-diaz/index.html",
-        "es/cabeza-de-vaca/index.html"
+        "es/cabeza-de-vaca/index.html",
+        "es/johanna-spyri/index.html"
       ],
-      "reason": "Verleger 2026-09-26: spanische Landingpage der Historia verdadera (BDD_001) auf der englischen Website; die spanische Ausgabe verweist intern wie extern hierher. Keine Übersetzung der Website, Sprache es bleibt als Website-Sprache abgeschaltet."
+      "reason": "Verleger 2026-09-26: spanische Landingpage der Historia verdadera (BDD_001) auf der englischen Website; die spanische Ausgabe verweist intern wie extern hierher. Keine Übersetzung der Website, Sprache es bleibt als Website-Sprache abgeschaltet. Verleger 2026-12-24 (decision_jsp001_es_weiterleitung_es_johanna_spyri_online_20261224): es/johanna-spyri/ nur als Weiterleitung auf /authors/johanna-spyri/ für den QR-Code der spanischen Heidi-Ausgabe."
     }
   }
 }
