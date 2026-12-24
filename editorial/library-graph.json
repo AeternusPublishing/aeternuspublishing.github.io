@@ -528,6 +528,25 @@
       }
     },
     {
+      "id": "book:de:strassen-des-fortschritts-uebersetzt",
+      "type": "book",
+      "label": {
+        "de": "Straßen des Fortschritts (Übersetzt)",
+        "en": "Straßen des Fortschritts (Übersetzt)"
+      },
+      "author": "James J. Hill",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-strassen-des-fortschritts-hill-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/strassen-des-fortschritts-uebersetzt/",
+        "en": "https://aeternus-verlag.de/buecher/strassen-des-fortschritts-uebersetzt/"
+      },
+      "summary": {
+        "de": "Die erste große Bewegung nach Westen ging über Pfade, Flüsse und Wagenstraßen. Die nächste legte Stahl über den Kontinent. Vollständige deutsche Übersetzung nach der Erstausgabe von 1910, mit elf neuen Tafeln.",
+        "en": ""
+      }
+    },
+    {
       "id": "book:de:wilde-tiere-die-ich-kannte",
       "type": "book",
       "label": {
@@ -892,6 +911,34 @@
       }
     },
     {
+      "id": "book:de:die-biene-maja-und-ihre-abenteuer",
+      "type": "book",
+      "label": {
+        "de": "Die Biene Maja und ihre Abenteuer",
+        "en": "Die Biene Maja und ihre Abenteuer"
+      },
+      "author": "Waldemar Bonsels",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-bonsels-biene-maja.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/die-biene-maja-und-ihre-abenteuer/",
+        "en": "https://aeternus-verlag.de/buecher/die-biene-maja-und-ihre-abenteuer/"
+      },
+      "summary": {
+        "de": "Vor dem Stadttor liegt ein Brett, und gleich dahinter fängt die Welt an. Die kleine Biene Maja fliegt zu früh, zu schnell und zu weit, trifft Käfer, Grashüpfer, Spinne und Elf und hört in der Burg der Hornissen, was ihrem ganzen Volk droht.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          11.56,
+          48.25
+        ],
+        "region": "europe",
+        "place": "Oberschleißheim bei München (1912)",
+        "source": "kosmosSelection:bonsels"
+      }
+    },
+    {
       "id": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",
       "type": "book",
       "label": {
@@ -1123,6 +1170,34 @@
         "region": "europe",
         "place": "Kastilien, Spanien",
         "source": "kosmosSelection:white-company-iii"
+      }
+    },
+    {
+      "id": "book:de:das-dschungelbuch-illustriert",
+      "type": "book",
+      "label": {
+        "de": "Das Dschungelbuch (Illustriert)",
+        "en": "Das Dschungelbuch (Illustriert)"
+      },
+      "author": "Rudyard Kipling",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-dschungelbuch-kipling.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/das-dschungelbuch-illustriert/",
+        "en": "https://aeternus-verlag.de/buecher/das-dschungelbuch-illustriert/"
+      },
+      "summary": {
+        "de": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat bestehen ihre je eigene Prüfung um Leben, Zugehörigkeit und Schicksal.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          79.1,
+          22.7
+        ],
+        "region": "asia",
+        "place": "Indien",
+        "source": "kosmosSelection:jungle"
       }
     },
     {
@@ -3381,7 +3456,7 @@
       },
       "summary": {
         "de": "",
-        "en": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Rondon, his son Kermit, Lieutenant João Lyra, ornithologist George K. Cherrie and a company of Brazilian paddlers and field men."
+        "en": "Theodore Roosevelt’s Through the Brazilian Wilderness is one of the great exploration narratives of the early twentieth century. Originally published by Charles Scribner’s Sons in 1914, the book records the Roosevelt-Rondon Scientific Expedition into the Brazilian interior and, above all, the first systematic descent and survey of the River of Doubt. The journey united Roosevelt with Brazilian explorer Colonel Cândido Mariano da Silva Rondon, his son Kermit Roosevelt, Lieutenant João Salustiano Lyra, the ornithologist George Kruck Cherrie and a company of Brazilian paddlers and field men."
       }
     },
     {
@@ -3467,34 +3542,6 @@
         "region": "north-america",
         "place": "Pennsylvania, USA",
         "source": "kosmosSelection:hawks"
-      }
-    },
-    {
-      "id": "book:atlas:jungle",
-      "type": "book",
-      "label": {
-        "de": "Das Dschungelbuch",
-        "en": "Das Dschungelbuch"
-      },
-      "author": "Rudyard Kipling",
-      "language": "de",
-      "cover": "https://aeternus-verlag.de/assets/images/cover-dschungelbuch-kipling.webp",
-      "url": {
-        "de": "https://aeternus-verlag.de/autoren/rudyard-kipling/#werke",
-        "en": "https://aeternus-verlag.de/autoren/rudyard-kipling/#werke"
-      },
-      "summary": {
-        "de": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat bestehen ihre je eigene Prüfung um Leben, Zugehörigkeit und Schicksal.",
-        "en": ""
-      },
-      "geography": {
-        "location": [
-          79.1,
-          22.7
-        ],
-        "region": "asia",
-        "place": "Indien",
-        "source": "kosmosSelection:jungle"
       }
     },
     {
@@ -3730,6 +3777,14 @@
       }
     },
     {
+      "id": "author:James J. Hill",
+      "type": "author",
+      "label": {
+        "de": "James J. Hill",
+        "en": "James J. Hill"
+      }
+    },
+    {
       "id": "author:Ernest Thompson Seton",
       "type": "author",
       "label": {
@@ -3759,6 +3814,14 @@
       "label": {
         "de": "Johanna Spyri",
         "en": "Johanna Spyri"
+      }
+    },
+    {
+      "id": "author:Waldemar Bonsels",
+      "type": "author",
+      "label": {
+        "de": "Waldemar Bonsels",
+        "en": "Waldemar Bonsels"
       }
     },
     {
@@ -3802,6 +3865,14 @@
       }
     },
     {
+      "id": "author:Rudyard Kipling",
+      "type": "author",
+      "label": {
+        "de": "Rudyard Kipling",
+        "en": "Rudyard Kipling"
+      }
+    },
+    {
       "id": "author:Hans Jakob Christoffel von Grimmelshausen",
       "type": "author",
       "label": {
@@ -3815,14 +3886,6 @@
       "label": {
         "de": "Charles Dickens",
         "en": "Charles Dickens"
-      }
-    },
-    {
-      "id": "author:Rudyard Kipling",
-      "type": "author",
-      "label": {
-        "de": "Rudyard Kipling",
-        "en": "Rudyard Kipling"
       }
     },
     {
@@ -3903,14 +3966,6 @@
       "label": {
         "de": "James B. Gillett",
         "en": "James B. Gillett"
-      }
-    },
-    {
-      "id": "author:James J. Hill",
-      "type": "author",
-      "label": {
-        "de": "James J. Hill",
-        "en": "James J. Hill"
       }
     },
     {
@@ -4340,6 +4395,11 @@
       "type": "series"
     },
     {
+      "source": "book:de:strassen-des-fortschritts-uebersetzt",
+      "target": "series:blau",
+      "type": "series"
+    },
+    {
       "source": "book:de:wilde-tiere-die-ich-kannte",
       "target": "series:bernstein",
       "type": "series"
@@ -4405,6 +4465,11 @@
       "type": "series"
     },
     {
+      "source": "book:de:die-biene-maja-und-ihre-abenteuer",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
       "source": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",
       "target": "series:bernstein",
       "type": "series"
@@ -4446,6 +4511,11 @@
     },
     {
       "source": "book:de:the-white-company-band-iii",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:de:das-dschungelbuch-illustriert",
       "target": "series:bernstein",
       "type": "series"
     },
@@ -5024,7 +5094,7 @@
     },
     {
       "source": "book:de:scouting-for-boys-uebersetzt",
-      "target": "book:atlas:jungle",
+      "target": "book:de:das-dschungelbuch-illustriert",
       "type": "curated",
       "label": {
         "de": "Die Wolfsmeute als Vorbild der Wölflingsarbeit",
@@ -5436,6 +5506,11 @@
       "type": "author"
     },
     {
+      "source": "book:de:strassen-des-fortschritts-uebersetzt",
+      "target": "author:James J. Hill",
+      "type": "author"
+    },
+    {
       "source": "book:de:wilde-tiere-die-ich-kannte",
       "target": "author:Ernest Thompson Seton",
       "type": "author"
@@ -5501,6 +5576,11 @@
       "type": "author"
     },
     {
+      "source": "book:de:die-biene-maja-und-ihre-abenteuer",
+      "target": "author:Waldemar Bonsels",
+      "type": "author"
+    },
+    {
       "source": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",
       "target": "author:Brüder Grimm",
       "type": "author"
@@ -5543,6 +5623,11 @@
     {
       "source": "book:de:the-white-company-band-iii",
       "target": "author:Arthur Conan Doyle",
+      "type": "author"
+    },
+    {
+      "source": "book:de:das-dschungelbuch-illustriert",
+      "target": "author:Rudyard Kipling",
       "type": "author"
     },
     {
@@ -6106,11 +6191,6 @@
       "type": "author"
     },
     {
-      "source": "book:atlas:jungle",
-      "target": "author:Rudyard Kipling",
-      "type": "author"
-    },
-    {
       "source": "book:atlas:harpe",
       "target": "author:James Hall",
       "type": "author"
@@ -6259,7 +6339,9 @@
     "book:atlas:pinocchio": "book:de:pinocchio",
     "book:atlas:tarleton": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
     "book:atlas:heidi": "book:de:heidi",
+    "book:atlas:bonsels": "book:de:die-biene-maja-und-ihre-abenteuer",
     "book:atlas:kim": "book:de:kim",
+    "book:atlas:jungle": "book:de:das-dschungelbuch-illustriert",
     "book:atlas:edgar-huntly": "book:en-charles-brockden-brown-edgar-huntly-illustrated",
     "book:atlas:shelters": "book:en-daniel-carter-beard-shelters-shacks-and-shanties-illustrated",
     "book:atlas:grimm": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",

@@ -24,6 +24,7 @@ const AVAILABLE = {
   "charles-brockden-brown": ["en"],
   "james-hall": ["de", "en"],
   "johanna-spyri": ["de"],
+  "waldemar-bonsels": ["de"],
   "carlo-collodi": ["de"],
   "felix-salten": ["de"],
   "theodore-roosevelt": ["de"],

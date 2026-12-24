@@ -1996,3 +1996,91 @@ module.exports.push({
     }
   ]
 });
+
+// WBO_001: Ziel des gedruckten Kurzwegs /qr/bonsels/. Kein Kaufweg, solange nicht LIVE beobachtet.
+module.exports.push({
+  "slug": "waldemar-bonsels",
+  "name": "Waldemar Bonsels",
+  "monogram": "WB",
+  "dates": "1880–1952",
+  "seriesClass": "",
+  "preview": false,
+  "portrait": {
+    "file": "portrait-bonsels",
+    "alt": "Waldemar Bonsels, Photographie von Alexander Binder, Berlin, um 1925"
+  },
+  "schema": {
+    "birthDate": "1880-02-21",
+    "deathDate": "1952-07-31",
+    "description": "Deutscher Schriftsteller und Verleger, Verfasser der „Biene Maja und ihre Abenteuer“ (1912)."
+  },
+  "eyebrow": "Bernstein · Jugend & Abenteuer",
+  "tagline": "Ein Leben auf Wanderschaft, und in der Mitte eine kleine Biene.",
+  "intro": "Waldemar Bonsels war Missionskaufmann, Verleger und Wanderer, bevor er 1912 in Oberschleißheim bei München „Die Biene Maja und ihre Abenteuer“ schrieb. Sechs Jahre später stand das Buch in der fünfzigsten Auflage.",
+  "metaDescription": "Waldemar Bonsels (1880–1952): Leben zwischen Lübeck, Südindien, München und dem Starnberger See, und „Die Biene Maja und ihre Abenteuer“ von 1912 ungekürzt bei AETERNUS.",
+  "ogDescription": "Leben und Werk von Waldemar Bonsels.",
+  "bioKicker": "Biografie",
+  "bioTitle": "Von Ahrensburg<br>an den Starnberger See",
+  "bioLede": "Bonsels’ Weg führt von Ahrensburg über Bielefeld, Basel und Südindien nach München und an den Starnberger See. Der Erfolg der Biene Maja trug sein Leben, sein Werk danach stand in ihrem Schatten.",
+  "blocks": [
+    {
+      "h": "Herkunft",
+      "p": [
+        "Jakob Ernst Waldemar Bonsels wurde am 21. Februar 1880 in Ahrensburg in Holstein geboren. Die Familie zog 1884 nach Berlin, 1890 nach Kiel und 1893 nach Lübeck; das Elternhaus war pietistisch geprägt. 1897 verließ er das Lübecker Gymnasium ohne Abschluss und lernte in der Weberei König in Bielefeld den Beruf des Kaufmanns."
+      ]
+    },
+    {
+      "h": "Lebensweg",
+      "p": [
+        "1900 arbeitete er in der Kunst- und Buchdruckerei Doering in Karlsruhe, 1902 beim Kunstverlag Hugo Moder in Stuttgart. 1903 ließ er sich in Bethel bei Bielefeld, in Basel und in London zum Missionskaufmann ausbilden, und die Basler Mission schickte ihn nach Cannanore in Südindien, dem heutigen Kannur. Schon 1904 erklärte er in einer Streitschrift seinen Austritt.",
+        "Im selben Jahr gründete er in München mit Hans Brandenburg, Bernd Isemann und Carl Strauss den Verlag E. W. Bonsels & Co. 1911 zog er nach Oberschleißheim. Mit den Erträgen der Biene Maja erwarb er nach dem Ersten Weltkrieg in Ambach am Starnberger See die Villa des Malers Gyula Benczúr; die Sommer verbrachte er auf Capri.",
+        "Nach 1933 standen seine Bücher auf den Schwarzen Listen für Leihbüchereien und Volksbüchereien, ausgenommen „Die Biene Maja“ und „Himmelsvolk“. Bald darauf verschwand sein Name von den Listen, und er wurde in die Reichsschrifttumskammer aufgenommen. Mitglied der Nationalsozialistischen Deutschen Arbeiterpartei war er nie. In Artikeln und in dem Roman „Dositos“ vertrat er antisemitische Positionen. Am 31. Juli 1952 ist er in Ambach gestorben."
+      ]
+    },
+    {
+      "h": "Das Werk",
+      "p": [
+        "„Die Biene Maja und ihre Abenteuer“ erschien 1912 bei Schuster & Loeffler in Berlin. Maja verlässt den Stock zu früh, fliegt zu weit und lernt Käfer, Spinnen, Libellen und Menschen kennen, bis sie in der Burg der Hornissen erfährt, was ihrem Volk droht. „Himmelsvolk“ (1915) gilt als zweiter Band, die „Indienfahrt“ (1916) verarbeitet die Jahre in Südindien."
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Reihe",
+      "Bernstein"
+    ],
+    [
+      "Erstes Erscheinen",
+      "Berlin, 1912"
+    ],
+    [
+      "Ausgaben",
+      "Taschenbuch · Hardcover · E-Book"
+    ],
+    [
+      "Status",
+      "In Vorbereitung"
+    ]
+  ],
+  "worksKicker": "Neu bei Aeternus",
+  "worksTitle": "Die Biene Maja und ihre Abenteuer",
+  "worksIntro": "Ungekürzter deutscher Text nach dem Druck von 1919, mit Frontispiz, siebzehn Bildtafeln, Verlagsvorwort, Nachwort, Glossar und Personenverzeichnis.",
+  "gridClass": "single-item",
+  "books": [
+    {
+      "cover": {
+        "img": "cover-bonsels-biene-maja"
+      },
+      "meta": "Die Biene Maja und ihre Abenteuer · 1912 · 162 Seiten",
+      "title": "Die Biene Maja und ihre Abenteuer",
+      "subtitle": "Ein Roman für Kinder",
+      "modal": {
+        "metadata": "Aeternus Verlag · Bernstein · Taschenbuch ISBN 978-3-67605-591-8 · Hardcover ISBN 978-3-67605-592-5 · E-Book ISBN 978-3-67605-593-2",
+        "summary": "Vor dem Stadttor liegt ein Brett, und gleich dahinter fängt die Welt an. Die kleine Biene Maja fliegt zu früh, zu schnell und zu weit, trifft Käfer, Grashüpfer, Spinne und Elf und hört in der Burg der Hornissen, was ihrem ganzen Volk droht.",
+        "sample": "Ungekürzter deutscher Text nach dem Druck von 1919, mit Frontispiz, siebzehn Bildtafeln, Verlagsvorwort, Nachwort, Glossar und Personenverzeichnis.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    }
+  ]
+});

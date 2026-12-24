@@ -631,6 +631,27 @@
       "sourceUrl": "https://aeternus-verlag.de/autoren/johanna-spyri/"
     },
     {
+      "id": "bonsels",
+      "title": "Die Biene Maja und ihre Abenteuer",
+      "author": "Waldemar Bonsels",
+      "year": "1912",
+      "region": "europe",
+      "location": [
+        11.56,
+        48.25
+      ],
+      "place": "Oberschleißheim bei München (1912)",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-bonsels-biene-maja.webp",
+      "subtitle": "Ein Roman für Kinder",
+      "summary": "Vor dem Stadttor liegt ein Brett, und gleich dahinter fängt die Welt an. Die kleine Biene Maja fliegt zu früh, zu schnell und zu weit und hört in der Burg der Hornissen, was ihrem ganzen Volk droht.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/waldemar-bonsels/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/waldemar-bonsels/"
+    },
+    {
       "id": "kim",
       "title": "Kim (Illustriert)",
       "author": "Rudyard Kipling",
