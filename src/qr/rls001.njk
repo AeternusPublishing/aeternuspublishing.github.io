@@ -1,0 +1,40 @@
+---
+layout: editorial-base.njk
+permalink: /qr/rls001/index.html
+eleventyExcludeFromCollections: true
+lang: de
+title: Die Schatzinsel · Robert Louis Stevenson · AETERNUS VERLAG
+description: Für Leser der AETERNUS-Ausgabe von Robert Louis Stevensons „Die Schatzinsel“, die Karte von 1883 und historische Illustrationen späterer Ausgaben zum Herunterladen.
+bilder:
+  - { bild: schatzinsel-karte-1883-20261225.webp, w: 900, h: 1417, alt: "Karte der Schatzinsel aus der ersten Buchausgabe von 1883 mit drei roten Kreuzen, Kompassrose und handschriftlichen Vermerken", jahr: London 1883, titel: Die Karte der ersten Ausgabe, text: "Drei rote Kreuze, eine Kompassrose und die Vermerke von Kapitän Flint und Billy Bones: die Abbildung des alten Drucks, dazu eine neue, klare Zeichnung in Farbe und in Schwarzweiß.", datei: Die-Schatzinsel_Karte-1883.zip, label: "Karte herunterladen (ZIP, 7 MB)" }
+  - { bild: schatzinsel-illustration-1885-20261225.webp, w: 800, h: 1080, alt: "Jim Hawkins an Deck der Hispaniola neben Kapitän Smollett, dahinter Matrosen bei der Arbeit", jahr: London 1885, titel: Fünfundzwanzig Illustrationen, text: "Vom „Admiral Benbow“ bis zur Höhle voller Gold: die Bilder der illustrierten Londoner Ausgabe. Die meisten zeichnete der Franzose Georges Roux, einige stammen aus der amerikanischen Ausgabe von 1884.", datei: Die-Schatzinsel_Illustrationen-1885.zip, label: "Illustrationen herunterladen (ZIP, 19 MB)" }
+  - { bild: schatzinsel-wyeth-1911-20261225.webp, w: 800, h: 1004, alt: "Long John Silver mit Krücke und Papagei zieht Jim Hawkins an einem Seil über die Felsen", jahr: New York 1911, titel: Die Gemälde von N. C. Wyeth, text: "Neun Farbtafeln, dazu Einband und Vorsatz. Der Amerikaner Newell Convers Wyeth malte sie für den Verlag Charles Scribner’s Sons.", datei: Die-Schatzinsel_Wyeth-1911.zip, label: "Gemälde herunterladen (ZIP, 8 MB)" }
+---
+<main id="main" class="shell essay-page">
+  <header class="essay-heading">
+    <p class="kicker">Robert Louis Stevenson · Bernstein-Reihe</p>
+    <h1>Die Schatzinsel.<br><em>Die alten Bilder.</em></h1>
+    <p>Zuerst war die Karte da, dann kam die Geschichte. Für die Leser unserer deutschen Ausgabe haben wir die Karte von 1883 und die Illustrationen zweier späterer Ausgaben zusammengestellt.</p>
+  </header>
+  <section class="detail-section" aria-labelledby="rls001-karte">
+    <div><p class="kicker">Braemar, Sommer 1881</p><h2 id="rls001-karte">Eine Insel<br><em>aus dem Tuschkasten.</em></h2></div>
+    <div class="prose essay-body"><p>Im schottischen Braemar malte Robert Louis Stevenson gemeinsam mit einem Schuljungen, seinem Stiefsohn Lloyd Osbourne. Dabei entstand die Karte einer erfundenen Insel. Als er sie betrachtete, sah er zwischen den gemalten Wäldern schon die Gestalten seines Buches.</p><p>Diese erste Karte ging verloren, als er sie mit dem Manuskript an den Verlag Cassell &amp; Company in London schickte. Stevenson musste sie nach dem fertigen Roman neu entwerfen. Gezeichnet wurde sie im Büro seines Vaters, mit der nachgemachten Unterschrift von Kapitän Flint und den Segelanweisungen von Billy Bones. So steht sie in der ersten Buchausgabe von 1883, als einziges Bild des Bandes.</p></div>
+  </section>
+  <section class="lesebilder" aria-labelledby="rls001-bilder">
+    <p class="kicker">Zum Herunterladen</p><h2 id="rls001-bilder">Karte und Illustrationen.</h2>
+    <ul>
+      {% for b in bilder %}<li><img src="/assets/images/{{ b.bild }}" alt="{{ b.alt }}" width="{{ b.w }}" height="{{ b.h }}" loading="lazy"><div><p class="kicker">{{ b.jahr }}</p><h3>{{ b.titel }}</h3><p>{{ b.text }}</p><a class="text-link" href="/assets/downloads/schatzinsel/{{ b.datei }}" download>{{ b.label }}</a></div></li>
+      {% endfor %}
+    </ul>
+    <div class="actions"><a class="button ink-button" href="/assets/downloads/schatzinsel/Die-Schatzinsel_Bildermappe_A4.pdf" download>Alle Bilder als Mappe zum Ausdrucken (PDF, A4, 25 MB)</a></div>
+  </section>
+  <section class="detail-section" aria-labelledby="rls001-nachweis">
+    <div><p class="kicker">Zu den Bildern</p><h2 id="rls001-nachweis">Woher<br><em>sie stammen.</em></h2></div>
+    <div class="prose essay-body"><p>Die Karte liegt als Abbildung des alten Drucks bei. Alle übrigen Bilder sind Neufassungen und keine Faksimiles: Sie wurden nach den alten Drucken neu ausgearbeitet. Gesichter, Hände und kleine Einzelheiten können vom Original abweichen. Der neu gezeichneten Karte fehlen die handschriftlichen Vermerke und die Tiefenangaben, und ihr Zierrahmen ist anders gestaltet.</p><p>Die Vorlagen sind gemeinfrei:</p><ul><li>Karte: Robert Louis Stevenson, Treasure Island, Cassell &amp; Company, London 1883.</li><li>Illustrationen: Treasure Island, illustrierte Ausgabe, London 1885. Zeichnungen von Georges Roux (1850–1929), einzelne von Frank T. Merrill aus der Ausgabe Roberts Brothers, Boston 1884.</li><li>Gemälde: Newell Convers Wyeth (1882–1945), Treasure Island, Charles Scribner’s Sons, New York 1911, nach einem späteren Druck dieser Ausgabe.</li></ul><p>Die Bilder sind für Ihren persönlichen Gebrauch gedacht, zum Ansehen, Ausdrucken und Rahmen.</p></div>
+  </section>
+  <section class="detail-section" aria-labelledby="rls001-ausgabe">
+    <div><p class="kicker">Die AETERNUS-Ausgabe</p><h2 id="rls001-ausgabe">Vollständig<br><em>neu übersetzt.</em></h2></div>
+    <div class="prose essay-body"><p>Die deutsche Ausgabe folgt dem Text der ersten Buchausgabe von 1883, mit allen vierunddreißig Kapiteln, der Widmung und dem Gedicht „An den zögernden Käufer“. Hinzu kommen zehn neue Bildtafeln, eine neu gezeichnete Karte, Vorwort, Nachwort und ein Glossar zu Seemannssprache, Orten und Münzen.</p><p>Die Ausgabe ist in Vorbereitung.</p><p>Taschenbuch · <span class="isbn">ISBN 978-3-67605-642-7</span><br>Gebundene Ausgabe · <span class="isbn">ISBN 978-3-67605-643-4</span><br>E-Book · <span class="isbn">ISBN 978-3-67605-644-1</span></p></div>
+  </section>
+  <div class="actions"><a class="text-link" href="/reihen/#bernstein">Die Bernstein-Reihe →</a></div>
+</main>

@@ -7,11 +7,12 @@ const findings = [];
 const qrPages = [];
 // QR-Ziele, die bewusst eine eigene Landeseite statt einer Weiterleitung sind (Inhalt mit Ueberschrift,
 // Ausgaben und Links). Fuer sie gilt: Seite hat eine h1 und jeder interne Link fuehrt auf eine vorhandene Seite.
-const LANDING_PAGES = new Set(["grimmelshausen", "sz001", "sz002"]);
+const LANDING_PAGES = new Set(["grimmelshausen", "rls001", "sz001", "sz002"]);
 
 const internalTargetFile = (pathname) => {
   const clean = pathname.split("?")[0].replace(/^\/+/, "");
-  return path.join(PUBLIC, clean, clean.endsWith(".html") ? "" : "index.html");
+  // Dateien (Seite oder Download) stehen unter ihrem eigenen Namen, alles andere ist ein Ordner mit index.html.
+  return path.join(PUBLIC, decodeURIComponent(clean), path.extname(clean) ? "" : "index.html");
 };
 
 if (!fs.existsSync(QR_ROOT)) {
