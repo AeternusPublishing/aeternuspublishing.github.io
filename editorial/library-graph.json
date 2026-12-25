@@ -248,6 +248,34 @@
       }
     },
     {
+      "id": "book:de:fuenf-wochen-im-ballon",
+      "type": "book",
+      "label": {
+        "de": "Fünf Wochen im Ballon",
+        "en": "Fünf Wochen im Ballon"
+      },
+      "author": "Jules Verne",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-verne-ballon.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/fuenf-wochen-im-ballon/",
+        "en": "https://aeternus-verlag.de/buecher/fuenf-wochen-im-ballon/"
+      },
+      "summary": {
+        "de": "Am 18. April 1862 steigt vor Sansibar ein Ballon auf, der Afrika von Ost nach West überqueren soll. In der Gondel stehen drei Männer: der Doktor, der die Fahrt berechnet hat, der Jäger, der sie bis zum letzten Morgen verhindern wollte, und der Diener, dem alles auf der Welt ganz natürlich vorkommt.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          39.19,
+          -6.16
+        ],
+        "region": "africa",
+        "place": "Sansibar (1862)",
+        "source": "kosmosSelection:verne"
+      }
+    },
+    {
       "id": "book:de:die-rough-riders",
       "type": "book",
       "label": {
@@ -3721,6 +3749,14 @@
       }
     },
     {
+      "id": "author:Jules Verne",
+      "type": "author",
+      "label": {
+        "de": "Jules Verne",
+        "en": "Jules Verne"
+      }
+    },
+    {
       "id": "author:Lady Florentia Sale",
       "type": "author",
       "label": {
@@ -4341,6 +4377,11 @@
     },
     {
       "source": "book:de:der-oregon-trail",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:de:fuenf-wochen-im-ballon",
       "target": "series:anthrazit",
       "type": "series"
     },
@@ -5456,6 +5497,11 @@
       "type": "author"
     },
     {
+      "source": "book:de:fuenf-wochen-im-ballon",
+      "target": "author:Jules Verne",
+      "type": "author"
+    },
+    {
       "source": "book:de:die-rough-riders",
       "target": "author:Theodore Roosevelt",
       "type": "author"
@@ -6339,6 +6385,7 @@
     "book:atlas:pinocchio": "book:de:pinocchio",
     "book:atlas:tarleton": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
     "book:atlas:heidi": "book:de:heidi",
+    "book:atlas:verne": "book:de:fuenf-wochen-im-ballon",
     "book:atlas:bonsels": "book:de:die-biene-maja-und-ihre-abenteuer",
     "book:atlas:kim": "book:de:kim",
     "book:atlas:jungle": "book:de:das-dschungelbuch-illustriert",

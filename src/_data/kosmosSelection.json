@@ -631,6 +631,27 @@
       "sourceUrl": "https://aeternus-verlag.de/autoren/johanna-spyri/"
     },
     {
+      "id": "verne",
+      "title": "Fünf Wochen im Ballon",
+      "author": "Jules Verne",
+      "year": "1863",
+      "region": "africa",
+      "location": [
+        39.19,
+        -6.16
+      ],
+      "place": "Sansibar (1862)",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-verne-ballon.webp",
+      "subtitle": "Eine Entdeckungsreise durch Afrika",
+      "summary": "Am 18. April 1862 steigt vor Sansibar ein Ballon auf, der Afrika von Ost nach West überqueren soll. In der Gondel stehen drei Männer: der Doktor, der die Fahrt berechnet hat, der Jäger, der sie bis zum letzten Morgen verhindern wollte, und der Diener, dem alles auf der Welt ganz natürlich vorkommt.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/jules-verne/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
+    },
+    {
       "id": "bonsels",
       "title": "Die Biene Maja und ihre Abenteuer",
       "author": "Waldemar Bonsels",
