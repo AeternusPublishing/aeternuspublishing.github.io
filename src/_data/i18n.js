@@ -477,6 +477,43 @@ module.exports = {
             }
           ],
           upcoming: []
+        },
+        {
+          "name": "Jules Verne",
+          "slug": "jules-verne",
+          "landingUrl": {
+            "de": "/autoren/jules-verne/",
+            "en": "/autoren/jules-verne/"
+          },
+          "bio": {
+            "de": "Jules Verne eröffnete 1863 mit „Fünf Wochen im Ballon“ die „Außergewöhnlichen Reisen“. AETERNUS übersetzt den Roman neu und vollständig nach dem Pariser Erstdruck.",
+            "en": "Jules Verne opened the Voyages extraordinaires in 1863 with Cinq semaines en ballon. German edition in preparation."
+          },
+          "books": [
+            {
+              "cover": "cover-verne-ballon",
+              "title": {
+                "de": "Fünf Wochen im Ballon",
+                "en": "Fünf Wochen im Ballon (German edition)"
+              },
+              "originalTitle": "Cinq semaines en ballon, Paris 1863",
+              "desc": {
+                "de": "Vollständige Neuübersetzung nach dem Erstdruck von 1863, mit Frontispiz, elf neuen Tafeln, sechs Stichen der ersten illustrierten Ausgabe, Vorwort, Nachwort, Reisetafel und Glossar. In Vorbereitung.",
+                "en": "Complete new German translation after the first printing of 1863. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 444,
+              "isbn": "978-3-67605-645-8",
+              "isbns": {
+                "paperback": "978-3-67605-645-8",
+                "hardcover": "978-3-67605-646-5",
+                "ebook": "978-3-67605-648-9"
+              }
+            }
+          ]
         }
       ]
     },

@@ -2084,3 +2084,91 @@ module.exports.push({
     }
   ]
 });
+
+// JV_001: Ziel des gedruckten Kurzwegs /qr/verne/. Kein Kaufweg, solange nicht LIVE beobachtet.
+module.exports.push({
+  "slug": "jules-verne",
+  "name": "Jules Verne",
+  "monogram": "JV",
+  "dates": "1828–1905",
+  "seriesClass": "",
+  "preview": false,
+  "portrait": {
+    "file": "portrait-verne",
+    "alt": "Jules Verne, Photographie von Félix Nadar, Paris, um 1878"
+  },
+  "schema": {
+    "birthDate": "1828-02-08",
+    "deathDate": "1905-03-24",
+    "description": "Französischer Schriftsteller, Verfasser der „Außergewöhnlichen Reisen“, die 1863 mit „Fünf Wochen im Ballon“ begannen."
+  },
+  "eyebrow": "Anthrazit · Abenteuer & Entdeckung",
+  "tagline": "Er saß an der Börse und ließ einen Ballon über Afrika steigen.",
+  "intro": "Jules Verne war vierunddreißig Jahre alt und arbeitete an der Pariser Börse, als er im Oktober 1862 seinen ersten Vertrag mit dem Verleger Pierre-Jules Hetzel unterschrieb. Im Januar 1863 erschien „Fünf Wochen im Ballon“. Mit diesem Roman begannen die „Außergewöhnlichen Reisen“.",
+  "metaDescription": "Jules Verne (1828–1905): Leben zwischen Nantes, Paris und Amiens und sein erster Roman „Fünf Wochen im Ballon“ (1863), neu und vollständig übersetzt bei AETERNUS.",
+  "ogDescription": "Leben und Werk von Jules Verne.",
+  "bioKicker": "Biografie",
+  "bioTitle": "Von Nantes<br>nach Amiens",
+  "bioLede": "Vernes Weg führt von der Île Feydeau in Nantes über die Theater und die Börse von Paris nach Amiens. Bis 1905 schrieb er an einer einzigen großen Reihe, und ihr erstes Buch reist im Ballon.",
+  "blocks": [
+    {
+      "h": "Herkunft",
+      "p": [
+        "Jules Gabriel Verne wurde am 8. Februar 1828 in Nantes geboren, auf der Île Feydeau, als Sohn des Anwalts Pierre Verne und seiner Frau Sophie Henriette Allotte. Im Jahr darauf kam der Bruder Paul zur Welt, dem er sein Leben lang verbunden blieb. 1848 zog er nach Paris und schloss dort 1849 das Studium der Rechte ab."
+      ]
+    },
+    {
+      "h": "Lebensweg",
+      "p": [
+        "Seine ersten Berufsjahre gehörten dem Theater. Im Juni 1850 spielte das Théâtre historique seine Komödie „Les Pailles rompues“, von 1852 bis 1855 war er Sekretär des Théâtre lyrique. Die Zeitschrift „Musée des familles“ druckte 1851 zwei Arbeiten von ihm; eine handelte schon von einer Ballonfahrt. 1857 heiratete er in Paris und ging um dieselbe Zeit an die Börse.",
+        "Verne schrieb über das Reisen und reiste selbst. 1867 fuhr er mit seinem Bruder Paul über Liverpool nach New York und zu den Niagarafällen, 1868 ließ er die Schaluppe „Saint-Michel“ bauen. Zwischen 1869 und 1871 zog er nach Amiens. 1870 wurde er Ritter, 1892 Offizier der Ehrenlegion.",
+        "Am 9. März 1886 schoss sein Neffe Gaston Verne auf ihn, und Verne blieb lahm; acht Tage später starb Hetzel. 1888 zog Verne in den Stadtrat von Amiens ein, dem er rund fünfzehn Jahre angehörte. Am 24. März 1905 starb er in Amiens, siebenundsiebzig Jahre alt."
+      ]
+    },
+    {
+      "h": "Das Werk",
+      "p": [
+        "„Cinq semaines en ballon“ kam ohne Vorabdruck gleich als Buch heraus. Doktor Samuel Fergusson, der Jäger Dick Kennedy und der Diener Joe steigen am 18. April 1862 vor Sansibar auf und wollen Afrika von Ost nach West überqueren. Lenken lässt sich der Ballon nicht; Fergusson sucht in der Höhe den Wind, den er braucht. „Reise zum Mittelpunkt der Erde“ folgte 1864, „Zwanzigtausend Meilen unter dem Meer“ begann 1869 zu erscheinen, „In achtzig Tagen um die Welt“ kam 1873. Den Namen „Außergewöhnliche Reisen“ trägt die Reihe seit 1866."
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Reihe",
+      "Anthrazit"
+    ],
+    [
+      "Erstes Erscheinen",
+      "Paris, 1863"
+    ],
+    [
+      "Ausgaben",
+      "Taschenbuch · Hardcover · E-Book"
+    ],
+    [
+      "Status",
+      "In Vorbereitung"
+    ]
+  ],
+  "worksKicker": "Neu bei Aeternus",
+  "worksTitle": "Fünf Wochen im Ballon",
+  "worksIntro": "Vollständige Neuübersetzung nach dem Erstdruck von 1863, mit Frontispiz, elf neuen Tafeln, sechs Stichen der ersten illustrierten Ausgabe, Vorwort, Nachwort, Reisetafel und Glossar.",
+  "gridClass": "single-item",
+  "books": [
+    {
+      "cover": {
+        "img": "cover-verne-ballon"
+      },
+      "meta": "Fünf Wochen im Ballon · 1863 · 444 Seiten",
+      "title": "Fünf Wochen im Ballon",
+      "subtitle": "Eine Entdeckungsreise durch Afrika",
+      "modal": {
+        "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-645-8 · Hardcover ISBN 978-3-67605-646-5 · E-Book ISBN 978-3-67605-648-9",
+        "summary": "Am 18. April 1862 steigt vor Sansibar ein Ballon auf, der Afrika von Ost nach West überqueren soll. In der Gondel stehen drei Männer: der Doktor, der die Fahrt berechnet hat, der Jäger, der sie bis zum letzten Morgen verhindern wollte, und der Diener, dem alles auf der Welt ganz natürlich vorkommt.",
+        "sample": "Vollständige Neuübersetzung nach dem Erstdruck von 1863, mit Frontispiz, elf neuen Tafeln, sechs Stichen der ersten illustrierten Ausgabe, Vorwort, Nachwort, Reisetafel und Glossar.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    }
+  ]
+});

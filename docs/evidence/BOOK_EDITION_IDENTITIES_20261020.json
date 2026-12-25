@@ -10528,6 +10528,79 @@
     },
     {
       "site": "de",
+      "id": "fuenf-wochen-im-ballon",
+      "url": "/buecher/fuenf-wochen-im-ballon/",
+      "title": "Fünf Wochen im Ballon",
+      "language": "de",
+      "primary_isbn13": "9783676056458",
+      "front_url": "/assets/images/cover-verne-ballon-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-verne-ballon.webp",
+          "sha256": "0398b24b07419cead9fc40109592a2b2b005d961996bf538e9c2ddcf8455007a"
+        },
+        {
+          "path": "src/assets/images/cover-verne-ballon-fallback.jpg",
+          "sha256": "ef822f8f151bfef004b6ac860e9f8241b0df47dadf8e79e2f65b2c55f28c6820"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676056489",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Fünf Wochen im Ballon",
+              "isbn13": "978-3-67605-648-9",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676056458",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_001",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Fünf Wochen im Ballon",
+              "isbn13": "978-3-67605-645-8",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676056465",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Fünf Wochen im Ballon",
+              "isbn13": "978-3-67605-646-5",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "9e73e90f33ab354917c7300903f8b1c27153d98c1fd4204893c058221d613a0b",
+        "package_evidence": "Front board of the JV_001 package (not yet released)."
+      }
+    },
+    {
+      "site": "de",
       "id": "die-biene-maja-und-ihre-abenteuer",
       "url": "/buecher/die-biene-maja-und-ihre-abenteuer/",
       "title": "Die Biene Maja und ihre Abenteuer",

@@ -1,0 +1,486 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "jules-verne",
+  "name": "Jules Verne",
+  "dates": "1828–1905",
+  "depth": "compact",
+  "scope": {
+    "de": true,
+    "en": false,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "Raymond Ducrest de Villeneuve, Lebensbild Jules Vernes, herausgegeben von William Butcher (mit Geburtsakte)",
+      "url": "https://www.ibiblio.org/julesverne/books/DucrestChap2.pdf",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q02",
+      "title": "William Butcher, Chronologie zu „Cinq semaines en ballon“",
+      "url": "https://www.ibiblio.org/julesverne/books/5sextraits.pdf",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q03",
+      "title": "Stammbaum der Familie Verne",
+      "url": "https://www.julesverne.ca/jvfamilytree.html",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q04",
+      "title": "Stadt Amiens · Der Tod Jules Vernes",
+      "url": "https://www.amiens.fr/Vivre-a-Amiens/Culture-Patrimoine/Les-Archives-municipales-et-communautaires/Tresors-d-Archives/Tresors-d-archives/Le-deces-de-Jules-Verne",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q05",
+      "title": "Académie française · Jules Verne",
+      "url": "https://www.academie-francaise.fr/jules-verne",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q06",
+      "title": "Académie française · Bericht über die Preise der Jahre 1871 und 1872",
+      "url": "https://www.academie-francaise.fr/rapport-sur-les-concours-des-annees-1871-et-1872",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q07",
+      "title": "Stadt Amiens · Cimetière de la Madeleine",
+      "url": "https://www.amiens.fr/Grands-projets/Aronnax/Etapes/etape-16/Cimetiere-de-la-Madeleine-anglais",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q08",
+      "title": "Bibliothèque nationale de France · Jules Verne",
+      "url": "https://essentiels.bnf.fr/fr/article/c812817b-1614-4c16-99f3-a2d7ea26fcfe-jules-verne-frontieres-limpossible",
+      "checked": "2026-12-25",
+      "note": "Faktenbasis JV_001"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Voller Name: Jules Gabriel Verne.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Geboren am 8. Februar 1828 (mittags) in Nantes, Île Feydeau, 4 rue Olivier-de-Clisson.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Vater: Pierre Verne, Anwalt (avoué).",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Mutter: Sophie Henriette Allotte (de la Fuÿe), aus Nantes-Familie, geboren in Morlaix.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Jurastudium in Paris; Abschluss (licence) 1849.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Erstes aufgeführtes Stück: die Komödie \"Les Pailles rompues\", Théâtre historique, 12. Juni 1850.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Sekretär des Théâtre lyrique von Januar 1852 bis 1855.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1851 erscheinen im Musée des familles \"Les Premiers Navires de la marine mexicaine\" und \"Un voyage en ballon\".",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Heirat am 10. Januar 1857 in Paris mit Honorine, verwitweter Mutter zweier Töchter.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Einziger Sohn Michel, geboren 1861 (4. August) während Vernes Skandinavienreise.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Ab 1856/57 als Börsenagent tätig (Agentur Eggly; Lehre als remisier bei Giblain).",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F12",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Erster Vertrag mit Hetzel am 23. Oktober 1862.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F13",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Folgeverträge: 1. Januar 1864; 1865 (9000 Francs, 200.000 Wörter jährlich); 1868 (30 Bände in 10 Jahren); 1871 (12.000 Francs).",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F14",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1868 Bau der Schaluppe Saint-Michel; später Saint-Michel II und III (1876-1877); Saint-Michel III 1885 verkauft.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F15",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Ritter der Ehrenlegion 1870.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F16",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Offizier der Ehrenlegion 1892.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F17",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Académie française: 1867 Prix Montyon für das Magasin d’éducation et de récréation (1000 F), 1872 Prix Montyon für eine Gruppe von Romanen, darunter Cinq semaines en ballon.",
+      "sources": [
+        "Q05"
+      ]
+    },
+    {
+      "id": "F18",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Bericht der Académie vom 8. August 1872 (Sekretär Patin) würdigt die \"Voyages\" und den Autor.",
+      "sources": [
+        "Q06"
+      ]
+    },
+    {
+      "id": "F19",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "9. März 1886: Der Neffe Gaston Verne schießt auf Jules Verne; Verne bleibt lahm.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F20",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Seit 1888 Stadtrat in Amiens (Liste Frédéric Petit), rund 15 Jahre.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F21",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Gestorben am 24. März 1905 in Amiens (Diabetes), 77 Jahre alt.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F22",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Bestattet am 28. März 1905 auf dem Cimetière de la Madeleine in Amiens; Grabmal \"Vers l’immortalité et l’éternelle jeunesse\" von Albert Roze.",
+      "sources": [
+        "Q07"
+      ]
+    },
+    {
+      "id": "F23",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Am 28. März 1905 Trauerfeier in Saint-Martin, Amiens.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F24",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "BnF: 1862 Begegnung mit Hetzel und Vertrag, daraus Cinq semaines en ballon (1863).",
+      "sources": [
+        "Q08"
+      ]
+    },
+    {
+      "id": "F25",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1867 Reise mit dem Bruder Paul über Liverpool nach New York, Albany und zu den Niagarafällen.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F26",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "17. März 1886: Tod des Verlegers Pierre-Jules Hetzel; sein Sohn Louis-Jules Hetzel führt die verlegerische Arbeit weiter.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F27",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1887 Tod der Mutter; Vortragsreise durch Belgien und die Niederlande.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F28",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "25. Juni 1829: Geburt des Bruders Paul, dem Jules zeitlebens verbunden bleibt.",
+      "sources": [
+        "Q02"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Umzug nach Amiens",
+      "decision": "Die Quellen nennen Jahre zwischen 1869 und 1871; die Seite nennt den Zeitraum."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical quotation."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Er saß an der Börse und ließ einen Ballon über Afrika steigen.",
+      "intro": "Jules Verne war vierunddreißig Jahre alt und arbeitete an der Pariser Börse, als er im Oktober 1862 seinen ersten Vertrag mit dem Verleger Pierre-Jules Hetzel unterschrieb. Im Januar 1863 erschien „Fünf Wochen im Ballon“. Mit diesem Roman begannen die „Außergewöhnlichen Reisen“.",
+      "orientation": "Vernes Weg führt von der Île Feydeau in Nantes über die Theater und die Börse von Paris nach Amiens. Bis 1905 schrieb er an einer einzigen großen Reihe, und ihr erstes Buch reist im Ballon.",
+      "origin": [
+        "Jules Gabriel Verne wurde am 8. Februar 1828 in Nantes geboren, auf der Île Feydeau, als Sohn des Anwalts Pierre Verne und seiner Frau Sophie Henriette Allotte. Im Jahr darauf kam der Bruder Paul zur Welt, dem er sein Leben lang verbunden blieb. 1848 zog er nach Paris und schloss dort 1849 das Studium der Rechte ab."
+      ],
+      "career": [
+        "Seine ersten Berufsjahre gehörten dem Theater. Im Juni 1850 spielte das Théâtre historique seine Komödie „Les Pailles rompues“, von 1852 bis 1855 war er Sekretär des Théâtre lyrique. Die Zeitschrift „Musée des familles“ druckte 1851 zwei Arbeiten von ihm; eine handelte schon von einer Ballonfahrt. 1857 heiratete er in Paris und ging um dieselbe Zeit an die Börse.",
+        "Verne schrieb über das Reisen und reiste selbst. 1867 fuhr er mit seinem Bruder Paul über Liverpool nach New York und zu den Niagarafällen, 1868 ließ er die Schaluppe „Saint-Michel“ bauen. Zwischen 1869 und 1871 zog er nach Amiens. 1870 wurde er Ritter, 1892 Offizier der Ehrenlegion.",
+        "Am 9. März 1886 schoss sein Neffe Gaston Verne auf ihn, und Verne blieb lahm; acht Tage später starb Hetzel. 1888 zog Verne in den Stadtrat von Amiens ein, dem er rund fünfzehn Jahre angehörte. Am 24. März 1905 starb er in Amiens, siebenundsiebzig Jahre alt."
+      ],
+      "literature": [
+        "„Cinq semaines en ballon“ kam ohne Vorabdruck gleich als Buch heraus. Doktor Samuel Fergusson, der Jäger Dick Kennedy und der Diener Joe steigen am 18. April 1862 vor Sansibar auf und wollen Afrika von Ost nach West überqueren. Lenken lässt sich der Ballon nicht; Fergusson sucht in der Höhe den Wind, den er braucht. „Reise zum Mittelpunkt der Erde“ folgte 1864, „Zwanzigtausend Meilen unter dem Meer“ begann 1869 zu erscheinen, „In achtzig Tagen um die Welt“ kam 1873. Den Namen „Außergewöhnliche Reisen“ trägt die Reihe seit 1866."
+      ],
+      "legacy": "Vernes erster Roman ist Abenteuer, Rechenbuch und Komödie zugleich. Der Ballon ist bis auf das Pfund berechnet, und trotzdem entscheidet der Wind. Aus diesem Verhältnis von Maß und Zufall lebt das Buch.",
+      "bridge": "Die AETERNUS-Ausgabe folgt dem Pariser Erstdruck von 1863, vollständig und neu übersetzt.",
+      "description": "Jules Verne (1828–1905): von der Pariser Börse zu den „Außergewöhnlichen Reisen“, die 1863 mit „Fünf Wochen im Ballon“ begannen.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28"
+      ]
+    }
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-verne.webp",
+    "caption": {
+      "de": "Jules Verne in Paris, um 1878. Photographie von Félix Nadar.",
+      "en": "Jules Verne in Paris, circa 1878. Photograph by Félix Nadar."
+    },
+    "approval": {
+      "date": "2026-12-25",
+      "authority": "Autorenbild JV_001, vom Verleger geliefert am 25.12.2026; Veroeffentlichung auf der Website noch nicht entschieden",
+      "sha256": "b25618736b8e0b81fa3b8450eed760f610d39554a66441c61ef842decbcc1f95"
+    },
+    "rights": "Photograph by Félix Nadar (1820–1910), Paris, circa 1878; public domain.",
+    "provenance": "NADAR_1878.jpg, original sha256 402ac08414e434fe6ef7179c88d4aab4251279223ec9ab3e5011e1cc7da68159",
+    "processing": "Restored from the original print and checked against it (376 matching points); black and white, not colourised."
+  },
+  "timeline": [
+    [
+      "1828",
+      "",
+      "Geburt in Nantes"
+    ],
+    [
+      "1848",
+      "",
+      "Umzug nach Paris"
+    ],
+    [
+      "1850",
+      "",
+      "„Les Pailles rompues“ am Théâtre historique"
+    ],
+    [
+      "1862",
+      "",
+      "Erster Vertrag mit Pierre-Jules Hetzel"
+    ],
+    [
+      "1863",
+      "",
+      "„Cinq semaines en ballon“"
+    ],
+    [
+      "1866",
+      "",
+      "Reihentitel „Voyages extraordinaires“"
+    ],
+    [
+      "1870",
+      "",
+      "Ritter der Ehrenlegion"
+    ],
+    [
+      "1873",
+      "",
+      "„Le Tour du monde en quatre-vingts jours“"
+    ],
+    [
+      "1888",
+      "",
+      "Stadtrat in Amiens"
+    ],
+    [
+      "1892",
+      "",
+      "Offizier der Ehrenlegion"
+    ],
+    [
+      "1905",
+      "",
+      "Tod in Amiens"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Nantes",
+        "Auf der Île Feydeau wurde Verne am 8. Februar 1828 geboren."
+      ]
+    },
+    {
+      "de": [
+        "Amiens",
+        "Wohnsitz seit den Jahren um 1870; hier war er Stadtrat und starb 1905."
+      ]
+    }
+  ]
+}
