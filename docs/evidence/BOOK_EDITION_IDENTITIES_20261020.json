@@ -4543,15 +4543,15 @@
       "title": "From Korti to Khartum (Illustrated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-cww001-en-r3g-20261111.jpg",
+      "front_url": "/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-cww001-en-r3g-20261111.jpg",
-          "sha256": "2ea946f6ee498eedff51b3171cd006b757b45023d12fc946f77f4b0dcc9c3386"
+          "path": "src/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.jpg",
+          "sha256": "9a1da32cb3c7e9a9c97159d16a1974f49ba0a74d08c5ccaeb808e9ef73e7393e"
         },
         {
-          "path": "src/assets/images/cover-cww001-en-r3g-20261111.webp",
-          "sha256": "4eceddefb1d2eb5bcba8d482188273f812f59c27fce5d4efb006715cd520080f"
+          "path": "src/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.webp",
+          "sha256": "7e7a5b667e7b4f9a52e1a07e726628dbab4f55901e319c000f00d54f31eb030a"
         }
       ],
       "formats": [
@@ -4610,7 +4610,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-cww001-en-r3g-20261111.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-cww001-en-r3g-20261111.jpg",
+            "sha256": "2ea946f6ee498eedff51b3171cd006b757b45023d12fc946f77f4b0dcc9c3386"
+          },
+          {
+            "path": "src/assets/images/cover-cww001-en-r3g-20261111.webp",
+            "sha256": "4eceddefb1d2eb5bcba8d482188273f812f59c27fce5d4efb006715cd520080f"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -4705,11 +4723,15 @@
       "title": "Wild Animals I Have Known (Annotated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-ets001-en-20260923.jpg",
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ets001-en-20260923.jpg",
-          "sha256": "bc72affbe3e78c92beabdfe15552a8c0abc82828c6244ad6993a957cf2412a4c"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.jpg",
+          "sha256": "1e2f97d9f3c8cade1fe8fa19643b4c70da3129d0f76292e12a44193c017ac48d"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.webp",
+          "sha256": "bb541979ed8b85798c1d555ddc1c8ff41951041abf29ef5ae796b7e1efefee2f"
         }
       ],
       "formats": [
@@ -4770,7 +4792,21 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ets001-en-20260923.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ets001-en-20260923.jpg",
+            "sha256": "bc72affbe3e78c92beabdfe15552a8c0abc82828c6244ad6993a957cf2412a4c"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -4779,11 +4815,15 @@
       "title": "The Biography of a Grizzly (Annotated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-ets002-en-20260923.jpg",
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ets002-en-20260923.jpg",
-          "sha256": "6cc7ccb2e5e36bc31ec4b2929ac868537bbf9fb96fc6a6ee99ff56b13a94772d"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.jpg",
+          "sha256": "1ffcc7c8202e538daed853310063f742888313a311873c78e5088ff65b797697"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.webp",
+          "sha256": "0c756806bd1195feb0426e9c098db2ff2b882247ca2416d5fcac8248193c10dc"
         }
       ],
       "formats": [
@@ -4844,7 +4884,21 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ets002-en-20260923.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ets002-en-20260923.jpg",
+            "sha256": "6cc7ccb2e5e36bc31ec4b2929ac868537bbf9fb96fc6a6ee99ff56b13a94772d"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -4853,11 +4907,15 @@
       "title": "Lives of the Hunted (Annotated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-ets003-en-20260923.jpg",
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ets003-en-20260923.jpg",
-          "sha256": "640b4ee085f4c9ae238d7149b775da42924017586041c9d69f54458afb22b486"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.jpg",
+          "sha256": "00e0b2d842f936f20231cf68a9a7e71300b90030cb6562ca24e6ad1fbf3d4c8b"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.webp",
+          "sha256": "5cbd3750fff94cd3921df858a16510303679891f153b3aff39f3d3d404db366a"
         }
       ],
       "formats": [
@@ -4943,7 +5001,21 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ets003-en-20260923.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ets003-en-20260923.jpg",
+            "sha256": "640b4ee085f4c9ae238d7149b775da42924017586041c9d69f54458afb22b486"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5026,11 +5098,15 @@
       "title": "Monarch, the Big Bear of Tallac (Annotated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-ets007-en-20260923.jpg",
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ets007-en-20260923.jpg",
-          "sha256": "bf85e5e6092336b4cbb0c05902f297711d1954dd70f4a279a0c31f8cefcad682"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.jpg",
+          "sha256": "b5360054e46489226932d3f3e8e8d1c808ec16741abd7e92d6c4904a510cc436"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.webp",
+          "sha256": "c63d0d26205b24c94106e0520312f44dbad7018a0f683de3a3a626315ec52740"
         }
       ],
       "formats": [
@@ -5118,7 +5194,21 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ets007-en-20260923.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ets007-en-20260923.jpg",
+            "sha256": "bf85e5e6092336b4cbb0c05902f297711d1954dd70f4a279a0c31f8cefcad682"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5250,15 +5340,15 @@
       "title": "The White Company · Volume I",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
+      "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
-          "sha256": "bdfb840c0fbd39c25f77e7743e0daf0ff8755b8a5c45c54565858f5e749a945f"
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.jpg",
+          "sha256": "35b8a46f7f2388aeaa209a5a88731bd283cda3ba5fba10ca835d5b37014bbe18"
         },
         {
-          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.webp",
-          "sha256": "ed319db6d8bbe4e96c80acde8e613562f7e4d1f7117e05c844013228c2a36d71"
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.webp",
+          "sha256": "cdda6d3b8e4e4e074ec8ef6f3c7333cbb04aa05a4d186e347f99eebb92d65f74"
         }
       ],
       "formats": [
@@ -5314,7 +5404,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
+            "sha256": "bdfb840c0fbd39c25f77e7743e0daf0ff8755b8a5c45c54565858f5e749a945f"
+          },
+          {
+            "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.webp",
+            "sha256": "ed319db6d8bbe4e96c80acde8e613562f7e4d1f7117e05c844013228c2a36d71"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5323,15 +5431,15 @@
       "title": "The White Company · Volume II",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
+      "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
-          "sha256": "c1dc0ffef55115dde364910a978082bad38bd6594c879efcf894e7ce27610dde"
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.jpg",
+          "sha256": "6eb1ffc789b8fe09c32769ad19695522d020f236789835886ed3d6a4d8ff19fb"
         },
         {
-          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.webp",
-          "sha256": "2b2fef2c043248ee3eaa31930115e87d775d3f67f4765c0607c16b3ae157cbf3"
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.webp",
+          "sha256": "916f4fedab363e4dc6f05433c86bc2d2b842f12ab2a10fea2aba26f163561271"
         }
       ],
       "formats": [
@@ -5369,7 +5477,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
+            "sha256": "c1dc0ffef55115dde364910a978082bad38bd6594c879efcf894e7ce27610dde"
+          },
+          {
+            "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.webp",
+            "sha256": "2b2fef2c043248ee3eaa31930115e87d775d3f67f4765c0607c16b3ae157cbf3"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5378,15 +5504,15 @@
       "title": "The White Company · Volume III",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
+      "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
-          "sha256": "9bcbce1a6bdeb459fee2c93949c9954342f4b7d3aced64e19925edb8191a4c67"
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.jpg",
+          "sha256": "7e7a0c2b17e236978013381f38331704ef20ecb4900733629dea1b35670c0456"
         },
         {
-          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.webp",
-          "sha256": "dad9828c778d50a5cb5ef642181b9674d34327582f2058a788db76f709220207"
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.webp",
+          "sha256": "f7098cdf65f2fb704800a64d3502e81bc1a0b532ac5b359f96064e177f4506f8"
         }
       ],
       "formats": [
@@ -5433,7 +5559,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
+            "sha256": "9bcbce1a6bdeb459fee2c93949c9954342f4b7d3aced64e19925edb8191a4c67"
+          },
+          {
+            "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.webp",
+            "sha256": "dad9828c778d50a5cb5ef642181b9674d34327582f2058a788db76f709220207"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5651,19 +5795,23 @@
       "title": "King Solomon’s Mines",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
+      "front_url": "/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
-          "sha256": "f91e8a1eb2f455a51cbe7f193d663ba4cddcecf51776dbee25349262bfd62fcc"
+          "path": "src/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
+          "sha256": "2e9631ce92a44fa927b92cdd09ebea34095837bf23110bf15a97b9938ac94908"
         },
         {
-          "path": "src/assets/images/cover-hrh001-en-ingram-v5-20261012.webp",
-          "sha256": "548a3f5080c537cc48e256b159d9d685d2252e2d1f6469ffe53b78f5864eaf41"
+          "path": "src/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.webp",
+          "sha256": "d081e8c2378e0eea7ab1acd6bc04400356f6b9bddc5db0370843898182bdc5c8"
         },
         {
-          "path": "src/assets/images/backcover-hrh001-en-ingram-v5-20261012.jpg",
-          "sha256": "45e3422bc052c59f4b6ae2f7449bdb6ce003027b84261f44c1c2ea1ae5adbbc7"
+          "path": "src/assets/images/back-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
+          "sha256": "8b89dc04ec2f4edc5ba4116d0b280f23b52895ca1376cd0a6f7858acabe06271"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-king-solomons-mines-trade-20261222.webp",
+          "sha256": "40b5de8449020f99411469a87e46bdd323b9715546e360ca332de2c176d39c4d"
         }
       ],
       "formats": [
@@ -5727,7 +5875,29 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
+            "sha256": "f91e8a1eb2f455a51cbe7f193d663ba4cddcecf51776dbee25349262bfd62fcc"
+          },
+          {
+            "path": "src/assets/images/cover-hrh001-en-ingram-v5-20261012.webp",
+            "sha256": "548a3f5080c537cc48e256b159d9d685d2252e2d1f6469ffe53b78f5864eaf41"
+          },
+          {
+            "path": "src/assets/images/backcover-hrh001-en-ingram-v5-20261012.jpg",
+            "sha256": "45e3422bc052c59f4b6ae2f7449bdb6ce003027b84261f44c1c2ea1ae5adbbc7"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5736,19 +5906,23 @@
       "title": "Allan Quatermain",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
+      "front_url": "/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
-          "sha256": "0a894252b8b0913404740d5f842fd8d0023aa1d27432bae3c05d18c09f763084"
+          "path": "src/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
+          "sha256": "ca4d9bf16471e0d5f33167b9371220abf8be1462c207bdcc9c0e4436a95dd004"
         },
         {
-          "path": "src/assets/images/cover-hrh002-en-ingram-v2-20261012.webp",
-          "sha256": "a652683242ec65b9e560bbdb596398abed2bb3caf4554e909caee5f71b761243"
+          "path": "src/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.webp",
+          "sha256": "6a7bf8fcc1b8ce39d5a722fbca7b2b8d850edc3d7a333ab5cfa31b70780a91f6"
         },
         {
-          "path": "src/assets/images/backcover-hrh002-en-ingram-v2-20261012.jpg",
-          "sha256": "37951e846ccbfeb0ff25f10bffb0891535316db90383472848958a1d7f2e1aae"
+          "path": "src/assets/images/back-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
+          "sha256": "153a1fc18544c53345d5deb1f47e5e9097ec7866597602292e9ff1d0b7a69bad"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-allan-quatermain-trade-20261222.webp",
+          "sha256": "fd0ba7c0b5b2930b6c16a342c4a3692cbcaf97a186dab092064d2f4a7b9cc642"
         }
       ],
       "formats": [
@@ -5803,7 +5977,29 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
+            "sha256": "0a894252b8b0913404740d5f842fd8d0023aa1d27432bae3c05d18c09f763084"
+          },
+          {
+            "path": "src/assets/images/cover-hrh002-en-ingram-v2-20261012.webp",
+            "sha256": "a652683242ec65b9e560bbdb596398abed2bb3caf4554e909caee5f71b761243"
+          },
+          {
+            "path": "src/assets/images/backcover-hrh002-en-ingram-v2-20261012.jpg",
+            "sha256": "37951e846ccbfeb0ff25f10bffb0891535316db90383472848958a1d7f2e1aae"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5812,19 +6008,23 @@
       "title": "Nada the Lily",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
+      "front_url": "/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
-          "sha256": "14b4a6526d1a0828679c4670495e8e1a63b02d63d35394553edffc5e11ee3ea4"
+          "path": "src/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
+          "sha256": "58354aee1dd1ba201248f9ec9177bef4ad54083494b55e6cfc690a539b2e04e5"
         },
         {
-          "path": "src/assets/images/cover-hrh003-en-ingram-v10-20261012.webp",
-          "sha256": "d9b0ca9220dcbbda866bc3067b66be507d3c451285604ecf9c9f03ef36a40a1d"
+          "path": "src/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.webp",
+          "sha256": "76f72b45915ddad2b11b8a746fee56d87d6f34db4bafee31581348e16f8bfdb2"
         },
         {
-          "path": "src/assets/images/backcover-hrh003-en-ingram-v10-20261012.jpg",
-          "sha256": "6bdab2f05cd2759e7e06921f3d3d71a15612df2fdc91c07a4ebb0c53f93ebc8a"
+          "path": "src/assets/images/back-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
+          "sha256": "e76f119b06d34337eac05a87c65e686823dba837c600171af8746f74a139e3fb"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-nada-the-lily-trade-20261222.webp",
+          "sha256": "da1400b38f64aa15466c0a6d1a0e9203743c546c516a2b2367fb2c5d019a6a73"
         }
       ],
       "formats": [
@@ -5879,7 +6079,29 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
+            "sha256": "14b4a6526d1a0828679c4670495e8e1a63b02d63d35394553edffc5e11ee3ea4"
+          },
+          {
+            "path": "src/assets/images/cover-hrh003-en-ingram-v10-20261012.webp",
+            "sha256": "d9b0ca9220dcbbda866bc3067b66be507d3c451285604ecf9c9f03ef36a40a1d"
+          },
+          {
+            "path": "src/assets/images/backcover-hrh003-en-ingram-v10-20261012.jpg",
+            "sha256": "6bdab2f05cd2759e7e06921f3d3d71a15612df2fdc91c07a4ebb0c53f93ebc8a"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5888,23 +6110,23 @@
       "title": "She",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
+      "front_url": "/assets/images/cover-en-h-rider-haggard-she-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
-          "sha256": "06b9b1e196417caf45cf5e4ef5023f16d2c09887f8b62cc345f8629861571278"
+          "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261222.jpg",
+          "sha256": "e91d2806aaffc2ec24d65c45a80a0c6899e7aedfb1b0fc113f5363865c764f40"
         },
         {
-          "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261118.webp",
-          "sha256": "15e1d993b3971669537bac166d2783a459e359bde5f7a4b71a0f6e9ebafb5c62"
+          "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261222.webp",
+          "sha256": "2d7a612b9b0645a0fa7216176b87b8998363aa79dc78eaf34dd0ab0b87270d19"
         },
         {
-          "path": "src/assets/images/backcover-en-h-rider-haggard-she-trade-20261118.jpg",
-          "sha256": "c8d95280e211f40b17b88554c0c24478c09258f6443787a162e27de42c0092e3"
+          "path": "src/assets/images/back-en-h-rider-haggard-she-trade-20261222.jpg",
+          "sha256": "e633c42e27e363d15852a3d8f1ae534947f0e62c5f409fb817f520eb4b2de89d"
         },
         {
-          "path": "src/assets/images/backcover-en-h-rider-haggard-she-trade-20261118.webp",
-          "sha256": "ea7841979fa2ecd70691eb7f93fba72c4b80464d607fe9ba689822e33bb73bf0"
+          "path": "src/assets/images/back-en-h-rider-haggard-she-trade-20261222.webp",
+          "sha256": "f77b384537364dabe867b02be1be627fcdd094710b75a3b2e03fc5d871ad348e"
         }
       ],
       "formats": [
@@ -5977,7 +6199,33 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
+            "sha256": "06b9b1e196417caf45cf5e4ef5023f16d2c09887f8b62cc345f8629861571278"
+          },
+          {
+            "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261118.webp",
+            "sha256": "15e1d993b3971669537bac166d2783a459e359bde5f7a4b71a0f6e9ebafb5c62"
+          },
+          {
+            "path": "src/assets/images/backcover-en-h-rider-haggard-she-trade-20261118.jpg",
+            "sha256": "c8d95280e211f40b17b88554c0c24478c09258f6443787a162e27de42c0092e3"
+          },
+          {
+            "path": "src/assets/images/backcover-en-h-rider-haggard-she-trade-20261118.webp",
+            "sha256": "ea7841979fa2ecd70691eb7f93fba72c4b80464d607fe9ba689822e33bb73bf0"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -5986,19 +6234,23 @@
       "title": "Ayesha",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
+      "front_url": "/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
-          "sha256": "76c0de8a3e35342326e49fefc307fbda885812ed11b9bd661527e435e8d907d2"
+          "path": "src/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.jpg",
+          "sha256": "132d4ad1e0c5651120bfda5385b005cbefaa4590ecc9029ccdaf9987698bebdf"
         },
         {
-          "path": "src/assets/images/cover-hrh006-en-ingram-v5-20261012.webp",
-          "sha256": "6e9d367cc14f7266272b846abfa556477f7b0b8e5e5ba49e2a9a299cbe39877f"
+          "path": "src/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.webp",
+          "sha256": "1c7534e03c77641bd8f7408f9c0843796d9a4ad5612e321ccb3fdc958275f0ff"
         },
         {
-          "path": "src/assets/images/backcover-hrh006-en-ingram-v5-20261012.jpg",
-          "sha256": "dcb2cc06c77468e6d058d3baabf8b380cdf1e107f3ec9115c18708f65933543c"
+          "path": "src/assets/images/back-en-h-rider-haggard-ayesha-trade-20261222.jpg",
+          "sha256": "22119ae60b76998f229fb5983aedb862f98da71e1dd8d1e92c8a45e5bde8ef16"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-ayesha-trade-20261222.webp",
+          "sha256": "4d1d5fe00799a0ad8322ff2eec17b557771e735ede3f0aeb4b8dc3c4be20ce13"
         }
       ],
       "formats": [
@@ -6053,7 +6305,29 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
+            "sha256": "76c0de8a3e35342326e49fefc307fbda885812ed11b9bd661527e435e8d907d2"
+          },
+          {
+            "path": "src/assets/images/cover-hrh006-en-ingram-v5-20261012.webp",
+            "sha256": "6e9d367cc14f7266272b846abfa556477f7b0b8e5e5ba49e2a9a299cbe39877f"
+          },
+          {
+            "path": "src/assets/images/backcover-hrh006-en-ingram-v5-20261012.jpg",
+            "sha256": "dcb2cc06c77468e6d058d3baabf8b380cdf1e107f3ec9115c18708f65933543c"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -6355,15 +6629,15 @@
       "title": "Lion-Hunting in Somali-land (Annotated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-cjm001-en-v5-20261018.jpg",
+      "front_url": "/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-cjm001-en-v5-20261018.jpg",
-          "sha256": "3a0fd69cb1130c04075d8a500b01bd4d82828cc049cf83b0ef93cc121d2737ac"
+          "path": "src/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.jpg",
+          "sha256": "2eec3519e67e3dfd3f1a96176c2ef3eddef6433b35b72971c2534b01b9ef1362"
         },
         {
-          "path": "src/assets/images/cover-cjm001-en-v5-20261018.webp",
-          "sha256": "bed65667d0f0a932681806db2b7f0291171620408b5e1dfa1664f1e6bd7c592e"
+          "path": "src/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.webp",
+          "sha256": "3535fd4472fa9c385ace745c85e3445c3e876d317ed3388307f11d14ca56b9d3"
         }
       ],
       "formats": [
@@ -6418,7 +6692,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-cjm001-en-v5-20261018.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-cjm001-en-v5-20261018.jpg",
+            "sha256": "3a0fd69cb1130c04075d8a500b01bd4d82828cc049cf83b0ef93cc121d2737ac"
+          },
+          {
+            "path": "src/assets/images/cover-cjm001-en-v5-20261018.webp",
+            "sha256": "bed65667d0f0a932681806db2b7f0291171620408b5e1dfa1664f1e6bd7c592e"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -6697,23 +6989,23 @@
       "title": "Aids to Scouting for N.-C.Os. & Men",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
+      "front_url": "/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
-          "sha256": "f4bc5efb1b1381c616467c260a44d0af350b5c125a6d3dd219f451734cf229d0"
+          "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
+          "sha256": "b450ceed1cf432670fad15e9cc437747ffbfdf597229fae3866bdbf04e334901"
         },
         {
-          "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.webp",
-          "sha256": "90adb36b52dca361f404ed74bb25d8cd13b7734c941c807999052d24a3073a84"
+          "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.webp",
+          "sha256": "a3e6601adec00be3e1bf865870b85f06b91dc54b46fafea6faae144b05601000"
         },
         {
-          "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
-          "sha256": "78ecfcbc56352833b5102378ac2c18060ff424e070092aad3e95d9194a76d5c3"
+          "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
+          "sha256": "4d370213f5e025e8e7b9e9c8b10d36573e78a20ff2d0ff847d4a2c615bfc7532"
         },
         {
-          "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261122.webp",
-          "sha256": "e56854b012e6331f76701a56e581ea647e3a2fea4b01d3b3dbf5408bb739455a"
+          "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261222.webp",
+          "sha256": "27542e59f6d6d52ac89e7af6ea7e9a08f0cf3e302f3bf3d77d6c7d81bccd28ad"
         }
       ],
       "formats": [
@@ -6774,29 +7066,29 @@
         "review": "Front and back JPEG/WebP pairs visually inspected: English Aids to Scouting, Robert Baden-Powell, paperback142 pages, back-cover ISBN9783676052054. All four files byte-identical to canonical web originals. Both format ISBNs independently checked against registered English BP_002 forms. Forthcoming remains; no buying links or LIVE claim."
       },
       "previous_cover_binding": {
-        "front_url": "/assets/images/cover-aids-to-scouting-baden-powell-en-20261020-fallback.jpg",
+        "front_url": "/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
         "assets": [
           {
-            "path": "src/assets/images/cover-aids-to-scouting-baden-powell-en-20261020-fallback.jpg",
-            "sha256": "2074ffbde5a68d720348a08552d46f11510837e4b27d2c680c79532a765bc2f0"
+            "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
+            "sha256": "f4bc5efb1b1381c616467c260a44d0af350b5c125a6d3dd219f451734cf229d0"
           },
           {
-            "path": "src/assets/images/cover-aids-to-scouting-baden-powell-en-20261020.webp",
-            "sha256": "3182c454f735a80f4c8c27f2968f7cb97d26912473184c661cd0b536b8968c2f"
+            "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.webp",
+            "sha256": "90adb36b52dca361f404ed74bb25d8cd13b7734c941c807999052d24a3073a84"
           },
           {
-            "path": "src/assets/images/back-aids-to-scouting-baden-powell-en-20261020-fallback.jpg",
-            "sha256": "68bde09c61478341b79172c9530416050eebb759d2a430529cf985afa8511ef4"
+            "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
+            "sha256": "78ecfcbc56352833b5102378ac2c18060ff424e070092aad3e95d9194a76d5c3"
           },
           {
-            "path": "src/assets/images/back-aids-to-scouting-baden-powell-en-20261020.webp",
-            "sha256": "46341ff286b7ad9c09a7124fd95ddf68aa4fbfb82f0f06f36067d18d7546d9dc"
+            "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261122.webp",
+            "sha256": "e56854b012e6331f76701a56e581ea647e3a2fea4b01d3b3dbf5408bb739455a"
           }
         ]
       },
       "cover_rebind": {
-        "date": "20261122",
-        "evidence": "docs/evidence/EN_COVER_SYNC_20261122.json",
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
         "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
@@ -7145,15 +7437,15 @@
       "id": "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i",
       "language": "en",
       "url": "/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i/",
-      "front_url": "/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
+      "front_url": "/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
-          "sha256": "8bca83216d5a8834bbed3ad292cf4517b1c25c666c6bb1b238f480b099f0f791"
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.jpg",
+          "sha256": "6f2fd0f1979899fdfe1d28f8dc3e585de69f1132f9290e074a20f139c3a77637"
         },
         {
-          "path": "src/assets/images/cover-forty-one-years-in-india-volume-1-v5.webp",
-          "sha256": "ad69c80de69fb39835b26abb06d85e4842691ce098a31ca612a5f9bac20fb93c"
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.webp",
+          "sha256": "c51f5de744f2cc588241df2c8c683e898fb4277d3dcab36b152a786b80d45232"
         }
       ],
       "formats": [
@@ -7208,6 +7500,24 @@
         "date": "20261122",
         "evidence": "catalog/retail-state-20261122.json",
         "reason": "Forms bound from LIVE register rows; previously a forthcoming preview without product forms."
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
+            "sha256": "8bca83216d5a8834bbed3ad292cf4517b1c25c666c6bb1b238f480b099f0f791"
+          },
+          {
+            "path": "src/assets/images/cover-forty-one-years-in-india-volume-1-v5.webp",
+            "sha256": "ad69c80de69fb39835b26abb06d85e4842691ce098a31ca612a5f9bac20fb93c"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -7215,15 +7525,15 @@
       "id": "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii",
       "language": "en",
       "url": "/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii/",
-      "front_url": "/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
+      "front_url": "/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
-          "sha256": "e4256ffdce09db31dc0bd5a393ccd07f521bfb1a52303b153ea90df0635ab039"
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.jpg",
+          "sha256": "ab9f944fc3c17698296a9d3370738f5d3383ceea3b3ac6c2779199820280abde"
         },
         {
-          "path": "src/assets/images/cover-forty-one-years-in-india-volume-2-v5.webp",
-          "sha256": "abd8d2015a589d8677b61060b01b25f77b0eb3e33234b4c1fb26c7c60b3c02d6"
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.webp",
+          "sha256": "ab291d1b8bb5cedc63c1b49ea42f8db325908b0d2ad1b78e391a49c2f84a9d34"
         }
       ],
       "formats": [
@@ -7278,6 +7588,24 @@
         "date": "20261122",
         "evidence": "catalog/retail-state-20261122.json",
         "reason": "Forms bound from LIVE register rows; previously a forthcoming preview without product forms."
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
+            "sha256": "e4256ffdce09db31dc0bd5a393ccd07f521bfb1a52303b153ea90df0635ab039"
+          },
+          {
+            "path": "src/assets/images/cover-forty-one-years-in-india-volume-2-v5.webp",
+            "sha256": "abd8d2015a589d8677b61060b01b25f77b0eb3e33234b4c1fb26c7c60b3c02d6"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -7974,23 +8302,23 @@
       "title": "Forty Years in Canada (Illustrated)",
       "language": "en",
       "primary_isbn13": "9783676052405",
-      "front_url": "/assets/images/cover-sbs001-en-v19c-20261122.jpg",
+      "front_url": "/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-sbs001-en-v19c-20261122.jpg",
-          "sha256": "48521b4a44edd6611abec212daaf1a98b891f67e6641fe47cc7fcb009987c6a4"
+          "path": "src/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
+          "sha256": "bb9b58667b73b54b15dd745e39ab08b2950184c6a777c5c59f549e5ee28891cc"
         },
         {
-          "path": "src/assets/images/cover-sbs001-en-v19c-20261122.webp",
-          "sha256": "0d8781cc4f48165894f3d9c608fabb4fa7a6e929978074d12a0c4a15fd4dbc8f"
+          "path": "src/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.webp",
+          "sha256": "bb4bac49bb426124aee9c8d95369a170dd86570398bb8338335aa0435e203ddd"
         },
         {
-          "path": "src/assets/images/back-sbs001-en-hc-20261119.jpg",
-          "sha256": "4a789fa90a8f9171644fdde3f8e7cc6c6f010218ffe11e6419aa4f391138660c"
+          "path": "src/assets/images/back-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
+          "sha256": "efb3c7d32f283107666bcd1232064145ff0bd6637081f7c5a79517d5f2733b5a"
         },
         {
-          "path": "src/assets/images/back-sbs001-en-hc-20261119.webp",
-          "sha256": "38ecfca777e07b43b625656f0dba6ef73ba58099d17f1507b0603a9849b0d2b1"
+          "path": "src/assets/images/back-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.webp",
+          "sha256": "26eb40d09c506b70761b1bef88f73c630b46d2083d0b283895716dbbb49d3f9e"
         }
       ],
       "formats": [
@@ -8082,15 +8410,15 @@
         "reason": "Platform suffix moved out of the public label; one card per ISBN; tokens and register evidence united, ISBNs unchanged."
       },
       "previous_cover_binding": {
-        "front_url": "/assets/images/cover-sbs001-en-hc-20261119.jpg",
+        "front_url": "/assets/images/cover-sbs001-en-v19c-20261122.jpg",
         "assets": [
           {
-            "path": "src/assets/images/cover-sbs001-en-hc-20261119.jpg",
-            "sha256": "87de7ecbfafdafcee298ffb5e21fe1baaf6730b90a6ba55b96e9e4a338a5357e"
+            "path": "src/assets/images/cover-sbs001-en-v19c-20261122.jpg",
+            "sha256": "48521b4a44edd6611abec212daaf1a98b891f67e6641fe47cc7fcb009987c6a4"
           },
           {
-            "path": "src/assets/images/cover-sbs001-en-hc-20261119.webp",
-            "sha256": "ac9334b1eb0847c5d08a26d617500a9e1ab312acab782518472a0a5f63f05cca"
+            "path": "src/assets/images/cover-sbs001-en-v19c-20261122.webp",
+            "sha256": "0d8781cc4f48165894f3d9c608fabb4fa7a6e929978074d12a0c4a15fd4dbc8f"
           },
           {
             "path": "src/assets/images/back-sbs001-en-hc-20261119.jpg",
@@ -8103,8 +8431,8 @@
         ]
       },
       "cover_rebind": {
-        "date": "20261122",
-        "evidence": "docs/evidence/EN_COVER_SYNC_20261122.json",
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
         "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
@@ -8841,11 +9169,15 @@
       "id": "en-charles-metcalfe-macgregor-life-and-opinions-volume-i",
       "language": "en",
       "url": "/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-i/",
-      "front_url": "/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
+      "front_url": "/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
-          "sha256": "7492cd8e86d23d952b3fb7743ca8cf662d7e6e3bdbf29815a742df7dcc5fbfb3"
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.jpg",
+          "sha256": "25728ebcaa6733c1af088b0fe32a44edee236d95101c6340fb510ce96d6632e9"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.webp",
+          "sha256": "e5903f88b89dadf1457ba02bf781abd60a644c4f062b889540fba90d8e6163bd"
         }
       ],
       "formats": [
@@ -8997,6 +9329,20 @@
         "date": "20261122",
         "evidence": "catalog/retail-state-20261122.json",
         "reason": "Platform suffix moved out of the public label; one card per ISBN; tokens and register evidence united, ISBNs unchanged."
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
+            "sha256": "7492cd8e86d23d952b3fb7743ca8cf662d7e6e3bdbf29815a742df7dcc5fbfb3"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -9004,15 +9350,23 @@
       "id": "en-charles-metcalfe-macgregor-life-and-opinions-volume-ii",
       "language": "en",
       "url": "/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-ii/",
-      "front_url": "/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
+      "front_url": "/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
-          "sha256": "f88792017465c0459fc880514aa08dee35969a890bd4a9da8d7323daa2479494"
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
+          "sha256": "7d517ab3633b0af0ca872ea16dff911560e9a15b0f5034a9aebd6fc750fea0c2"
         },
         {
-          "path": "src/assets/images/back-cmm003-en-b2-v7-20261107.jpg",
-          "sha256": "31e575d5a4887c1512e58469698f8807fd7d724f7531e8f769a4c273d834ad32"
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.webp",
+          "sha256": "3120e42e5e891812a6efd422fc43abf5c4ceff83dbce76833caa61a2f8a2a024"
+        },
+        {
+          "path": "src/assets/images/back-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
+          "sha256": "89241033b1eed053266a2346771da568898c49cdb1c3cc4bc21d7b35688ad6b5"
+        },
+        {
+          "path": "src/assets/images/back-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.webp",
+          "sha256": "16fb05db2f2c07fbdc146206b281a6ce69ceb58b662f934474e24466b9df0d33"
         }
       ],
       "formats": [
@@ -9188,6 +9542,24 @@
         "date": "20261122",
         "evidence": "catalog/retail-state-20261122.json",
         "reason": "Platform suffix moved out of the public label; one card per ISBN; tokens and register evidence united, ISBNs unchanged."
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
+            "sha256": "f88792017465c0459fc880514aa08dee35969a890bd4a9da8d7323daa2479494"
+          },
+          {
+            "path": "src/assets/images/back-cmm003-en-b2-v7-20261107.jpg",
+            "sha256": "31e575d5a4887c1512e58469698f8807fd7d724f7531e8f769a4c273d834ad32"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -9762,23 +10134,23 @@
       "title": "The Downfall of Prempeh (Illustrated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
+      "front_url": "/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
-          "sha256": "4efefe2b119dc4b5d763cb4dc485bda72c806420f8226ec3e9508620757019e1"
+          "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
+          "sha256": "aa2b334d331099e539a3d20aea2171123fb7ce3af7cd5c816ecd45cd7eabb8d1"
         },
         {
-          "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.webp",
-          "sha256": "8af99d6cad17fbe93e101252d934bbb8eb5c046fbe74dd1280747a2a5c3d0f89"
+          "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.webp",
+          "sha256": "1392f6d01a8c417edbe45869a5f4ce07a5c37aa80e70a93211bb9c980777982d"
         },
         {
-          "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
-          "sha256": "826af402ea94a7cf0aa375665536c714188bacaf05ab4c7750955a23f0138bc0"
+          "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
+          "sha256": "c2f4080f79972c731ff478991b9d153c4ce88a9395c68c835e29190206eecece"
         },
         {
-          "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.webp",
-          "sha256": "2ee406c4f0dde860b92a41b2a60abc33c867cd47ab8a5dd2080a84dbe01203a2"
+          "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.webp",
+          "sha256": "8c5b06af4a4e6c94b38ac91a39009626c5950498d08a7ff2d041614e523154ec"
         }
       ],
       "formats": [
@@ -9839,29 +10211,29 @@
         }
       ],
       "previous_cover_binding": {
-        "front_url": "/assets/images/cover-downfall-of-prempeh-baden-powell-en-20261116-fallback.jpg",
+        "front_url": "/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
         "assets": [
           {
-            "path": "src/assets/images/cover-downfall-of-prempeh-baden-powell-en-20261116-fallback.jpg",
-            "sha256": "9526e41ed1122d8638faf0bc50b115cdce4ce62e68e100feedeffe67490c1219"
+            "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
+            "sha256": "4efefe2b119dc4b5d763cb4dc485bda72c806420f8226ec3e9508620757019e1"
           },
           {
-            "path": "src/assets/images/cover-downfall-of-prempeh-baden-powell-en-20261116.webp",
-            "sha256": "7ff8067ca90477764f8aed1f648f995a0d6d08ed1ed1a622bfb69606fbf40420"
+            "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.webp",
+            "sha256": "8af99d6cad17fbe93e101252d934bbb8eb5c046fbe74dd1280747a2a5c3d0f89"
           },
           {
-            "path": "src/assets/images/back-downfall-of-prempeh-baden-powell-en-20261116-fallback.jpg",
-            "sha256": "7a658996b1345e00eaf26af4689f1b8b8fff4beae6e827d7cd3d37ea66a98356"
+            "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
+            "sha256": "826af402ea94a7cf0aa375665536c714188bacaf05ab4c7750955a23f0138bc0"
           },
           {
-            "path": "src/assets/images/back-downfall-of-prempeh-baden-powell-en-20261116.webp",
-            "sha256": "d94175273f6aff711d96b1be655783df0065041d4fdac40898967eaa0b78dc09"
+            "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.webp",
+            "sha256": "2ee406c4f0dde860b92a41b2a60abc33c867cd47ab8a5dd2080a84dbe01203a2"
           }
         ]
       },
       "cover_rebind": {
-        "date": "20261122",
-        "evidence": "docs/evidence/EN_COVER_SYNC_20261122.json",
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
         "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       },
       "previous_format_binding": [
@@ -10604,11 +10976,15 @@
       "id": "en-william-birdwood-khaki-and-gown",
       "language": "en",
       "url": "/books/en-william-birdwood-khaki-and-gown/",
-      "front_url": "/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+      "front_url": "/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
-          "sha256": "06ff1193d20ec788e28b6fd038d9b94e73e8e03e8aa5133124b48607d9ca1a75"
+          "path": "src/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.jpg",
+          "sha256": "ceb54561140f690badd35337fa2596ac69cab5fec0203c70aa6ea13df537647a"
+        },
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.webp",
+          "sha256": "9126051b16731b5f07f4091cec1a0281dcd34dd8f33ce13e2dbcf5bbe0a4984f"
         }
       ],
       "formats": [
@@ -10672,6 +11048,20 @@
         "file": "INGRAM/9783676053136_cover.jpg",
         "sha256": "06ff1193d20ec788e28b6fd038d9b94e73e8e03e8aa5133124b48607d9ca1a75",
         "decision_id": "decision_wrb001_e3_freigabe_paket_v9c_ingram_kdp_veroeffentlichung_20261203"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+            "sha256": "06ff1193d20ec788e28b6fd038d9b94e73e8e03e8aa5133124b48607d9ca1a75"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -10679,11 +11069,15 @@
       "id": "en-leonard-julius-shadwell-lockharts-advance-through-tirah",
       "language": "en",
       "url": "/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/",
-      "front_url": "/assets/images/cover-ljs001-20261205.jpg",
+      "front_url": "/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ljs001-20261205.jpg",
-          "sha256": "eb97d9cdb96d5c5765999ae10e4eec7adb1b8349874146c2402dd5e02528318f"
+          "path": "src/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.jpg",
+          "sha256": "c5905e9126a295b8c47b6fb3fd66a7102d122fc81b6aa54e6d1d2b6b3de0c589"
+        },
+        {
+          "path": "src/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.webp",
+          "sha256": "c1bd16005ad12d1c4e54795651b3ea2b4c1f06783561456d7d017804af35745d"
         }
       ],
       "formats": [
@@ -10746,6 +11140,20 @@
         "package": "PAKET_INGRAM_V17B",
         "file": "9783676053525_cover.jpg",
         "sha256": "eb97d9cdb96d5c5765999ae10e4eec7adb1b8349874146c2402dd5e02528318f"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ljs001-20261205.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ljs001-20261205.jpg",
+            "sha256": "eb97d9cdb96d5c5765999ae10e4eec7adb1b8349874146c2402dd5e02528318f"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -10753,11 +11161,15 @@
       "id": "en-lionel-james-trotter-the-life-of-john-nicholson",
       "language": "en",
       "url": "/books/en-lionel-james-trotter-the-life-of-john-nicholson/",
-      "front_url": "/assets/images/cover-ljt001-20261205.jpg",
+      "front_url": "/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ljt001-20261205.jpg",
-          "sha256": "511c84883e603bb363ccebe1d0d847f1b1dcdef4b1c9431790c4210971108c55"
+          "path": "src/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.jpg",
+          "sha256": "0196edaebeb6b93086d492a40d06e861f1586deaaf5ad904b1ffef7a74e65794"
+        },
+        {
+          "path": "src/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.webp",
+          "sha256": "4a0f4bd7809f574624e385715cb31dd1e454ece859f90c15124e169b343bc4af"
         }
       ],
       "formats": [
@@ -10820,6 +11232,20 @@
         "package": "PAKET_INGRAM_V4",
         "file": "9783676053440_cover.jpg",
         "sha256": "511c84883e603bb363ccebe1d0d847f1b1dcdef4b1c9431790c4210971108c55"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ljt001-20261205.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ljt001-20261205.jpg",
+            "sha256": "511c84883e603bb363ccebe1d0d847f1b1dcdef4b1c9431790c4210971108c55"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -10827,11 +11253,15 @@
       "id": "en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
       "language": "en",
       "url": "/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/",
-      "front_url": "/assets/images/cover-ew001-i-20261205.jpg",
+      "front_url": "/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-ew001-i-20261205.jpg",
-          "sha256": "6628c0e1846654f5364bc389deb5c74bd73b061b3005a9e74eab6e7cecd68225"
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.jpg",
+          "sha256": "e737ee1a599c6e9220bf4d627e6a56362e3308a5c1c4713f8d088ea3a6ec7ed4"
+        },
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.webp",
+          "sha256": "453fe05d17de251ef78ad1a171e3a55ed203316a1adbc190a2e49604b8745fc2"
         }
       ],
       "formats": [
@@ -10894,6 +11324,20 @@
         "package": "EW001_EN_BAND_I",
         "file": "EBOOK_COVER.jpg",
         "sha256": "6628c0e1846654f5364bc389deb5c74bd73b061b3005a9e74eab6e7cecd68225"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-ew001-i-20261205.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-ew001-i-20261205.jpg",
+            "sha256": "6628c0e1846654f5364bc389deb5c74bd73b061b3005a9e74eab6e7cecd68225"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -10975,11 +11419,15 @@
       "id": "en-philip-h-sheridan-personal-memoirs-volume-i",
       "language": "en",
       "url": "/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
-      "front_url": "/assets/images/cover-phs001-i-20261205.jpg",
+      "front_url": "/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-phs001-i-20261205.jpg",
-          "sha256": "f4ede08499b05d27fec79fde7d1d8b6fc8f505e5837a5670eb221668b4795306"
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
+          "sha256": "15a1f2c7fb5f7b28892e33bba18ccf9ac291a23e9d947c7a838cb6a65ebf810a"
+        },
+        {
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.webp",
+          "sha256": "cdf1ebb9a6bcb602ccdec3e6850ad51314fdb146beb436420135c8bf12b24ca0"
         }
       ],
       "formats": [
@@ -11042,6 +11490,20 @@
         "package": "PHS001_BI_EPUB_ISBN_9783676053556.epub",
         "file": "PHS001_BI_approved_epub_cover.jpg",
         "sha256": "f4ede08499b05d27fec79fde7d1d8b6fc8f505e5837a5670eb221668b4795306"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-phs001-i-20261205.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-phs001-i-20261205.jpg",
+            "sha256": "f4ede08499b05d27fec79fde7d1d8b6fc8f505e5837a5670eb221668b4795306"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -11049,11 +11511,15 @@
       "id": "en-philip-h-sheridan-personal-memoirs-volume-ii",
       "language": "en",
       "url": "/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
-      "front_url": "/assets/images/cover-phs001-ii-20261205.jpg",
+      "front_url": "/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-phs001-ii-20261205.jpg",
-          "sha256": "8eb481cc0d746f7556c1391274976830af2e4e0b1c84fc892f8d880e94b9523f"
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
+          "sha256": "46499ebe4ea64d9bdf8c9e0983173078ee7547e0ab154d802d926e66f761596b"
+        },
+        {
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.webp",
+          "sha256": "6f59be3ecb86ccd74269f8861f6e977d3612309e3d38f2a9a019993529f8169c"
         }
       ],
       "formats": [
@@ -11116,6 +11582,20 @@
         "package": "PHS001_BII_EPUB_ISBN_9783676053587.epub",
         "file": "PHS001_BII_approved_epub_cover.jpg",
         "sha256": "8eb481cc0d746f7556c1391274976830af2e4e0b1c84fc892f8d880e94b9523f"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-phs001-ii-20261205.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-phs001-ii-20261205.jpg",
+            "sha256": "8eb481cc0d746f7556c1391274976830af2e4e0b1c84fc892f8d880e94b9523f"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -11123,11 +11603,15 @@
       "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
       "language": "en",
       "url": "/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
-      "front_url": "/assets/images/cover-acy001-en-20261205-v2.jpg",
+      "front_url": "/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-acy001-en-20261205-v2.jpg",
-          "sha256": "75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5"
+          "path": "src/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.jpg",
+          "sha256": "c3ce3319d0c014eef58b47de0c90c43af9bad430fefe06ee71598056e2d2fc9b"
+        },
+        {
+          "path": "src/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.webp",
+          "sha256": "e35523bcc1afc2b914b8565bd10f324636e198511ea92bbfcb2f417ec6d5c3d9"
         }
       ],
       "formats": [
@@ -11193,6 +11677,20 @@
         "package": "EBOOK_V1 ENDBAU_V2_20261205",
         "file": "ACY001_EN_EBOOK_DECKEL.jpg",
         "sha256": "75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5"
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-acy001-en-20261205-v2.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-acy001-en-20261205-v2.jpg",
+            "sha256": "75e75638c63b7179929bd101a0ea34afbf3334cf6d4f38983180648a3a2ac1f5"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {
@@ -11256,11 +11754,15 @@
       "id": "en-george-john-younghusband-indian-frontier-warfare",
       "language": "en",
       "url": "/books/en-george-john-younghusband-indian-frontier-warfare/",
-      "front_url": "/assets/images/cover-gjy002-en-20261210.jpg",
+      "front_url": "/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-gjy002-en-20261210.jpg",
-          "sha256": "78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b"
+          "path": "src/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.jpg",
+          "sha256": "1b823e004ee397cae525f7368da50b0a496602fe12c4956d69d861cd129d9e90"
+        },
+        {
+          "path": "src/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.webp",
+          "sha256": "7900d7becba412c1adc51ffeb04fac6430120a599336ac43552a9ee54ad06755"
         }
       ],
       "formats": [
@@ -11323,7 +11825,21 @@
         "package_evidence": "GJY_002 approved package PREFLIGHT_RESULT sha256 fc0729b34ac2113234c3d1719b55a5aad352aa058f5e7ff01c1319765d0266b8; cover sha256 78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b.",
         "sha256": "78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b"
       },
-      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author.",
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-gjy002-en-20261210.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-gjy002-en-20261210.jpg",
+            "sha256": "78b3ca6cc84bf03b7509dd196db1fe2338eb2de73a7673203e49bd1f369bfc4b"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -11478,11 +11994,15 @@
       "id": "en-owen-tudor-burne-clyde-and-strathnairn",
       "language": "en",
       "url": "/books/en-owen-tudor-burne-clyde-and-strathnairn/",
-      "front_url": "/assets/images/cover-otb001-en-20261210.jpg",
+      "front_url": "/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-otb001-en-20261210.jpg",
-          "sha256": "128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b"
+          "path": "src/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.jpg",
+          "sha256": "321b91922c11a2b07be02b1f1ed67bb7d879f371fc9b4d8313efa2e42e9b472f"
+        },
+        {
+          "path": "src/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.webp",
+          "sha256": "76b74d91833db08aab81ea3ef953295de1a6d604ad256ad080df3a115cb1dff4"
         }
       ],
       "formats": [
@@ -11545,7 +12065,21 @@
         "package_evidence": "OTB_001 approved package PREFLIGHT_RESULT sha256 de015d630f01c00596fbe094b21ccd8d060aca11b626c3112f14cfd15b08ca49; cover sha256 128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b.",
         "sha256": "128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b"
       },
-      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author.",
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-otb001-en-20261210.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-otb001-en-20261210.jpg",
+            "sha256": "128c5a69700d98da4dfa986bdbbc12c8dcba123fb3eb24711e47d1d786358b0b"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -11626,11 +12160,15 @@
       "id": "en-robert-falcon-scott-scotts-last-expedition-volume-i",
       "language": "en",
       "url": "/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/",
-      "front_url": "/assets/images/cover-rfs001-en-20261210.jpg",
+      "front_url": "/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-rfs001-en-20261210.jpg",
-          "sha256": "e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517"
+          "path": "src/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.jpg",
+          "sha256": "b3ad1de3d196143567d184799d6723f16ec06504b25a0b7b38923439e6d9fea8"
+        },
+        {
+          "path": "src/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.webp",
+          "sha256": "874488428dbe0d6589346f0ddb34d78607913b514cfb66282cc20fb0681e2a28"
         }
       ],
       "formats": [
@@ -11675,7 +12213,21 @@
         "package_evidence": "RFS_001 approved package PREFLIGHT_RESULT sha256 d8dfb2c2b7e5a729aa24be78cfcd76ac3c18e15692ce24681a2acfbee4277af4; cover sha256 e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517.",
         "sha256": "e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517"
       },
-      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author."
+      "review_20261210": "Package hashes and register matched; seven cover fronts visually checked against title and author.",
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-rfs001-en-20261210.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-rfs001-en-20261210.jpg",
+            "sha256": "e9282780b3a6b38544dbc791d551aeb138fa77535b40c5ceb8fcf3093ccb3517"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+      }
     },
     {
       "site": "en",
@@ -11870,11 +12422,15 @@
       "title": "Through the Brazilian Wilderness (Annotated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-tr004-en-20261221.jpg",
+      "front_url": "/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-tr004-en-20261221.jpg",
-          "sha256": "1c9ef6639b391cdec9d2de93d8d7a3d9678f1fb905ca9ee7f3fb13d80fc15631"
+          "path": "src/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.jpg",
+          "sha256": "132ddcfa26be26dd4a5c7bedc9db68a25e9764485a907f873ea20b710b82288a"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.webp",
+          "sha256": "c2853b49a5bf099dc87c1a1b6de174ee9bf7f30ed2cd2c5182a5c0e636817f20"
         }
       ],
       "formats": [
@@ -11899,6 +12455,20 @@
       "binding": {
         "date": "20261221",
         "reason": "Website reconciliation against the Buchregister: edition LIVE or released without a book page. Front cover cut from the hash-bound print or e-book cover of the released package. Signed claude_code K3."
+      },
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-tr004-en-20261221.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-tr004-en-20261221.jpg",
+            "sha256": "1c9ef6639b391cdec9d2de93d8d7a3d9678f1fb905ca9ee7f3fb13d80fc15631"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261222",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261222.json",
+        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
       }
     },
     {

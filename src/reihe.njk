@@ -62,7 +62,7 @@ eleventyComputed:
     </article>
   {% endfor %}
   </div>
-  <p><a class="button ink-button" href="/buecher/?reihe={{ s.slug }}">Alle {{ works.length }} Titel →</a></p>
+  <p><a class="button ink-button" href="/buecher/?reihe={{ s.slug }}">{% if works.length == 1 %}Zum Titel{% else %}Alle {{ works.length }} Titel{% endif %} →</a></p>
   {% endif %}
   {% if s.slug == 'bernstein' %}<p><a class="text-link" href="/bernstein-maerchen/">Märchen und Sagen →</a></p>{% endif %}
 </section>
