@@ -15,7 +15,7 @@
       "id": "DNB",
       "title": "Robert Hamilton Vetch, “Outram, James”, Dictionary of National Biography, vol. 42 (London: Smith, Elder, 1895), pp. 372–380",
       "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Outram,_James",
-      "note": "Parents, schooling, cadetship, Khandesh, marriage, brevets, Baroda, Oudh, Persia, Lucknow, honours, death, statues.",
+      "note": "Parents, schooling, cadetship, Khandesh, marriage, brevets, Baroda, Oudh, Persia, Lucknow, honours, death, statues. It ascribes the annuity of £1,000 to a vote of the House of Commons; the page follows the resolutions of the East India Company printed in the work itself.",
       "checked": "2026-12-25"
     },
     {
@@ -36,7 +36,7 @@
       "id": "CAMP",
       "title": "Lieut.-General Sir James Outram’s Campaign in India, 1857–1858 (London: printed for private circulation only by Smith, Elder, 1860)",
       "url": "https://archive.org/details/generalsirj00outrlieutrich",
-      "note": "University of California copy; Division Order of 16 September 1857.",
+      "note": "University of California copy; Division Order of 16 September 1857; Appendix E: resolutions of the Court of Directors of 9 June 1858 and of the General Courts of Proprietors of 23 June and 7 July 1858 granting the annuity of £1,000.",
       "checked": "2026-12-25"
     }
   ],
@@ -129,10 +129,18 @@
     {
       "id": "F11",
       "kind": "historical-fact",
-      "statement": "Received the thanks of Parliament, a baronetcy and an annuity of £1,000; appointed military member of the Governor-General’s Council; promoted lieutenant-general on 16 July 1858; voted the Freedom of the City of London with a sword of the value of a hundred guineas.",
+      "statement": "Received the thanks of Parliament and a baronetcy; appointed military member of the Governor-General’s Council; promoted lieutenant-general on 16 July 1858; voted the Freedom of the City of London with a sword of the value of a hundred guineas.",
       "sources": [
         "DNB",
         "GOLD2"
+      ]
+    },
+    {
+      "id": "F15",
+      "kind": "historical-fact",
+      "statement": "The East India Company granted him an annuity of £1,000 (Court of Directors, 9 June 1858, unanimously; approved by the General Court of Proprietors on 23 June and confirmed by a further General Court on 7 July 1858), to be continued to his eldest son.",
+      "sources": [
+        "CAMP"
       ]
     },
     {
@@ -174,11 +182,6 @@
       "decision": "Havelock’s despatch of 21 September 1857 speaks of “this morning”; the Dictionary of National Biography dates the charge to 20 September. The page gives no day."
     },
     {
-      "status": "EINGESCHRÄNKT",
-      "claim": "Body that voted the annuity of £1,000",
-      "decision": "The Dictionary of National Biography names the House of Commons; the publisher’s paratext names the East India Company. The page names neither."
-    },
-    {
       "status": "OFFEN",
       "claim": "Dates of the Knight Grand Cross of the Bath and of the baronetcy",
       "decision": "Only the years are carried by the opened sources; the London Gazette originals have not been opened. The page gives the years alone."
@@ -214,7 +217,7 @@
         "The years in Afghanistan and Sind earned him a brevet majority in 1839. At Sukkur in November 1842 Sir Charles James Napier gave his health as the “Bayard of India”, and the name stayed with him. In 1843 came a brevet lieutenant-colonelcy and admission as a Companion of the Most Honourable Order of the Bath. Political work followed: Resident at Baroda from 1847, then, from November 1854, Resident at the Court of Lucknow, in the same month in which he was promoted Major-General. When Oudh was annexed in February 1856 he governed it as Chief Commissioner, and in the same month was made Knight Commander of the Bath.",
         "Failing health sent him to England. From England he was chosen for the united military and diplomatic command of the Persian Expedition, fought the actions of Khushab and Mohammerah in 1857, and was made Knight Grand Cross of the Order for that service. He landed at Calcutta at the end of July 1857 into the Mutiny, was given two divisions of the Bengal Army and named once more Chief Commissioner of Oudh, the office that Sir Henry Montgomery Lawrence had held until his death in the besieged Residency.",
         "At Cawnpore he left the relief of Lucknow to Brigadier-General Henry Havelock and went forward as a volunteer. He led the charge of the volunteer cavalry at Mangalwar, and on 25 September was wounded in the arm on the way to the Residency. On the next day he resumed the command. He kept the Residency and the palaces until Sir Colin Campbell, Commander-in-Chief in India, broke through in November, stood on the plain of the Alambagh through the winter, and in March 1858 commanded the force on the north bank of the Gomti in the capture of Lucknow.",
-        "Parliament voted him its thanks, the Crown made him a baronet, and an annuity of £1,000 followed. He was promoted Lieutenant-General and took the seat of Military Member of the Governor-General’s Council; the City of London voted him its Freedom with a sword of a hundred guineas. At Dum Dum he founded a club for soldiers, the Outram Institute. His health gave way in July 1860, and he gave up his seat. The new Order of the Star of India received him as a Knight in 1861, and the University of Oxford made him an honorary Doctor of Civil Law. He died at Pau, in the south of France, on 11 March 1863, and Westminster Abbey gave him a public funeral."
+        "Parliament voted him its thanks, the Crown made him a baronet, and the East India Company granted him an annuity of £1,000 (Court of Directors, 9 June 1858; confirmed by the Court of Proprietors). He was promoted Lieutenant-General and took the seat of Military Member of the Governor-General’s Council; the City of London voted him its Freedom with a sword of a hundred guineas. At Dum Dum he founded a club for soldiers, the Outram Institute. His health gave way in July 1860, and he gave up his seat. The new Order of the Star of India received him as a Knight in 1861, and the University of Oxford made him an honorary Doctor of Civil Law. He died at Pau, in the south of France, on 11 March 1863, and Westminster Abbey gave him a public funeral."
       ],
       "literature": [
         "Lieut.-General Sir James Outram’s Campaign in India, 1857–1858 was printed in London by Smith, Elder and Co. in 1860, for private circulation only. It gathers the General Orders, despatches, returns and telegrams of the relief of Lucknow, the defence of the Alambagh and the capture of the city, with the correspondence up to the day when Sir Colin Campbell effected the relief.",
@@ -237,7 +240,8 @@
         "F11",
         "F12",
         "F13",
-        "F14"
+        "F14",
+        "F15"
       ]
     }
   },
