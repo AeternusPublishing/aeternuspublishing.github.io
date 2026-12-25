@@ -6,3 +6,5 @@
 
 /* Spanish edition pages: visible paragraph spacing. */
 .es-prosa p+p{margin-top:1.1em}
+.es-cubierta{display:block;width:min(100%,300px);height:auto;margin:0 0 2rem;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+@media(min-width:1200px){.es-prosa:has(.es-cubierta){position:relative}.es-cubierta{position:absolute;right:-160px;top:4.5rem;width:280px;margin:0}}
