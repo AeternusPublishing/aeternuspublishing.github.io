@@ -652,6 +652,27 @@
       "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
     },
     {
+      "id": "hoffmann",
+      "title": "Nussknacker und Mausekönig",
+      "author": "Ernst Theodor Amadeus Hoffmann",
+      "year": "1816",
+      "region": "europe",
+      "location": [
+        13.4,
+        52.52
+      ],
+      "place": "Berlin (1816)",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-hoffmann-nussknacker.webp",
+      "subtitle": "Ein Weihnachtsmärchen",
+      "summary": "Es geht auf Mitternacht am Heiligen Abend. Die kleine Marie Stahlbaum wickelt einen verwundeten Nussknacker in ihr Taschentuch, da schnurrt die Wanduhr, hinter dem Ofen wispert es, und aus den Dielen steigt ein Mausekönig mit sieben gekrönten Köpfen.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/ernst-theodor-amadeus-hoffmann/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/ernst-theodor-amadeus-hoffmann/"
+    },
+    {
       "id": "bonsels",
       "title": "Die Biene Maja und ihre Abenteuer",
       "author": "Waldemar Bonsels",

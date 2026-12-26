@@ -10601,6 +10601,79 @@
     },
     {
       "site": "de",
+      "id": "nussknacker-und-mausekoenig",
+      "url": "/buecher/nussknacker-und-mausekoenig/",
+      "title": "Nussknacker und Mausekönig",
+      "language": "de",
+      "primary_isbn13": "9783676055888",
+      "front_url": "/assets/images/cover-hoffmann-nussknacker-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-hoffmann-nussknacker.webp",
+          "sha256": "05978a2ac1e762eb65d9e6f34ea88541345d6cd4a35df7b0f1272cfb61e82118"
+        },
+        {
+          "path": "src/assets/images/cover-hoffmann-nussknacker-fallback.jpg",
+          "sha256": "01abce601017b1cb01d038a358479f9504ad3c2eecf8e981c009d0f6629d4ae2"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676055901",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ETAH_001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Nussknacker und Mausekönig",
+              "isbn13": "978-3-67605-590-1",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676055888",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ETAH_001",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Nussknacker und Mausekönig",
+              "isbn13": "978-3-67605-588-8",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676055895",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "ETAH_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Nussknacker und Mausekönig",
+              "isbn13": "978-3-67605-589-5",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "3e1463c5905d631be42b93d31fa5d3aa050d88e3eaf8af1b894d78e085b231cf",
+        "package_evidence": "Front board of the ETAH_001 package (not yet released)."
+      }
+    },
+    {
+      "site": "de",
       "id": "die-biene-maja-und-ihre-abenteuer",
       "url": "/buecher/die-biene-maja-und-ihre-abenteuer/",
       "title": "Die Biene Maja und ihre Abenteuer",

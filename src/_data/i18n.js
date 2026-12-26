@@ -1271,6 +1271,43 @@ module.exports = {
           ]
         },
         {
+          "name": "Ernst Theodor Amadeus Hoffmann",
+          "slug": "ernst-theodor-amadeus-hoffmann",
+          "landingUrl": {
+            "de": "/autoren/ernst-theodor-amadeus-hoffmann/",
+            "en": "/autoren/ernst-theodor-amadeus-hoffmann/"
+          },
+          "bio": {
+            "de": "Ernst Theodor Amadeus Hoffmann schrieb im Herbst 1816 in Berlin „Nussknacker und Mausekönig“. Die AETERNUS-Ausgabe bringt den ungekürzten Text nach dem Erstdruck.",
+            "en": "Ernst Theodor Amadeus Hoffmann wrote Nussknacker und Mausekönig in Berlin in 1816. German edition in preparation."
+          },
+          "books": [
+            {
+              "cover": "cover-hoffmann-nussknacker",
+              "title": {
+                "de": "Nussknacker und Mausekönig",
+                "en": "Nussknacker und Mausekönig (German edition)"
+              },
+              "originalTitle": "Nussknacker und Mausekönig, Berlin 1816",
+              "desc": {
+                "de": "Ungekürzter Text nach dem Erstdruck von 1816, mit Frontispiz, vierzehn Bildtafeln und editorischem Apparat. In Vorbereitung.",
+                "en": "Complete German text after the first printing of 1816. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 104,
+              "isbn": "978-3-67605-588-8",
+              "isbns": {
+                "paperback": "978-3-67605-588-8",
+                "hardcover": "978-3-67605-589-5",
+                "ebook": "978-3-67605-590-1"
+              }
+            }
+          ]
+        },
+        {
           // Märchenlinie (21.09.2026): Die Schreckensmärchen Band I-III sind bei KDP live, standen
           // aber in keinem Buchkatalog. Eine eigene Autorenseite gibt es (noch) nicht, weil im Haus
           // kein gemeinfreies Porträt liegt; die Märchenlinien-Seite dient als Autorenseite.

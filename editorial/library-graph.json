@@ -967,6 +967,34 @@
       }
     },
     {
+      "id": "book:de:nussknacker-und-mausekoenig",
+      "type": "book",
+      "label": {
+        "de": "Nussknacker und Mausekönig",
+        "en": "Nussknacker und Mausekönig"
+      },
+      "author": "Ernst Theodor Amadeus Hoffmann",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-hoffmann-nussknacker.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/nussknacker-und-mausekoenig/",
+        "en": "https://aeternus-verlag.de/buecher/nussknacker-und-mausekoenig/"
+      },
+      "summary": {
+        "de": "Es geht auf Mitternacht am Heiligen Abend. Die kleine Marie Stahlbaum wickelt einen verwundeten Nussknacker in ihr Taschentuch, da schnurrt die Wanduhr, hinter dem Ofen wispert es, und aus den Dielen steigt ein Mausekönig mit sieben gekrönten Köpfen.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          13.4,
+          52.52
+        ],
+        "region": "europe",
+        "place": "Berlin (1816)",
+        "source": "kosmosSelection:hoffmann"
+      }
+    },
+    {
       "id": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",
       "type": "book",
       "label": {
@@ -3861,6 +3889,14 @@
       }
     },
     {
+      "id": "author:Ernst Theodor Amadeus Hoffmann",
+      "type": "author",
+      "label": {
+        "de": "Ernst Theodor Amadeus Hoffmann",
+        "en": "Ernst Theodor Amadeus Hoffmann"
+      }
+    },
+    {
       "id": "author:Brüder Grimm",
       "type": "author",
       "label": {
@@ -4507,6 +4543,11 @@
     },
     {
       "source": "book:de:die-biene-maja-und-ihre-abenteuer",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:de:nussknacker-und-mausekoenig",
       "target": "series:bernstein",
       "type": "series"
     },
@@ -5627,6 +5668,11 @@
       "type": "author"
     },
     {
+      "source": "book:de:nussknacker-und-mausekoenig",
+      "target": "author:Ernst Theodor Amadeus Hoffmann",
+      "type": "author"
+    },
+    {
       "source": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",
       "target": "author:Brüder Grimm",
       "type": "author"
@@ -6386,6 +6432,7 @@
     "book:atlas:tarleton": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
     "book:atlas:heidi": "book:de:heidi",
     "book:atlas:verne": "book:de:fuenf-wochen-im-ballon",
+    "book:atlas:hoffmann": "book:de:nussknacker-und-mausekoenig",
     "book:atlas:bonsels": "book:de:die-biene-maja-und-ihre-abenteuer",
     "book:atlas:kim": "book:de:kim",
     "book:atlas:jungle": "book:de:das-dschungelbuch-illustriert",
