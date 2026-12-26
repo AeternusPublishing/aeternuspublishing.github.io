@@ -89,7 +89,7 @@
       "title": "Royal Geographical Society · Medallists list 1832–2024",
       "url": "https://www.rgs.org/media/a3whs0mj/gold-medalists-1832-2024.pdf",
       "checked": "2026-11-16",
-      "note": "Lists the Founder’s Medal for 1890."
+      "note": "Lists the Patron’s Medal for 1890."
     }
   ],
   "facts": [
@@ -149,7 +149,7 @@
       "id": "F06",
       "status": "BELEGT",
       "kind": "historical-fact",
-      "statement": "Received the MacGregor Memorial Medal of the United Service Institution of India and the Founder’s Medal of the Royal Geographical Society, both in 1890; the year of the Founder’s Medal is disputed between sources (see uncertainties).",
+      "statement": "Received the MacGregor Memorial Medal of the United Service Institution of India and the Patron’s Medal of the Royal Geographical Society, both in 1890; the year of the Patron’s Medal is disputed between sources (see uncertainties).",
       "sources": [
         "APPARATUS",
         "RGSLIST",
@@ -218,7 +218,7 @@
   "uncertainties": [
     {
       "status": "WIDERSPRUCH",
-      "claim": "Year of the Founder’s Medal of the Royal Geographical Society",
+      "claim": "Year of the Patron’s Medal of the Royal Geographical Society",
       "decision": "The RGS medallists list gives 1890; the head of the obituary in the Geographical Journal gives 1891. The page follows the RGS list, names both and fixes neither."
     },
     {
@@ -265,7 +265,7 @@
       "intro": "Younghusband travelled through Asia as an officer and observer in a world where a route could be a geographical discovery and a strategic question at once. His books carry both kinds of attention.",
       "orientation": "Francis Edward Younghusband was born at Murree on 31 May 1863, the son of Major-General John William Younghusband, and was educated at Clifton College and the Royal Military College, Sandhurst. He was commissioned into the 1st Dragoon Guards in 1882. In the 1880s he travelled through Manchuria, crossed the Gobi and made his way from Chinese Turkestan to India over the Old Muztagh Pass; later journeys took him into the Pamirs and the borderlands north of India.",
       "origin": [
-        "In 1890 he received the MacGregor Memorial Medal of the United Service Institution of India and the Founder’s Medal of the Royal Geographical Society, the latter for his journey from Manchuria and Peking to Kashmir and his route surveys. He moved to the Indian Political Department in the same year and was made C.I.E. in 1891."
+        "In 1890 he received the MacGregor Memorial Medal of the United Service Institution of India and the Patron’s Medal of the Royal Geographical Society, the latter for his journey from Manchuria and Peking to Kashmir and his route surveys. He moved to the Indian Political Department in the same year and was made C.I.E. in 1891."
       ],
       "career": [
         "The mission to Tibet in 1903–04 made his name inseparable from armed imperial intervention. He later served as president of the Royal Geographical Society and wrote increasingly about spiritual and international questions.",
@@ -355,7 +355,7 @@
     ],
     [
       "1890",
-      "Indian Political Department; MacGregor Memorial Medal; Founder’s Medal (year disputed)"
+      "Indian Political Department; MacGregor Memorial Medal; Patron’s Medal (year disputed)"
     ],
     [
       "1891",
@@ -423,7 +423,7 @@
       }
     },
     {
-      "name": "Royal Geographical Society · Founder’s Medal",
+      "name": "Royal Geographical Society · Patron’s Medal",
       "year": "1890",
       "category": "prize",
       "sources": [
