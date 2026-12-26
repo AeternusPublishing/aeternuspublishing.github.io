@@ -2153,7 +2153,7 @@ module.exports.push({
   "worksKicker": "Neu bei Aeternus",
   "worksTitle": "Fünf Wochen im Ballon",
   "worksIntro": "Vollständige Neuübersetzung nach dem Erstdruck von 1863, mit Frontispiz, elf neuen Tafeln, sechs Stichen der ersten illustrierten Ausgabe, Vorwort, Nachwort, Reisetafel und Glossar.",
-  "gridClass": "single-item",
+  "gridClass": "",
   "books": [
     {
       "cover": {
@@ -2166,6 +2166,21 @@ module.exports.push({
         "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-645-8 · Hardcover ISBN 978-3-67605-646-5 · E-Book ISBN 978-3-67605-648-9",
         "summary": "Am 18. April 1862 steigt vor Sansibar ein Ballon auf, der Afrika von Ost nach West überqueren soll. In der Gondel stehen drei Männer: der Doktor, der die Fahrt berechnet hat, der Jäger, der sie bis zum letzten Morgen verhindern wollte, und der Diener, dem alles auf der Welt ganz natürlich vorkommt.",
         "sample": "Vollständige Neuübersetzung nach dem Erstdruck von 1863, mit Frontispiz, elf neuen Tafeln, sechs Stichen der ersten illustrierten Ausgabe, Vorwort, Nachwort, Reisetafel und Glossar.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    },
+    {
+      "cover": {
+        "img": "cover-verne-mittelpunkt"
+      },
+      "meta": "Reise zum Mittelpunkt der Erde · 1864 · 408 Seiten",
+      "title": "Reise zum Mittelpunkt der Erde",
+      "subtitle": "",
+      "modal": {
+        "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-664-9 · Hardcover ISBN 978-3-67605-665-6 · E-Book ISBN 978-3-67605-667-0",
+        "summary": "Ein altes Buch, ein rätselhafter Fund, eine Spur nach Island: Professor Lidenbrock, sein Neffe Axel und der Führer Hans steigen durch einen erloschenen Vulkan in die Tiefe.",
+        "sample": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, acht Stichen von Édouard Riou, Vorwort, Nachwort, Reisetafel und Glossar.",
         "amazon": "/",
         "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
       }

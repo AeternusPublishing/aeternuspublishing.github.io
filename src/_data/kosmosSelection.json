@@ -652,6 +652,27 @@
       "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
     },
     {
+      "id": "verne-mittelpunkt",
+      "title": "Reise zum Mittelpunkt der Erde",
+      "author": "Jules Verne",
+      "year": "1864",
+      "region": "europe",
+      "location": [
+        -23.78,
+        64.81
+      ],
+      "place": "Sneffels, Island",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-verne-mittelpunkt.webp",
+      "subtitle": "",
+      "summary": "Ein altes Buch, ein rätselhafter Fund, eine Spur nach Island: Professor Lidenbrock, sein Neffe Axel und der Führer Hans steigen durch einen erloschenen Vulkan in die Tiefe.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/jules-verne/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
+    },
+    {
       "id": "bonsels",
       "title": "Die Biene Maja und ihre Abenteuer",
       "author": "Waldemar Bonsels",
