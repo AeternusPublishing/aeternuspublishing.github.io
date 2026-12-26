@@ -383,7 +383,8 @@ for (const slug of ['watkin-tench', 'john-james-snodgrass', 'lawrence-shadwell',
   authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
     intro: en.intro, metaDescription: en.description, eyebrow: 'AETERNUS',
     brandOnly: true, books: [], portrait: {modern: false}, editorialDraft: false,
-    announcedTitle: 'Five Weeks in a Balloon'});
+    announcedTitle: 'Five Weeks in a Balloon',
+    announcedCover: '/assets/images/cover-jv001-en-20261226.webp'});
 }
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
