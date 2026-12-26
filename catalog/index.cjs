@@ -376,6 +376,15 @@ for (const slug of ['watkin-tench', 'john-james-snodgrass', 'lawrence-shadwell',
     brandOnly: true, books: [], portrait: {modern: false}, editionStatus: world.editionStatus,
     editorialDraft: false, preparationNote: en.bridge});
 }
+// JV_001: Jules Verne author page (QR target). DRAFT: names the first English Verne edition, without status or buy links.
+{
+  const world = require('../editorial/author-worlds/authors/jules-verne.json');
+  const en = world.locales.en;
+  authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
+    intro: en.intro, metaDescription: en.description, eyebrow: 'AETERNUS',
+    brandOnly: true, books: [], portrait: {modern: false}, editorialDraft: false,
+    announcedTitle: 'Five Weeks in a Balloon'});
+}
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
 
