@@ -1,0 +1,96 @@
+{
+  "author": {
+    "slug": "paul-d-ivoi",
+    "name": "Paul d’Ivoi",
+    "dates": "1856–1915",
+    "eyebrow": "ANTHRACITE SERIES · AETERNUS",
+    "tagline": "Once round the earth with five sous in his pocket.",
+    "intro": "Paul d’Ivoi was born Paul Charles Philippe Éric Deleutre. In 1893, in the columns of the Petit Journal, he sent a Parisian journalist round the world on condition that he should have no more than five sous at his disposal. Henri Chabrillat’s name stands beside his on the novel, which opened d’Ivoi’s series of Voyages excentriques.",
+    "metaDescription": "Paul d’Ivoi (1856–1915) and Round the World on Fivepence, the novel published under his name and Henri Chabrillat’s: life, work and the AETERNUS edition.",
+    "portrait": {
+      "modern": false
+    },
+    "brandOnly": true,
+    "books": []
+  },
+  "book": {
+    "id": "en-paul-d-ivoi-round-the-world-on-fivepence",
+    "work_id": "PDI_001",
+    "language": "en",
+    "title": "Round the World on Fivepence",
+    "subtitle": "A novel by Paul d’Ivoi and Henri Chabrillat",
+    "author": "paul-d-ivoi",
+    "authorName": "Paul d’Ivoi and Henri Chabrillat",
+    "contributors": [],
+    "series": "anthrazit",
+    "series_number": null,
+    "original_title": "Les Cinq Sous de Lavarède",
+    "original_publication_year": 1894,
+    "isbn": {
+      "ebook": "978-3-67605-690-8",
+      "paperback": "978-3-67605-688-5",
+      "hardcover": "978-3-67605-689-2"
+    },
+    "formats": {},
+    "description": {
+      "short": "Under an eccentric cousin’s will, a penniless Parisian must go round the world in a year on five sous, or forfeit four million francs.",
+      "long": "Under an eccentric cousin’s will, a penniless Parisian must go round the world in a year on five sous, or forfeit four million francs."
+    },
+    "publisherDescriptionHTML": "<ul><li>Complete novel in thirty chapters, newly translated from the first book edition of 1894</li><li>Fourteen new illustrations and twelve historical engravings after Lucien Métivet</li><li>Redrawn route map, publisher’s note and afterword</li><li>Glossary, list of characters and itinerary</li></ul><p>A gentleman may travel a very great distance with a well-furnished purse. Armand Lavarède proposes to go rather further with an almost empty one.</p><p>His appointed companion, Sir Edward Murlyton, has every financial reason to discourage him; the gentleman’s spirited daughter, Aurett, finds the prospect rather more interesting.</p><p>The novel appeared in Paris in 1894 under the names of Paul d’Ivoi and Henri Chabrillat.</p>",
+    "cover": "/assets/images/cover-pdi001-en-20261227.jpg",
+    "coverWebp": "/assets/images/cover-pdi001-en-20261227.webp",
+    "publication_date": null,
+    "pricing": {},
+    "availability": "COMING_SOON",
+    "cardStatus": "In preparation",
+    "forthcoming_label": "In preparation",
+    "links": {
+      "shop": null,
+      "amazon": null,
+      "ingram": null
+    },
+    "distribution_status": {
+      "own_shop": "NOT_CONFIGURED",
+      "amazon": "UNKNOWN",
+      "ingram": "UNKNOWN",
+      "other": {}
+    },
+    "commerce": {
+      "shopify_product_id": null,
+      "shopify_handle": null
+    },
+    "url": "/books/en-paul-d-ivoi-round-the-world-on-fivepence/",
+    "authorUrl": "/authors/paul-d-ivoi/",
+    "seriesName": "Anthracite Series",
+    "seriesColor": "#333333",
+    "brandOnly": true,
+    "legacy": {
+      "modal": {
+        "metadata": "ANTHRACITE SERIES · AETERNUS"
+      }
+    },
+    "provenance": "PDI_001 front board A_EN_V3, source sha256 38bb36d726c02ff50816944dde8665cfd5cff150ca695bee000b58f090ef12fe; ISBNs from the ISBN register; not released.",
+    "retailer_formats": [
+      {
+        "label": "Paperback",
+        "isbn": "978-3-67605-688-5",
+        "links": [],
+        "pages": 636,
+        "availability_note": "In preparation"
+      },
+      {
+        "label": "Hardcover",
+        "isbn": "978-3-67605-689-2",
+        "links": [],
+        "pages": 636,
+        "availability_note": "In preparation"
+      },
+      {
+        "label": "E-Book",
+        "isbn": "978-3-67605-690-8",
+        "links": [],
+        "availability_note": "In preparation"
+      }
+    ]
+  }
+}

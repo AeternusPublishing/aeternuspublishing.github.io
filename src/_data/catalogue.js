@@ -26,7 +26,7 @@ const books = programme.seriesItems.flatMap(series => series.authors.flatMap(aut
   const linkedFormat = formats.find(f => f.url && f.url === amazon) ||
     formats.find(f => f.isbn && amazon.includes(f.isbn.replace(/-/g, "")));
   return {
-    id, url: `/buecher/${id}/`, title: book.title.de, author: author.name,
+    id, url: `/buecher/${id}/`, title: book.title.de, author: book.authorName || author.name,
     language, languageLabel: language === 'en' ? 'Englisch' : 'Deutsch',
     authorUrl: author.landingUrl.de, authorSlug: authorData?.slug,
     portrait: authorData?.portrait, authorIntro: clean(authorData?.intro) || clean(author.bio?.de),
