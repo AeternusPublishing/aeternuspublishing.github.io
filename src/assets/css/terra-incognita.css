@@ -1,0 +1,95 @@
+/* Terra Incognita: theme world of the adventure novels, shared by both sites (27.12.2026) */
+.ti{background:#12110f;color:#e9e2d2}
+.ti h1,.ti h2,.ti h3,.ti-onward h2{font-family:'Fraunces',Georgia,serif;font-weight:400;color:inherit;margin:0;line-height:1.08;letter-spacing:-.012em;text-wrap:balance}
+.ti h2:focus{outline:none}
+.ti p,.ti-onward p{margin:0}
+.ti a,.ti-onward a{color:inherit;text-decoration:none}
+.ti a:focus-visible,.ti-onward a:focus-visible{outline:2px solid #e2c078;outline-offset:4px}
+.ti-hero{position:relative;display:grid;min-height:min(88vh,860px);isolation:isolate;overflow:hidden;background:#12110f}
+.ti-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
+.ti-hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,13,11,.86) 0%,rgba(14,13,11,.62) 34%,rgba(14,13,11,.06) 62%,rgba(14,13,11,0) 100%),linear-gradient(180deg,rgba(18,17,15,0) 84%,#12110f 100%)}
+.ti-hero-in{align-self:center;padding-block:72px}
+.ti-hero h1{font-size:clamp(3rem,7.6vw,6.4rem);color:#fbf4e2;text-shadow:0 2px 26px rgba(0,0,0,.5)}
+.ti-line{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.3;color:#efcf8c;margin-top:16px!important}
+.ti-text{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.08rem,1.45vw,1.25rem);line-height:1.6;max-width:35em;margin-top:18px!important;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.ti-text,.ti-line{max-width:32em;text-wrap:pretty}
+.ti-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px!important}
+.ti a.ti-btn{display:inline-block;padding:13px 24px;background:#d9b566;color:#17140d;border:1px solid #d9b566;border-radius:2px;font-weight:600}
+.ti a.ti-btn:hover{background:#efcf8c}
+.ti a.ti-btn-line{background:rgba(14,13,11,.35);color:#f4ecd9;border-color:#b79c62;font-weight:400}
+.ti a.ti-btn-line:hover{background:#d9b566;color:#17140d}
+.ti-section{padding-block:clamp(56px,7vw,92px)}
+.ti h2,.ti-onward h2{font-size:clamp(2rem,3.8vw,3.2rem)}
+.ti-lead{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.12rem,1.6vw,1.32rem);line-height:1.55;max-width:42em;margin:18px 0 40px!important;color:#cfc6b2;text-wrap:pretty}
+.ti-gates{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.ti-gate{position:relative;display:flex;align-items:flex-end;height:540px;overflow:hidden;background:#1c1914}
+.ti-gate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.ti-gate:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,11,9,0) 38%,rgba(12,11,9,.93) 78%)}
+.ti-gate>span{position:relative;z-index:1;display:block;padding:16px}
+.ti-gate strong{display:block;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.42rem;line-height:1.1;color:#fbf4e2;text-wrap:balance}
+.ti-gate small{display:block;margin-top:9px;font-size:.9rem;line-height:1.45;color:#ddd3bd}
+.ti-gate:hover img,.ti-gate:focus-visible img{transform:scale(1.05)}
+.ti-gate[aria-current]{box-shadow:inset 0 -4px 0 #e2c078}
+.ti-gate[aria-current]>span{padding-bottom:20px}
+.ti-realm{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#0c1a1b;scroll-margin-top:0}
+.ti-realm+.ti-realm{margin-top:8px}
+.ti-realm[hidden]{display:none}
+.ti-realm figure{margin:0;position:relative;min-height:640px}
+.ti-realm figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ti-realm-text{padding:clamp(36px,4.6vw,68px) clamp(20px,4vw,64px)}
+.ti-realm-text>p{font-family:'Fraunces',Georgia,serif;font-size:1.16rem;line-height:1.6;margin-top:20px;max-width:36em;color:#dfd9c9}
+.ti-books{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:24px}
+.ti-books li,.ti-books li>a{display:grid;grid-template-columns:92px minmax(0,1fr);gap:20px;align-items:start}
+.ti-books li>a{grid-column:1/-1}
+.ti-books img,.ti-blank{width:92px;height:138px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.ti-blank{display:grid;place-items:center;text-align:center;padding:8px;border:1px solid #6b5f45;background:#191714;color:#d9c28c;font-family:'Fraunces',Georgia,serif;font-size:.62rem;line-height:1.4;overflow:hidden}
+.ti-book strong{display:block;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.32rem;line-height:1.2;color:#fbf4e2}
+.ti-books a:hover strong{text-decoration:underline;text-decoration-color:#d9b566;text-underline-offset:4px}
+.ti-book small{display:block;font-size:.86rem;color:#aab5ac;margin-top:3px}
+.ti-book>span{display:block;margin-top:6px;line-height:1.55;color:#d3d3c6}
+.ti-book em{display:block;font-style:normal;font-size:.84rem;color:#e2c078;margin-top:5px}
+.ti-threads{background:#eee6d5;color:#241f16;padding-block:clamp(56px,7vw,92px)}
+.ti-threads .ti-lead{color:#574c38}
+.ti-thread{display:grid;grid-template-columns:240px minmax(0,1fr) 240px;gap:28px;align-items:center;border-top:1px solid #bda97d;padding:26px 0}
+.ti-thread h3{font-size:1.5rem}
+.ti-thread h3:last-child{text-align:right}
+.ti-thread p{font-family:'Fraunces',Georgia,serif;font-size:1.13rem;line-height:1.55;text-align:center;text-wrap:balance}
+.ti-years{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}
+.ti-years h3{font-size:3.3rem;font-weight:300;color:#e2c078}
+.ti-years p{margin-top:10px;line-height:1.65}
+.ti-onward{background:#1c1914;color:#e9e2d2;padding-block:clamp(56px,7vw,92px)}
+.ti-onward h2{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.08;margin:0;color:inherit}
+.ti-doors{display:grid;grid-template-columns:210px repeat(3,minmax(0,1fr));gap:40px;align-items:start}
+.ti-doors-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ti-from img{width:100%;height:auto;display:block;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.ti-door{display:block}
+.ti-door img,.ti-door .ti-blank{width:120px;height:180px;margin-bottom:18px}
+.ti-door strong{display:block;color:#e2c078;font-weight:400;font-size:.98rem}
+.ti-door b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.36rem;line-height:1.2;margin-top:4px;color:#fbf4e2}
+.ti-door:hover b{text-decoration:underline;text-decoration-color:#d9b566;text-underline-offset:4px}
+.ti-door span span{display:block;margin-top:8px;line-height:1.55;color:#cfc6b2}
+.ti-back{margin-top:36px!important}
+.ti-onward .ti-back a{color:#e2c078}
+.ti p.ti-credit{margin-inline:auto;max-width:none;padding-block:28px;font-size:.88rem;color:#a79c86}
+@media (max-width:1100px){.ti-gates{grid-template-columns:repeat(4,minmax(0,1fr))}.ti-gate{height:400px}.ti-gate:first-child{grid-column:span 2}}
+@media (max-width:800px){
+  .ti-hero{display:block;min-height:0}
+  .ti-hero>img{position:static;display:block;height:300px;object-position:74% 40%}
+  .ti-hero:after{display:none}
+  .ti-hero-in{padding-block:28px 40px}
+  .ti-gates{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ti-gate{height:310px}
+  .ti-gate>span{padding:12px}
+  .ti-gate strong{font-size:1.25rem}
+  .ti-realm{grid-template-columns:minmax(0,1fr)}
+  .ti-realm figure{min-height:300px}
+  .ti-thread{grid-template-columns:minmax(0,1fr);gap:8px}
+  .ti-thread p,.ti-thread h3:last-child{text-align:left}
+  .ti-years{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px}
+  .ti-years h3{font-size:2.6rem}
+  .ti-doors,.ti-doors-3{grid-template-columns:minmax(0,1fr);gap:28px}
+  .ti-from{width:150px}
+  .ti-door{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:start}
+  .ti-door img,.ti-door .ti-blank{width:92px;height:138px;margin:0}
+}
+@media (prefers-reduced-motion:reduce){.ti-gate img{transition:none}.ti-gate:hover img{transform:none}}

@@ -3,7 +3,7 @@ layout: layout.njk
 lang: en
 collectionPage: true
 title: Series and collections
-description: Every AETERNUS series with its lines and subseries, and the cross-series theme Westward.
+description: Every AETERNUS series with its lines and subseries, and the cross-series themes Terra Incognita and Westward.
 permalink: false
 eleventyExcludeFromCollections: true
 ---
@@ -20,6 +20,7 @@ eleventyExcludeFromCollections: true
     <a class="cl-go" href="{{ entry.url }}">Explore the {{ entry.series.name.en }} Series → <span>{{ entry.bookCount }} titles</span></a>
   </article>
 {% endfor %}
+<article class="cl-card cl-theme"><div class="cl-card-head"><p class="cl-nr">Across the series</p><h3><a href="/collections/terra-incognita/">Terra Incognita</a></h3><p class="cl-intro">The world still kept its secrets</p></div><a class="cl-go" href="/collections/terra-incognita/">Begin the journey →</a></article>
 {% for theme in site.collectionThemes %}
   <article class="cl-card cl-theme"><div class="cl-card-head"><p class="cl-nr">Across the series</p><h3><a href="{{ theme.url }}">{{ theme.title }}</a></h3><p class="cl-intro">{{ theme.subtitle }}</p></div><a class="cl-go" href="{{ theme.url }}">Explore {{ theme.title }} →</a></article>
 {% endfor %}
