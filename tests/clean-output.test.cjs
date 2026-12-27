@@ -27,3 +27,12 @@ test('a page left over from an earlier build stops the deployment', () => {
   assert.doesNotThrow(() => assertOnlyThisBuild(out, start));
   fs.rmSync(root, { recursive: true, force: true });
 });
+
+test('each npm script is defined once and prebuild keeps its earlier steps', () => {
+  const text = fs.readFileSync(path.join(__dirname, '..', 'package.json'), 'utf8');
+  const block = text.slice(text.indexOf('"scripts"')).split('}')[0];
+  const names = [...block.matchAll(/^\s+"([^"]+)":/gm)].map(match => match[1]);
+  assert.deepEqual(names.filter((name, index) => names.indexOf(name) !== index), []);
+  const { prebuild } = JSON.parse(text).scripts;
+  for (const step of ['clean-output', 'export-wilderness-register', 'build-library-graph']) assert.ok(prebuild.includes(step), step);
+});
