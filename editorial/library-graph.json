@@ -276,6 +276,34 @@
       }
     },
     {
+      "id": "book:de:mit-fuenf-pfennig-um-die-welt",
+      "type": "book",
+      "label": {
+        "de": "Mit fünf Pfennig um die Welt",
+        "en": "Mit fünf Pfennig um die Welt"
+      },
+      "author": "Paul d’Ivoi und Henri Chabrillat",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-ivoi-lavarede.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/mit-fuenf-pfennig-um-die-welt/",
+        "en": "https://aeternus-verlag.de/buecher/mit-fuenf-pfennig-um-die-welt/"
+      },
+      "summary": {
+        "de": "Ein Testament stellt den Pariser Journalisten Armand Lavarède vor eine sonderbare Aufgabe: Um vier Millionen Francs zu erben, muss er binnen eines Jahres die Erde umrunden und darf dabei nur über fünf Sous verfügen. Sir Edward Murlyton begleitet ihn als wachsamer Zeuge, mit ihm seine Tochter Aurett.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          2.35,
+          48.86
+        ],
+        "region": "europe",
+        "place": "Paris (1891)",
+        "source": "kosmosSelection:lavarede"
+      }
+    },
+    {
       "id": "book:de:die-rough-riders",
       "type": "book",
       "label": {
@@ -3545,6 +3573,25 @@
       }
     },
     {
+      "id": "book:en-paul-d-ivoi-round-the-world-on-fivepence",
+      "type": "book",
+      "label": {
+        "de": "Round the World on Fivepence",
+        "en": "Round the World on Fivepence"
+      },
+      "author": "Paul d’Ivoi and Henri Chabrillat",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-pdi001-en-20261227.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-paul-d-ivoi-round-the-world-on-fivepence/",
+        "en": "https://aeternuspublishing.com/books/en-paul-d-ivoi-round-the-world-on-fivepence/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Under an eccentric cousin’s will, a penniless Parisian must go round the world in a year on five sous, or forfeit four million francs."
+      }
+    },
+    {
       "id": "book:atlas:hawks",
       "type": "book",
       "label": {
@@ -3754,6 +3801,14 @@
       "label": {
         "de": "Jules Verne",
         "en": "Jules Verne"
+      }
+    },
+    {
+      "id": "author:Paul d’Ivoi und Henri Chabrillat",
+      "type": "author",
+      "label": {
+        "de": "Paul d’Ivoi und Henri Chabrillat",
+        "en": "Paul d’Ivoi und Henri Chabrillat"
       }
     },
     {
@@ -4347,6 +4402,14 @@
         "de": "William Aiken Starrett",
         "en": "William Aiken Starrett"
       }
+    },
+    {
+      "id": "author:Paul d’Ivoi and Henri Chabrillat",
+      "type": "author",
+      "label": {
+        "de": "Paul d’Ivoi and Henri Chabrillat",
+        "en": "Paul d’Ivoi and Henri Chabrillat"
+      }
     }
   ],
   "links": [
@@ -4382,6 +4445,11 @@
     },
     {
       "source": "book:de:fuenf-wochen-im-ballon",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:de:mit-fuenf-pfennig-um-die-welt",
       "target": "series:anthrazit",
       "type": "series"
     },
@@ -5116,6 +5184,11 @@
       "type": "series"
     },
     {
+      "source": "book:en-paul-d-ivoi-round-the-world-on-fivepence",
+      "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
       "source": "book:de:scouting-for-boys-uebersetzt",
       "target": "book:de:waldhandwerk",
       "type": "curated",
@@ -5499,6 +5572,11 @@
     {
       "source": "book:de:fuenf-wochen-im-ballon",
       "target": "author:Jules Verne",
+      "type": "author"
+    },
+    {
+      "source": "book:de:mit-fuenf-pfennig-um-die-welt",
+      "target": "author:Paul d’Ivoi und Henri Chabrillat",
       "type": "author"
     },
     {
@@ -6232,6 +6310,11 @@
       "type": "author"
     },
     {
+      "source": "book:en-paul-d-ivoi-round-the-world-on-fivepence",
+      "target": "author:Paul d’Ivoi and Henri Chabrillat",
+      "type": "author"
+    },
+    {
       "source": "book:atlas:hawks",
       "target": "author:Robert Montgomery Bird",
       "type": "author"
@@ -6386,6 +6469,7 @@
     "book:atlas:tarleton": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
     "book:atlas:heidi": "book:de:heidi",
     "book:atlas:verne": "book:de:fuenf-wochen-im-ballon",
+    "book:atlas:lavarede": "book:de:mit-fuenf-pfennig-um-die-welt",
     "book:atlas:bonsels": "book:de:die-biene-maja-und-ihre-abenteuer",
     "book:atlas:kim": "book:de:kim",
     "book:atlas:jungle": "book:de:das-dschungelbuch-illustriert",

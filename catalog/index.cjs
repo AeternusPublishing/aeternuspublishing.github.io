@@ -408,6 +408,10 @@ englishBooks.push(require('./wep001-en-20261221.json'));
 // WAS_001: author world from the editorial profile (sources opened 2026-12-21).
 authorsEn.push(require('./was001-author.cjs'));
 englishBooks.push(require('./was001-en-20261221.json'));
+// PDI_001: author page (QR target) and edition in preparation; no retailer link until observed live.
+const pdi001 = require('./pdi001-en-20261227.json');
+authorsEn.push(pdi001.author);
+englishBooks.push(pdi001.book);
 require('./retail-state.cjs').apply(englishBooks);
 // Every cover-sync-<date>.json applies in date order; later syncs replace earlier covers.
 for (const file of require('fs').readdirSync(__dirname).filter(f => /^cover-sync-\d{8}\.json$/.test(f)).sort()) {

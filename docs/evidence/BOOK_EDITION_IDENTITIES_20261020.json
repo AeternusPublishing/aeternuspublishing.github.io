@@ -136,6 +136,152 @@
   "pages": [
     {
       "site": "de",
+      "id": "mit-fuenf-pfennig-um-die-welt",
+      "url": "/buecher/mit-fuenf-pfennig-um-die-welt/",
+      "title": "Mit fünf Pfennig um die Welt",
+      "language": "de",
+      "primary_isbn13": "9783676056854",
+      "front_url": "/assets/images/cover-ivoi-lavarede-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ivoi-lavarede.webp",
+          "sha256": "be69227b0cc570b180a32e29e5e6c284613e58aad742c247da30c53562b1f3c4"
+        },
+        {
+          "path": "src/assets/images/cover-ivoi-lavarede-fallback.jpg",
+          "sha256": "b609ab00132fdb1fbe4e02e9a12fceccb1ed0e902f03f64ddad8820ba178a8c9"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676056878",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Mit fünf Pfennig um die Welt",
+              "isbn13": "978-3-67605-687-8",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676056854",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Mit fünf Pfennig um die Welt",
+              "isbn13": "978-3-67605-685-4",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676056861",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Mit fünf Pfennig um die Welt",
+              "isbn13": "978-3-67605-686-1",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "275f72b679dd87c7e7a522154ce3518873b7e322da236800b6ae3963656ccf67",
+        "package_evidence": "Front board A_V3 of PDI_001 (not yet released); ISBNs from the ISBN register."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-paul-d-ivoi-round-the-world-on-fivepence",
+      "url": "/books/en-paul-d-ivoi-round-the-world-on-fivepence/",
+      "title": "Round the World on Fivepence",
+      "language": "en",
+      "primary_isbn13": "9783676056885",
+      "front_url": "/assets/images/cover-pdi001-en-20261227.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-pdi001-en-20261227.jpg",
+          "sha256": "8f89f091d5d6faeb53cba501119c73357cdb49d7a6684e760aff391368af9393"
+        },
+        {
+          "path": "src/assets/images/cover-pdi001-en-20261227.webp",
+          "sha256": "600dd5ebf414d8fe47d84c31d4b1ed8e5f1710f50b70b9547e8d46e9ce167e93"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676056885",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Round the World on Fivepence",
+              "isbn13": "978-3-67605-688-5",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676056892",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Round the World on Fivepence",
+              "isbn13": "978-3-67605-689-2",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "isbn13": "9783676056908",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Round the World on Fivepence",
+              "isbn13": "978-3-67605-690-8",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "38bb36d726c02ff50816944dde8665cfd5cff150ca695bee000b58f090ef12fe",
+        "package_evidence": "Front board A_EN_V3 of PDI_001 (not yet released); ISBNs from the ISBN register."
+      }
+    },
+    {
+      "site": "de",
       "id": "kim",
       "url": "/buecher/kim/",
       "language": "de",
