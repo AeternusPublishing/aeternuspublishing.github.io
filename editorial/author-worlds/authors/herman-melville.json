@@ -1,0 +1,752 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "herman-melville",
+  "name": "Herman Melville",
+  "dates": "1819–1891",
+  "depth": "expanded",
+  "editionStatus": "IN_PREPARATION",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "New York City Municipal Archives: Herman Melville’s New York",
+      "url": "https://www.archives.nyc/blog/2024/9/13/herman-melvilles-new-york",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q02",
+      "title": "Raymond Weaver, Herman Melville: Mariner and Mystic (New York, 1921), Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/50461/pg50461.txt",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q03",
+      "title": "Encyclopedia.com: Herman Melville",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/herman-melville",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q04",
+      "title": "National Register of Historic Places: Arrowhead, National Historic Landmark nomination",
+      "url": "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000126_text",
+      "checked": "2026-12-28",
+      "note": "PDF, text extracted"
+    },
+    {
+      "id": "Q05",
+      "title": "National Park Service, New Bedford Whaling National Historical Park: Herman Melville",
+      "url": "https://www.nps.gov/nebe/learn/historyculture/hermanmelville.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q06",
+      "title": "Smithsonian Magazine: The voyage to French Polynesia",
+      "url": "https://www.smithsonianmag.com/arts-culture/voyage-french-polynesia-herman-melville-course-write-moby-dick-180972525/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q07",
+      "title": "Lansingburgh Historical Society: Herman Melville",
+      "url": "https://lansingburghhistoricalsociety.org/herman-melville",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q08",
+      "title": "Berkshire County Historical Society: History of Arrowhead",
+      "url": "https://berkshirehistory.org/history/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q09",
+      "title": "The Life and Works of Herman Melville: Hawthorne and Melville",
+      "url": "https://www.melville.org/hawthrne.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q10",
+      "title": "Melville to Nathaniel Hawthorne, 29 June 1851",
+      "url": "https://www.melville.org/letter5.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q11",
+      "title": "Melville to Nathaniel Hawthorne, November 1851",
+      "url": "https://www.melville.org/letter7.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q12",
+      "title": "Herman Melville, Moby-Dick (New York, 1851), Project Gutenberg",
+      "url": "https://gutenberg.org/cache/epub/15/pg15.txt",
+      "checked": "2026-12-28",
+      "note": "Dedication"
+    },
+    {
+      "id": "Q13",
+      "title": "Melville’s letters on Moby-Dick: quotations",
+      "url": "https://melville.org/hmquotes.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q14",
+      "title": "Melville Electronic Library: Versions of Moby-Dick",
+      "url": "https://melville.electroniclibrary.org/tracking-the-versions-moby-dick",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q15",
+      "title": "The Life and Works of Herman Melville: Moby-Dick",
+      "url": "https://www.melville.org/hmmoby.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q16",
+      "title": "Library of America: October 18, 1851",
+      "url": "https://blog.loa.org/2010/10/october-18-1851-melvilles-moby-dick-is.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q17",
+      "title": "Nantucket Historical Association: Editions of Moby-Dick",
+      "url": "https://nha.org/research/nantucket-history/history-topics/very-like-a-whale-editions-of-moby-dick/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q18",
+      "title": "Owen Chase, Narrative of the wreck of the whaleship Essex (New York, 1821)",
+      "url": "https://mysite.du.edu/~ttyler/ploughboy/1821%20-%20Owen%20Chase%20-%20Essex%20Narrative.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q19",
+      "title": "Poetry Foundation: Herman Melville",
+      "url": "https://www.poetryfoundation.org/poets/herman-melville",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q20",
+      "title": "Columbia Magazine: How scholars rescued the author of Moby-Dick",
+      "url": "https://magazine.columbia.edu/article/how-scholars-rescued-author-moby-dick-waters-oblivion",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q21",
+      "title": "William Faulkner on Moby-Dick (Chicago Tribune, 1927)",
+      "url": "https://thevisionarycompany.net/2022/09/11/william-faulkner-on-moby-dick-1851/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q22",
+      "title": "The Nobel Prize: Bob Dylan, Nobel Lecture",
+      "url": "https://www.nobelprize.org/prizes/literature/2016/dylan/lecture/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "Q23",
+      "title": "Wikimedia Commons: Herman Melville, engraving after Joseph Oriel Eaton (Library of Congress, cph.3c35949)",
+      "url": "https://commons.wikimedia.org/wiki/File:Herman_Melville.jpg",
+      "checked": "2026-12-28",
+      "note": "Portrait source and licence"
+    },
+    {
+      "id": "Q24",
+      "title": "Wikimedia Commons: Joseph Oriel Eaton, portrait of Herman Melville, 1870 (Houghton Library)",
+      "url": "https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg",
+      "checked": "2026-12-28",
+      "note": "Date of the painting"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Herman Melville was born in New York on 1 August 1819, the third of eight children; the family name was then written Melvill.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "His grandfathers Thomas Melvill and Peter Gansevoort served the American Revolution: Melvill at the Boston Tea Party of 1773, Gansevoort as defender of Fort Stanwix in 1777.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "The father’s business failed, the family moved to Albany in 1830, and Allan Melvill died in 1832.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Melville was a bank clerk, a clerk in the family business and a country schoolmaster.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In June 1839 he shipped to Liverpool and returned that autumn.",
+      "sources": [
+        "Q04",
+        "Q07"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He sailed for the Pacific in the whaleship Acushnet on 3 January 1841.",
+      "sources": [
+        "Q05"
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In July 1842 he deserted at Nuku Hiva with Richard Tobias Greene and lived among the Taipi.",
+      "sources": [
+        "Q06",
+        "Q04",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He served in the Australian whaler Lucy Ann from August to September 1842, was briefly imprisoned at Tahiti and escaped.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He signed on the whaler Charles and Henry in November 1842 and was discharged at Lahaina in May 1843.",
+      "sources": [
+        "Q07"
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He joined the frigate United States of the United States Navy on 17 August 1843 and was discharged at Boston on 14 October 1844.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Typee appeared in 1846 and Omoo in 1847; Mardi and Redburn in 1849; White-Jacket in 1850.",
+      "sources": [
+        "Q03",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F12",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He married Elizabeth Knapp Shaw, daughter of Chief Justice Lemuel Shaw of Massachusetts, on 4 August 1847.",
+      "sources": [
+        "Q04",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F13",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He met Nathaniel Hawthorne on 5 August 1850.",
+      "sources": [
+        "Q09"
+      ]
+    },
+    {
+      "id": "F14",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In September 1850 he bought house, barns and 160 acres at Pittsfield and named the farm Arrowhead.",
+      "sources": [
+        "Q08"
+      ]
+    },
+    {
+      "id": "F15",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "On 1 May 1850 he wrote of his whaling book: blubber is blubber.",
+      "sources": [
+        "Q13"
+      ]
+    },
+    {
+      "id": "F16",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "On 29 June 1851 he offered Hawthorne a fin of the Whale.",
+      "sources": [
+        "Q10"
+      ]
+    },
+    {
+      "id": "F17",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In November 1851 he wrote to Hawthorne that he had written a wicked book and felt spotless as the lamb.",
+      "sources": [
+        "Q11"
+      ]
+    },
+    {
+      "id": "F18",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Moby-Dick is dedicated to Nathaniel Hawthorne.",
+      "sources": [
+        "Q12"
+      ]
+    },
+    {
+      "id": "F19",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Owen Chase, first mate of the Essex, published in 1821 the account of the ship sunk by a sperm whale on 20 November 1820.",
+      "sources": [
+        "Q18"
+      ]
+    },
+    {
+      "id": "F20",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "The Whale appeared in three volumes with Richard Bentley in London on 18 October 1851, without the Epilogue; Harper & Brothers published Moby-Dick in New York on 14 November 1851.",
+      "sources": [
+        "Q14",
+        "Q15",
+        "Q16"
+      ]
+    },
+    {
+      "id": "F21",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Harper printed 2,915 copies of the first American edition.",
+      "sources": [
+        "Q17"
+      ]
+    },
+    {
+      "id": "F22",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Moby-Dick sold barely 3,000 copies in Melville’s lifetime.",
+      "sources": [
+        "Q19"
+      ]
+    },
+    {
+      "id": "F23",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Pierre (1852) was a failure; Bartleby appeared in 1853 and Benito Cereno in 1855 in Putnam’s Monthly Magazine; The Confidence-Man (1857) was the last prose work published in his lifetime.",
+      "sources": [
+        "Q03",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F24",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In 1856–57 he travelled to Europe and the Holy Land; in 1863 he sold Arrowhead to his brother Allan and returned to New York.",
+      "sources": [
+        "Q04",
+        "Q08"
+      ]
+    },
+    {
+      "id": "F25",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "From December 1866 to December 1885 he was a district inspector of customs.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F26",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "His son Malcolm died in 1867, his son Stanwix in 1886.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F27",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Battle-Pieces (1866), Clarel (1876), John Marr and Other Sailors (1888) and Timoleon (1891); the last two in twenty-five copies each.",
+      "sources": [
+        "Q19"
+      ]
+    },
+    {
+      "id": "F28",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "The manuscript of Billy Budd is dated 19 April 1891; the book appeared in 1924.",
+      "sources": [
+        "Q03",
+        "Q20"
+      ]
+    },
+    {
+      "id": "F29",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Melville died in New York on 28 September 1891 and is buried in Woodlawn Cemetery in the Bronx.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F30",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Raymond Weaver published Herman Melville: Mariner and Mystic in 1921.",
+      "sources": [
+        "Q20"
+      ]
+    },
+    {
+      "id": "F31",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "William Faulkner said in 1927 of Moby-Dick: “I wish I had written that”.",
+      "sources": [
+        "Q21"
+      ]
+    },
+    {
+      "id": "F32",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Bob Dylan named Moby Dick in his Nobel Lecture among the books that stayed with him.",
+      "sources": [
+        "Q22"
+      ]
+    },
+    {
+      "id": "F33",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Joseph Oriel Eaton painted Melville in 1870.",
+      "sources": [
+        "Q24",
+        "Q23"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRÄNKT",
+      "statement": "Year of the father’s death: the Arrowhead nomination has 1830, the Municipal Archives and Weaver 1832. 1832 used."
+    },
+    {
+      "status": "OFFEN",
+      "statement": "Home port of the Acushnet (New Bedford or Fairhaven): not stated on the page."
+    },
+    {
+      "status": "EINGESCHRÄNKT",
+      "statement": "Contemporary reception of Moby-Dick was divided; no claim of unanimous rejection is made."
+    },
+    {
+      "status": "EINGESCHRÄNKT",
+      "statement": "Library of Congress item page not reachable for automated access (HTTP 403); licence verified on Wikimedia Commons."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical fact."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Er fuhr aus, um Wale zu jagen, und brachte aus der Südsee das größte Meer der amerikanischen Literatur heim.",
+      "intro": "Matrose, Deserteur, Walfänger, Zollinspektor, Dichter: Herman Melville hat das Weltmeer unter den Füßen gehabt, ehe er es in Prosa verwandelte. 1851 erschien „Moby-Dick oder Der Wal“.",
+      "orientation": "Von der Pearl Street in New York zu den Marquesas-Inseln, vom Vorschiff der Walfänger auf den Hof Arrowhead am Fuß der Berkshires und zurück in die Stadt: ein Leben von 1819 bis 1891, in dem sich Ruhm früh einstellte, verging und lange nach dem Tode gewaltig wiederkehrte.",
+      "originHeading": "Herkunft und erste Fahrten",
+      "origin": [
+        "Herman Melville wurde am 1. August 1819 in New York geboren, als drittes von acht Kindern. Die Familie schrieb sich damals noch Melvill. Beide Großväter hatten der amerikanischen Revolution gedient: Major Thomas Melvill war 1773 bei der Boston Tea Party dabei, Peter Gansevoort, der spätere General, hielt 1777 Fort Stanwix gegen die Briten.",
+        "Der Glanz des Hauses hielt nicht vor. Das Geschäft des Vaters Allan Melvill scheiterte, 1830 zog die Familie nach Albany, 1832 starb der Vater. Herman arbeitete in einer Bank, im Geschäft der Familie und als Dorfschullehrer. Im Juni 1839 heuerte er nach Liverpool an.",
+        "Am 3. Januar 1841 lief der Walfänger Acushnet mit ihm in den Pazifik aus. Im Juli 1842 verließ Melville auf Nuku Hiva mit seinem Gefährten Richard Tobias Greene heimlich das Schiff und lebte bei den Taipi. Es folgten der australische Walfänger Lucy Ann, eine kurze Haft auf Tahiti, die Flucht, der Walfänger Charles and Henry bis Lahaina und im August 1843 der Dienst als Matrose auf der Fregatte United States der Kriegsmarine der Vereinigten Staaten. Im Oktober 1844 ging er in Boston an Land, das Gedächtnis voll von Inseln, Stürmen und Männern."
+      ],
+      "careerHeading": "Ruhm, Wal und Stille",
+      "career": [
+        "Die Heimkehr wurde zum Aufbruch des Schriftstellers. „Typee“ (1846) und „Omoo“ (1847) machten ihn bekannt. Am 4. August 1847 heiratete er Elizabeth Knapp Shaw, die Tochter des Obersten Richters von Massachusetts, Lemuel Shaw. Nun drängte Buch auf Buch: 1849 „Mardi“ und „Redburn“, 1850 „White-Jacket“, sein Angriff auf die Prügelstrafe in der Kriegsmarine der Vereinigten Staaten.",
+        "Am 5. August 1850 begegnete er Nathaniel Hawthorne. Im September kaufte er in Pittsfield Haus, Scheunen und 160 Acres Land und nannte den Hof Arrowhead, nach den Fundstücken der Ureinwohner auf den Feldern. Dort, fern vom Salzwasser, wuchs der Wal. „Blubber is blubber“, hatte Melville noch im Mai über den spröden Stoff geschrieben; Speck bleibt Speck. Im Juni 1851 bot er Hawthorne eine Flosse seines Wals zum Kosten an, im November bekannte er ihm: „I have written a wicked book, and feel spotless as the lamb.“",
+        "Auf den Gipfel folgte der Sturz. „Pierre“ (1852) scheiterte bei Kritik und Publikum. In „Putnam’s Monthly Magazine“ erschienen 1853 „Bartleby“ und 1855 „Benito Cereno“; „The Confidence-Man“ war 1857 die letzte Prosa, die er selbst in den Druck gab. Er reiste nach Europa und ins Heilige Land, verkaufte 1863 Arrowhead an seinen Bruder Allan Melville und kehrte nach New York zurück. Von Dezember 1866 bis Ende 1885 versah er dort seinen Dienst als Zollinspektor. Beide Söhne starben vor ihm, Malcolm 1867, Stanwix 1886."
+      ],
+      "literature": [
+        "„Moby-Dick oder Der Wal“ ist die Jagd des Kapitäns Ahab auf den weißen Wal und zugleich ein ganzes Weltbuch: Seemannskunde und Predigt, Walkunde und Tragödie, Shakespeare und die Bibel auf den Planken eines Walfängers. Dahinter steht die wirkliche Katastrophe der Essex, die am 20. November 1820 von einem Pottwal gerammt und versenkt wurde; ihr Erster Steuermann Owen Chase hat sie 1821 beschrieben.",
+        "In London erschien das Werk am 18. Oktober 1851 als „The Whale“ in drei Bänden bei Richard Bentley, ohne den Epilog; am 14. November folgte in New York die Ausgabe von Harper & Brothers, gewidmet Nathaniel Hawthorne. Zu Melvilles Lebzeiten wurden kaum dreitausend Exemplare verkauft.",
+        "Auch der Lyriker verdient sein Recht: die Bürgerkriegsgedichte „Battle-Pieces and Aspects of the War“ (1866), das große Pilgerepos „Clarel“ (1876) und die späten Bände „John Marr and Other Sailors“ (1888) und „Timoleon“ (1891), je in nur fünfundzwanzig Exemplaren gedruckt."
+      ],
+      "legacy": "Unter dem Manuskript von „Billy Budd“ steht der 19. April 1891. Am 28. September desselben Jahres starb Herman Melville in New York; er ruht auf dem Woodlawn Cemetery in der Bronx. 1921 legte Raymond Weaver die große Biografie vor, 1924 erschien „Billy Budd“, und 1927 sagte William Faulkner von „Moby-Dick“, dies sei das Buch, das er gern geschrieben hätte. Der fast Vergessene war zurück, und er ist geblieben: Noch Bob Dylan nannte den Roman in seiner Nobelvorlesung unter den Büchern, die ihn seit der Schulzeit begleiten.",
+      "bridge": "AETERNUS bereitet „Moby-Dick oder Der Wal“ als deutsche Ausgabe vor. Das Buch ist noch nicht erschienen.",
+      "description": "Herman Melville (1819–1891): Walfänger, Matrose der Kriegsmarine der Vereinigten Staaten und Verfasser von „Moby-Dick oder Der Wal“. Leben, Werk und Nachruhm.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33"
+      ]
+    },
+    "en": {
+      "tagline": "He went to sea after whales and came home with the widest ocean in American letters.",
+      "intro": "Sailor, deserter, whaleman, inspector of customs and poet: Herman Melville had the Pacific under his feet before he turned it into prose. In 1851 came Moby-Dick; or, The Whale.",
+      "orientation": "From Pearl Street in New York to the Marquesas, from the forecastle of a whaler to the farm called Arrowhead under the Berkshire hills, and back to the city: a life from 1819 to 1891 in which fame came early, ebbed away, and returned in full flood long after death.",
+      "originHeading": "Origins and first voyages",
+      "origin": [
+        "Herman Melville was born in New York on 1 August 1819, the third of eight children; the family then wrote its name Melvill. Both grandfathers had served the American Revolution. Major Thomas Melvill was at the Boston Tea Party of 1773, and Peter Gansevoort, later a general, held Fort Stanwix against the British in 1777.",
+        "The fortune of the house did not last. Allan Melvill’s business failed, the family removed to Albany in 1830, and in 1832 the father died. The boy worked as a bank clerk, in the family business and as a country schoolmaster. In June 1839 he shipped for Liverpool.",
+        "On 3 January 1841 the whaleship Acushnet carried him out towards the Pacific. In July 1842, at Nuku Hiva, Melville and his shipmate Richard Tobias Greene slipped away from her and lived among the Taipi. There followed the Australian whaler Lucy Ann, a short imprisonment at Tahiti and escape, the whaler Charles and Henry as far as Lahaina, and from August 1843 service before the mast in the frigate United States of the United States Navy. In October 1844 he stepped ashore at Boston with a memory crowded with islands, gales and men."
+      ],
+      "careerHeading": "Fame, the Whale and silence",
+      "career": [
+        "Coming home was the setting out of a writer. Typee (1846) and Omoo (1847) made his name. On 4 August 1847 he married Elizabeth Knapp Shaw, daughter of Lemuel Shaw, Chief Justice of Massachusetts. Book now pressed upon book: Mardi and Redburn in 1849, and in 1850 White-Jacket, his assault upon flogging in the United States Navy.",
+        "On 5 August 1850 he met Nathaniel Hawthorne. In September he bought the house, barns and 160 acres at Pittsfield that he named Arrowhead, after the native artifacts found in its fields. There, far from salt water, the Whale grew. “Blubber is blubber you know,” he had written in May of his stubborn material. In June 1851 he offered Hawthorne a fin of the Whale by way of a specimen mouthful; in November he confessed to him: “I have written a wicked book, and feel spotless as the lamb.”",
+        "After the summit came the fall. Pierre (1852) failed with critics and buyers. Putnam’s Monthly Magazine printed Bartleby in 1853 and Benito Cereno in 1855, and The Confidence-Man of 1857 was the last prose he saw into print. He travelled to Europe and the Holy Land, sold Arrowhead to his brother Allan Melville in 1863 and went back to New York. From December 1866 to the end of 1885 he served there as an inspector of customs. Both sons died before him, Malcolm in 1867 and Stanwix in 1886."
+      ],
+      "literature": [
+        "Moby-Dick is Captain Ahab’s pursuit of the white whale and a whole world in one book: seamanship and sermon, natural history and tragedy, Shakespeare and the Bible on the deck of a whaler. Behind it stands a true disaster, the ship Essex, stove and sunk by a sperm whale on 20 November 1820 and described in 1821 by her first mate, Owen Chase.",
+        "Richard Bentley published it in London on 18 October 1851, in three volumes, as The Whale, without the Epilogue. Harper & Brothers followed in New York on 14 November, with the dedication to Nathaniel Hawthorne. In Melville’s lifetime it sold barely three thousand copies.",
+        "The poet claims his due as well: Battle-Pieces and Aspects of the War (1866), the great pilgrim poem Clarel (1876), and the late volumes John Marr and Other Sailors (1888) and Timoleon (1891), each printed in only twenty-five copies."
+      ],
+      "legacy": "The manuscript of Billy Budd is dated 19 April 1891. On 28 September of that year Herman Melville died in New York; he rests in Woodlawn Cemetery in the Bronx. Raymond Weaver’s biography appeared in 1921, Billy Budd in 1924, and in 1927 William Faulkner said of Moby-Dick, “I wish I had written that”. The all but forgotten author had returned, and he has stayed: Bob Dylan named the novel in his Nobel Lecture among the books that had stuck with him since his school days.",
+      "bridge": "AETERNUS is preparing an edition of Moby-Dick; or, The Whale. The book has not yet been published.",
+      "description": "Herman Melville (1819–1891): whaleman, sailor of the United States Navy and author of Moby-Dick; or, The Whale. Life, work and posthumous fame.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33"
+      ]
+    }
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-melville-eaton.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herman_Melville.jpg",
+    "caption": {
+      "de": "Herman Melville. Stich nach dem Gemälde von Joseph Oriel Eaton, 1870. Library of Congress, gemeinfrei.",
+      "en": "Herman Melville. Engraving after the painting by Joseph Oriel Eaton, 1870. Library of Congress, public domain."
+    },
+    "rights": "Public domain (Wikimedia Commons, PD-Art; Library of Congress: no known restrictions on publication). Painting by Joseph Oriel Eaton (died 1875); engraver unknown.",
+    "provenance": "https://commons.wikimedia.org/wiki/File:Herman_Melville.jpg (Library of Congress, cph.3c35949), retrieved 2026-12-26, licence checked 2026-12-28; original 3520 x 4618 px, SHA-256 28a9a527e7e41d26a8dc43b2b9421c665991745c8d340f69b1f007eaf4873c0f.",
+    "processing": "Scaled to 900 x 1181 px and encoded as WebP; no crop, no restoration. SHA-256 3e719c3e3b59ec8c4eba64c67ec00647e84e5d6922275c5cf3e69405f9b49594."
+  },
+  "timeline": [
+    [
+      "1819",
+      "Born in New York on 1 August.",
+      "Geboren am 1. August in New York."
+    ],
+    [
+      "1830",
+      "The family removes to Albany.",
+      "Die Familie zieht nach Albany."
+    ],
+    [
+      "1839",
+      "First voyage, to Liverpool.",
+      "Erste Seereise, nach Liverpool."
+    ],
+    [
+      "1841",
+      "Sails for the Pacific in the whaleship Acushnet.",
+      "Fährt mit dem Walfänger Acushnet in den Pazifik."
+    ],
+    [
+      "1842",
+      "Leaves the ship at Nuku Hiva; Tahiti.",
+      "Verlässt das Schiff auf Nuku Hiva; Tahiti."
+    ],
+    [
+      "1843",
+      "Joins the frigate United States.",
+      "Tritt in den Dienst auf der Fregatte United States."
+    ],
+    [
+      "1846",
+      "Typee appears.",
+      "„Typee“ erscheint."
+    ],
+    [
+      "1847",
+      "Marries Elizabeth Knapp Shaw.",
+      "Heirat mit Elizabeth Knapp Shaw."
+    ],
+    [
+      "1850",
+      "Meets Nathaniel Hawthorne; buys Arrowhead.",
+      "Begegnung mit Nathaniel Hawthorne; Kauf von Arrowhead."
+    ],
+    [
+      "1851",
+      "The Whale in London, Moby-Dick in New York.",
+      "„The Whale“ in London, „Moby-Dick“ in New York."
+    ],
+    [
+      "1863",
+      "Returns to New York.",
+      "Rückkehr nach New York."
+    ],
+    [
+      "1866",
+      "Inspector of customs; Battle-Pieces.",
+      "Zollinspektor; „Battle-Pieces“."
+    ],
+    [
+      "1876",
+      "Clarel appears.",
+      "„Clarel“ erscheint."
+    ],
+    [
+      "1891",
+      "Dies in New York on 28 September.",
+      "Tod in New York am 28. September."
+    ],
+    [
+      "1924",
+      "Billy Budd is published.",
+      "„Billy Budd“ erscheint."
+    ]
+  ],
+  "places": [
+    {
+      "en": [
+        "New York",
+        "Born here in 1819; here he served in the customs and died in 1891."
+      ],
+      "de": [
+        "New York",
+        "Hier 1819 geboren, hier im Zolldienst und 1891 gestorben."
+      ]
+    },
+    {
+      "en": [
+        "Nuku Hiva, Marquesas Islands",
+        "The valley of the Taipi, source of Typee."
+      ],
+      "de": [
+        "Nuku Hiva, Marquesas-Inseln",
+        "Das Tal der Taipi, die Quelle von „Typee“."
+      ]
+    },
+    {
+      "en": [
+        "Arrowhead, Pittsfield, Massachusetts",
+        "The farm on which Moby-Dick was finished."
+      ],
+      "de": [
+        "Arrowhead, Pittsfield, Massachusetts",
+        "Der Hof, auf dem „Moby-Dick“ vollendet wurde."
+      ]
+    }
+  ]
+}
