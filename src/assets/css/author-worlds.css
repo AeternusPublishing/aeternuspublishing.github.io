@@ -109,9 +109,28 @@
 .jubilee-works .kicker { color: #e8c172; }
 .jubilee-works h2 { font-family: var(--font-heading, Georgia, serif); font-size: clamp(1.9rem, 4.5vw, 3rem); color: #fff6e0; margin: .3rem 0 1rem; }
 .jubilee-works .jubilee-intro { max-width: 60ch; line-height: 1.75; }
-.jubilee-works ul { list-style: none; padding: 0; margin: 2.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.2rem; }
+.jubilee-works ul { list-style: none; padding: 0; margin: 2.2rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
 .jubilee-works li { display: flex; flex-direction: column; border: 1px solid rgba(226,184,95,.45); padding: 1.5rem; background: rgba(255,240,205,.04); }
 .jubilee-works .jubilee-year { color: #e8c172; font-size: .85rem; letter-spacing: .14em; }
 .jubilee-works h3 { font-family: var(--font-heading, Georgia, serif); font-size: 1.35rem; margin: .4rem 0 .6rem; color: #fff6e0; }
 .jubilee-works li p { line-height: 1.7; margin: 0 0 1.2rem; }
 .jubilee-works .jubilee-status { margin-top: auto; align-self: flex-start; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: #e8c172; border-top: 1px solid rgba(226,184,95,.6); padding-top: .5rem; }
+
+.jubilee-story { max-width: 52rem; padding-block: clamp(2.5rem, 6vw, 4.5rem) 1rem; text-align: center; }
+.jubilee-story h2 { font-family: var(--font-heading, Georgia, serif); font-size: clamp(2rem, 4.6vw, 3.1rem); margin: .4rem 0 1.6rem; }
+.author-page .jubilee-story p:not(.kicker) { font-size: 1.14rem; line-height: 1.9; text-align: left; }
+.jubilee-lead { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; margin-top: 2.4rem; padding: clamp(1.2rem, 3.5vw, 2.6rem); border: 1px solid rgba(226,184,95,.75); background: rgba(255,240,205,.06); }
+.jubilee-lead img { width: 100%; height: auto; box-shadow: 0 1.4rem 3rem rgba(0,0,0,.55); }
+.jubilee-works .jubilee-lead h3 { font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.12; }
+.jubilee-works .jubilee-lead p { font-size: 1.12rem; line-height: 1.85; }
+.jubilee-lead > div { display: flex; flex-direction: column; }
+.jubilee-works .jubilee-heidi { background: rgba(226,184,95,.14); }
+.jubilee-works .jubilee-heidi a { color: #f2cf85; margin-bottom: 1.2rem; }
+.author-page .author-world-hero[data-author-world="johanna-spyri"] { grid-template-columns: minmax(0, 1fr) minmax(0, 34rem); }
+.author-world-hero[data-author-world="johanna-spyri"] .author-portrait-mat { aspect-ratio: auto; padding: .6rem; }
+.author-world-hero[data-author-world="johanna-spyri"] .author-portrait-mat img { width: 100%; height: auto; max-width: none; }
+@media (max-width: 60rem) { .jubilee-works ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .author-page .author-world-hero[data-author-world="johanna-spyri"] { grid-template-columns: 1fr; } }
+@media (max-width: 40rem) { .jubilee-works ul, .jubilee-lead { grid-template-columns: 1fr; } }
+.author-page .jubilee-story p:not(.kicker) + p { margin-top: 1.2rem; }
+.jubilee-story .kicker { text-align: center; }
+@media (max-width: 60rem) { .author-page .author-world-hero[data-author-world="johanna-spyri"] .author-portrait { width: 100%; max-width: 34rem; justify-self: stretch; } .author-world-hero[data-author-world="johanna-spyri"] .author-portrait-mat { width: 100%; } }

@@ -207,43 +207,64 @@
         "title": "200 Jahre Johanna Spyri",
         "lede": "Am 12. Juni 1827 wurde in Hirzel, hoch über dem Zürichsee, die Frau geboren, die der Welt Heidi schenkte. Zum zweihundertsten Geburtstag holt AETERNUS zurück, was hinter dem einen großen Namen verblasst ist.",
         "image": "/assets/images/spyri-jubilaeum-hirzel.webp",
-        "imageNote": "Stimmungsbild, künstlich erzeugt: Höhen über dem Zürichsee. Keine historische Aufnahme.",
         "lostKicker": "Zum Jubiläum",
         "lostTitle": "Die vergessenen Werke",
-        "lostIntro": "Spyri hat weit mehr erzählt als die Geschichte vom Alpenkind. Diese Bücher bringt der Verlag zum Jubiläum wieder heraus.",
+        "lostIntro": "Spyri hat weit mehr erzählt als die Geschichte vom Alpenkind. Zum Jubiläum bringt der Verlag diese Bücher wieder heraus, als erstes „Cornelli wird erzogen“.",
         "status": "In Vorbereitung",
         "lost": [
           {
-            "title": "Cornelli wird erzogen",
-            "year": "1890",
-            "text": "Ein Mädchen von zehn Jahren, an dem die Erwachsenen herumerziehen."
-          },
-          {
             "title": "Gritlis Kinder",
-            "year": "",
-            "text": "Erzählung für Kinder und für solche, die Kinder liebhaben."
+            "year": "1883–1884",
+            "text": "Junisonne über einem Landhaus am Rhein: Ein blasses, krankes Mädchen sieht durch das geschlossene Fenster in den Garten und möchte nur hinaus. Anderswo trauert man um Gritli, das jung gestorben ist und kleine Kinder zurückgelassen hat. Wohin sie gekommen sind, erzählen zwei Bände."
           },
           {
             "title": "Heimatlos",
-            "year": "",
-            "text": "Erzählungen für junge Leser."
+            "year": "1878",
+            "text": "In Sils-Maria im Engadin wächst der kleine Rico auf, dem sein italienischer Vater mit Liedern, Mundharmonika und einmal mit einer Geige die Musik öffnet. In der zweiten Geschichte steht das blasse Wiseli frierend am Schlittenhang, bis ein Junge ihm seinen Schlitten gibt. Zwei Kinder, die ihren Platz erst finden müssen."
           },
           {
             "title": "Schloss Wildenstein",
             "year": "1892",
-            "text": "Aus den späten Jahren der Erzählerin."
+            "text": "Seit bald zwanzig Jahren steht das alte Schloss verlassen auf der Höhe, und im Tal spricht man von einem Geist, der durch die Föhren heult. Kurt will beweisen, dass es ihn nicht gibt, notfalls mit einem Spottlied und der halben Schule. Seine Schwester Mea weiß: Die Mutter will davon nichts hören."
           },
           {
             "title": "Kurze Geschichten",
             "year": "1882",
-            "text": "Die kleine Form, für junge Leser."
+            "text": "Fünf Erzählungen in einem Band, darunter „Rosenresli“, „Der Toni vom Kandergrund“, „Beim Weiden-Joseph“ und „In sicherer Hut“. Wer Johanna Spyri an einem Abend kennenlernen will, fängt hier an."
           },
           {
             "title": "Ein Blatt auf Vrony’s Grab",
             "year": "1871",
-            "text": "Der Anfang: ihre erste Erzählung, in Bremen ohne ihren Namen erschienen."
+            "text": "Hier beginnt alles: die erste Erzählung, in Bremen erschienen, ohne den Namen der Verfasserin. Mit über vierzig Jahren trat Johanna Spyri damit hervor. Neun Jahre später erschien „Heidi“."
           }
-        ]
+        ],
+        "story": {
+          "kicker": "Zum zweihundertsten Geburtstag",
+          "title": "Von Hirzel in die Welt",
+          "paragraphs": [
+            "Hirzel, 1827. Auf der Höhe über dem Zürichsee wird einem Landarzt und einer Dichterin eine Tochter geboren: Johanna Louise Heusser. Sie lernt in Zürich Sprachen und Musik, in Yverdon Französisch, und kehrt zurück, um die jüngeren Schwestern zu unterrichten.",
+            "1852 heiratet sie den Juristen Johann Bernhard Spyri und zieht nach Zürich. Die ersten Jahre in der Stadt sind dunkel vor Schwermut. Das ändert sich erst, als ihr Mann 1868 Stadtschreiber wird und die Familie ins Stadthaus zieht.",
+            "Und dann, mit über vierzig Jahren, beginnt sie zu erzählen. 1871 erscheint in Bremen „Ein Blatt auf Vrony’s Grab“, ohne ihren Namen. Im Sommer 1879 schreibt sie den ersten Teil von „Heidi“; 1880 und 1881 liegen beide Bände bei Friedrich Andreas Perthes in Gotha vor, und ein Mädchen von der Alm geht um die Welt.",
+            "Hinter diesem einen Namen ist vieles verschwunden. Sechzehn Bände umfasst allein die Reihe ihrer Geschichten für Kinder und auch für Solche, welche die Kinder lieb haben. Darin stehen Erzählungen von einem Knaben im Engadin, von einem kranken Mädchen am Rhein, von einem verlassenen Schloss und von einem wilden Kind am rauschenden Illerbach. Zum Jubiläum sollen sie wieder gelesen werden."
+          ]
+        },
+        "lead": {
+          "title": "Cornelli wird erzogen",
+          "year": "1890",
+          "cover": "/assets/images/cover-cornelli-spyri.webp",
+          "paragraphs": [
+            "Am rauschenden Illerbach jagt ein Mädchen mit hochroten Wangen und fliegenden Haaren gegen den Frühlingswind und singt, dass alle Vögel in Aufruhr geraten.",
+            "Cornelli wächst ohne Mutter auf. Als der Vater eine Verwandte und ein Fräulein ins Haus holt, soll das wilde Kind Manieren lernen. Bald erkennt der alte Mathis es kaum wieder: Still sitzt es auf der Bank unter dem Haselnussbaum."
+          ]
+        },
+        "heidi": {
+          "title": "Heidi",
+          "year": "1880–1881",
+          "text": "Und das Mädchen, das alle kennen: Beide Teile liegen bei AETERNUS ungekürzt in einem Band vor, mit Frontispiz und siebzehn Bildtafeln.",
+          "url": "/buecher/heidi/",
+          "link": "Zu Heidi →",
+          "status": "Jetzt erhältlich"
+        }
       }
     },
     "en": {
