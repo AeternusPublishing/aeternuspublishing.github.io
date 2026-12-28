@@ -2180,7 +2180,22 @@ module.exports.push({
       "modal": {
         "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-664-9 · Hardcover ISBN 978-3-67605-665-6 · E-Book ISBN 978-3-67605-667-0",
         "summary": "Ein altes Buch, ein rätselhafter Fund, eine Spur nach Island: Professor Lidenbrock, sein Neffe Axel und der Führer Hans steigen durch einen erloschenen Vulkan in die Tiefe.",
-        "sample": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, acht Stichen von Édouard Riou, Vorwort, Nachwort, Reisetafel und Glossar.",
+        "sample": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, neun Stichen von Édouard Riou, Vorwort, Nachwort, Reisetafel und Glossar.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    },
+    {
+      "cover": {
+        "img": "cover-verne-zwanzigtausend"
+      },
+      "meta": "Zwanzigtausend Meilen unter dem Meer · 1869–1870 · 686 Seiten",
+      "title": "Zwanzigtausend Meilen unter dem Meer",
+      "subtitle": "",
+      "modal": {
+        "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-703-5 · Hardcover ISBN 978-3-67605-704-2 · E-Book ISBN 978-3-67605-706-6",
+        "summary": "Ein Dampfer mit einer Wunde im Rumpf, ein leuchtendes Wesen auf den Weltmeeren: Professor Aronnax, Conseil und Ned Land geraten an Bord der Nautilus, zu Kapitän Nemo.",
+        "sample": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, neun Stichen der illustrierten Ausgabe von 1871, Vorwort, Nachwort, Reisetafel und Glossar.",
         "amazon": "/",
         "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
       }
