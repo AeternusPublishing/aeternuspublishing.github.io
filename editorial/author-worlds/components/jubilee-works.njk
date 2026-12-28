@@ -1,0 +1,10 @@
+<section class="jubilee-works" id="vergessene-werke" aria-labelledby="lost-title">
+  <div class="shell">
+    <p class="kicker">{{ world.jubilee.lostKicker }}</p>
+    <h2 id="lost-title">{{ world.jubilee.lostTitle }}</h2>
+    <p class="jubilee-intro">{{ world.jubilee.lostIntro }}</p>
+    <ul>{% for w in world.jubilee.lost %}
+      <li>{% if w.year %}<span class="jubilee-year">{{ w.year }}</span>{% endif %}<h3>{{ w.title }}</h3><p>{{ w.text }}</p><span class="jubilee-status">{{ world.jubilee.status }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>

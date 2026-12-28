@@ -174,10 +174,13 @@
       "intro": "Spyris Bergwelt ist ein Ort der Zugehörigkeit, aber auch der Trennung. Ihre Geschichten gewinnen ihre Bewegung aus dem Abstand zwischen dem Platz, den Erwachsene einem Kind geben, und dem Ort, an dem es leben kann.",
       "orientation": "Die beiden Heidi-Bände gehören zu einem größeren Werk für Kinder und Erwachsene. Religiöse Zuversicht und genaue Kenntnis seelischer Bedrängnis durchziehen diese Erzählungen.",
       "origin": [
-        "1827 in Hirzel geboren, wuchs Spyri in einem religiös geprägten Elternhaus auf. Später lebte sie in Zürich."
+        "Johanna Louise Heusser wurde am 12. Juni 1827 in Hirzel geboren, auf der Höhe über dem Zürichsee. Ihr Vater Johann Jakob Heusser war Landarzt, ihre Mutter Meta Heusser-Schweizer eine pietistische Dichterin.",
+        "1843 und 1844 lernte sie in Zürich im Haus einer Tante Sprachen und Musik, danach mehr als ein Jahr in Yverdon. Zurück in Hirzel unterrichtete sie ihre jüngeren Schwestern."
       ],
       "career": [
-        "1871 erschien ihre erste Erzählung. Die Heidi-Bände von 1880 und 1881 machten einen Teil ihres Werks international bekannt."
+        "1852 heiratete sie den Juristen Johann Bernhard Spyri und zog nach Zürich. Die ersten Jahre in der Stadt waren von Schwermut überschattet. 1868 wurde ihr Mann Stadtschreiber, die Familie zog ins Stadthaus. Zum Kreis ihrer Freunde gehörte die Familie Conrad Ferdinand Meyers.",
+        "Erst mit über vierzig Jahren trat sie als Erzählerin hervor, ermutigt von Cornelius Rudolf Vietor in Bremen: 1871 erschien Ein Blatt auf Vrony’s Grab. 1880 und 1881 folgten die beiden Teile von Heidi.",
+        "1884 verlor sie den Sohn und den Ehemann. Sie schrieb weiter, unter anderem Cornelli wird erzogen (1890) und Schloss Wildenstein (1892), und starb am 7. Juli 1901 in Zürich."
       ],
       "literature": [
         "Die Geschichten führen zwischen Berg und Stadt, Geborgenheit und Fremde. Der Wechsel des Ortes verändert die Möglichkeiten der Figuren und die Beziehungen, von denen sie abhängig sind."
@@ -198,7 +201,50 @@
         "F10",
         "F11",
         "F12"
-      ]
+      ],
+      "jubilee": {
+        "years": "1827–2027",
+        "title": "200 Jahre Johanna Spyri",
+        "lede": "Am 12. Juni 1827 wurde in Hirzel, hoch über dem Zürichsee, die Frau geboren, die der Welt Heidi schenkte. Zum zweihundertsten Geburtstag holt AETERNUS zurück, was hinter dem einen großen Namen verblasst ist.",
+        "image": "/assets/images/spyri-jubilaeum-hirzel.webp",
+        "imageNote": "Stimmungsbild, künstlich erzeugt: Höhen über dem Zürichsee. Keine historische Aufnahme.",
+        "lostKicker": "Zum Jubiläum",
+        "lostTitle": "Die vergessenen Werke",
+        "lostIntro": "Spyri hat weit mehr erzählt als die Geschichte vom Alpenkind. Diese Bücher bringt der Verlag zum Jubiläum wieder heraus.",
+        "status": "In Vorbereitung",
+        "lost": [
+          {
+            "title": "Cornelli wird erzogen",
+            "year": "1890",
+            "text": "Ein Mädchen von zehn Jahren, an dem die Erwachsenen herumerziehen."
+          },
+          {
+            "title": "Gritlis Kinder",
+            "year": "",
+            "text": "Erzählung für Kinder und für solche, die Kinder liebhaben."
+          },
+          {
+            "title": "Heimatlos",
+            "year": "",
+            "text": "Erzählungen für junge Leser."
+          },
+          {
+            "title": "Schloss Wildenstein",
+            "year": "1892",
+            "text": "Aus den späten Jahren der Erzählerin."
+          },
+          {
+            "title": "Kurze Geschichten",
+            "year": "1882",
+            "text": "Die kleine Form, für junge Leser."
+          },
+          {
+            "title": "Ein Blatt auf Vrony’s Grab",
+            "year": "1871",
+            "text": "Der Anfang: ihre erste Erzählung, in Bremen ohne ihren Namen erschienen."
+          }
+        ]
+      }
     },
     "en": {
       "tagline": "She had the doctor’s knowledge of what people suffer, and the poet’s certainty that they are not alone in it.",
@@ -275,67 +321,67 @@
     [
       "1827",
       "Born at Hirzel, Canton of Zurich, 12 June",
-      null
+      "Geboren am 12. Juni in Hirzel, Kanton Zürich"
     ],
     [
       "1843–1844",
       "Languages and music in Zurich, in the house of an aunt",
-      null
+      "Sprachen und Musik in Zürich, im Haus einer Tante"
     ],
     [
       "1844–1845",
       "More than a year of French at Yverdon",
-      null
+      "Mehr als ein Jahr Französisch in Yverdon"
     ],
     [
       "1845–1852",
       "At Hirzel; teaches her younger sisters",
-      null
+      "Zurück in Hirzel; unterrichtet die jüngeren Schwestern"
     ],
     [
       "1852",
       "Marries Johann Bernhard Spyri, lawyer, at Wollishofen",
-      null
+      "Heirat mit dem Juristen Johann Bernhard Spyri in Wollishofen"
     ],
     [
       "1855",
       "Birth of her son Bernhard Diethelm",
-      null
+      "Geburt des Sohnes Bernhard Diethelm"
     ],
     [
       "1868",
       "Her husband becomes town clerk of Zurich; the family moves to the Stadthaus",
-      null
+      "Der Ehemann wird Stadtschreiber von Zürich; die Familie zieht ins Stadthaus"
     ],
     [
       "1871",
       "First story published, unsigned",
-      null
+      "Erste Erzählung, ohne ihren Namen: Ein Blatt auf Vrony’s Grab"
     ],
     [
       "1875–1892",
       "Member of the supervisory board of the Höhere Töchterschule, Zurich",
-      null
+      "Mitglied der Aufsichtskommission der Höheren Töchterschule Zürich"
     ],
     [
       "1879",
       "Writes the first part of Heidi in the summer",
-      null
+      "Im Sommer entsteht der erste Teil von Heidi"
     ],
     [
       "1880–1881",
       "The two parts of Heidi published at Gotha by Friedrich Andreas Perthes",
-      null
+      "Beide Teile von Heidi erscheinen bei Friedrich Andreas Perthes in Gotha"
     ],
     [
       "1884",
       "Deaths of her son and her husband",
-      null
+      "Tod des Sohnes und des Ehemannes"
     ],
     [
       "1901",
       "Dies in Zurich, 7 July; buried in the Sihlfeld cemetery",
-      null
+      "Gestorben am 7. Juli in Zürich; Grab auf dem Friedhof Sihlfeld"
     ]
   ],
   "places": [

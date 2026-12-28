@@ -13,6 +13,7 @@
 </div></header>
 {% if a.preview %}<p class="author-preview-note">{{ a.previewBanner or a.previewStatus or labels.preview }}</p>{% endif %}
 <main id="main" class="author-page">
+{% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-hero.njk" %}{% endif %}
 {% if world %}{% include "editorial/author-worlds/components/hero.njk" %}{% else %}<section class="shell author-hero{% if not a.portrait.file %} no-portrait{% endif %}">
   <div><p class="kicker">{{ a.eyebrow | striptags }}</p><h1>{{ a.name }}</h1><p>{{ a.dates | safe }}</p><p class="detail-subtitle">{{ a.tagline }}</p><p>{{ a.intro | safe }}</p></div>
   {% set portrait = a.portrait.file | authorImage(a.portrait.modern) %}
@@ -52,6 +53,7 @@
   {% endif %}
   </div>{% endif %}
 </section>
+{% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-works.njk" %}{% endif %}
 {% if world %}{% include "editorial/author-worlds/components/content.njk" %}{% else %}{% if a.blocks.length or a.bioLede %}<section class="shell international-section author-biography" id="{{ labels.bioId }}" aria-labelledby="bio-title">
   <div><p class="kicker">{{ labels.context }}</p><h2 id="bio-title">{{ labels.about }} {{ a.name }}</h2></div>
   <div class="biography-copy">
