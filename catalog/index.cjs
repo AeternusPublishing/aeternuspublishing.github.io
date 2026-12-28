@@ -423,6 +423,10 @@ englishBooks.push(require('./was001-en-20261221.json'));
 const pdi001 = require('./pdi001-en-20261227.json');
 authorsEn.push(pdi001.author);
 englishBooks.push(pdi001.book);
+// GMD_001 to GMD_003: author page (QR target) and three editions in preparation; no ISBN, cover or retailer link shown.
+const gmd = require('./gmd-en-20261228.json');
+authorsEn.push(gmd.author);
+englishBooks.push(...gmd.books.map(book => ({ ...book, seriesName: amberRef.seriesName, seriesColor: amberRef.seriesColor })));
 require('./retail-state.cjs').apply(englishBooks);
 // Every cover-sync-<date>.json applies in date order; later syncs replace earlier covers.
 for (const file of require('fs').readdirSync(__dirname).filter(f => /^cover-sync-\d{8}\.json$/.test(f)).sort()) {

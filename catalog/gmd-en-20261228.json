@@ -1,0 +1,186 @@
+{
+  "author": {
+    "slug": "george-macdonald",
+    "name": "George MacDonald",
+    "dates": "1824–1905",
+    "eyebrow": "AMBER SERIES · AETERNUS",
+    "tagline": "The Minister’s Second Congregation",
+    "intro": "There is a small entry in a friend’s diary which tells us something of the place the MacDonalds already held in the history of books for children. The friend had lent them a story in manuscript. On 9 May 1863 he recorded that Mrs MacDonald had conveyed the family’s wish to see it published. The diarist was Charles Lutwidge Dodgson, better known as Lewis Carroll. The story was Alice.",
+    "metaDescription": "MacDonald was born on 10 December 1824 at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald.",
+    "portrait": {
+      "modern": false
+    },
+    "brandOnly": true,
+    "books": []
+  },
+  "books": [
+    {
+      "id": "en-george-macdonald-the-princess-and-the-goblin",
+      "work_id": "GMD_001",
+      "language": "en",
+      "title": "The Princess and the Goblin",
+      "subtitle": "",
+      "author": "george-macdonald",
+      "authorName": "George MacDonald",
+      "contributors": [],
+      "series": "bernstein",
+      "series_number": null,
+      "original_title": null,
+      "original_publication_year": null,
+      "isbn": {
+        "paperback": null,
+        "hardcover": null,
+        "ebook": null
+      },
+      "formats": {},
+      "description": {
+        "short": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own.",
+        "long": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own."
+      },
+      "publisherDescriptionHTML": "<p>A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own.</p><p>Princess Irene has a wonderful piece of news for her nurse. There is somebody living at the top of the house. She is a queen, she keeps pigeons, and she knows all about Irene. Lootie is quite sure the princess has been dreaming.</p><p>Down in the mine, young Curdie Peterson has made a discovery of his own. A few more strokes of his pickaxe will bring him into the home of a family of goblins. If he can get through the wall without being heard, he may learn what their king has in store for the people who live up in the sunlight.</p>",
+      "cover": null,
+      "publication_date": null,
+      "pricing": {},
+      "availability": "COMING_SOON",
+      "cardStatus": "In preparation",
+      "forthcoming_label": "In preparation",
+      "links": {
+        "shop": null,
+        "amazon": null,
+        "ingram": null
+      },
+      "distribution_status": {
+        "own_shop": "NOT_CONFIGURED",
+        "amazon": "UNKNOWN",
+        "ingram": "UNKNOWN",
+        "other": {}
+      },
+      "commerce": {
+        "shopify_product_id": null,
+        "shopify_handle": null
+      },
+      "url": "/books/en-george-macdonald-the-princess-and-the-goblin/",
+      "authorUrl": "/authors/george-macdonald/",
+      "brandOnly": true,
+      "legacy": {
+        "modal": {
+          "metadata": "AMBER SERIES · AETERNUS"
+        }
+      },
+      "retailer_formats": [],
+      "provenance": "GMD_001: approved paratext, verbatim or shortened by whole sentences; no cover, no ISBN shown; not released."
+    },
+    {
+      "id": "en-george-macdonald-the-princess-and-curdie",
+      "work_id": "GMD_002",
+      "language": "en",
+      "title": "The Princess and Curdie",
+      "subtitle": "",
+      "author": "george-macdonald",
+      "authorName": "George MacDonald",
+      "contributors": [],
+      "series": "bernstein",
+      "series_number": null,
+      "original_title": null,
+      "original_publication_year": null,
+      "isbn": {
+        "paperback": null,
+        "hardcover": null,
+        "ebook": null
+      },
+      "formats": {},
+      "description": {
+        "short": "A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness.",
+        "long": "A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness."
+      },
+      "publisherDescriptionHTML": "<p>A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness.</p><p>Curdie has a very good opinion of Lina. He knows something about her that nobody passing them on the road could possibly guess.</p><p>In this sequel to The Princess and the Goblin, George MacDonald brings two old friends together in a time of danger. The secret life of a royal household, a company of improbable allies and a magnificent city poised above a divided river give the story a landscape of its own. Readers who grew up with the first book will find that the questions have grown up with them.</p>",
+      "cover": null,
+      "publication_date": null,
+      "pricing": {},
+      "availability": "COMING_SOON",
+      "cardStatus": "In preparation",
+      "forthcoming_label": "In preparation",
+      "links": {
+        "shop": null,
+        "amazon": null,
+        "ingram": null
+      },
+      "distribution_status": {
+        "own_shop": "NOT_CONFIGURED",
+        "amazon": "UNKNOWN",
+        "ingram": "UNKNOWN",
+        "other": {}
+      },
+      "commerce": {
+        "shopify_product_id": null,
+        "shopify_handle": null
+      },
+      "url": "/books/en-george-macdonald-the-princess-and-curdie/",
+      "authorUrl": "/authors/george-macdonald/",
+      "brandOnly": true,
+      "legacy": {
+        "modal": {
+          "metadata": "AMBER SERIES · AETERNUS"
+        }
+      },
+      "retailer_formats": [],
+      "provenance": "GMD_002: approved paratext, verbatim or shortened by whole sentences; no cover, no ISBN shown; not released."
+    },
+    {
+      "id": "en-george-macdonald-at-the-back-of-the-north-wind",
+      "work_id": "GMD_003",
+      "language": "en",
+      "title": "At the Back of the North Wind",
+      "subtitle": "",
+      "author": "george-macdonald",
+      "authorName": "George MacDonald",
+      "contributors": [],
+      "series": "bernstein",
+      "series_number": null,
+      "original_title": null,
+      "original_publication_year": null,
+      "isbn": {
+        "paperback": null,
+        "hardcover": null,
+        "ebook": null
+      },
+      "formats": {},
+      "description": {
+        "short": "The AETERNUS edition is in preparation.",
+        "long": "The AETERNUS edition is in preparation."
+      },
+      "publisherDescriptionHTML": "<p>The AETERNUS edition is in preparation.</p>",
+      "cover": null,
+      "publication_date": null,
+      "pricing": {},
+      "availability": "COMING_SOON",
+      "cardStatus": "In preparation",
+      "forthcoming_label": "In preparation",
+      "links": {
+        "shop": null,
+        "amazon": null,
+        "ingram": null
+      },
+      "distribution_status": {
+        "own_shop": "NOT_CONFIGURED",
+        "amazon": "UNKNOWN",
+        "ingram": "UNKNOWN",
+        "other": {}
+      },
+      "commerce": {
+        "shopify_product_id": null,
+        "shopify_handle": null
+      },
+      "url": "/books/en-george-macdonald-at-the-back-of-the-north-wind/",
+      "authorUrl": "/authors/george-macdonald/",
+      "brandOnly": true,
+      "legacy": {
+        "modal": {
+          "metadata": "AMBER SERIES · AETERNUS"
+        }
+      },
+      "retailer_formats": [],
+      "provenance": "GMD_003: approved paratext, verbatim or shortened by whole sentences; no cover, no ISBN shown; not released."
+    }
+  ]
+}

@@ -135,6 +135,51 @@
   },
   "pages": [
     {
+      "site": "en",
+      "id": "en-george-macdonald-the-princess-and-the-goblin",
+      "url": "/books/en-george-macdonald-the-princess-and-the-goblin/",
+      "title": "The Princess and the Goblin",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": null,
+      "assets": [],
+      "formats": [],
+      "binding": {
+        "date": "20261228",
+        "reason": "GMD_001 announced as in preparation: typographic cover, no ISBN, no retailer link. Signed CLAUDE_K2."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-george-macdonald-the-princess-and-curdie",
+      "url": "/books/en-george-macdonald-the-princess-and-curdie/",
+      "title": "The Princess and Curdie",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": null,
+      "assets": [],
+      "formats": [],
+      "binding": {
+        "date": "20261228",
+        "reason": "GMD_002 announced as in preparation: typographic cover, no ISBN, no retailer link. Signed CLAUDE_K2."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-george-macdonald-at-the-back-of-the-north-wind",
+      "url": "/books/en-george-macdonald-at-the-back-of-the-north-wind/",
+      "title": "At the Back of the North Wind",
+      "language": "en",
+      "primary_isbn13": null,
+      "front_url": null,
+      "assets": [],
+      "formats": [],
+      "binding": {
+        "date": "20261228",
+        "reason": "GMD_003 announced as in preparation: typographic cover, no ISBN, no retailer link. Signed CLAUDE_K2."
+      }
+    },
+    {
       "site": "de",
       "id": "mit-fuenf-pfennig-um-die-welt",
       "url": "/buecher/mit-fuenf-pfennig-um-die-welt/",

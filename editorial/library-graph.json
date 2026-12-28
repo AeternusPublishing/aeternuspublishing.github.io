@@ -3592,6 +3592,63 @@
       }
     },
     {
+      "id": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "type": "book",
+      "label": {
+        "de": "The Princess and the Goblin",
+        "en": "The Princess and the Goblin"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": null,
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-the-goblin/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-the-goblin/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own."
+      }
+    },
+    {
+      "id": "book:en-george-macdonald-the-princess-and-curdie",
+      "type": "book",
+      "label": {
+        "de": "The Princess and Curdie",
+        "en": "The Princess and Curdie"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": null,
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-curdie/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-curdie/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness."
+      }
+    },
+    {
+      "id": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "type": "book",
+      "label": {
+        "de": "At the Back of the North Wind",
+        "en": "At the Back of the North Wind"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": null,
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-at-the-back-of-the-north-wind/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-at-the-back-of-the-north-wind/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The AETERNUS edition is in preparation."
+      }
+    },
+    {
       "id": "book:atlas:hawks",
       "type": "book",
       "label": {
@@ -4410,6 +4467,14 @@
         "de": "Paul d’Ivoi and Henri Chabrillat",
         "en": "Paul d’Ivoi and Henri Chabrillat"
       }
+    },
+    {
+      "id": "author:George MacDonald",
+      "type": "author",
+      "label": {
+        "de": "George MacDonald",
+        "en": "George MacDonald"
+      }
     }
   ],
   "links": [
@@ -5186,6 +5251,21 @@
     {
       "source": "book:en-paul-d-ivoi-round-the-world-on-fivepence",
       "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-curdie",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "target": "series:bernstein",
       "type": "series"
     },
     {
@@ -6312,6 +6392,21 @@
     {
       "source": "book:en-paul-d-ivoi-round-the-world-on-fivepence",
       "target": "author:Paul d’Ivoi and Henri Chabrillat",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-curdie",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "target": "author:George MacDonald",
       "type": "author"
     },
     {

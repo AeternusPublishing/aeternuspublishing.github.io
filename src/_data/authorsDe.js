@@ -2259,3 +2259,25 @@ module.exports.push({
     }
   ]
 });
+
+// GMD_001 bis GMD_003: Ziel des gedruckten Kurzwegs /qr/macdonald/. Buchkarten erst mit fertigen Umschlaegen (Kosmos verlangt Cover und Ort).
+module.exports.push({
+  "slug": "george-macdonald",
+  "name": "George MacDonald",
+  "monogram": "GM",
+  "dates": "1824–1905",
+  "seriesClass": "",
+  "preview": false,
+  "schema": {
+    "birthDate": "1824-12-10",
+    "deathDate": "1905-09-18",
+    "description": "Schottischer Dichter."
+  },
+  "eyebrow": "Bernstein · Märchen",
+  "tagline": "Was der Prediger den Steinen ablauschte",
+  "intro": "Am 9. Mai 1863 vermerkte ein Mann in seinem Tagebuch den Bescheid, den ihm eine Familie über eine Geschichte gegeben hatte. Er hatte ihr das Manuskript zu lesen geliehen. Nun ließ ihm Louisa MacDonald ausrichten, die Familie wünsche, dass die Geschichte veröffentlicht werde. Der Mann hieß Charles Lutwidge Dodgson. Die Leser kennen ihn als Lewis Carroll, das kleine Mädchen seiner Geschichte als Alice.",
+  "metaDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+  "ogDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+  "worksIntro": "In Vorbereitung bei AETERNUS: „Die Prinzessin und die Kobolde“, „Die Prinzessin und Curdie“ und „Hinter dem Nordwind“.",
+  "books": []
+});
