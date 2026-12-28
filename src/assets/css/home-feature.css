@@ -14,6 +14,7 @@
 .home-hero-de img{opacity:.5}
 .home-hero-de h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:1.02;max-width:14ch}
 .home-hero-de p{font-size:clamp(1.05rem,1.6vw,1.3rem);max-width:44ch;line-height:1.5;margin:0 0 1.6rem}
+.home-feature-img-terra{object-position:62% 40%}
 .home-feature-img-empire{object-position:50% 55%}
 .home-more{margin-top:1.2rem}
 .home-portraits{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:22px;list-style:none;margin:0;padding:0}

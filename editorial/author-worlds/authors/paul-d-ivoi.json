@@ -1,0 +1,473 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "paul-d-ivoi",
+  "name": "Paul d’Ivoi",
+  "dates": "1856–1915",
+  "depth": "compact",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "Bibliothèque nationale de France · Normsatz Paul d’Ivoi",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb119083358",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q02",
+      "title": "Bibliothèque nationale de France · Normsatz Charles Deleutre",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb10476262v",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q03",
+      "title": "Roger Musnik, „Paul d’Ivoi (1856-1915)“, Gallica, 2022",
+      "url": "https://gallica.bnf.fr/accueil/fr/html/paul-divoi-1856-1915",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q04",
+      "title": "The Encyclopedia of Science Fiction · D’Ivoi, Paul",
+      "url": "https://sf-encyclopedia.com/entry/divoi_paul",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q05",
+      "title": "Institut national d’histoire de l’art (AGORHA) · Henri Chabrillat",
+      "url": "https://agorha.inha.fr/ark:/54721/15877c08-8c90-4aa6-9e9c-502af6a5baa1",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q06",
+      "title": "Les Archives du spectacle · Henri Chabrillat",
+      "url": "https://lesarchivesduspectacle.net/p/137561-Henri-Chabrillat",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q07",
+      "title": "IMSLP · Chabrillat, Henri",
+      "url": "https://imslp.org/wiki/Category:Chabrillat,_Henri",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q08",
+      "title": "Bibliothèque nationale de France · Les Cinq Sous de Lavarède, Jouvet, 1894",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb302153437",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q09",
+      "title": "Bibliothèque nationale de France · Werksatz „Voyages excentriques“",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb17931324c",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q10",
+      "title": "Bibliothèque nationale de France · Theaterdruck, Combet, 1902",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb30317162m",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q11",
+      "title": "Bibliothèque nationale de France · Verfilmung 1927",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb14660832t",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q12",
+      "title": "Bibliothèque nationale de France · Verfilmung 1939",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb146606688",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q13",
+      "title": "Bibliothèque nationale de France · Hörspiel, France Culture, 1981",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb40898208z",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    },
+    {
+      "id": "Q14",
+      "title": "Bibliothèque nationale de France · Lucien Métivet",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb11915786r",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis PDI_001"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Bürgerlicher Name: Paul Charles Philippe Éric Deleutre; Pseudonyme Paul d’Ivoi und Paul Éric.",
+      "sources": [
+        "Q01",
+        "Q04"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "EINGESCHRAENKT",
+      "kind": "historical-fact",
+      "statement": "Geboren im Oktober 1856 in Paris (die Quellen nennen den 25. oder den 28. Oktober).",
+      "sources": [
+        "Q01",
+        "Q03",
+        "Q04"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Gestorben am 6. September 1915 in Paris.",
+      "sources": [
+        "Q01",
+        "Q04"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Drei Generationen schrieben als Paul d’Ivoi: Édouard Deleutre, Charles Deleutre und Paul Deleutre.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Lycée de Versailles, Rechtsstudium, Licencié en droit.",
+      "sources": [
+        "Q01",
+        "Q03"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Journalist für Paris-Journal, Le Figaro und Le Globe; Mitarbeit am Journal des voyages.",
+      "sources": [
+        "Q01",
+        "Q03"
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Vaudeville „Jeu de dame“ (1881) und „Le Mari de ma femme“ (1887).",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Nach Darstellung der Bibliothèque nationale de France reiste d’Ivoi kaum und arbeitete mit Reiseführern, Karten, Atlanten und Reiseberichten.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1883 verheiratet, eine Tochter; 1913 Aufnahme in die Ehrenlegion.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Henri Chabrillat, geboren am 28. Dezember 1841 in Marseille, gestorben am 15. Januar 1893 in Courbevoie; Journalist, Librettist, Bühnenautor, Theaterdirektor.",
+      "sources": [
+        "Q05",
+        "Q06",
+        "Q07"
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Chabrillat leitete 1878 bis 1882 das Théâtre de l’Ambigu-Comique; Libretti „Mazeppa“ (1872) und „La Belle Bourbonnaise“ (1874).",
+      "sources": [
+        "Q06",
+        "Q07"
+      ]
+    },
+    {
+      "id": "F12",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Chabrillat war mit d’Ivoi befreundet und Mitunterzeichner des Feuilletons im Petit Journal (1893).",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F13",
+      "status": "EINGESCHRAENKT",
+      "kind": "historical-fact",
+      "statement": "Art und Umfang von Chabrillats Anteil sind nicht dokumentiert; nach Einschätzung der Bibliothèque nationale de France scheint der Text ganz von d’Ivoi zu stammen.",
+      "sources": [
+        "Q03",
+        "Q08"
+      ]
+    },
+    {
+      "id": "F14",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Erste Buchausgabe: Paris, Jouvet, 1894, mit Zeichnungen von Lucien Métivet.",
+      "sources": [
+        "Q08",
+        "Q14"
+      ]
+    },
+    {
+      "id": "F15",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Die „Voyages excentriques“ umfassen 21 Abenteuerromane ab 1894.",
+      "sources": [
+        "Q09",
+        "Q04"
+      ]
+    },
+    {
+      "id": "F16",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Bühnenfassung: Uraufführung am 7. Februar 1902 am Théâtre du Châtelet, vier Akte und 21 Bilder.",
+      "sources": [
+        "Q10"
+      ]
+    },
+    {
+      "id": "F17",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Verfilmungen 1927 (Regie Maurice Champreux) und 1939 (Regie Maurice Cammage, mit Fernandel und Josette Day).",
+      "sources": [
+        "Q11",
+        "Q12"
+      ]
+    },
+    {
+      "id": "F18",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Hörspiel in 25 Folgen, France Culture, ab 13. April 1981.",
+      "sources": [
+        "Q13"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Geburtstag",
+      "decision": "25. oder 28. Oktober 1856; die Seite nennt nur Oktober 1856."
+    },
+    {
+      "status": "OFFEN",
+      "claim": "Anteil Henri Chabrillats am Roman",
+      "decision": "Als nicht dokumentiert benannt; Einschätzung der Bibliothèque nationale de France ausdrücklich zugeschrieben."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical quotation."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Fünf Sous in der Tasche und einmal um die Erde.",
+      "intro": "Paul d’Ivoi, mit bürgerlichem Namen Paul Charles Philippe Éric Deleutre, schickte 1893 im „Petit Journal“ einen Pariser Journalisten auf eine Weltreise, für die er nur fünf Sous besitzen durfte. Der Roman trägt auch den Namen Henri Chabrillats. Mit ihm begann d’Ivois Reihe der „Voyages excentriques“.",
+      "orientation": "Jurist, Zeitungsmann, Theaterautor und zuletzt der Verfasser von Abenteuerromanen: D’Ivois Weg führt durch die Pariser Redaktionen. Die fernen Länder seiner Bücher erschloss er sich vor allem am Schreibtisch.",
+      "origin": [
+        "Paul Charles Philippe Éric Deleutre wurde im Oktober 1856 in Paris geboren. Den Namen Paul d’Ivoi hatten vor ihm schon sein Großvater Édouard Deleutre und sein Vater Charles Deleutre als Schriftsteller geführt; der Enkel übernahm ihn in dritter Generation.",
+        "Er besuchte das Lycée de Versailles, studierte Rechtswissenschaften und erwarb den Grad eines Licencié en droit. Zum Beruf wurde ihm jedoch die Feder."
+      ],
+      "career": [
+        "In den siebziger Jahren begann er für die Pariser Blätter „Paris-Journal“ und „Le Figaro“ zu schreiben, beim „Globe“ war er Literaturkritiker. Später gehörte er neben Louis Boussenard zu den prägenden Mitarbeitern des „Journal des voyages“. Für die Bühne entstanden das Vaudeville „Jeu de dame“ (1881) und „Le Mari de ma femme“ (1887).",
+        "Seit 1883 war er verheiratet und Vater einer Tochter. 1913 wurde er in die Ehrenlegion aufgenommen. Er starb am 6. September 1915 in Paris.",
+        "Sein Mitverfasser Henri Chabrillat, am 28. Dezember 1841 in Marseille geboren, war Journalist, Librettist, Bühnenautor und Theaterdirektor. Von 1878 bis 1882 leitete er das Théâtre de l’Ambigu-Comique in Paris. Er starb am 15. Januar 1893 in Courbevoie und erlebte den Erfolg des Romans nicht mehr."
+      ],
+      "literature": [
+        "„Les Cinq Sous de Lavarède“ erschien 1893 als Fortsetzungsroman und 1894 als Buch bei Jouvet in Paris, mit Zeichnungen von Lucien Marie François Métivet. Armand Lavarède soll ein Vermögen von vier Millionen Francs erben, wenn er binnen eines Jahres die Erde umrundet und dabei über nicht mehr als fünf Sous verfügt. Sir Edward Murlyton begleitet ihn als Zeuge, mit ihm seine Tochter Aurett.",
+        "Beide Verfassernamen stehen auf dem Titelblatt, und Chabrillat hatte als Freund d’Ivois auch das Feuilleton mitunterzeichnet. Wie groß sein Anteil war, ist nicht dokumentiert. Nach Einschätzung der Bibliothèque nationale de France scheint der Text ganz von d’Ivoi zu stammen.",
+        "Aus dem Erfolg erwuchsen die „Voyages excentriques“, eine Reihe von 21 Abenteuerromanen. 1902 kam der Stoff als großes Ausstattungsstück in vier Akten und 21 Bildern auf die Bühne des Théâtre du Châtelet, 1927 und 1939 wurde er verfilmt, 1939 mit Fernandel."
+      ],
+      "legacy": "Ein Held ohne Geld muss erfinden, was andere bezahlen. Aus dieser einen Bedingung gewinnt der Roman Tempo, Komik und immer neue Auswege.",
+      "bridge": "Die AETERNUS-Ausgabe in der Anthrazit-Reihe folgt der ersten Buchausgabe von 1894, ungekürzt und neu übersetzt. Sie ist in Vorbereitung.",
+      "description": "Paul d’Ivoi (1856–1915) und sein Roman „Mit fünf Pfennig um die Welt“, verfasst unter seinem und Henri Chabrillats Namen: Leben, Werk und Ausgabe bei AETERNUS.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ]
+    },
+    "en": {
+      "tagline": "Once round the earth with five sous in his pocket.",
+      "intro": "Paul d’Ivoi was born Paul Charles Philippe Éric Deleutre. In 1893, in the columns of the Petit Journal, he sent a Parisian journalist round the world on condition that he should have no more than five sous at his disposal. Henri Chabrillat’s name stands beside his on the novel, which opened d’Ivoi’s series of Voyages excentriques.",
+      "orientation": "A law graduate who chose the newspapers, d’Ivoi came to the adventure novel by way of journalism and the stage. The distant countries of his books he explored chiefly at his writing table.",
+      "origin": [
+        "Paul Charles Philippe Éric Deleutre was born in Paris in October 1856. He was the third of his family to write as Paul d’Ivoi: his grandfather Édouard Deleutre and his father Charles Deleutre had used the name before him.",
+        "He was educated at the Lycée de Versailles and took a law degree, the licence en droit. His living, however, he made with his pen."
+      ],
+      "career": [
+        "In the 1870s he began to write for two Paris newspapers, the Paris-Journal and Le Figaro, and he served Le Globe as its literary critic. Later, with Louis Boussenard, he was among the leading contributors to the Journal des voyages. For the theatre he wrote the vaudeville Jeu de dame (1881) and Le Mari de ma femme (1887).",
+        "He married in 1883 and had a daughter. In 1913 he was admitted to the Legion of Honour. He died in Paris on 6 September 1915.",
+        "His co-author, Henri Chabrillat, born at Marseilles on 28 December 1841, was a journalist, librettist, playwright and theatre director, in charge of the Théâtre de l’Ambigu-Comique in Paris from 1878 to 1882. He died at Courbevoie on 15 January 1893 and did not live to see the novel succeed."
+      ],
+      "literature": [
+        "Les Cinq Sous de Lavarède ran as a serial in 1893 and was published as a book by Jouvet of Paris in 1894, with drawings by Lucien Marie François Métivet. Armand Lavarède stands to inherit four million francs if he goes round the globe within a year on five sous. Sir Edward Murlyton accompanies him as witness, and so does Sir Edward’s daughter Aurett.",
+        "Both names appear on the title page, and Chabrillat, a friend of d’Ivoi, had signed the serial with him. How large a share he had in the writing is not documented. In the judgement of the Bibliothèque nationale de France the text appears to be wholly d’Ivoi’s.",
+        "The success led to the Voyages excentriques, a series of twenty-one adventure novels. In 1902 the story reached the stage of the Théâtre du Châtelet as a spectacle in four acts and twenty-one tableaux; it was filmed in 1927 and again in 1939, the second time with Fernandel."
+      ],
+      "legacy": "A hero without money must invent what others pay for. From that single condition the novel draws its pace, its comedy and its unending ways out.",
+      "bridge": "The AETERNUS edition, Round the World on Fivepence, is translated afresh and unabridged from the first book edition of 1894. It is in preparation.",
+      "description": "Paul d’Ivoi (1856–1915) and Round the World on Fivepence, the novel published under his name and Henri Chabrillat’s: life, work and the AETERNUS edition.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ]
+    }
+  },
+  "image": {
+    "status": "not-available",
+    "reason": "No reliably identified, rights-cleared portrait of Paul Deleutre (born 1856) has been found. The Disdéri and Gallica portraits filed as Paul d’Ivoi show his father Charles Deleutre; the small Commons file has no documented origin."
+  },
+  "timeline": [
+    [
+      "1856",
+      "Born in Paris",
+      "Geburt in Paris"
+    ],
+    [
+      "1881",
+      "The vaudeville Jeu de dame",
+      "Vaudeville „Jeu de dame“"
+    ],
+    [
+      "1883",
+      "Marriage",
+      "Heirat"
+    ],
+    [
+      "1893",
+      "Les Cinq Sous de Lavarède serialised in the Petit Journal",
+      "„Les Cinq Sous de Lavarède“ als Feuilleton im „Petit Journal“"
+    ],
+    [
+      "1894",
+      "First book edition; the Voyages excentriques begin",
+      "Erste Buchausgabe; Beginn der „Voyages excentriques“"
+    ],
+    [
+      "1902",
+      "Stage version at the Théâtre du Châtelet",
+      "Bühnenfassung am Théâtre du Châtelet"
+    ],
+    [
+      "1913",
+      "Admitted to the Legion of Honour",
+      "Aufnahme in die Ehrenlegion"
+    ],
+    [
+      "1915",
+      "Dies in Paris",
+      "Tod in Paris"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Paris",
+        "Geburtsstadt, Ort der Redaktionen und Theater, für die er schrieb, und Ort seines Todes."
+      ],
+      "en": [
+        "Paris",
+        "His birthplace, the city of the newspapers and theatres he wrote for, and the place of his death."
+      ]
+    },
+    {
+      "de": [
+        "Versailles",
+        "Hier besuchte er das Lycée de Versailles."
+      ],
+      "en": [
+        "Versailles",
+        "Where he attended the Lycée de Versailles."
+      ]
+    }
+  ]
+}

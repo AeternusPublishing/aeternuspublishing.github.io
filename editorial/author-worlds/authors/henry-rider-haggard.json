@@ -30,6 +30,20 @@
       "url": "https://www.nationalarchives.gov.uk/accessions/2000/00returns/00ac153.htm",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
+    },
+    {
+      "id": "LEHIGH1885",
+      "title": "Lehigh University Libraries · King Solomon’s Mines, Cassell & Company, 1885",
+      "url": "https://exhibits.lib.lehigh.edu/exhibits/show/imaginary-places/item/4297",
+      "checked": "2026-12-27",
+      "note": "Digitised 1885 copy with folding map; rights statement NoC-US"
+    },
+    {
+      "id": "WELLS",
+      "title": "Colin Wells · King Solomon’s Mines, in World Literature and Its Times (Encyclopedia.com)",
+      "url": "https://www.encyclopedia.com/arts/culture-magazines/king-solomons-mines",
+      "checked": "2026-12-27",
+      "note": "Publication September 1885 and poster slogan"
     }
   ],
   "facts": [
@@ -64,6 +78,16 @@
         "SOCIETY",
         "BIB",
         "NORFOLK"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "The 1885 Cassell edition carries a folding facsimile of the fictional Silvestra map; London posters advertised the novel as the most amazing story ever written.",
+      "sources": [
+        "LEHIGH1885",
+        "WELLS"
       ]
     }
   ],
@@ -105,7 +129,8 @@
       "claimRefs": [
         "F01",
         "F02",
-        "F03"
+        "F03",
+        "F04"
       ]
     },
     "de": {
@@ -127,7 +152,8 @@
       "claimRefs": [
         "F01",
         "F02",
-        "F03"
+        "F03",
+        "F04"
       ]
     }
   },
@@ -201,5 +227,17 @@
   "rank": {
     "en": "Sir Henry Rider Haggard · novelist and writer on rural affairs",
     "de": "Sir Henry Rider Haggard · Romancier und Schriftsteller des ländlichen Lebens"
-  }
+  },
+  "gallery": [
+    {
+      "file": "/assets/images/haggard-king-solomons-mines-map-1885.webp",
+      "width": 641,
+      "height": 961,
+      "source": "https://exhibits.lib.lehigh.edu/exhibits/show/imaginary-places/item/4297",
+      "caption": {
+        "de": "Die Karte zu King Solomon’s Mines: das ausklappbare Faksimile in der Ausgabe von Henry Rider Haggards Roman bei Cassell & Company, London 1885. Im Roman hat der Portugiese Dom José da Silvestra sie 1590 mit seinem eigenen Blut auf ein Stück Leinen gezeichnet; heute, so versichert die gedruckte Bildzeile, gehört sie Allan Quatermain, Esquire. Londoner Werbeplakate versprachen den Lesern „the most amazing story ever written“, die erstaunlichste Geschichte, die je geschrieben wurde.",
+        "en": "The map to King Solomon’s Mines: the folding facsimile in Cassell & Company’s edition of Henry Rider Haggard’s novel, London, 1885. In the story, the Portuguese Dom José da Silvestra drew it in 1590, in his own blood, upon a fragment of linen; it is now, the printed caption assures us, in the possession of Allan Quatermain, Esquire. London advertising posters promised readers “the most amazing story ever written”."
+      }
+    }
+  ]
 }

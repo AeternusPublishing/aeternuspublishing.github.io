@@ -26,7 +26,7 @@ const authors = slugs.map(slug => {
     slug, name, url: `/autoren/${slug}/`,
     dates: world?.dates || (authorsDe.find(a => a.slug === slug) || {}).dates || '',
     portrait: world?.portrait?.file || '',
-    monogram: (parts[0]?.[0] || '') + (parts.length > 1 ? parts[parts.length - 1][0] : ''),
+    monogram: ((parts[0]?.[0] || '') + (parts.length > 1 ? parts[parts.length - 1][0] : '')).toUpperCase(),
     series, germanEditions: de.length, englishEditions: en.length
   };
 });
