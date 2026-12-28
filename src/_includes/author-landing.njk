@@ -13,12 +13,14 @@
 </div></header>
 {% if a.preview %}<p class="author-preview-note">{{ a.previewBanner or a.previewStatus or labels.preview }}</p>{% endif %}
 <main id="main" class="author-page">
+{% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-hero.njk" %}{% endif %}
 {% if world %}{% include "editorial/author-worlds/components/hero.njk" %}{% else %}<section class="shell author-hero{% if not a.portrait.file %} no-portrait{% endif %}">
   <div><p class="kicker">{{ a.eyebrow | striptags }}</p><h1>{{ a.name }}</h1><p>{{ a.dates | safe }}</p><p class="detail-subtitle">{{ a.tagline }}</p><p>{{ a.intro | safe }}</p></div>
   {% set portrait = a.portrait.file | authorImage(a.portrait.modern) %}
   {% if portrait %}<figure><img src="{{ portrait }}" alt="{{ a.portrait.alt or a.name }}" width="250" height="310"></figure>{% endif %}
 </section>{% endif %}
 {% if a.germanNote and authorLocale == "de" %}<section class="shell international-section" aria-labelledby="german-title"><div class="section-heading"><h2 id="german-title">Deutsche Ausgabe</h2></div><p>{{ a.germanNote }}</p></section>{% endif %}
+{% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-story.njk" %}{% endif %}
 <section class="shell international-section" id="{{ labels.worksId }}" aria-labelledby="works-title">
   <div class="section-heading"><h2 id="works-title">{% if world and authorLocale == 'en' and not worldEnglishBooks.length %}German-language editions{% else %}{{ "Englischsprachige Ausgaben" if authorLocale == 'de' and a.editionLanguage == 'en' else labels.editions }}{% endif %}</h2></div>
   {% if world.bridge %}<p class="world-book-bridge">{{ world.bridge }}</p>{% endif %}
@@ -52,6 +54,7 @@
   {% endif %}
   </div>{% endif %}
 </section>
+{% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-works.njk" %}{% endif %}
 {% if world %}{% include "editorial/author-worlds/components/content.njk" %}{% else %}{% if a.blocks.length or a.bioLede %}<section class="shell international-section author-biography" id="{{ labels.bioId }}" aria-labelledby="bio-title">
   <div><p class="kicker">{{ labels.context }}</p><h2 id="bio-title">{{ labels.about }} {{ a.name }}</h2></div>
   <div class="biography-copy">
