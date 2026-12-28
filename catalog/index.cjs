@@ -387,6 +387,17 @@ for (const [slug, announcedTitle, announcedLine, announcedCover] of [
     brandOnly: true, books: [], portrait: {modern: false}, editorialDraft: false,
     announcedTitle, announcedLine, announcedCover});
 }
+// HVI_001: draft author page for the printed QR code; two volumes, title and covers only.
+{
+  const world = require('../editorial/author-worlds/authors/henry-villard.json');
+  const en = world.locales.en;
+  authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
+    intro: en.intro, metaDescription: en.description, eyebrow: 'AETERNUS',
+    brandOnly: true, books: [], portrait: {modern: false}, editorialDraft: false,
+    announcedTitle: 'Memoirs', announcedVolumes: [
+      {title: 'Memoirs, Volume I: 1835–1862', line: 'The emigrant, the correspondent, Lincoln and the war · first published in Boston and New York, 1904', cover: '/assets/images/cover-hvi001-i-en-20261228.webp'},
+      {title: 'Memoirs, Volume II: 1863–1900', line: 'Charleston, Chattanooga and the railroads of the Northwest · first published in Boston and New York, 1904', cover: '/assets/images/cover-hvi001-ii-en-20261228.webp'}]});
+}
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
 

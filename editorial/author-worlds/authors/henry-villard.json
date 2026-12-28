@@ -1,0 +1,198 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "henry-villard",
+  "name": "Henry Villard",
+  "dates": "1835–1900",
+  "depth": "compact",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "Memoirs of Henry Villard (Boston and New York: Houghton, Mifflin and Company, 1904)",
+      "url": "https://archive.org/details/memoirsofhenryvi01vill",
+      "checked": "2026-12-28",
+      "note": "Faktenbasis des Buches"
+    },
+    {
+      "id": "Q02",
+      "title": "The Oregon Encyclopedia: Henry Villard (1835–1900)",
+      "url": "https://oregonencyclopedia.org/articles/villard_henry_1835_1900_/",
+      "checked": "2026-12-28",
+      "note": "Aussenbeleg des Buches"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Henry Villard was born at Speyer in Rhenish Bavaria on 10 April 1835 and died at Thorwood, Dobbs Ferry, New York, on 12 November 1900.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He landed at New York on 18 October 1853.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He was introduced to Abraham Lincoln at Freeport in 1858 and reported on the President-elect from Springfield from November 1860.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He was elected president of the Northern Pacific Railroad in 1881; the line was joined in Montana in September 1883.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "He was president of the Edison General Electric Company, organized in April 1889, until the summer of 1892.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "His Memoirs appeared in two volumes at Boston and New York in 1904.",
+      "sources": [
+        "Q01"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical fact."
+  },
+  "locales": {
+    "en": {
+      "tagline": "An empty purse, an unknown tongue, and a continent waiting to be crossed.",
+      "intro": "He came from the Palatinate at eighteen, without English and without a friend. He talked with Lincoln in an empty freight-car, brought the news of Fredericksburg to the White House, and drove a railroad through to the Pacific. Henry Villard lived the American century at full scale.",
+      "orientation": "Speyer, New York, Springfield, the battlefields of the Union, the forests of Oregon, the summit of Wall Street: one life runs through them all, and it began on the Rhine.",
+      "origin": [
+        "Ferdinand Heinrich Gustav Hilgard was born at Speyer, in the Bavarian Palatinate, on 10 April 1835. His father served the state as a jurist; his boyhood home was Zweibrücken. There the storm of 1848 and 1849 broke over his schooldays. Then came the university, debts, a change of studies hidden from a stern father, and flight.",
+        "On 18 October 1853 he landed in America, “with but a scanty wardrobe and an empty purse, ignorant of the English language, and without a friend to turn to in the American metropolis” (Volume I). He was eighteen. He took a new name, went west, and found his first railroad work on the crew of a wood-train in Indiana."
+      ],
+      "career": [
+        "The pen raised him. As a newspaper correspondent he followed the great contest between Lincoln and Douglas across Illinois. One sultry night in 1858 a thunderstorm drove him and Abraham Lincoln into an empty freight-car west of Springfield; they squatted on the floor and talked, and Lincoln laughed at his wife’s prophecy that he would be Senator and President. Two years later Villard reported from Springfield on the President-elect, and travelled with him as far as New York.",
+        "Then the war. Bull Run, Shiloh, Perryville: he saw them. After the slaughter at Fredericksburg in December 1862 General Burnside barred all news to the North. Villard rode through the night to Acquia Creek, his horse falling four times under him, had himself rowed out into the Potomac, hailed a passing steamer and leapt aboard. That night he stood before Lincoln in the White House and told him what had happened. In April 1863 he was on board the New Ironsides when the ironclads went against the forts of Charleston.",
+        "The second life was built of iron. German bondholders sent him to Oregon; he stayed to command its railroads and its steamers. In 1881 he asked some fifty men for eight million dollars and declined to tell them why. Within a day they had offered more than twice the sum. With the “blind pool” he took the Northern Pacific Railroad, became its president, and threw an army of more than twenty-five thousand men at the last great gap in the northern line, fifteen thousand Chinese among them.",
+        "In September 1883 the rails met in western Montana. Four special trains came from the East, one from the Pacific, with Englishmen and Germans among the guests; General Grant was there, and the head chief of the Crows. Villard hammered down the last spike with his family beside him. It was not of gold, as the newspapers had it, but the first spike driven on the line in 1872. A few months later he was ruined.",
+        "He rose again. He had put Edison’s light aboard the steamer Columbia; in 1889 he organized the Edison General Electric Company and became its president. In 1890 Bismarck, dismissed and resentful, received him at Friedrichsruh, and marvelled that this man had commanded a whole army corps of workmen."
+      ],
+      "literature": [
+        "In his last years he turned back to the years of war, tested his recollections against the official records of both armies, and wrote. The Memoirs appeared in 1904, four years after his death: two volumes that carry the reader from the Germany of 1848 to the electric age. The first belongs to the correspondent, the second to Charleston, Chattanooga and the railroads of the Northwest.",
+        "Few books of the age join such worlds. The same eye that measured generals in their tents measures bankers at their desks."
+      ],
+      "legacy": "Henry Villard died on 12 November 1900 at Thorwood, his country seat above the Hudson. Speyer and Zweibrücken had given him the freedom of the city. He remained proud, his Memoirs record, to be a true German, and he prized his American citizenship highly. His fortune had come, gone and come again. The railroad stayed.",
+      "bridge": "The complete Memoirs in two volumes, from the Boston and New York edition of 1904, with its maps newly drawn.",
+      "description": "Henry Villard (1835–1900): war correspondent, president of the Northern Pacific Railroad and author of the Memoirs of 1904.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ]
+    }
+  },
+  "honours": [],
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-villard.webp",
+    "sourceUrl": "https://archive.org/details/memoirsofhenryvi01vill",
+    "caption": {
+      "en": "Henry Villard"
+    },
+    "rights": "Public domain.",
+    "provenance": "https://archive.org/details/memoirsofhenryvi01vill",
+    "processing": "Coloured print portrait of the book cover, supplied by the publisher, scaled for the web."
+  },
+  "timeline": [
+    [
+      "1835",
+      "Born at Speyer, in the Bavarian Palatinate.",
+      ""
+    ],
+    [
+      "1853",
+      "Lands at New York and takes the name Villard.",
+      ""
+    ],
+    [
+      "1858",
+      "Reports the Lincoln–Douglas contest; first meeting with Abraham Lincoln.",
+      ""
+    ],
+    [
+      "1862",
+      "Carries the news of Fredericksburg to the White House.",
+      ""
+    ],
+    [
+      "1866",
+      "Marries Fanny Garrison, daughter of William Lloyd Garrison.",
+      ""
+    ],
+    [
+      "1881",
+      "The “blind pool”; president of the Northern Pacific Railroad.",
+      ""
+    ],
+    [
+      "1883",
+      "The rails of the Northern Pacific meet in Montana.",
+      ""
+    ],
+    [
+      "1889",
+      "The Edison General Electric Company is organized.",
+      ""
+    ],
+    [
+      "1900",
+      "Death at Thorwood, Dobbs Ferry, New York.",
+      ""
+    ],
+    [
+      "1904",
+      "The Memoirs appear in two volumes.",
+      ""
+    ]
+  ]
+}
