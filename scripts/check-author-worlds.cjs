@@ -31,7 +31,7 @@ function validate(p){
  }
  if(p.coauthorPortrait){assert(p.coauthorPortrait.name&&p.coauthorPortrait.caption);assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join('src',p.coauthorPortrait.file))).digest('hex'),p.coauthorPortrait.sha256,p.slug+': coauthor portrait changed');}
 }
-assert.equal(profiles.length,95);assert.equal(new Set(profiles.map(p=>p.slug)).size,95);
+assert.equal(profiles.length,97);assert.equal(new Set(profiles.map(p=>p.slug)).size,97);
 assert.throws(()=>get('uncommissioned-author','en'));
 for(const p of profiles)validate(p);
 // Mutated examples establish that missing evidence and accidental language expansion fail.
@@ -85,13 +85,13 @@ for(const p of profiles){
     assert(children.some(n=>n.name==='a'&&n.attribs.href.endsWith(expected[i].url)),route+': wrong edition link');
    }
    if(!expected.length && p.wilderness){assert(html.includes('English editions will appear here when they are available.'),route+': missing honest edition status');assert(!html.includes('German-language editions'),route+': invented German fallback');}
-   else if(!expected.length && p.editionStatus === 'IN_PREPARATION'){assert(html.includes('English editions in preparation') && html.includes('The English edition is in preparation.'),route+': missing preparation status');assert(!html.includes('German-language editions'),route+': invented German fallback');assert(!html.includes('noindex'),route+': authorized live page must be indexed');}else if(!expected.length)assert(html.includes('German-language editions')&&html.includes('https://aeternus-verlag.de/autoren/'+p.slug+'/'),route+': missing language referral');
+   else if(!expected.length && p.editionStatus === 'IN_PREPARATION'){assert(html.includes('English editions in preparation') && html.includes('The English edition is in preparation.'),route+': missing preparation status');assert(!html.includes('German-language editions'),route+': invented German fallback');assert(!html.includes('noindex'),route+': authorized live page must be indexed');}else if(!expected.length && p.slug==='arthur-whitten-brown'){assert(html.includes('class="author-announcement"')&&!html.includes('German-language editions'),route+': announced title');}else if(!expected.length)assert(html.includes('German-language editions')&&html.includes('https://aeternus-verlag.de/autoren/'+p.slug+'/'),route+': missing language referral');
   }
   pageRecords.push({route,root,language:lang,sha256:crypto.createHash('sha256').update(html).digest('hex')});routes++;
  }
 }
-assert.equal(routes,deOnly?57:143);
-assert.equal(profiles.filter(p=>p.scope.de).length,45);assert.equal(profiles.filter(p=>p.scope.en).length,87);
+assert.equal(routes,deOnly?58:146);
+assert.equal(profiles.filter(p=>p.scope.de).length,46);assert.equal(profiles.filter(p=>p.scope.en).length,89);
 // The original catalogue data are retained verbatim; all generated book-page text is compared locally.
 let unchangedBooks=0;
 for(const [oldRoot,newRoot,folder] of [['work/before-de','public','buecher'],['work/before-en','dist/release','books']]){
@@ -107,7 +107,7 @@ for(const [oldRoot,newRoot,folder] of [['work/before-de','public','buecher'],['w
  }
 }
 for(const row of baseline.authors){const p=profiles.find(p=>p.slug===row.slug);assert.deepEqual(p.scope,row.scope,p.slug+': route scope changed');}
-const result={status:'PASS',mode:deOnly?'de-build':'both-builds',authors:profiles.length,germanPages:45,englishPages:deOnly?0:86,legacyEnglishRedirects:12,routes,bookLinks,unchangedBooks,negativeFixtures:4,
+const result={status:'PASS',mode:deOnly?'de-build':'both-builds',authors:profiles.length,germanPages:46,englishPages:deOnly?0:88,legacyEnglishRedirects:12,routes,bookLinks,unchangedBooks,negativeFixtures:4,
  depths:Object.fromEntries(['compact','expanded','comprehensive'].map(d=>[d,profiles.filter(p=>p.depth===d).map(p=>p.slug)])),
  honours:profiles.filter(p=>p.honours?.length).length,timelines:profiles.filter(p=>p.timeline?.length).length,connections:profiles.reduce((n,p)=>n+(p.connections?.length||0),0),approvedPortraits:profiles.filter(p=>p.image.status==='publisher-approved').length,verifiedPortraits:profiles.filter(p=>p.image.status==='verified').length,pages:pageRecords};
 if(process.argv.includes('--record'))fs.writeFileSync('docs/author-worlds/validation.json',JSON.stringify(result,null,2)+'\n');

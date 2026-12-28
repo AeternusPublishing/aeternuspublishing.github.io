@@ -521,19 +521,57 @@ module.exports = {
               },
               "originalTitle": "Voyage au centre de la Terre, Paris 1864",
               "desc": {
-                "de": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, acht Stichen von Édouard Riou, Vorwort, Nachwort, Reisetafel und Glossar. In Vorbereitung.",
+                "de": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, neun Stichen von Édouard Riou, Vorwort, Nachwort, Reisetafel und Glossar. In Vorbereitung.",
                 "en": "Complete new German translation from the French. German edition in preparation."
               },
               "status": {
                 "de": "In Vorbereitung",
                 "en": "Forthcoming German edition"
               },
-              "pages": 408,
+              "pages": 410,
               "isbn": "978-3-67605-664-9",
               "isbns": {
                 "paperback": "978-3-67605-664-9",
                 "hardcover": "978-3-67605-665-6",
                 "ebook": "978-3-67605-667-0"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Paul d’Ivoi",
+          "slug": "paul-d-ivoi",
+          "landingUrl": {
+            "de": "/autoren/paul-d-ivoi/",
+            "en": "/autoren/paul-d-ivoi/"
+          },
+          "bio": {
+            "de": "Paul d’Ivoi eröffnete 1894 mit „Les Cinq Sous de Lavarède“, verfasst unter seinem und Henri Chabrillats Namen, die „Voyages excentriques“.",
+            "en": "Paul d’Ivoi opened the Voyages excentriques in 1894 with Les Cinq Sous de Lavarède, published under his name and Henri Chabrillat’s. German edition in preparation."
+          },
+          "books": [
+            {
+              "cover": "cover-ivoi-lavarede",
+              "authorName": "Paul d’Ivoi und Henri Chabrillat",
+              "title": {
+                "de": "Mit fünf Pfennig um die Welt",
+                "en": "Mit fünf Pfennig um die Welt (German edition)"
+              },
+              "originalTitle": "Les Cinq Sous de Lavarède, Paris 1894",
+              "desc": {
+                "de": "Ungekürzte Neuübersetzung nach der ersten Buchausgabe von 1894, mit vierzehn neuen Bildtafeln, zwölf Stichen nach Lucien Métivet, neu gezeichneter Reisekarte, Vorwort, Nachwort und Glossar. In Vorbereitung.",
+                "en": "New German translation after the first book edition of 1894. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 680,
+              "isbn": "978-3-67605-685-4",
+              "isbns": {
+                "paperback": "978-3-67605-685-4",
+                "hardcover": "978-3-67605-686-1",
+                "ebook": "978-3-67605-687-8"
               }
             }
           ]

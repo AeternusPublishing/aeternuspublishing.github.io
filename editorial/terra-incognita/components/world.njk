@@ -1,0 +1,58 @@
+{#- Terra Incognita: shared page body for aeternus-verlag.de and aeternuspublishing.com -#}
+{%- set t = terraIncognita -%}{%- set pic = '/assets/images/terra-incognita/' -%}
+<link rel="stylesheet" href="/assets/css/terra-incognita.css?v=20261227a">
+<div class="ti">
+<header class="ti-hero">
+  <img src="{{ pic }}hero-2400.webp" srcset="{{ pic }}hero-1200.webp 1200w, {{ pic }}hero-2400.webp 2400w" sizes="(max-width: 800px) 200vw, 100vw" width="2400" height="1345" fetchpriority="high" alt="{{ t.hero.alt }}">
+  <div class="shell ti-hero-in">
+    <h1>{{ t.hero.title }}</h1>
+    <p class="ti-line">{{ t.hero.line }}</p>
+    <p class="ti-text">{{ t.hero.text }}</p>
+    <p class="ti-actions"><a class="ti-btn" href="#wege">{{ t.ui.start }}</a><a class="ti-btn ti-btn-line" href="{% if t.lang == 'de' %}/kosmos/{% else %}/book-universe/{% endif %}">{{ t.ui.map }}</a></p>
+  </div>
+</header>
+<section class="shell ti-section" id="wege" aria-labelledby="ti-ways">
+  <h2 id="ti-ways">{{ t.ways.title }}</h2>
+  <p class="ti-lead">{{ t.ways.lead }}</p>
+  <nav class="ti-gates" aria-labelledby="ti-ways">
+  {%- for g in t.gates %}
+    <a class="ti-gate" href="#{{ g.id }}"><img src="{{ pic }}gate-{{ g.img }}.webp" width="640" height="960" loading="lazy" decoding="async" alt=""><span><strong>{{ g.name }}</strong><small>{{ g.short }}</small></span></a>
+  {%- endfor %}
+  </nav>
+</section>
+<div class="ti-realms">
+{%- for g in t.gates %}
+<section class="ti-realm" id="{{ g.id }}" aria-labelledby="ti-{{ g.id }}">
+  <figure><img src="{{ pic }}realm-{{ g.img }}.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="{{ g.alt }}"></figure>
+  <div class="ti-realm-text">
+    <h2 id="ti-{{ g.id }}" tabindex="-1">{{ g.name }}</h2>
+    <p>{{ g.text }}</p>
+    <ul class="ti-books">
+    {%- for b in g.books %}
+      <li>{% if b.url %}<a href="{{ b.url }}">{% endif %}{% if b.cover %}<img src="{{ b.cover }}" width="400" height="600" loading="lazy" decoding="async" alt="">{% else %}<span class="ti-blank" aria-hidden="true">{{ b.title }}</span>{% endif %}<span class="ti-book"><strong>{{ b.title }}</strong><small>{{ b.author }}, {{ b.year }}</small><span>{{ b.text }}</span>{% if b.prep %}<em>{{ b.status or t.ui.prep }}</em>{% endif %}</span>{% if b.url %}</a>{% endif %}</li>
+    {%- endfor %}
+    </ul>
+  </div>
+</section>
+{%- endfor %}
+</div>
+<section class="ti-threads" aria-labelledby="ti-threads"><div class="shell">
+  <h2 id="ti-threads">{{ t.threads.title }}</h2>
+  <p class="ti-lead">{{ t.threads.lead }}</p>
+  {%- for f in t.threads.items %}
+  <div class="ti-thread"><h3>{{ f[0] }}</h3><p>{{ f[1] }}</p><h3>{{ f[2] }}</h3></div>
+  {%- endfor %}
+</div></section>
+<section class="shell ti-section" aria-labelledby="ti-future">
+  <h2 id="ti-future">{{ t.future.title }}</h2>
+  <p class="ti-lead">{{ t.future.lead }}</p>
+  <div class="ti-years">
+  {%- for y in t.future.items %}
+    <div><h3>{{ y[0] }}</h3><p>{{ y[1] }}</p></div>
+  {%- endfor %}
+  </div>
+</section>
+{%- set tiBook = t.onward.start.book %}{% include "editorial/terra-incognita/components/onward.njk" %}
+<p class="shell ti-credit">{{ t.ui.credit }}</p>
+</div>
+<script src="/assets/js/terra-incognita.js?v=20261227a" defer></script>

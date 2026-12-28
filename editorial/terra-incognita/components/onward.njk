@@ -1,0 +1,17 @@
+{%- set doors = terraIncognita.onward.books[tiBook] -%}
+{%- if doors %}
+<link rel="stylesheet" href="/assets/css/terra-incognita.css?v=20261227a">
+<section class="ti-onward" aria-labelledby="ti-onward"><div class="shell">
+  <h2 id="ti-onward">{{ terraIncognita.onward.title }}</h2>
+  <p class="ti-lead">{{ terraIncognita.onward.lead }}</p>
+  <div class="ti-doors{% if book %} ti-doors-3{% endif %}">
+  {%- if not book %}{% set s = terraIncognita.onward.start %}
+    <a class="ti-from" href="{{ s.url }}"><img src="{{ s.cover }}" width="400" height="600" loading="lazy" decoding="async" alt="{{ s.title }}"></a>
+  {%- endif %}
+  {%- for d in doors %}
+    <a class="ti-door" href="{{ d.url }}">{% if d.cover %}<img src="{{ d.cover }}" width="400" height="600" loading="lazy" decoding="async" alt="">{% else %}<span class="ti-blank" aria-hidden="true">{{ d.title }}</span>{% endif %}<span><strong>{{ d.label }}</strong><b>{{ d.title }}</b><span>{{ d.text }}</span></span></a>
+  {%- endfor %}
+  </div>
+  {%- if book %}<p class="ti-back"><a href="{{ terraIncognita.url }}">Terra Incognita →</a></p>{% endif %}
+</div></section>
+{%- endif %}
