@@ -543,7 +543,7 @@ module.exports = {
                 "de": "In Vorbereitung",
                 "en": "Forthcoming German edition"
               },
-              "pages": 680,
+              "pages": 692,
               "isbn": "978-3-67605-685-4",
               "isbns": {
                 "paperback": "978-3-67605-685-4",

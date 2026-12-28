@@ -2246,7 +2246,7 @@ module.exports.push({
       "cover": {
         "img": "cover-ivoi-lavarede"
       },
-      "meta": "Mit fünf Pfennig um die Welt · 1894 · 680 Seiten",
+      "meta": "Mit fünf Pfennig um die Welt · 1894 · 692 Seiten",
       "title": "Mit fünf Pfennig um die Welt",
       "subtitle": "Roman von Paul d’Ivoi und Henri Chabrillat",
       "modal": {
