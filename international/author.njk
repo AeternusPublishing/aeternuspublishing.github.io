@@ -80,7 +80,7 @@ eleventyComputed:
     {% if world.literature.length %}<h3>{{ world.labels.literature }}</h3>{% for paragraph in world.literature %}<p>{{ paragraph }}</p>{% endfor %}{% endif %}
     {% if world.legacy %}<h3>{{ world.labels.legacy }}</h3><p>{{ world.legacy }}</p>{% endif %}
   </div>
-  {% if world.gallery.length %}<h3>{{ world.labels.gallery }}</h3><div class="world-gallery aw-gallery">{% for item in world.gallery %}<figure><img src="{{ item.file }}" alt="{{ item.caption }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy"><figcaption>{{ item.caption }} <a href="{{ item.source }}">{{ world.labels.sources }} ↗</a></figcaption></figure>{% endfor %}</div>{% endif %}
+  {% if world.gallery.length %}<h3>{{ world.labels.gallery }}</h3><div class="world-gallery aw-gallery">{% for item in world.gallery %}<figure><img src="{{ item.file }}" alt="{{ item.caption }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy"><figcaption>{{ item.caption }}{% if item.source %} <a href="{{ item.source }}">{{ world.labels.sources }} ↗</a>{% endif %}</figcaption></figure>{% endfor %}</div>{% endif %}
   {% if world.connections.length %}<div class="aw-connected"><h3>{{ world.labels.connections }}</h3><ul class="aw-chips">{% for c in world.connections %}{% set cp = c.slug | authorPortrait("en") %}<li><a class="aw-chip" href="{{ c.url }}">{% if cp %}<img src="{{ cp.file | thumb(480) }}" alt="" width="44" height="55" loading="lazy" decoding="async">{% endif %}<span><b>{{ c.name }}</b>{{ c.text }}{% if c.languageNote %} <span class="edition-note">({{ c.languageNote }})</span>{% endif %}</span></a></li>{% endfor %}</ul></div>{% endif %}
 </section>
 
