@@ -1507,11 +1507,11 @@
       "assets": [
         {
           "path": "src/assets/images/cover-zwei-kleine-wilde.webp",
-          "sha256": "acfa69ffe9c98259680a84597588cc8118338865abb03d4edd425214c6228f12"
+          "sha256": "7c1196fb1b0b27b5fff9db31b8bd623a7e108901cddc9e1040d6383b715945a4"
         },
         {
           "path": "src/assets/images/cover-zwei-kleine-wilde-fallback.jpg",
-          "sha256": "8b775848f74959af621a6ba9594463c4560921d722e9c4262c7d81362207ac4d"
+          "sha256": "1949070aebbb5bdcfced9e2ccdee8ef8ea444d86bae6c355235175c4bdc93c7e"
         }
       ],
       "formats": [
@@ -1572,7 +1572,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-zwei-kleine-wilde-fallback.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-zwei-kleine-wilde.webp",
+            "sha256": "acfa69ffe9c98259680a84597588cc8118338865abb03d4edd425214c6228f12"
+          },
+          {
+            "path": "src/assets/images/cover-zwei-kleine-wilde-fallback.jpg",
+            "sha256": "8b775848f74959af621a6ba9594463c4560921d722e9c4262c7d81362207ac4d"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261228",
+        "evidence": "decision_ets008_de_e3_v4_umschlagtausch_70434c1e_20261228",
+        "reason": "New released cover artwork (campfire), scaled from the hash-verified released e-book cover."
+      }
     },
     {
       "site": "de",
@@ -3335,15 +3353,15 @@
       "title": "Two Little Savages (Illustrated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
-          "sha256": "8e71ebf0a587a19467afcc100b1f4c507c42d5a777de18514f329726bff30a5c"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.jpg",
+          "sha256": "fd1e44cf695840a053d37c6156f322a3c60313da9a103339da35baf89b203e70"
         },
         {
-          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.webp",
-          "sha256": "489f43f82889e0ad7d02ed09ede85971ba60b58add1ada6ccb9180729f39e5ca"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.webp",
+          "sha256": "39e9e0545372d98fe380c66090327e6c2cb34370fc3171ef70c866e3a66e75e7"
         }
       ],
       "formats": [
@@ -3406,18 +3424,22 @@
         }
       ],
       "previous_cover_binding": {
-        "front_url": "/assets/images/cover-two-little-savages-en-fallback.jpg",
+        "front_url": "/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
         "assets": [
           {
-            "path": "src/assets/images/cover-two-little-savages-en-fallback.jpg",
-            "sha256": "3640b171bb6b87f448b28bcc8f045fabef48b05c4c0571ef9e093090c923c6a7"
+            "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
+            "sha256": "8e71ebf0a587a19467afcc100b1f4c507c42d5a777de18514f329726bff30a5c"
+          },
+          {
+            "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.webp",
+            "sha256": "489f43f82889e0ad7d02ed09ede85971ba60b58add1ada6ccb9180729f39e5ca"
           }
         ]
       },
       "cover_rebind": {
-        "date": "20261122",
-        "evidence": "docs/evidence/EN_COVER_SYNC_20261122.json",
-        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+        "date": "20261228",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261228.json",
+        "reason": "New released cover artwork (campfire), scaled from the hash-verified released e-book cover."
       }
     },
     {
