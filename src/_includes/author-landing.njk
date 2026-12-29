@@ -55,6 +55,7 @@
   </div>{% endif %}
 </section>
 {% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-works.njk" %}{% endif %}
+{% if world.jubilee.related %}{% include "editorial/author-worlds/components/jubilee-related.njk" %}{% endif %}
 {% if world %}{% include "editorial/author-worlds/components/content.njk" %}{% else %}{% if a.blocks.length or a.bioLede %}<section class="shell international-section author-biography" id="{{ labels.bioId }}" aria-labelledby="bio-title">
   <div><p class="kicker">{{ labels.context }}</p><h2 id="bio-title">{{ labels.about }} {{ a.name }}</h2></div>
   <div class="biography-copy">

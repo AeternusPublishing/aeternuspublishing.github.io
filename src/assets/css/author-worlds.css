@@ -134,3 +134,15 @@
 .author-page .jubilee-story p:not(.kicker) + p { margin-top: 1.2rem; }
 .jubilee-story .kicker { text-align: center; }
 @media (max-width: 60rem) { .author-page .author-world-hero[data-author-world="johanna-spyri"] .author-portrait { width: 100%; max-width: 34rem; justify-self: stretch; } .author-world-hero[data-author-world="johanna-spyri"] .author-portrait-mat { width: 100%; } }
+.jubilee-related { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.jubilee-related h2 { font-family: var(--font-heading, Georgia, serif); font-size: clamp(1.9rem, 4.5vw, 3rem); margin: .3rem 0 1rem; }
+.jubilee-related-intro { max-width: 68ch; margin: 0 0 1rem; font-size: 1.12rem; line-height: 1.8; }
+.jubilee-related ul { list-style: none; padding: 0; margin: 2.2rem 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
+.jubilee-related li { flex: 0 1 calc((100% - 2.4rem) / 3); display: flex; flex-direction: column; box-sizing: border-box; padding: 1.6rem; border: 1px solid #c9a24d; background: #fffaf0; }
+.jubilee-related .jubilee-related-author { margin: 0; color: #7a5518; font-size: .9rem; letter-spacing: .06em; }
+.jubilee-related h3 { font-family: var(--font-heading, Georgia, serif); font-size: 1.4rem; margin: .4rem 0 .6rem; }
+.jubilee-related li p { line-height: 1.7; margin: 0 0 1.2rem; }
+.jubilee-related-status { margin-top: auto; align-self: flex-start; padding-top: .5rem; border-top: 1px solid #c9a24d; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: #7a5518; }
+@media (max-width: 60rem) { .jubilee-related li { flex-basis: calc((100% - 1.2rem) / 2); } }
+@media (max-width: 40rem) { .jubilee-related li { flex-basis: 100%; } }
+.jubilee-related .kicker { max-width: none; }
