@@ -68,6 +68,7 @@
     },
     {
       "id": "Q09",
+      "languages": ["en"],
       "title": "Jules Verne, bibliography of the Voyages extraordinaires",
       "url": "https://zviharel.julesverne.ca/biblio/voyages.html",
       "checked": "2026-12-26",
@@ -75,6 +76,7 @@
     },
     {
       "id": "Q10",
+      "languages": ["en"],
       "title": "France Mémoire, the publication of Around the World in Eighty Days",
       "url": "https://www.france-memoire.fr/publication-du-tour-du-monde-en-quatre-vingts-jours/",
       "checked": "2026-12-26",
@@ -82,6 +84,7 @@
     },
     {
       "id": "Q11",
+      "languages": ["en"],
       "title": "Verne scholarship on the stage version",
       "url": "https://books.openedition.org/editionsbnf/838?lang=en",
       "checked": "2026-12-26",
@@ -89,6 +92,7 @@
     },
     {
       "id": "Q12",
+      "languages": ["en"],
       "title": "Heinz History Center, Nellie Bly",
       "url": "https://www.heinzhistorycenter.org/learn/women-forging-the-way/nellie-bly/",
       "checked": "2026-12-26",
@@ -96,6 +100,7 @@
     },
     {
       "id": "Q13",
+      "languages": ["en"],
       "title": "Trophée Jules Verne",
       "url": "https://www.tropheejulesverne.org/en/?p=186",
       "checked": "2026-12-26",
@@ -103,6 +108,7 @@
     },
     {
       "id": "Q14",
+      "languages": ["en"],
       "title": "Academy of Motion Picture Arts and Sciences, awards of 1956",
       "url": "https://www.oscars.org/oscars/ceremonies/1957",
       "checked": "2026-12-26",
@@ -110,6 +116,7 @@
     },
     {
       "id": "Q15",
+      "languages": ["en"],
       "title": "William Butcher, introduction to Around the World in Eighty Days",
       "url": "https://www.ibiblio.org/julesverne/books/AWEDintro&i-iii.pdf",
       "checked": "2026-12-26",
