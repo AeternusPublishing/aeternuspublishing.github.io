@@ -1,0 +1,118 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "charles-asbury-stephens",
+  "name": "Charles Asbury Stephens",
+  "dates": "1844–1931",
+  "depth": "compact",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "CAS001",
+      "title": "AETERNUS-Ausgabe »Eine Kindheit in Maine« / “When Life Was Young”: Über den Autor",
+      "url": "https://aeternus-verlag.de/autoren/charles-asbury-stephens/",
+      "checked": "2026-12-30",
+      "note": "Alle Angaben dieser Seite stehen im Buch (Paratext V4, Faktenbasis des Werks)."
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Biografische Angaben wie im Autorentext der Ausgabe.",
+      "sources": [
+        "CAS001"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "OFFEN",
+      "claim": "Fotograf und Aufnahmejahr des Porträts",
+      "decision": "Im Nachweis als unbekannt genannt."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Deutung wie im Buch."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "bridge",
+      "intro"
+    ],
+    "note": "Würdigung des Verlags."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Arzt am See, Erzähler der Jugend: der Mann, der einer amerikanischen Kindheit ein Denkmal setzte.",
+      "intro": "Von einem Hof am Upton Ridge in Norway, Maine, führte sein Weg nach Kansas, nach Bowdoin und in die Redaktion von The Youth’s Companion, bis nach Archangelsk und Sumatra. Am Ende kehrte er an den Pennesseewassee zurück und stellte im eigenen Laboratorium die große Frage, warum die lebende Zelle altert.",
+      "orientation": "Bevor Charles Asbury Stephens sich in Boston als Schriftsteller einen Namen machte, hatte er es in Kansas versucht. Arbeit war dort nirgends zu finden; er kaufte eine Axt, doch auch mit Holzschlagen ließ sich nichts verdienen. Als ihm gerade noch das Geld für die billigste Fahrkarte in Richtung Heimat blieb, brach er auf und ging das letzte Stück zu Fuß. Für die Reise nach Boston aber verkauften seine Eltern eine Kuh; so hat er es selbst erzählt.",
+      "origin": [
+        "Geboren auf einer Farm am Upton Ridge in Norway, Maine, war er der Sohn von Simon Stevens und Harriet N. Upton Stevens. Aus Charles Asbury Stevens wurde schon früh in seiner schriftstellerischen Laufbahn Charles Asbury Stephens. Er selbst erklärte die Änderung des Familiennamens mit der Rücksicht auf seine Eltern. Seit 1866 studierte er am Bowdoin College, wo er dem Jahrgang 1869 angehörte. Danach unterrichtete er am Norway Liberal Institute."
+      ],
+      "career": [
+        "1871 begann seine jahrzehntelange Arbeit für die Bostoner Jugendzeitschrift The Youth’s Companion, in deren Redaktion er später aufrückte. In ihrem Auftrag reiste er bis nach Archangelsk und Sumatra. Er schrieb mehr als fünfzehnhundert Geschichten und bediente sich über sechzig verschiedener Decknamen. Ein besonderes Glück bei den Lesern hatte die von ihm erdachte Pionierin Charlotte H. Smith. Einsame Siedler trugen ihr die Ehe an.",
+        "Im April 1871 heiratete er Christine Newell Stevens. Sie hatten zwei Töchter. Christine starb 1911. Im Dezember des folgenden Jahres heiratete Stephens die Sopranistin Minnie Scalar Plummer.",
+        "Längst war der Erzähler auch Arzt geworden. 1884 nahm er an der Boston University das Medizinstudium auf, 1887 erwarb er den medizinischen Doktorgrad. In seinem Haus am Pennesseewassee in Norway richtete er ein biologisches Laboratorium ein. Er wollte ergründen, warum die lebende Zelle altert und ob sich das menschliche Leben verlängern ließe. Gerald J. Gruman würdigte ihn 1956 im New England Journal of Medicine als beliebten Schriftsteller und Propheten der Alternsforschung und zählte ihn 1959 zu deren Wegbereitern in Amerika."
+      ],
+      "literature": [
+        "Den Großeltern und den Kindern auf der alten Farm haben wahrscheinlich Angehörige seiner eigenen Familie Modell gestanden. Was ihm die Heimat an Stoff für seine Bücher mitgab, kehrte auf einem seltsamen Umweg an den See zurück. Mit den Honoraren für seine Jugendgeschichten bezahlte er die Arbeit in seinem Laboratorium.",
+        "In der Widmung dankt Stephens den vielen Lesern der Zeitschrift für die Treue, mit der sie an die Leute auf der alten Farm gedacht haben. Er zählt sich selbst zu den Hausgenossen. Es ist, als hätten die Nachbarn hinüberfragen lassen, wie es denn allen miteinander gehe, und als käme nun von dort ein ganzes Buch zurück.",
+        "Wie groß ein solches Geschenk sein kann, wird man vielleicht erst ermessen, wenn man einmal versucht hat, ein Haus wiederzufinden, in dem man als Kind aus und ein ging. Die Straße ist noch da. Das Haus steht womöglich auch noch. Was man sucht, ist ein Nachmittag. Man möchte eintreten können, ohne anzuklopfen, und im Vorübergehen hören, worüber sie sich heute in der Küche streiten.",
+        "In diesem Buch kann man es. Hinter dem Ofenrohr regt sich schon etwas in dem alten Porzellankrug. Wenn alles gut geht, gibt es morgen zum Abendbrot für jeden Jungen ein ganzes Wagenrad."
+      ],
+      "legacy": "Das Stephens Memorial Hospital in Norway, Maine, trägt seinen Namen.",
+      "bridge": "Die Apfelbäume blühen, in den Großen Wäldern soll es Bären geben, und sechs Enkel finden bei zwei alten Menschen ein Zuhause: »Eine Kindheit in Maine« erzählt von einem Sommer und Herbst, der bleibt.",
+      "description": "Von einem Hof am Upton Ridge in Norway, Maine, führte sein Weg nach Kansas, nach Bowdoin und in die Redaktion von The Youth’s Companion, bis nach Archangelsk und Sumatra. Am Ende kehrte er an den Pennesseewassee zurück und stellte im eigenen Laboratorium die große Frage, warum die lebende Zelle altert.",
+      "claimRefs": [
+        "F01"
+      ]
+    },
+    "en": {
+      "tagline": "Physician by the lake, storyteller of youth: the man who gave an American childhood its monument.",
+      "intro": "From a farm on Upton Ridge in Norway, Maine, his road led to Kansas, to Bowdoin and into the offices of The Youth’s Companion, as far afield as Archangel and Sumatra. In the end he came back to Lake Pennesseewassee and, in a laboratory of his own, asked the great question of why the living cell grows old.",
+      "orientation": "Before Charles Asbury Stephens made his name as a writer in Boston, he tried his luck in Kansas. There was no job to be had there; he bought an ax, but there was no money in chopping wood either. When he had just enough left for the cheapest ticket toward home, he set out and walked the last stretch. For the journey to Boston his parents sold a cow; so he remembered it himself.",
+      "origin": [
+        "Born on a farm on Upton Ridge in Norway, Maine, he was the son of Simon Stevens and Harriet N. Upton Stevens. Early in his writing life Charles Asbury Stevens changed the spelling of his last name to Stephens, out of consideration, he said, for his parents. He entered Bowdoin College in 1866, belonged to the class of 1869, and subsequently taught at the Norway Liberal Institute."
+      ],
+      "career": [
+        "In 1871 he began a long association with the Boston magazine The Youth’s Companion, eventually becoming an assistant editor. On its business he traveled as far afield as Archangel and Sumatra. He wrote more than fifteen hundred stories and used over sixty pen names. One of his inventions, a pioneer woman named Charlotte H. Smith, had a considerable personal following. Lonely settlers wrote to ask her to marry them.",
+        "In April 1871 he married Christine Newell Stevens. They had two daughters. Christine died in 1911. In December of the following year Stephens married the soprano Minnie Scalar Plummer.",
+        "By then the storyteller had long been a physician. He entered the medical school of Boston University in 1884 and received his M.D. in 1887. At his home on Lake Pennesseewassee in Norway he established a biological laboratory to investigate the aging of cells and the possibility of prolonging human life. Writing in the New England Journal of Medicine in 1956, Gerald J. Gruman honored him as a popular author and prophet of gerontology, and in 1959 numbered him among the pioneers of that science in America."
+      ],
+      "literature": [
+        "Stephens probably drew on his own family for the portraits of the grandparents and children at the old farm. In any event, a good deal of what his native place had given him came back to the lake by a curious route. There the stories he wrote for young people helped pay for his work on the mystery of growing old.",
+        "The dedication is to the many readers of the magazine who have so kindly remembered the people at the Old Squire’s farm. Stephens counts himself among the people at the farm. It is as if the neighbors had sent over to ask how everybody was getting on, and back, by way of reply, came a whole book.",
+        "To appreciate the size of the gift it may help to have gone looking once for a house you used to run in and out of as a child. The road is still there. Very possibly the house is there, too. What you are looking for is an afternoon. You would like to go in without knocking and hear, in passing, what they are arguing about in the kitchen today.",
+        "In this book you can. Behind the stovepipe something is stirring in the old china mug. If all goes well, every boy in the house will have a whole cart-wheel to himself for supper tomorrow."
+      ],
+      "legacy": "Stephens Memorial Hospital in Norway, Maine, bears his name.",
+      "bridge": "The apple trees are in bloom, there are bears in the Great Woods, and six grandchildren find a home with two old people: When Life Was Young tells of a summer and autumn that endure.",
+      "description": "From a farm on Upton Ridge in Norway, Maine, his road led to Kansas, to Bowdoin and into the offices of The Youth’s Companion, as far afield as Archangel and Sumatra. In the end he came back to Lake Pennesseewassee and, in a laboratory of his own, asked the great question of why the living cell grows old.",
+      "claimRefs": [
+        "F01"
+      ]
+    }
+  },
+  "image": {
+    "status": "publisher-approved",
+    "file": "/assets/images/author-world-charles-asbury-stephens.webp",
+    "personName": "Charles Asbury Stephens",
+    "caption": {
+      "de": "Aufnahme veröffentlicht von der Norway, Maine Historical Society, restauriert.",
+      "en": "Photograph published by the Norway, Maine Historical Society, restored."
+    },
+    "provenance": "https://norwayhistoricalsociety.org/interesting-people/c-a-stephens/ (Fotograf und Jahr unbekannt); Porträt vom Verleger am 29.12.2026 für das Buch geliefert."
+  }
+}
