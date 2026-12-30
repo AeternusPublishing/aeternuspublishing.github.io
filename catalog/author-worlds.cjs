@@ -31,6 +31,8 @@ function get(slug,lang) {
   });
   const sources = new Map(p.sources.map(source => [source.id, source]));
   return {...p,...p.locales[lang],lang,labels:labels[lang],rankLine:p.rank?.[lang],portrait:portraitFor(slug,lang),
+    // A source may be limited to one site ("languages"); claim checks always see the full list.
+    sources:p.sources.filter(source => !source.languages || source.languages.includes(lang)),
     timeline:(p.timeline||[]).filter(row=>row[lang==='de'?2:1]).map(row=>({date:row[0],text:row[lang==='de'?2:1]})),
     places:(p.places||[]).filter(item=>item[lang]).map(item=>({title:item[lang][0],text:item[lang][1]})),connections,
     honours:(p.honours||[]).map(h=>({...h,name:h.localName?.[lang]||h.name,categoryLabel:labels[lang][h.category],note:h.note?.[lang],references:h.sources.map(id=>sources.get(id)).filter(Boolean)})),
