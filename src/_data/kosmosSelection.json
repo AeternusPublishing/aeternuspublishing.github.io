@@ -652,6 +652,48 @@
       "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
     },
     {
+      "id": "verne-mittelpunkt",
+      "title": "Reise zum Mittelpunkt der Erde",
+      "author": "Jules Verne",
+      "year": "1864",
+      "region": "europe",
+      "location": [
+        -23.78,
+        64.81
+      ],
+      "place": "Sneffels, Island",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-verne-mittelpunkt.webp",
+      "subtitle": "",
+      "summary": "Ein altes Buch, ein rätselhafter Fund, eine Spur nach Island: Professor Lidenbrock, sein Neffe Axel und der Führer Hans steigen durch einen erloschenen Vulkan in die Tiefe.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/jules-verne/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
+    },
+    {
+      "id": "verne-zwanzigtausend",
+      "title": "Zwanzigtausend Meilen unter dem Meer",
+      "author": "Jules Verne",
+      "year": "1869",
+      "region": "europe",
+      "location": [
+        -8.72,
+        42.24
+      ],
+      "place": "Bucht von Vigo, Spanien",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-verne-zwanzigtausend.webp",
+      "subtitle": "",
+      "summary": "Ein Dampfer mit einer Wunde im Rumpf, ein leuchtendes Wesen auf den Weltmeeren: Professor Aronnax, Conseil und Ned Land geraten an Bord der Nautilus, zu Kapitän Nemo.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/jules-verne/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/jules-verne/"
+    },
+    {
       "id": "lavarede",
       "title": "Mit fünf Pfennig um die Welt",
       "author": "Paul d’Ivoi und Henri Chabrillat",

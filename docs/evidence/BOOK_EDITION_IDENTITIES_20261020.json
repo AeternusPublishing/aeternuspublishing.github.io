@@ -10769,6 +10769,152 @@
     },
     {
       "site": "de",
+      "id": "reise-zum-mittelpunkt-der-erde",
+      "url": "/buecher/reise-zum-mittelpunkt-der-erde/",
+      "title": "Reise zum Mittelpunkt der Erde",
+      "language": "de",
+      "primary_isbn13": "9783676056649",
+      "front_url": "/assets/images/cover-verne-mittelpunkt-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-verne-mittelpunkt.webp",
+          "sha256": "23f1e25cf4073c2ae6cd909e40a0168a18d4832716088ca04496ea89e8bf4edc"
+        },
+        {
+          "path": "src/assets/images/cover-verne-mittelpunkt-fallback.jpg",
+          "sha256": "b99aefe86c3527da61471bde68f5912506a52e5ef6791eb58f2369fdd9f31c1b"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676056670",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_002",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Reise zum Mittelpunkt der Erde",
+              "isbn13": "978-3-67605-667-0",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676056649",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_002",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Reise zum Mittelpunkt der Erde",
+              "isbn13": "978-3-67605-664-9",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676056656",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_002",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Reise zum Mittelpunkt der Erde",
+              "isbn13": "978-3-67605-665-6",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "2356fae4165c742f31a6929b658f0ce1bcb78a6c43165f74ac156cabbec07361",
+        "package_evidence": "Front board of the JV_002 package (not yet released)."
+      }
+    },
+    {
+      "site": "de",
+      "id": "zwanzigtausend-meilen-unter-dem-meer",
+      "url": "/buecher/zwanzigtausend-meilen-unter-dem-meer/",
+      "title": "Zwanzigtausend Meilen unter dem Meer",
+      "language": "de",
+      "primary_isbn13": "9783676057035",
+      "front_url": "/assets/images/cover-verne-zwanzigtausend-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-verne-zwanzigtausend.webp",
+          "sha256": "8678aa4d547efc69b5af799dbac588f3963747ced112e187293e8b3578a58c35"
+        },
+        {
+          "path": "src/assets/images/cover-verne-zwanzigtausend-fallback.jpg",
+          "sha256": "034d744bc38db5126dd865a1002834a2c74de0a296a1dc144b294acd129398c9"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676057066",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_004",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Zwanzigtausend Meilen unter dem Meer",
+              "isbn13": "978-3-67605-706-6",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676057035",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_004",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Zwanzigtausend Meilen unter dem Meer",
+              "isbn13": "978-3-67605-703-5",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676057042",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "JV_004",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Zwanzigtausend Meilen unter dem Meer",
+              "isbn13": "978-3-67605-704-2",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "68215334a782505db505409987d2031e8b2a28d9d66893bb6e4a3f1f381c9874",
+        "package_evidence": "Front board of the JV_004 package (released 28.12.2026, not yet on sale)."
+      }
+    },
+    {
+      "site": "de",
       "id": "die-biene-maja-und-ihre-abenteuer",
       "url": "/buecher/die-biene-maja-und-ihre-abenteuer/",
       "title": "Die Biene Maja und ihre Abenteuer",

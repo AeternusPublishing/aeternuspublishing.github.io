@@ -512,6 +512,52 @@ module.exports = {
                 "hardcover": "978-3-67605-646-5",
                 "ebook": "978-3-67605-648-9"
               }
+            },
+            {
+              "cover": "cover-verne-mittelpunkt",
+              "title": {
+                "de": "Reise zum Mittelpunkt der Erde",
+                "en": "Reise zum Mittelpunkt der Erde (German edition)"
+              },
+              "originalTitle": "Voyage au centre de la Terre, Paris 1864",
+              "desc": {
+                "de": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, neun Stichen von Édouard Riou, Vorwort, Nachwort, Reisetafel und Glossar. In Vorbereitung.",
+                "en": "Complete new German translation from the French. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 410,
+              "isbn": "978-3-67605-664-9",
+              "isbns": {
+                "paperback": "978-3-67605-664-9",
+                "hardcover": "978-3-67605-665-6",
+                "ebook": "978-3-67605-667-0"
+              }
+            },
+            {
+              "cover": "cover-verne-zwanzigtausend",
+              "title": {
+                "de": "Zwanzigtausend Meilen unter dem Meer",
+                "en": "Zwanzigtausend Meilen unter dem Meer (German edition)"
+              },
+              "originalTitle": "Vingt mille lieues sous les mers, Paris 1869–1870",
+              "desc": {
+                "de": "Vollständige Neuübersetzung aus dem Französischen, mit Frontispiz, elf neuen Tafeln, neun Stichen der illustrierten Ausgabe von 1871, Vorwort, Nachwort, Reisetafel und Glossar. In Vorbereitung.",
+                "en": "Complete new German translation from the French. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 686,
+              "isbn": "978-3-67605-703-5",
+              "isbns": {
+                "paperback": "978-3-67605-703-5",
+                "hardcover": "978-3-67605-704-2",
+                "ebook": "978-3-67605-706-6"
+              }
             }
           ]
         },
