@@ -136,6 +136,152 @@
   "pages": [
     {
       "site": "de",
+      "id": "mit-fuenf-pfennig-um-die-welt",
+      "url": "/buecher/mit-fuenf-pfennig-um-die-welt/",
+      "title": "Mit fünf Pfennig um die Welt",
+      "language": "de",
+      "primary_isbn13": "9783676056854",
+      "front_url": "/assets/images/cover-ivoi-lavarede-fallback.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ivoi-lavarede.webp",
+          "sha256": "be69227b0cc570b180a32e29e5e6c284613e58aad742c247da30c53562b1f3c4"
+        },
+        {
+          "path": "src/assets/images/cover-ivoi-lavarede-fallback.jpg",
+          "sha256": "b609ab00132fdb1fbe4e02e9a12fceccb1ed0e902f03f64ddad8820ba178a8c9"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "isbn13": "9783676056878",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "de",
+              "produktform": "ebook",
+              "titel": "Mit fünf Pfennig um die Welt",
+              "isbn13": "978-3-67605-687-8",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Taschenbuch",
+          "isbn13": "9783676056854",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "de",
+              "produktform": "taschenbuch",
+              "titel": "Mit fünf Pfennig um die Welt",
+              "isbn13": "978-3-67605-685-4",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676056861",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "de",
+              "produktform": "hardcover",
+              "titel": "Mit fünf Pfennig um die Welt",
+              "isbn13": "978-3-67605-686-1",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "275f72b679dd87c7e7a522154ce3518873b7e322da236800b6ae3963656ccf67",
+        "package_evidence": "Front board A_V3 of PDI_001 (not yet released); ISBNs from the ISBN register."
+      }
+    },
+    {
+      "site": "en",
+      "id": "en-paul-d-ivoi-round-the-world-on-fivepence",
+      "url": "/books/en-paul-d-ivoi-round-the-world-on-fivepence/",
+      "title": "Round the World on Fivepence",
+      "language": "en",
+      "primary_isbn13": "9783676056885",
+      "front_url": "/assets/images/cover-pdi001-en-20261227.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-pdi001-en-20261227.jpg",
+          "sha256": "8f89f091d5d6faeb53cba501119c73357cdb49d7a6684e760aff391368af9393"
+        },
+        {
+          "path": "src/assets/images/cover-pdi001-en-20261227.webp",
+          "sha256": "600dd5ebf414d8fe47d84c31d4b1ed8e5f1710f50b70b9547e8d46e9ce167e93"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "isbn13": "9783676056885",
+          "productform": "taschenbuch",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "titel": "Round the World on Fivepence",
+              "isbn13": "978-3-67605-688-5",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "isbn13": "9783676056892",
+          "productform": "hardcover",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "titel": "Round the World on Fivepence",
+              "isbn13": "978-3-67605-689-2",
+              "asin": null
+            }
+          ]
+        },
+        {
+          "label": "E-Book",
+          "isbn13": "9783676056908",
+          "productform": "ebook",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "werk_kanon": "PDI_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "titel": "Round the World on Fivepence",
+              "isbn13": "978-3-67605-690-8",
+              "asin": null
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "sha256": "38bb36d726c02ff50816944dde8665cfd5cff150ca695bee000b58f090ef12fe",
+        "package_evidence": "Front board A_EN_V3 of PDI_001 (not yet released); ISBNs from the ISBN register."
+      }
+    },
+    {
+      "site": "de",
       "id": "kim",
       "url": "/buecher/kim/",
       "language": "de",
@@ -1361,11 +1507,11 @@
       "assets": [
         {
           "path": "src/assets/images/cover-zwei-kleine-wilde.webp",
-          "sha256": "acfa69ffe9c98259680a84597588cc8118338865abb03d4edd425214c6228f12"
+          "sha256": "7c1196fb1b0b27b5fff9db31b8bd623a7e108901cddc9e1040d6383b715945a4"
         },
         {
           "path": "src/assets/images/cover-zwei-kleine-wilde-fallback.jpg",
-          "sha256": "8b775848f74959af621a6ba9594463c4560921d722e9c4262c7d81362207ac4d"
+          "sha256": "1949070aebbb5bdcfced9e2ccdee8ef8ea444d86bae6c355235175c4bdc93c7e"
         }
       ],
       "formats": [
@@ -1426,7 +1572,25 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-zwei-kleine-wilde-fallback.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-zwei-kleine-wilde.webp",
+            "sha256": "acfa69ffe9c98259680a84597588cc8118338865abb03d4edd425214c6228f12"
+          },
+          {
+            "path": "src/assets/images/cover-zwei-kleine-wilde-fallback.jpg",
+            "sha256": "8b775848f74959af621a6ba9594463c4560921d722e9c4262c7d81362207ac4d"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20261228",
+        "evidence": "decision_ets008_de_e3_v4_umschlagtausch_70434c1e_20261228",
+        "reason": "New released cover artwork (campfire), scaled from the hash-verified released e-book cover."
+      }
     },
     {
       "site": "de",
@@ -3189,15 +3353,15 @@
       "title": "Two Little Savages (Illustrated)",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": "/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
+      "front_url": "/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.jpg",
       "assets": [
         {
-          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
-          "sha256": "8e71ebf0a587a19467afcc100b1f4c507c42d5a777de18514f329726bff30a5c"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.jpg",
+          "sha256": "fd1e44cf695840a053d37c6156f322a3c60313da9a103339da35baf89b203e70"
         },
         {
-          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.webp",
-          "sha256": "489f43f82889e0ad7d02ed09ede85971ba60b58add1ada6ccb9180729f39e5ca"
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.webp",
+          "sha256": "39e9e0545372d98fe380c66090327e6c2cb34370fc3171ef70c866e3a66e75e7"
         }
       ],
       "formats": [
@@ -3260,18 +3424,22 @@
         }
       ],
       "previous_cover_binding": {
-        "front_url": "/assets/images/cover-two-little-savages-en-fallback.jpg",
+        "front_url": "/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
         "assets": [
           {
-            "path": "src/assets/images/cover-two-little-savages-en-fallback.jpg",
-            "sha256": "3640b171bb6b87f448b28bcc8f045fabef48b05c4c0571ef9e093090c923c6a7"
+            "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
+            "sha256": "8e71ebf0a587a19467afcc100b1f4c507c42d5a777de18514f329726bff30a5c"
+          },
+          {
+            "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.webp",
+            "sha256": "489f43f82889e0ad7d02ed09ede85971ba60b58add1ada6ccb9180729f39e5ca"
           }
         ]
       },
       "cover_rebind": {
-        "date": "20261122",
-        "evidence": "docs/evidence/EN_COVER_SYNC_20261122.json",
-        "reason": "Same artwork, rendered from the hash-verified print cover recorded in the Buchregister (or the KDP package)."
+        "date": "20261228",
+        "evidence": "docs/evidence/EN_COVER_SYNC_20261228.json",
+        "reason": "New released cover artwork (campfire), scaled from the hash-verified released e-book cover."
       }
     },
     {

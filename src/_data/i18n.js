@@ -514,6 +514,44 @@ module.exports = {
               }
             }
           ]
+        },
+        {
+          "name": "Paul d’Ivoi",
+          "slug": "paul-d-ivoi",
+          "landingUrl": {
+            "de": "/autoren/paul-d-ivoi/",
+            "en": "/autoren/paul-d-ivoi/"
+          },
+          "bio": {
+            "de": "Paul d’Ivoi eröffnete 1894 mit „Les Cinq Sous de Lavarède“, verfasst unter seinem und Henri Chabrillats Namen, die „Voyages excentriques“.",
+            "en": "Paul d’Ivoi opened the Voyages excentriques in 1894 with Les Cinq Sous de Lavarède, published under his name and Henri Chabrillat’s. German edition in preparation."
+          },
+          "books": [
+            {
+              "cover": "cover-ivoi-lavarede",
+              "authorName": "Paul d’Ivoi und Henri Chabrillat",
+              "title": {
+                "de": "Mit fünf Pfennig um die Welt",
+                "en": "Mit fünf Pfennig um die Welt (German edition)"
+              },
+              "originalTitle": "Les Cinq Sous de Lavarède, Paris 1894",
+              "desc": {
+                "de": "Ungekürzte Neuübersetzung nach der ersten Buchausgabe von 1894, mit vierzehn neuen Bildtafeln, zwölf Stichen nach Lucien Métivet, neu gezeichneter Reisekarte, Vorwort, Nachwort und Glossar. In Vorbereitung.",
+                "en": "New German translation after the first book edition of 1894. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 692,
+              "isbn": "978-3-67605-685-4",
+              "isbns": {
+                "paperback": "978-3-67605-685-4",
+                "hardcover": "978-3-67605-686-1",
+                "ebook": "978-3-67605-687-8"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1022,8 +1060,8 @@ module.exports = {
                 paperback: "978-3-912883-27-5",
                 hardcover: "978-3-912883-28-2"
               },
-              pages: 521,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pages: 548,
+              pricesEur: { ebook: "9,99", paperback: "22,99", hardcover: "32,99" },
               asin: { ebook: "B0HHZ3YXK4", paperback: "3912883270", hardcover: "3912883289" },
               amazonUrl: "https://www.amazon.de/dp/3912883289",
               originalTitle: "Two Little Savages, 1903",

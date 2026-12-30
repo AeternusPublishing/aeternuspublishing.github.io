@@ -121,7 +121,7 @@ module.exports = [
         "title": "Zwei kleine Wilde",
         "subtitle": "Die Abenteuer zweier Knaben, die als Indianer lebten und das Waldläuferhandwerk lernten",
         "modal": {
-          "metadata": "521 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "548 Seiten · eBook 9,99 € · Taschenbuch 22,99 € · Hardcover 32,99 €",
           "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft — in einer umfangreich illustrierten Neuausgabe.",
           "sample": "Was als Spiel beginnt, wird zur Schule der Aufmerksamkeit: Spuren, Wetter und Gelände geben die Aufgaben vor.",
           "amazon": "https://www.amazon.de/dp/3912883289"
@@ -2173,7 +2173,94 @@ module.exports.push({
   ]
 });
 
-// ETAH_001: Ziel des gedruckten Kurzwegs /qr/hoffmann/. Kein Kaufweg, solange nicht LIVE beobachtet.
+// PDI_001: Ziel des gedruckten Kurzwegs /qr/ivoi/. Kein Kaufweg, solange nicht LIVE beobachtet.
+module.exports.push({
+  "slug": "paul-d-ivoi",
+  "name": "Paul d’Ivoi",
+  "monogram": "PI",
+  "dates": "1856–1915",
+  "seriesClass": "",
+  "preview": false,
+  "schema": {
+    "birthDate": "1856-10",
+    "deathDate": "1915-09-06",
+    "description": "Französischer Journalist und Schriftsteller, Verfasser der „Voyages excentriques“."
+  },
+  "eyebrow": "Anthrazit · Abenteuer & Entdeckung",
+  "tagline": "Fünf Sous in der Tasche und einmal um die Erde.",
+  "intro": "Paul d’Ivoi, mit bürgerlichem Namen Paul Charles Philippe Éric Deleutre, schickte 1893 im „Petit Journal“ einen Pariser Journalisten auf eine Weltreise, für die er nur fünf Sous besitzen durfte. Der Roman trägt auch den Namen Henri Chabrillats. Mit ihm begann d’Ivois Reihe der „Voyages excentriques“.",
+  "metaDescription": "Paul d’Ivoi (1856–1915) und sein Roman „Mit fünf Pfennig um die Welt“, verfasst unter seinem und Henri Chabrillats Namen: Leben, Werk und Ausgabe bei AETERNUS.",
+  "ogDescription": "Leben und Werk von Paul d’Ivoi.",
+  "bioKicker": "Biografie",
+  "bioTitle": "Vom Zeitungsblatt<br>um die Erde",
+  "bioLede": "Jurist, Zeitungsmann, Theaterautor und zuletzt der Verfasser von Abenteuerromanen: D’Ivois Weg führt durch die Pariser Redaktionen. Die fernen Länder seiner Bücher erschloss er sich vor allem am Schreibtisch.",
+  "blocks": [
+    {
+      "h": "Herkunft",
+      "p": [
+        "Paul Charles Philippe Éric Deleutre wurde im Oktober 1856 in Paris geboren. Den Namen Paul d’Ivoi hatten vor ihm schon sein Großvater Édouard Deleutre und sein Vater Charles Deleutre als Schriftsteller geführt; der Enkel übernahm ihn in dritter Generation.",
+        "Er besuchte das Lycée de Versailles, studierte Rechtswissenschaften und erwarb den Grad eines Licencié en droit. Zum Beruf wurde ihm jedoch die Feder."
+      ]
+    },
+    {
+      "h": "Lebensweg",
+      "p": [
+        "In den siebziger Jahren begann er für die Pariser Blätter „Paris-Journal“ und „Le Figaro“ zu schreiben, beim „Globe“ war er Literaturkritiker. Später gehörte er neben Louis Boussenard zu den prägenden Mitarbeitern des „Journal des voyages“. Für die Bühne entstanden das Vaudeville „Jeu de dame“ (1881) und „Le Mari de ma femme“ (1887).",
+        "Seit 1883 war er verheiratet und Vater einer Tochter. 1913 wurde er in die Ehrenlegion aufgenommen. Er starb am 6. September 1915 in Paris.",
+        "Sein Mitverfasser Henri Chabrillat, am 28. Dezember 1841 in Marseille geboren, war Journalist, Librettist, Bühnenautor und Theaterdirektor. Von 1878 bis 1882 leitete er das Théâtre de l’Ambigu-Comique in Paris. Er starb am 15. Januar 1893 in Courbevoie und erlebte den Erfolg des Romans nicht mehr."
+      ]
+    },
+    {
+      "h": "Das Werk",
+      "p": [
+        "„Les Cinq Sous de Lavarède“ erschien 1893 als Fortsetzungsroman und 1894 als Buch bei Jouvet in Paris, mit Zeichnungen von Lucien Marie François Métivet. Armand Lavarède soll ein Vermögen von vier Millionen Francs erben, wenn er binnen eines Jahres die Erde umrundet und dabei über nicht mehr als fünf Sous verfügt. Sir Edward Murlyton begleitet ihn als Zeuge, mit ihm seine Tochter Aurett.",
+        "Beide Verfassernamen stehen auf dem Titelblatt, und Chabrillat hatte als Freund d’Ivois auch das Feuilleton mitunterzeichnet. Wie groß sein Anteil war, ist nicht dokumentiert. Nach Einschätzung der Bibliothèque nationale de France scheint der Text ganz von d’Ivoi zu stammen.",
+        "Aus dem Erfolg erwuchsen die „Voyages excentriques“, eine Reihe von 21 Abenteuerromanen. 1902 kam der Stoff als großes Ausstattungsstück in vier Akten und 21 Bildern auf die Bühne des Théâtre du Châtelet, 1927 und 1939 wurde er verfilmt, 1939 mit Fernandel."
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Reihe",
+      "Anthrazit"
+    ],
+    [
+      "Erstes Erscheinen",
+      "Paris, 1894"
+    ],
+    [
+      "Ausgaben",
+      "Taschenbuch · Hardcover · E-Book"
+    ],
+    [
+      "Status",
+      "In Vorbereitung"
+    ]
+  ],
+  "worksKicker": "Neu bei Aeternus",
+  "worksTitle": "Mit fünf Pfennig um die Welt",
+  "worksIntro": "Ungekürzte Neuübersetzung nach der ersten Buchausgabe von 1894, mit vierzehn neuen Bildtafeln, zwölf Stichen nach Lucien Métivet, neu gezeichneter Reisekarte, Vorwort, Nachwort und Glossar.",
+  "gridClass": "single-item",
+  "books": [
+    {
+      "cover": {
+        "img": "cover-ivoi-lavarede"
+      },
+      "meta": "Mit fünf Pfennig um die Welt · 1894 · 692 Seiten",
+      "title": "Mit fünf Pfennig um die Welt",
+      "subtitle": "Roman von Paul d’Ivoi und Henri Chabrillat",
+      "modal": {
+        "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-685-4 · Hardcover ISBN 978-3-67605-686-1 · E-Book ISBN 978-3-67605-687-8",
+        "summary": "Ein Testament stellt den Pariser Journalisten Armand Lavarède vor eine sonderbare Aufgabe: Um vier Millionen Francs zu erben, muss er binnen eines Jahres die Erde umrunden und darf dabei nur über fünf Sous verfügen. Sir Edward Murlyton begleitet ihn als wachsamer Zeuge, mit ihm seine Tochter Aurett.",
+        "sample": "Ungekürzte Neuübersetzung nach der ersten Buchausgabe von 1894, mit vierzehn neuen Bildtafeln, zwölf Stichen nach Lucien Métivet, neu gezeichneter Reisekarte, Vorwort, Nachwort und Glossar.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    }
+  ]
+});
+
+// ETAH_001. Der gedruckte Kurzweg /qr/hoffmann/ fuehrt laut Verlegerwort 29.12. zu Heinrich Hoffmann. Kein Kaufweg, solange nicht LIVE beobachtet.
 module.exports.push({
   "slug": "ernst-theodor-amadeus-hoffmann",
   "name": "Ernst Theodor Amadeus Hoffmann",

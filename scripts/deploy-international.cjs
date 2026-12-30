@@ -9,6 +9,7 @@
 const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
+const { clearOutput, assertOnlyThisBuild } = require('./clean-output.cjs');
 const root = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
 const live = args.includes('--live');
@@ -38,6 +39,8 @@ if (live) {
 }
 
 try {
+  clearOutput(root, 'dist/release', 'dist/review');
+  const builtSince = Date.now();
   const gate = spawnSync(process.execPath, ['scripts/quality-gate.cjs'], { cwd: root, stdio: 'inherit' });
   if (gate.status !== 0) throw new Error('quality gate FAIL: nothing deployed');
   const subject = sh('git', ['log', '-1', '--format=%s']);
@@ -47,6 +50,7 @@ try {
       env: { ...process.env, AETERNUS_SITE_MODE: 'preview' },
     });
   }
+  assertOnlyThisBuild(path.join(root, output), builtSince);
   fs.writeFileSync(path.join(root, output, 'build-info.json'), JSON.stringify({
     site: 'aeternuspublishing.com', commit: head, built_utc: new Date().toISOString(), gate: 'PASS',
     mode: live ? 'production' : 'preview', ...(live ? { freigabe } : {}),

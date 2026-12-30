@@ -18,6 +18,7 @@ const BUILDS = [
 ];
 // Blocking: a red result fails the gate and, through the branch rule on main, blocks the merge.
 const BLOCKING = [
+  ['clean output', node, ['--test', 'tests/clean-output.test.cjs']],
   ['text', node, ['scripts/check-text.cjs']],
   ['author order', node, ['scripts/check-author-order.cjs']],
   ['author worlds (DE+EN)', node, ['scripts/check-author-worlds.cjs']],

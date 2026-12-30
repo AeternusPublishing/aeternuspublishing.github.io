@@ -1,0 +1,169 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "arthur-whitten-brown",
+  "name": "Sir Arthur Whitten Brown",
+  "dates": "1886–1948",
+  "depth": "compact",
+  "scope": {
+    "de": false,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "Science Museum Group: Sir Arthur Whitten Brown",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/ap14452",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis des Buches"
+    },
+    {
+      "id": "Q02",
+      "title": "The London Gazette, issue 31422, page 8087 (27 June 1919)",
+      "url": "https://www.thegazette.co.uk/London/issue/31422/page/8087",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis des Buches"
+    },
+    {
+      "id": "Q03",
+      "title": "Brown, Flying the Atlantic in Sixteen Hours (New York, 1920), Internet Archive",
+      "url": "https://archive.org/details/flyingatlanticin00browuoft",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis des Buches"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Arthur Whitten Brown, born at Glasgow on 23 July 1886, died at Swansea on 4 October 1948.",
+      "sources": [
+        "Q01",
+        "Q03"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "On 14 and 15 June 1919 Alcock and Brown flew from Newfoundland to Ireland without landing.",
+      "sources": [
+        "Q01",
+        "Q03"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Knight Commander of the Most Excellent Order of the British Empire, gazetted in 1919.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Flying the Atlantic in Sixteen Hours was published in New York by Frederick A. Stokes Company in 1920.",
+      "sources": [
+        "Q03"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical fact."
+  },
+  "locales": {
+    "en": {
+      "tagline": "Two stars through a gap in the cloud, and the Atlantic was crossed.",
+      "intro": "Engineer, soldier, observer and navigator of the air: on 14 and 15 June 1919 Arthur Whitten Brown brought John William Alcock and a Vickers-Vimy from Newfoundland to Ireland without landing.",
+      "orientation": "Born at Glasgow to American parents and brought up in Manchester, Brown went from the workshops of Trafford Park to the trenches, the air, captivity and at last the Atlantic.",
+      "origin": [
+        "Sir Arthur Whitten Brown was born at Glasgow on 23 July 1886, while his American parents were visiting the city. The family was deeply rooted in the United States; its English ancestors lay generations back. He was an only child, and between visits to America he grew up in Manchester. His father, whom he counted among the best mechanical engineers he had ever met, encouraged him in everything he undertook and made him profit by the results of his own experience.",
+        "After school he was apprenticed to the British Westinghouse Electric and Manufacturing Company at Trafford Park, Manchester. The men on the shop floor tried to send the new hand to the forge for a “straight hook” and round the shops for a “spare short-circuit”. His father had warned him. He made headway, and the technical journals were already accepting his articles when the war broke across the career he had mapped out."
+      ],
+      "career": [
+        "He held American citizenship and did not wait for America. In September 1914 he enlisted with an English friend in the University and Public Schools battalion and trained at Epsom. In January 1915 he was gazetted second lieutenant in the Manchester Regiment, and served in the trenches before Ypres and on the Somme. He had always wanted to be in the air, and in time he exchanged the trenches for an observer’s seat in No. 2 Squadron of the Royal Flying Corps.",
+        "Twice he was shot down. Over Vendin la Vielle anti-aircraft fire caught the machine at 8,000 feet and set it burning; the pilot reached the British lines, caught some telephone wires in landing and turned over, and both men were thrown out with a few burns and bruises. The second time there was no way home. On a dull day of snow, reconnoitring behind the enemy lines with Lieutenant Harold William Medlicott, he was brought down over Valenciennes by a bullet through the petrol tank. Fourteen months as a prisoner of war in Germany followed, then nine in Switzerland. Medlicott tried thirteen times to escape; at the fourteenth attempt, in 1918, he was, in Brown’s plain word, murdered by the Germans.",
+        "Brown used the years: “it was as a prisoner of war that I first found time to begin a careful study of the possibilities of aërial navigation” (Chapter I). He was repatriated in September 1917 and went to the Ministry of Munitions in London, where the larger aero-engines were his concern.",
+        "After the armistice he offered his navigation to one firm after another that was preparing for the Atlantic. Each refused him. Then, on a visit to the works of Messrs. Vickers, Limited, at Weybridge, he was talking with the superintendent when Captain John William Alcock walked into the office. The conversation turned to the ocean, Brown put forward his views on long flights over the sea, and the firm engaged him as navigator. On 14 and 15 June 1919 the two men flew from Newfoundland to Ireland without landing."
+      ],
+      "literature": [
+        "His account of it appeared in New York in 1920. Its title page gives him as Sir Arthur Whitten Brown, K.B.E., a Knight Commander of the Most Excellent Order of the British Empire. By then he was the survivor of the two. Sir John Alcock had died on 18 December 1919, after an accident near Rouen, while flying a Vickers Viking to Paris."
+      ],
+      "legacy": "The Science Museum Group records that he never flew again after Alcock’s death, and that in the Second World War he returned to the Royal Air Force to train pilots in navigation and engineering. Sir Arthur Whitten Brown died at his home in Swansea on 4 October 1948, after accidentally taking too much of a sleeping medicine. He was sixty-two years old.",
+      "bridge": "Brown’s own account of the first non-stop flight across the Atlantic, from the New York edition of 1920, with its photographs and diagrams and a newly drawn Atlantic chart.",
+      "description": "Sir Arthur Whitten Brown (1886–1948): navigator of the first non-stop transatlantic flight and author of Flying the Atlantic in Sixteen Hours.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ]
+    }
+  },
+  "honours": [
+    {
+      "category": "order",
+      "name": "Knight Commander of the Most Excellent Order of the British Empire",
+      "year": "1919",
+      "sources": [
+        "Q02"
+      ]
+    }
+  ],
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-brown-whitten.webp",
+    "sourceUrl": "https://archive.org/details/flyingatlanticin00browuoft",
+    "caption": {
+      "en": "Captain Sir Arthur Whitten Brown. Frontispiece of the New York edition of 1920"
+    },
+    "rights": "Public domain (United States publication of 1920).",
+    "provenance": "https://archive.org/details/flyingatlanticin00browuoft",
+    "processing": "Print preparation of the book frontispiece, scaled for the web."
+  },
+  "timeline": [
+    [
+      "1886",
+      "Born at Glasgow to American parents.",
+      ""
+    ],
+    [
+      "1914",
+      "Enlists in the University and Public Schools battalion.",
+      ""
+    ],
+    [
+      "1919",
+      "Navigator of the first non-stop flight across the Atlantic.",
+      ""
+    ],
+    [
+      "1920",
+      "Flying the Atlantic in Sixteen Hours appears in New York.",
+      ""
+    ],
+    [
+      "1948",
+      "Death at Swansea.",
+      ""
+    ]
+  ]
+}

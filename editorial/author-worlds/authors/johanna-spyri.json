@@ -174,10 +174,13 @@
       "intro": "Spyris Bergwelt ist ein Ort der Zugehörigkeit, aber auch der Trennung. Ihre Geschichten gewinnen ihre Bewegung aus dem Abstand zwischen dem Platz, den Erwachsene einem Kind geben, und dem Ort, an dem es leben kann.",
       "orientation": "Die beiden Heidi-Bände gehören zu einem größeren Werk für Kinder und Erwachsene. Religiöse Zuversicht und genaue Kenntnis seelischer Bedrängnis durchziehen diese Erzählungen.",
       "origin": [
-        "1827 in Hirzel geboren, wuchs Spyri in einem religiös geprägten Elternhaus auf. Später lebte sie in Zürich."
+        "Johanna Louise Heusser wurde am 12. Juni 1827 in Hirzel geboren, auf der Höhe über dem Zürichsee. Ihr Vater Johann Jakob Heusser war Landarzt, ihre Mutter Meta Heusser-Schweizer eine pietistische Dichterin.",
+        "1843 und 1844 lernte sie in Zürich im Haus einer Tante Sprachen und Musik, danach mehr als ein Jahr in Yverdon. Zurück in Hirzel unterrichtete sie ihre jüngeren Schwestern."
       ],
       "career": [
-        "1871 erschien ihre erste Erzählung. Die Heidi-Bände von 1880 und 1881 machten einen Teil ihres Werks international bekannt."
+        "1852 heiratete sie den Juristen Johann Bernhard Spyri und zog nach Zürich. Die ersten Jahre in der Stadt waren von Schwermut überschattet. 1868 wurde ihr Mann Stadtschreiber, die Familie zog ins Stadthaus. Zum Kreis ihrer Freunde gehörte die Familie Conrad Ferdinand Meyers.",
+        "Erst mit über vierzig Jahren trat sie als Erzählerin hervor, ermutigt von Cornelius Rudolf Vietor in Bremen: 1871 erschien Ein Blatt auf Vrony’s Grab. 1880 und 1881 folgten die beiden Teile von Heidi.",
+        "1884 verlor sie den Sohn und den Ehemann. Sie schrieb weiter, unter anderem Cornelli wird erzogen (1890) und Schloss Wildenstein (1892), und starb am 7. Juli 1901 in Zürich."
       ],
       "literature": [
         "Die Geschichten führen zwischen Berg und Stadt, Geborgenheit und Fremde. Der Wechsel des Ortes verändert die Möglichkeiten der Figuren und die Beziehungen, von denen sie abhängig sind."
@@ -198,7 +201,115 @@
         "F10",
         "F11",
         "F12"
-      ]
+      ],
+      "jubilee": {
+        "years": "1827–2027",
+        "title": "200 Jahre Johanna Spyri",
+        "lede": "Am 12. Juni 1827 wurde in Hirzel, hoch über dem Zürichsee, die Frau geboren, die der Welt Heidi schenkte. Zum zweihundertsten Geburtstag holt AETERNUS zurück, was hinter dem einen großen Namen verblasst ist.",
+        "image": "/assets/images/spyri-jubilaeum-hirzel.webp",
+        "lostKicker": "Zum Jubiläum",
+        "lostTitle": "Die vergessenen Werke",
+        "lostIntro": "Spyri hat weit mehr erzählt als die Geschichte vom Alpenkind. Zum Jubiläum bringt der Verlag diese Bücher wieder heraus, als erstes „Cornelli wird erzogen“.",
+        "status": "In Vorbereitung",
+        "lost": [
+          {
+            "title": "Gritlis Kinder",
+            "year": "1883–1884",
+            "text": "Junisonne über einem Landhaus am Rhein: Ein blasses, krankes Mädchen sieht durch das geschlossene Fenster in den Garten und möchte nur hinaus. Anderswo trauert man um Gritli, das jung gestorben ist und kleine Kinder zurückgelassen hat. Wohin sie gekommen sind, erzählen zwei Bände."
+          },
+          {
+            "title": "Heimatlos",
+            "year": "1878",
+            "text": "In Sils-Maria im Engadin wächst der kleine Rico auf, dem sein italienischer Vater mit Liedern, Mundharmonika und einmal mit einer Geige die Musik öffnet. In der zweiten Geschichte steht das blasse Wiseli frierend am Schlittenhang, bis ein Junge ihm seinen Schlitten gibt. Zwei Kinder, die ihren Platz erst finden müssen."
+          },
+          {
+            "title": "Schloss Wildenstein",
+            "year": "1892",
+            "text": "Seit bald zwanzig Jahren steht das alte Schloss verlassen auf der Höhe, und im Tal spricht man von einem Geist, der durch die Föhren heult. Kurt will beweisen, dass es ihn nicht gibt, notfalls mit einem Spottlied und der halben Schule. Seine Schwester Mea weiß: Die Mutter will davon nichts hören."
+          },
+          {
+            "title": "Kurze Geschichten",
+            "year": "1882",
+            "text": "Fünf Erzählungen in einem Band, darunter „Rosenresli“, „Der Toni vom Kandergrund“, „Beim Weiden-Joseph“ und „In sicherer Hut“. Wer Johanna Spyri an einem Abend kennenlernen will, fängt hier an."
+          },
+          {
+            "title": "Ein Blatt auf Vrony’s Grab",
+            "year": "1871",
+            "text": "Hier beginnt alles: die erste Erzählung, in Bremen erschienen, ohne den Namen der Verfasserin. Mit über vierzig Jahren trat Johanna Spyri damit hervor. Neun Jahre später erschien „Heidi“."
+          }
+        ],
+        "story": {
+          "kicker": "Zum zweihundertsten Geburtstag",
+          "title": "Von Hirzel in die Welt",
+          "paragraphs": [
+            "Hirzel, 1827. Auf der Höhe über dem Zürichsee wird einem Landarzt und einer Dichterin eine Tochter geboren: Johanna Louise Heusser. Sie lernt in Zürich Sprachen und Musik, in Yverdon Französisch, und kehrt zurück, um die jüngeren Schwestern zu unterrichten.",
+            "1852 heiratet sie den Juristen Johann Bernhard Spyri und zieht nach Zürich. Die ersten Jahre in der Stadt sind dunkel vor Schwermut. Das ändert sich erst, als ihr Mann 1868 Stadtschreiber wird und die Familie ins Stadthaus zieht.",
+            "Und dann, mit über vierzig Jahren, beginnt sie zu erzählen. 1871 erscheint in Bremen „Ein Blatt auf Vrony’s Grab“, ohne ihren Namen. Im Sommer 1879 schreibt sie den ersten Teil von „Heidi“; 1880 und 1881 liegen beide Bände bei Friedrich Andreas Perthes in Gotha vor, und ein Mädchen von der Alm geht um die Welt.",
+            "Hinter diesem einen Namen ist vieles verschwunden. Sechzehn Bände umfasst allein die Reihe ihrer Geschichten für Kinder und auch für Solche, welche die Kinder lieb haben. Darin stehen Erzählungen von einem Knaben im Engadin, von einem kranken Mädchen am Rhein, von einem verlassenen Schloss und von einem wilden Kind am rauschenden Illerbach. Zum Jubiläum sollen sie wieder gelesen werden."
+          ]
+        },
+        "lead": {
+          "title": "Cornelli wird erzogen",
+          "year": "1890",
+          "cover": "/assets/images/cover-cornelli-spyri.webp",
+          "paragraphs": [
+            "Am rauschenden Illerbach jagt ein Mädchen mit hochroten Wangen und fliegenden Haaren gegen den Frühlingswind und singt, dass alle Vögel in Aufruhr geraten.",
+            "Cornelli wächst ohne Mutter auf. Als der Vater eine Verwandte und ein Fräulein ins Haus holt, soll das wilde Kind Manieren lernen. Bald erkennt der alte Mathis es kaum wieder: Still sitzt es auf der Bank unter dem Haselnussbaum."
+          ]
+        },
+        "heidi": {
+          "title": "Heidi",
+          "year": "1880–1881",
+          "text": "Und das Mädchen, das alle kennen: Beide Teile liegen bei AETERNUS ungekürzt in einem Band vor, mit Frontispiz und siebzehn Bildtafeln.",
+          "url": "/buecher/heidi/",
+          "link": "Zu Heidi →",
+          "status": "Jetzt erhältlich"
+        },
+        "related": {
+          "kicker": "Aus der deutschen, britischen und amerikanischen Literatur",
+          "title": "Wo die Kindheit ein Zuhause hat",
+          "intro": [
+            "Wer Johanna Spyri liebgewonnen hat, wird auch in diesen Büchern manches wiederfinden, was ihm vertraut und kostbar geworden ist. Sie führen in deutsche Bürgerhäuser, auf alte Landsitze in Kentucky, in die Straßen des viktorianischen London und auf die Bauernhöfe Neuenglands.",
+            "Es sind Geschichten aus einer anderen Zeit, geschrieben von Menschen, die um die Würde der Kindheit wussten und die großen Dinge des Lebens in den kleinen zu erkennen vermochten."
+          ],
+          "books": [
+            {
+              "author": "Agnes Sapper",
+              "title": "Die Familie Pfäffling",
+              "text": "Sieben Kinder, ein bescheidenes Einkommen und ein Haus voller Musik. Agnes Sapper erzählt vom Reichtum einer Familie, die an irdischen Gütern wenig besitzt und doch unendlich viel zu geben hat. Eines der herzlichsten Bücher der deutschen Familienliteratur – voller Güte, heiterer Vernunft und jener stillen Größe, die im täglichen Füreinander sichtbar wird.",
+              "status": "In Vorbereitung"
+            },
+            {
+              "author": "Annie Fellows Johnston",
+              "year": "1895",
+              "title": "The Little Colonel",
+              "text": "Im alten Kentucky begegnen sich ein stolzer Großvater und ein kleines Mädchen, das ihm an Eigensinn kaum nachsteht. Zwischen den Bäumen eines ehrwürdigen Landsitzes beginnt eine Geschichte von Versöhnung, familiärer Treue und der wunderbaren Macht kindlicher Zuneigung. Wer den Almöhi ins Herz geschlossen hat, wird auch diesen alten Herrn nicht so leicht vergessen.",
+              "status": "In Vorbereitung · Englisch, danach Deutsch"
+            },
+            {
+              "author": "Hesba Stretton",
+              "year": "1867",
+              "title": "Jessica’s First Prayer",
+              "text": "Unter den Eisenbahnbrücken des viktorianischen London friert ein armes, verlassenes Kind. Eine kleine Begegnung am wärmenden Kohlenfeuer wird zum Anfang einer tiefen Wandlung. Hesba Stretton schrieb eine der bewegendsten christlichen Kindergeschichten des neunzehnten Jahrhunderts – von Barmherzigkeit, Gebet und einem Licht, das selbst in die dunkelsten Winkel einer großen Stadt zu dringen vermag.",
+              "status": "In Vorbereitung · Englisch, danach Deutsch"
+            },
+            {
+              "author": "Lucy Larcom",
+              "year": "1889",
+              "title": "A New England Girlhood",
+              "text": "Zwischen den Spindeln Neuenglands wächst ein Mädchen heran, das sich nach Büchern, Gedichten und geistiger Freiheit sehnt. Lucy Larcom erinnert sich an eine Kindheit, in der Arbeit und Entbehrung ihren Platz hatten, ohne die Seele um ihre Schönheit zu bringen. Das aufrichtige Zeugnis einer versunkenen amerikanischen Lebenswelt.",
+              "status": "In Vorbereitung · Englisch, danach Deutsch"
+            },
+            {
+              "author": "Charles Dudley Warner",
+              "year": "1878",
+              "title": "Being a Boy",
+              "text": "Ein Gespann Ochsen, die erste selbständig verrichtete Arbeit, lange Sommertage und die unergründlichen Geheimnisse eines Bauernhofes. Charles Dudley Warner bewahrt die Erinnerung an eine amerikanische Knabenzeit, in der Freiheit und Verantwortung noch eng beieinanderlagen. Ein warmherziges Buch über das Heranwachsen, die Freude am eigenen Können und den allmählichen Eintritt in die Welt der Erwachsenen.",
+              "status": "In Vorbereitung · Englisch, danach Deutsch"
+            }
+          ]
+        }
+      }
     },
     "en": {
       "tagline": "She had the doctor’s knowledge of what people suffer, and the poet’s certainty that they are not alone in it.",
@@ -275,67 +386,67 @@
     [
       "1827",
       "Born at Hirzel, Canton of Zurich, 12 June",
-      null
+      "Geboren am 12. Juni in Hirzel, Kanton Zürich"
     ],
     [
       "1843–1844",
       "Languages and music in Zurich, in the house of an aunt",
-      null
+      "Sprachen und Musik in Zürich, im Haus einer Tante"
     ],
     [
       "1844–1845",
       "More than a year of French at Yverdon",
-      null
+      "Mehr als ein Jahr Französisch in Yverdon"
     ],
     [
       "1845–1852",
       "At Hirzel; teaches her younger sisters",
-      null
+      "Zurück in Hirzel; unterrichtet die jüngeren Schwestern"
     ],
     [
       "1852",
       "Marries Johann Bernhard Spyri, lawyer, at Wollishofen",
-      null
+      "Heirat mit dem Juristen Johann Bernhard Spyri in Wollishofen"
     ],
     [
       "1855",
       "Birth of her son Bernhard Diethelm",
-      null
+      "Geburt des Sohnes Bernhard Diethelm"
     ],
     [
       "1868",
       "Her husband becomes town clerk of Zurich; the family moves to the Stadthaus",
-      null
+      "Der Ehemann wird Stadtschreiber von Zürich; die Familie zieht ins Stadthaus"
     ],
     [
       "1871",
       "First story published, unsigned",
-      null
+      "Erste Erzählung, ohne ihren Namen: Ein Blatt auf Vrony’s Grab"
     ],
     [
       "1875–1892",
       "Member of the supervisory board of the Höhere Töchterschule, Zurich",
-      null
+      "Mitglied der Aufsichtskommission der Höheren Töchterschule Zürich"
     ],
     [
       "1879",
       "Writes the first part of Heidi in the summer",
-      null
+      "Im Sommer entsteht der erste Teil von Heidi"
     ],
     [
       "1880–1881",
       "The two parts of Heidi published at Gotha by Friedrich Andreas Perthes",
-      null
+      "Beide Teile von Heidi erscheinen bei Friedrich Andreas Perthes in Gotha"
     ],
     [
       "1884",
       "Deaths of her son and her husband",
-      null
+      "Tod des Sohnes und des Ehemannes"
     ],
     [
       "1901",
       "Dies in Zurich, 7 July; buried in the Sihlfeld cemetery",
-      null
+      "Gestorben am 7. Juli in Zürich; Grab auf dem Friedhof Sihlfeld"
     ]
   ],
   "places": [

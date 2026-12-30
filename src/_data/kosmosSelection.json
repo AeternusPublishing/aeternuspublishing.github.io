@@ -673,6 +673,27 @@
       "sourceUrl": "https://aeternus-verlag.de/autoren/ernst-theodor-amadeus-hoffmann/"
     },
     {
+      "id": "lavarede",
+      "title": "Mit fünf Pfennig um die Welt",
+      "author": "Paul d’Ivoi und Henri Chabrillat",
+      "year": "1894",
+      "region": "europe",
+      "location": [
+        2.35,
+        48.86
+      ],
+      "place": "Paris (1891)",
+      "status": "In Vorbereitung",
+      "statusDetail": "Demnächst erhältlich",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-ivoi-lavarede.webp",
+      "subtitle": "Roman von Paul d’Ivoi und Henri Chabrillat",
+      "summary": "Ein Testament stellt den Pariser Journalisten Armand Lavarède vor eine sonderbare Aufgabe: Um vier Millionen Francs zu erben, muss er binnen eines Jahres die Erde umrunden und darf dabei nur über fünf Sous verfügen. Sir Edward Murlyton begleitet ihn als wachsamer Zeuge, mit ihm seine Tochter Aurett.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/paul-d-ivoi/#werke",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/paul-d-ivoi/"
+    },
+    {
       "id": "bonsels",
       "title": "Die Biene Maja und ihre Abenteuer",
       "author": "Waldemar Bonsels",

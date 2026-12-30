@@ -1,0 +1,5 @@
+<section class="shell jubilee-story" aria-labelledby="story-title">
+  <p class="kicker">{{ world.jubilee.story.kicker }}</p>
+  <h2 id="story-title">{{ world.jubilee.story.title }}</h2>
+  {% for paragraph in world.jubilee.story.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+</section>
