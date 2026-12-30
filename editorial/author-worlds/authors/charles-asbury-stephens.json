@@ -113,6 +113,12 @@
       "de": "Fotograf und Aufnahmejahr unbekannt; abgedruckt in The New England Journal of Medicine, 5. April 1956; restauriert und koloriert.",
       "en": "Photographer and date unknown; printed in The New England Journal of Medicine, April 5, 1956; restored and colorized."
     },
-    "provenance": "https://www.nejm.org/doi/abs/10.1056/NEJM195604052541408 (Abbildung 1; Fotograf und Jahr unbekannt); Porträt vom Verleger geliefert."
+    "provenance": "https://www.nejm.org/doi/abs/10.1056/NEJM195604052541408 (Abbildung 1; Fotograf und Jahr unbekannt); Porträt vom Verleger geliefert.",
+    "approval": {
+      "date": "2026-12-30",
+      "authority": "decision_cas001_autorenseiten_de_en_veroeffentlichen_20261230",
+      "sha256": "91fe7678384d834d3ba56647a9dc1c9cf4797eef3551c7ef4e8c81ad4890898d"
+    },
+    "processing": "Restored and colorised with the GPT image tool from the portrait supplied by the publisher (decision_cas001_autorenfoto_gpt_kolorieren_20261230); converted to WebP. Colours are an interpretation, not a record."
   }
 }
