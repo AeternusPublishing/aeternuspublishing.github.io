@@ -121,7 +121,7 @@ module.exports = [
         "title": "Zwei kleine Wilde",
         "subtitle": "Die Abenteuer zweier Knaben, die als Indianer lebten und das Waldläuferhandwerk lernten",
         "modal": {
-          "metadata": "521 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "548 Seiten · eBook 9,99 € · Taschenbuch 22,99 € · Hardcover 32,99 €",
           "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft — in einer umfangreich illustrierten Neuausgabe.",
           "sample": "Was als Spiel beginnt, wird zur Schule der Aufmerksamkeit: Spuren, Wetter und Gelände geben die Aufgaben vor.",
           "amazon": "https://www.amazon.de/dp/3912883289"
@@ -2246,7 +2246,7 @@ module.exports.push({
       "cover": {
         "img": "cover-ivoi-lavarede"
       },
-      "meta": "Mit fünf Pfennig um die Welt · 1894 · 680 Seiten",
+      "meta": "Mit fünf Pfennig um die Welt · 1894 · 692 Seiten",
       "title": "Mit fünf Pfennig um die Welt",
       "subtitle": "Roman von Paul d’Ivoi und Henri Chabrillat",
       "modal": {

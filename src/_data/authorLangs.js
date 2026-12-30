@@ -25,7 +25,7 @@ const AVAILABLE = {
   "james-hall": ["de", "en"],
   "johanna-spyri": ["de"],
   "waldemar-bonsels": ["de"],
-  "jules-verne": ["de", "en"],
+  "jules-verne": ["de"],
   "arthur-whitten-brown": ["en"],
   "paul-d-ivoi": ["de"],
   "carlo-collodi": ["de"],
