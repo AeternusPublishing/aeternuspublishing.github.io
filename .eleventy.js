@@ -9,6 +9,10 @@ module.exports = function(eleventyConfig){
     eleventyConfig.addFilter('firstItems', (items, count) => items.slice(0, count));
     eleventyConfig.addFilter('seriesWorks', (books, series) =>
         seriesWorks(books.filter(book => book.series === series), 'de'));
+    // A price never breaks before its euro sign (phone cards showed "17,99 / €").
+    eleventyConfig.addTransform("price-nbsp", function (content) {
+      return (this.page.outputPath || "").endsWith(".html") ? content.replace(/(\d,\d\d) €/g, "$1\u00a0€") : content;
+    });
     eleventyConfig.addTransform('legacy-english-routes', function(html) {
         if (!this.page.outputPath?.endsWith('.html')) return html;
         const target = moved[this.page.url];

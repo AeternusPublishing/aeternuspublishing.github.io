@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ title }}</title>
+  {% if robots %}<meta name="robots" content="{{ robots }}">{% endif %}
   <meta name="description" content="{{ description }}">
 {% if historicalPage %}{% set alternates = history.alternates %}{% if theme %}{% set alternates = theme.alternates %}{% endif %}<link rel="alternate" hreflang="de" href="{{ alternates.de }}"><link rel="alternate" hreflang="en" href="{{ alternates.en }}"><link rel="alternate" hreflang="x-default" href="{{ alternates.en }}">{% endif %}
 {% if terraPage %}<link rel="alternate" hreflang="de" href="https://aeternus-verlag.de/terra-incognita/"><link rel="alternate" hreflang="en" href="https://aeternuspublishing.com/collections/terra-incognita/"><link rel="alternate" hreflang="x-default" href="https://aeternuspublishing.com/collections/terra-incognita/">{% endif %}

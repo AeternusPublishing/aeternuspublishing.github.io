@@ -39,12 +39,12 @@
   "pending": true,
   "status": "Demnächst erhältlich",
   "availability": "COMING_SOON",
-  "availability_note": "Bei Ingram eingereicht. Bestellmöglichkeiten folgen.",
+  "availability_note": "In Vorbereitung. Bestellmöglichkeiten folgen.",
   "distribution_status": {
     "ingram_paperback": "EINGEREICHT",
     "ingram_hardcover": "EINGEREICHT"
   },
-  "metadata": "Ingram-Ausgaben · je 160 Seiten · 6 × 9 Zoll",
+  "metadata": "Je 160 Seiten · 6 × 9 Zoll",
   "instagramUrl": "https://www.instagram.com/p/DfsWccGo7WO/",
   "schema": {
     "@context": "https://schema.org",
