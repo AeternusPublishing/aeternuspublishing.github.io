@@ -6,7 +6,7 @@
   "depth": "compact",
   "scope": {
     "de": true,
-    "en": false,
+    "en": true,
     "legacyEn": false
   },
   "sources": [
@@ -65,6 +65,62 @@
       "url": "https://essentiels.bnf.fr/fr/article/c812817b-1614-4c16-99f3-a2d7ea26fcfe-jules-verne-frontieres-limpossible",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
+    },
+    {
+      "id": "Q09",
+      "languages": ["en"],
+      "title": "Jules Verne, bibliography of the Voyages extraordinaires",
+      "url": "https://zviharel.julesverne.ca/biblio/voyages.html",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
+    },
+    {
+      "id": "Q10",
+      "languages": ["en"],
+      "title": "France Mémoire, the publication of Around the World in Eighty Days",
+      "url": "https://www.france-memoire.fr/publication-du-tour-du-monde-en-quatre-vingts-jours/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
+    },
+    {
+      "id": "Q11",
+      "languages": ["en"],
+      "title": "Verne scholarship on the stage version",
+      "url": "https://books.openedition.org/editionsbnf/838?lang=en",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
+    },
+    {
+      "id": "Q12",
+      "languages": ["en"],
+      "title": "Heinz History Center, Nellie Bly",
+      "url": "https://www.heinzhistorycenter.org/learn/women-forging-the-way/nellie-bly/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
+    },
+    {
+      "id": "Q13",
+      "languages": ["en"],
+      "title": "Trophée Jules Verne",
+      "url": "https://www.tropheejulesverne.org/en/?p=186",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
+    },
+    {
+      "id": "Q14",
+      "languages": ["en"],
+      "title": "Academy of Motion Picture Arts and Sciences, awards of 1956",
+      "url": "https://www.oscars.org/oscars/ceremonies/1957",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
+    },
+    {
+      "id": "Q15",
+      "languages": ["en"],
+      "title": "William Butcher, introduction to Around the World in Eighty Days",
+      "url": "https://www.ibiblio.org/julesverne/books/AWEDintro&i-iii.pdf",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis JV_003"
     }
   ],
   "facts": [
@@ -319,6 +375,78 @@
       "sources": [
         "Q02"
       ]
+    },
+    {
+      "id": "F29",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Buchausgaben der Voyages extraordinaires: Voyage au centre de la Terre 1864, De la Terre à la Lune 1865, Vingt Mille Lieues sous les mers 1869, Autour de la Lune 1870, Le Tour du monde 1873, L’Île mystérieuse 1874, Michel Strogoff 1876; bis 1905 mehr als fünfzig Titel.",
+      "sources": [
+        "Q09"
+      ]
+    },
+    {
+      "id": "F30",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Das Stück von Adolphe d’Ennery und Jules Verne hatte am 7. November 1874 am Théâtre de la Porte-Saint-Martin in Paris Premiere. Für die Jahre 1874 bis 1940 werden rund 3 600 Aufführungen genannt, ein großer Teil davon am Théâtre du Châtelet.",
+      "sources": [
+        "Q10"
+      ]
+    },
+    {
+      "id": "F31",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In der Pariser Inszenierung von 1874 trat ein Elefant auf, den die Menagerie des Royal Amphitheatre in London gestellt hatte.",
+      "sources": [
+        "Q11"
+      ]
+    },
+    {
+      "id": "F32",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Die Reporterin der »New York World« Nellie Bly brach am 14. November 1889 in Hoboken auf und vollendete die Weltreise am 25. Januar 1890 nach 72 Tagen, 6 Stunden und 11 Minuten.",
+      "sources": [
+        "Q12"
+      ]
+    },
+    {
+      "id": "F33",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Am 22. November 1889 besuchte Nellie Bly Jules Verne in Amiens; Verne und seine Frau erwarteten sie am Bahnhof.",
+      "sources": [
+        "Q12"
+      ]
+    },
+    {
+      "id": "F34",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1993 umsegelte Bruno Peyron mit seiner Mannschaft die Erde in 79 Tagen, 6 Stunden, 15 Minuten und 56 Sekunden und eröffnete damit die nach Jules Verne benannte Trophée Jules Verne.",
+      "sources": [
+        "Q13"
+      ]
+    },
+    {
+      "id": "F35",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Die von Michael Todd produzierte Verfilmung von 1956 gewann den Oscar für den besten Film.",
+      "sources": [
+        "Q14"
+      ]
+    },
+    {
+      "id": "F36",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Jean Cocteau reiste auf Foggs Spuren um die Welt und veröffentlichte darüber 1936 »Mon premier voyage (Tour du monde en 80 jours)« bei Gallimard.",
+      "sources": [
+        "Q15"
+      ]
     }
   ],
   "uncertainties": [
@@ -392,7 +520,73 @@
         "F25",
         "F26",
         "F27",
-        "F28"
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36"
+      ]
+    },
+    "en": {
+      "tagline": "From a desk at the Paris Bourse he set out to take the earth, the sea and the sky.",
+      "intro": "In January 1863 a man of thirty-four who earned his living at the Bourse sent a balloon across Africa, and the age went after it. With *Five Weeks in a Balloon* began the *Voyages extraordinaires*, the great chain of more than fifty books in which Jules Gabriel Verne carried his readers to the centre of the earth, round the moon, twenty thousand leagues under the sea and round the world in eighty days. Nor did the journeys stay on the page. In Paris the race round the globe took the stage with a living elephant; in 1889 a young reporter from New York set out to beat Phileas Fogg, and stopped at Amiens to meet the man who had invented him.",
+      "orientation": "Verne’s road leads from the Île Feydeau at Nantes by way of the theatres and the Bourse of Paris to Amiens. He travelled, he sailed his own boats, and he wrote about the earth, the sea and the air. Until 1905 his novels went on arriving in one great series, and its first book travels by balloon.",
+      "origin": [
+        "Jules Gabriel Verne was born on 8 February 1828 at Nantes, on the Île Feydeau, the son of the lawyer Pierre Verne and his wife, Sophie Henriette Allotte. A brother, Paul, followed the next year, and to him Verne remained attached all his life. In 1848 Verne moved to Paris, and there in 1849 he completed his legal studies."
+      ],
+      "career": [
+        "His first working years belonged to the theatre. In June 1850 the Théâtre historique performed his comedy Les Pailles rompues, and from 1852 to 1855 he was secretary of the Théâtre lyrique. The magazine Musée des familles printed two pieces of his in 1851, one concerned with ships and the other with a balloon journey. On 10 January 1857 he married in Paris Honorine du Fraysne de Viane, the widow of Auguste Morel and mother of two daughters. About the same time he went to the Bourse. His son Michel was born in 1861, while the father was travelling in Scandinavia.",
+        "Verne wrote about travel and travelled himself. In 1867 he went with his brother Paul by way of Liverpool to New York, to Albany and to Niagara Falls. In 1868 he had a small yacht built, the Saint-Michel; two later boats bore the same name, and the last of them he sold in 1885. Between 1869 and 1871 he removed his home to Amiens. He was made a Knight of the National Order of the Legion of Honour in 1870 and an Officer of the Order in 1892. In 1872 the Académie française awarded him its Prix Montyon for several of his novels.",
+        "The spring of 1886 dealt him two blows within eight days. On 9 March his nephew Gaston Verne fired a pistol at him, and Verne was left lame. On 17 March Pierre-Jules Hetzel died, and his son Louis-Jules Hetzel took over the business of publishing. The following year Verne lost his mother. In 1888 he entered the town council of Amiens, on which he sat for some fifteen years. Jules Verne died at Amiens on 24 March 1905, at the age of seventy-seven, and four days later was buried in the Cimetière de la Madeleine."
+      ],
+      "literature": [
+        "*Five Weeks in a Balloon* came out directly as a book, without first appearing in instalments. Doctor Samuel Fergusson, the Scottish sportsman Dick Kennedy and the servant Joe set out from Zanzibar to cross Africa from east to west. The balloon cannot be steered; Fergusson rises and sinks in search of the wind he needs.",
+        "Then the horizon opened on every side: *Journey to the Centre of the Earth* in 1864, *From the Earth to the Moon* in 1865, *Twenty Thousand Leagues under the Sea* from 1869, *Around the World in Eighty Days* in 1873, *The Mysterious Island* in 1874 and *Michael Strogoff* in 1876. Since 1866 the whole has borne one title: *Voyages extraordinaires*, Extraordinary Journeys."
+      ],
+      "legacy": "The journeys outlived their century. *Around the World in Eighty Days* reached the Théâtre de la Porte-Saint-Martin on 7 November 1874 in a version by Adolphe d’Ennery and Verne, and performances down to 1940 are reckoned at some 3,600. Nellie Bly girdled the earth in 72 days and reached home in January 1890. Jean Cocteau followed Fogg’s track and wrote of it in 1936. In 1956 Michael Todd’s film took the Academy Award for Best Picture, and in 1993 Bruno Peyron and his crew sailed round the world in 79 days and opened the Trophée Jules Verne. A wager in a London club had become a measure that men and women still race against.",
+      "bridge": "AETERNUS begins its English Verne where the series began. *Five Weeks in a Balloon* follows the Paris first edition of Pierre-Jules Hetzel, 1863, through all forty-four chapters, newly translated from the French, with Verne’s own notes at the foot of the page. *Journey to the Centre of the Earth*, *Around the World in Eighty Days* and *Twenty Thousand Leagues under the Sea* are in preparation.",
+      "description": "Jules Verne (1828–1905): from the Paris Bourse to the Voyages extraordinaires, which began in 1863 with Five Weeks in a Balloon.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36"
       ]
     }
   },
@@ -415,57 +609,57 @@
   "timeline": [
     [
       "1828",
-      "",
+      "Born at Nantes",
       "Geburt in Nantes"
     ],
     [
       "1848",
-      "",
+      "Moves to Paris",
       "Umzug nach Paris"
     ],
     [
       "1850",
-      "",
+      "Les Pailles rompues at the Théâtre historique",
       "„Les Pailles rompues“ am Théâtre historique"
     ],
     [
       "1862",
-      "",
+      "First contract with Pierre-Jules Hetzel",
       "Erster Vertrag mit Pierre-Jules Hetzel"
     ],
     [
       "1863",
-      "",
+      "Five Weeks in a Balloon",
       "„Cinq semaines en ballon“"
     ],
     [
       "1866",
-      "",
+      "Series title Voyages extraordinaires",
       "Reihentitel „Voyages extraordinaires“"
     ],
     [
       "1870",
-      "",
+      "Knight of the National Order of the Legion of Honour",
       "Ritter der Ehrenlegion"
     ],
     [
       "1873",
-      "",
+      "Around the World in Eighty Days",
       "„Le Tour du monde en quatre-vingts jours“"
     ],
     [
       "1888",
-      "",
+      "Town councillor of Amiens",
       "Stadtrat in Amiens"
     ],
     [
       "1892",
-      "",
+      "Officer of the National Order of the Legion of Honour",
       "Offizier der Ehrenlegion"
     ],
     [
       "1905",
-      "",
+      "Dies at Amiens",
       "Tod in Amiens"
     ]
   ],
@@ -474,12 +668,20 @@
       "de": [
         "Nantes",
         "Auf der Île Feydeau wurde Verne am 8. Februar 1828 geboren."
+      ],
+      "en": [
+        "Nantes",
+        "Verne was born here on the Île Feydeau on 8 February 1828."
       ]
     },
     {
       "de": [
         "Amiens",
         "Wohnsitz seit den Jahren um 1870; hier war er Stadtrat und starb 1905."
+      ],
+      "en": [
+        "Amiens",
+        "His home from the years around 1870; here he sat on the town council and died in 1905."
       ]
     }
   ]
