@@ -3845,6 +3845,146 @@
       }
     },
     {
+      "id": "book:atlas:coo-wildtoeter",
+      "type": "book",
+      "label": {
+        "de": "Der Wildtöter",
+        "en": "Der Wildtöter"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo001-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Am Glimmerglas, einem See tief in den Wäldern der Kolonie New York, beginnt um das Jahr 1740 die Geschichte des Mannes, den die Welt als Lederstrumpf kennt. Nathaniel Bumppo ist jung.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -74.92,
+          42.73
+        ],
+        "region": "north-america",
+        "place": "Otsegosee, New York",
+        "source": "kosmosSelection:coo-wildtoeter"
+      }
+    },
+    {
+      "id": "book:atlas:coo-mohikaner",
+      "type": "book",
+      "label": {
+        "de": "Der letzte Mohikaner",
+        "en": "Der letzte Mohikaner"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo002-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Nordamerika im Sommer 1757. Großbritannien und Frankreich ringen um die Herrschaft über einen Erdteil, und der Weg nach Kanada führt durch endlose Wälder.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -73.71,
+          43.42
+        ],
+        "region": "north-america",
+        "place": "Fort William Henry, New York",
+        "source": "kosmosSelection:coo-mohikaner"
+      }
+    },
+    {
+      "id": "book:atlas:coo-pfadfinder",
+      "type": "book",
+      "label": {
+        "de": "Der Pfadfinder",
+        "en": "Der Pfadfinder"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo003-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Mitten im Krieg zwischen England und Frankreich reist Mabel Dunham durch die Wildnis an den Ontariosee. Dort dient ihr Vater als Sergeant in einem Fort am Rande der bekannten Welt.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -76.2,
+          44.2
+        ],
+        "region": "north-america",
+        "place": "Ontariosee, Tausend Inseln",
+        "source": "kosmosSelection:coo-pfadfinder"
+      }
+    },
+    {
+      "id": "book:atlas:coo-ansiedler",
+      "type": "book",
+      "label": {
+        "de": "Die Ansiedler",
+        "en": "Die Ansiedler"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo004-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Im Winter des Jahres 1793 kehrt Elizabeth Temple zu ihrem Vater an den Otsegosee zurück. Richter Marmaduke Temple hat dort in wenigen Jahren ein ganzes Dorf aus dem Wald wachsen lassen.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -74.92,
+          42.7
+        ],
+        "region": "north-america",
+        "place": "Otsegosee, New York",
+        "source": "kosmosSelection:coo-ansiedler"
+      }
+    },
+    {
+      "id": "book:atlas:coo-praerie",
+      "type": "book",
+      "label": {
+        "de": "Die Prärie",
+        "en": "Die Prärie"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo005-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Der Wald seiner Jugend ist gefallen. Fast neunzig Jahre alt, lebt Nathaniel Bumppo als Fallensteller auf den baumlosen Ebenen jenseits des Mississippi, allein mit seinem alten Hund.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -99,
+          41
+        ],
+        "region": "north-america",
+        "place": "Prärien westlich des Mississippi",
+        "source": "kosmosSelection:coo-praerie"
+      }
+    },
+    {
       "id": "theme:great-game",
       "type": "theme",
       "label": {
@@ -6567,6 +6707,31 @@
     {
       "source": "book:atlas:gmd-nordwind",
       "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-wildtoeter",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-mohikaner",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-pfadfinder",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-ansiedler",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-praerie",
+      "target": "author:James Fenimore Cooper",
       "type": "author"
     },
     {
