@@ -3620,6 +3620,63 @@
       }
     },
     {
+      "id": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "type": "book",
+      "label": {
+        "de": "The Princess and the Goblin",
+        "en": "The Princess and the Goblin"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gmd001-en.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-the-goblin/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-the-goblin/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own."
+      }
+    },
+    {
+      "id": "book:en-george-macdonald-the-princess-and-curdie",
+      "type": "book",
+      "label": {
+        "de": "The Princess and Curdie",
+        "en": "The Princess and Curdie"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gmd002-en.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-curdie/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-curdie/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A young miner is sent to the rescue of an ailing king. In this sequel to The Princess and the Goblin, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see."
+      }
+    },
+    {
+      "id": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "type": "book",
+      "label": {
+        "de": "At the Back of the North Wind",
+        "en": "At the Back of the North Wind"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gmd003-en.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-at-the-back-of-the-north-wind/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-at-the-back-of-the-north-wind/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable."
+      }
+    },
+    {
       "id": "book:atlas:hawks",
       "type": "book",
       "label": {
@@ -3701,6 +3758,90 @@
         "region": "north-america",
         "place": "Zentral- und Westtexas, Rio Grande",
         "source": "kosmosSelection:texas-rangers"
+      }
+    },
+    {
+      "id": "book:atlas:gmd-kobolde",
+      "type": "book",
+      "label": {
+        "de": "Die Prinzessin und die Kobolde",
+        "en": "Die Prinzessin und die Kobolde"
+      },
+      "author": "George MacDonald",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-gmd001-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/george-macdonald/",
+        "en": "https://aeternus-verlag.de/autoren/george-macdonald/"
+      },
+      "summary": {
+        "de": "Die achtjährige Prinzessin Irene wächst fern vom Hof in einem alten Haus am Berghang auf. Unter dem Berg aber schmieden die Kobolde ihre Pläne gegen das Königshaus.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -2.79,
+          57.45
+        ],
+        "region": "europe",
+        "place": "Huntly, Schottland",
+        "source": "kosmosSelection:gmd-kobolde"
+      }
+    },
+    {
+      "id": "book:atlas:gmd-curdie",
+      "type": "book",
+      "label": {
+        "de": "Die Prinzessin und Curdie",
+        "en": "Die Prinzessin und Curdie"
+      },
+      "author": "George MacDonald",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-gmd002-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/george-macdonald/",
+        "en": "https://aeternus-verlag.de/autoren/george-macdonald/"
+      },
+      "summary": {
+        "de": "Ein junger Bergmann wird ausgesandt, einem kranken König beizustehen. Curdie ist älter geworden, seit er mit Prinzessin Irene den Kobolden entkam, und hat beinahe verlernt, an das zu glauben, was er nicht sehen kann.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -2.79,
+          57.45
+        ],
+        "region": "europe",
+        "place": "Huntly, Schottland",
+        "source": "kosmosSelection:gmd-curdie"
+      }
+    },
+    {
+      "id": "book:atlas:gmd-nordwind",
+      "type": "book",
+      "label": {
+        "de": "Hinter dem Nordwind",
+        "en": "Hinter dem Nordwind"
+      },
+      "author": "George MacDonald",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-gmd003-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/george-macdonald/",
+        "en": "https://aeternus-verlag.de/autoren/george-macdonald/"
+      },
+      "summary": {
+        "de": "Ein Kind fragt, was hinter dem Sturm liegt, und wagt sich hin. Diamond ist der Sohn eines Londoner Kutschers, ein Junge ohne Arg und ohne Furcht, der über dem Pferdestall im Heu schläft.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -2.79,
+          57.45
+        ],
+        "region": "europe",
+        "place": "Huntly, Schottland",
+        "source": "kosmosSelection:gmd-nordwind"
       }
     },
     {
@@ -4445,6 +4586,14 @@
       "label": {
         "de": "Paul d’Ivoi and Henri Chabrillat",
         "en": "Paul d’Ivoi and Henri Chabrillat"
+      }
+    },
+    {
+      "id": "author:George MacDonald",
+      "type": "author",
+      "label": {
+        "de": "George MacDonald",
+        "en": "George MacDonald"
       }
     }
   ],
@@ -5227,6 +5376,21 @@
     {
       "source": "book:en-paul-d-ivoi-round-the-world-on-fivepence",
       "target": "series:anthrazit",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-curdie",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "target": "series:bernstein",
       "type": "series"
     },
     {
@@ -6361,6 +6525,21 @@
       "type": "author"
     },
     {
+      "source": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-curdie",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
       "source": "book:atlas:hawks",
       "target": "author:Robert Montgomery Bird",
       "type": "author"
@@ -6373,6 +6552,21 @@
     {
       "source": "book:atlas:texas-rangers",
       "target": "author:James B. Gillett",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:gmd-kobolde",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:gmd-curdie",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:gmd-nordwind",
+      "target": "author:George MacDonald",
       "type": "author"
     },
     {

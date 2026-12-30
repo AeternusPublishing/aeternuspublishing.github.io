@@ -1,0 +1,186 @@
+{
+  "author": {
+    "slug": "george-macdonald",
+    "name": "George MacDonald",
+    "dates": "1824–1905",
+    "eyebrow": "AMBER SERIES · AETERNUS",
+    "tagline": "The Minister’s Second Congregation",
+    "intro": "There is a small entry in a friend’s diary which tells us something of the place the MacDonalds already held in the history of books for children. The friend had lent them a story in manuscript. On 9 May 1863 he recorded that Mrs MacDonald had conveyed the family’s wish to see it published. The diarist was Charles Lutwidge Dodgson, better known as Lewis Carroll. The story was Alice.",
+    "metaDescription": "MacDonald was born on 10 December 1824 at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald.",
+    "portrait": {
+      "modern": false
+    },
+    "brandOnly": true,
+    "books": []
+  },
+  "books": [
+    {
+      "id": "en-george-macdonald-the-princess-and-the-goblin",
+      "work_id": "GMD_001",
+      "language": "en",
+      "title": "The Princess and the Goblin",
+      "subtitle": "",
+      "author": "george-macdonald",
+      "authorName": "George MacDonald",
+      "contributors": [],
+      "series": "bernstein",
+      "series_number": null,
+      "original_title": null,
+      "original_publication_year": null,
+      "isbn": {
+        "paperback": null,
+        "hardcover": null,
+        "ebook": null
+      },
+      "formats": {},
+      "description": {
+        "short": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own.",
+        "long": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own."
+      },
+      "publisherDescriptionHTML": "<p>A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own.</p><p>Princess Irene has a wonderful piece of news for her nurse. There is somebody living at the top of the house. She is a queen, she keeps pigeons, and she knows all about Irene. Lootie is quite sure the princess has been dreaming.</p><p>Down in the mine, young Curdie Peterson has made a discovery of his own. A few more strokes of his pickaxe will bring him into the home of a family of goblins. If he can get through the wall without being heard, he may learn what their king has in store for the people who live up in the sunlight.</p>",
+      "cover": "/assets/images/cover-gmd001-en.jpg",
+      "publication_date": null,
+      "pricing": {},
+      "availability": "COMING_SOON",
+      "cardStatus": "In preparation",
+      "forthcoming_label": "In preparation",
+      "links": {
+        "shop": null,
+        "amazon": null,
+        "ingram": null
+      },
+      "distribution_status": {
+        "own_shop": "NOT_CONFIGURED",
+        "amazon": "UNKNOWN",
+        "ingram": "UNKNOWN",
+        "other": {}
+      },
+      "commerce": {
+        "shopify_product_id": null,
+        "shopify_handle": null
+      },
+      "url": "/books/en-george-macdonald-the-princess-and-the-goblin/",
+      "authorUrl": "/authors/george-macdonald/",
+      "brandOnly": true,
+      "legacy": {
+        "modal": {
+          "metadata": "AMBER SERIES · AETERNUS"
+        }
+      },
+      "retailer_formats": [],
+      "provenance": "GMD_001: approved paratext, verbatim or shortened by whole sentences; no cover, no ISBN shown; not released."
+    },
+    {
+      "id": "en-george-macdonald-the-princess-and-curdie",
+      "work_id": "GMD_002",
+      "language": "en",
+      "title": "The Princess and Curdie",
+      "subtitle": "",
+      "author": "george-macdonald",
+      "authorName": "George MacDonald",
+      "contributors": [],
+      "series": "bernstein",
+      "series_number": null,
+      "original_title": null,
+      "original_publication_year": null,
+      "isbn": {
+        "paperback": null,
+        "hardcover": null,
+        "ebook": null
+      },
+      "formats": {},
+      "description": {
+        "short": "A young miner is sent to the rescue of an ailing king. In this sequel to The Princess and the Goblin, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see.",
+        "long": "A young miner is sent to the rescue of an ailing king.\n\nIn this sequel to The Princess and the Goblin, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see. Irene’s mysterious grandmother calls him back, gives him the power to tell by the touch of a hand what a person is becoming, and sends him to the capital, where the life of the king and the future of a realm are at stake.\n\nGeorge MacDonald writes here more gravely and more boldly than in the first book: of faith and conscience, of the courage of a simple man, and of what one generation leaves to the next. A story for older children, for families, and for grown readers willing to be surprised by a fairy tale once more.\n\nThe AETERNUS edition includes a foreword, a life of George MacDonald, a guide to the characters, a chronology and an extended essay, The Pillars Beneath the City."
+      },
+      "publisherDescriptionHTML": "<p>A young miner is sent to the rescue of an ailing king.</p><p>In this sequel to <em>The Princess and the Goblin</em>, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see. Irene’s mysterious grandmother calls him back, gives him the power to tell by the touch of a hand what a person is becoming, and sends him to the capital, where the life of the king and the future of a realm are at stake.</p><p>George MacDonald writes here more gravely and more boldly than in the first book: of faith and conscience, of the courage of a simple man, and of what one generation leaves to the next. A story for older children, for families, and for grown readers willing to be surprised by a fairy tale once more.</p><p>The AETERNUS edition includes a foreword, a life of George MacDonald, a guide to the characters, a chronology and an extended essay, <em>The Pillars Beneath the City</em>.</p>",
+      "cover": "/assets/images/cover-gmd002-en.jpg",
+      "publication_date": null,
+      "pricing": {},
+      "availability": "COMING_SOON",
+      "cardStatus": "In preparation",
+      "forthcoming_label": "In preparation",
+      "links": {
+        "shop": null,
+        "amazon": null,
+        "ingram": null
+      },
+      "distribution_status": {
+        "own_shop": "NOT_CONFIGURED",
+        "amazon": "UNKNOWN",
+        "ingram": "UNKNOWN",
+        "other": {}
+      },
+      "commerce": {
+        "shopify_product_id": null,
+        "shopify_handle": null
+      },
+      "url": "/books/en-george-macdonald-the-princess-and-curdie/",
+      "authorUrl": "/authors/george-macdonald/",
+      "brandOnly": true,
+      "legacy": {
+        "modal": {
+          "metadata": "AMBER SERIES · AETERNUS"
+        }
+      },
+      "retailer_formats": [],
+      "provenance": "GMD_002: approved paratext, verbatim or shortened by whole sentences; no cover, no ISBN shown; not released."
+    },
+    {
+      "id": "en-george-macdonald-at-the-back-of-the-north-wind",
+      "work_id": "GMD_003",
+      "language": "en",
+      "title": "At the Back of the North Wind",
+      "subtitle": "",
+      "author": "george-macdonald",
+      "authorName": "George MacDonald",
+      "contributors": [],
+      "series": "bernstein",
+      "series_number": null,
+      "original_title": null,
+      "original_publication_year": null,
+      "isbn": {
+        "paperback": null,
+        "hardcover": null,
+        "ebook": null
+      },
+      "formats": {},
+      "description": {
+        "short": "A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable.",
+        "long": "A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable."
+      },
+      "publisherDescriptionHTML": "<p>A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable.</p>",
+      "cover": "/assets/images/cover-gmd003-en.jpg",
+      "publication_date": null,
+      "pricing": {},
+      "availability": "COMING_SOON",
+      "cardStatus": "In preparation",
+      "forthcoming_label": "In preparation",
+      "links": {
+        "shop": null,
+        "amazon": null,
+        "ingram": null
+      },
+      "distribution_status": {
+        "own_shop": "NOT_CONFIGURED",
+        "amazon": "UNKNOWN",
+        "ingram": "UNKNOWN",
+        "other": {}
+      },
+      "commerce": {
+        "shopify_product_id": null,
+        "shopify_handle": null
+      },
+      "url": "/books/en-george-macdonald-at-the-back-of-the-north-wind/",
+      "authorUrl": "/authors/george-macdonald/",
+      "brandOnly": true,
+      "legacy": {
+        "modal": {
+          "metadata": "AMBER SERIES · AETERNUS"
+        }
+      },
+      "retailer_formats": [],
+      "provenance": "GMD_003: approved paratext, verbatim or shortened by whole sentences; no cover, no ISBN shown; not released."
+    }
+  ]
+}

@@ -2260,6 +2260,74 @@ module.exports.push({
   ]
 });
 
+// GMD_001 bis GMD_003: Ziel des gedruckten Kurzwegs /qr/macdonald/. Buchkarten erst mit fertigen Umschlaegen (Kosmos verlangt Cover und Ort).
+module.exports.push({
+  "slug": "george-macdonald",
+  "name": "George MacDonald",
+  "monogram": "GM",
+  "dates": "1824–1905",
+  "seriesClass": "",
+  "preview": false,
+  "schema": {
+    "birthDate": "1824-12-10",
+    "deathDate": "1905-09-18",
+    "description": "Schottischer Dichter."
+  },
+  "eyebrow": "Bernstein · Märchen",
+  "tagline": "Was der Prediger den Steinen ablauschte",
+  "intro": "Am 9. Mai 1863 vermerkte ein Mann in seinem Tagebuch den Bescheid, den ihm eine Familie über eine Geschichte gegeben hatte. Er hatte ihr das Manuskript zu lesen geliehen. Nun ließ ihm Louisa MacDonald ausrichten, die Familie wünsche, dass die Geschichte veröffentlicht werde. Der Mann hieß Charles Lutwidge Dodgson. Die Leser kennen ihn als Lewis Carroll, das kleine Mädchen seiner Geschichte als Alice.",
+  "metaDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+  "ogDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+  "worksIntro": "In Vorbereitung bei AETERNUS: „Die Prinzessin und die Kobolde“, „Die Prinzessin und Curdie“ und „Hinter dem Nordwind“.",
+  "books": [
+  {
+    "cover": {
+      "img": "cover-gmd001-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Die Prinzessin und die Kobolde",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Die achtjährige Prinzessin Irene wächst fern vom Hof in einem alten Haus am Berghang auf. Unter dem Berg aber schmieden die Kobolde ihre Pläne gegen das Königshaus.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-gmd002-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Die Prinzessin und Curdie",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Ein junger Bergmann wird ausgesandt, einem kranken König beizustehen. Curdie ist älter geworden, seit er mit Prinzessin Irene den Kobolden entkam, und hat beinahe verlernt, an das zu glauben, was er nicht sehen kann.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-gmd003-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Hinter dem Nordwind",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Ein Kind fragt, was hinter dem Sturm liegt, und wagt sich hin. Diamond ist der Sohn eines Londoner Kutschers, ein Junge ohne Arg und ohne Furcht, der über dem Pferdestall im Heu schläft.",
+      "sample": "",
+      "amazon": ""
+    }
+  }
+]
+});
+
 // ETAH_001. Der gedruckte Kurzweg /qr/hoffmann/ fuehrt laut Verlegerwort 29.12. zu Heinrich Hoffmann. Kein Kaufweg, solange nicht LIVE beobachtet.
 module.exports.push({
   "slug": "ernst-theodor-amadeus-hoffmann",

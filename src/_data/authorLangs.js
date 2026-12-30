@@ -28,6 +28,7 @@ const AVAILABLE = {
   "jules-verne": ["de"],
   "arthur-whitten-brown": ["en"],
   "paul-d-ivoi": ["de"],
+  "george-macdonald": ["de"],
   "ernst-theodor-amadeus-hoffmann": ["de"],
   "carlo-collodi": ["de"],
   "felix-salten": ["de"],

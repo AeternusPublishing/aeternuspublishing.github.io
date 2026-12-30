@@ -119,3 +119,5 @@
   .aw-card h2{font-size:1rem}
 }
 @media(prefers-reduced-motion:reduce){.aw-card .aw-portrait-box{transition:none}}
+/* Ovales Portraet ganz zeigen (GMD, 30.12.2026) */
+.aw-hero[data-author-world="george-macdonald"] .aw-portrait-box img{object-fit:contain;object-position:center}
