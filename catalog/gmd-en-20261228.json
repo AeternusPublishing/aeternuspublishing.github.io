@@ -38,7 +38,7 @@
         "long": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own."
       },
       "publisherDescriptionHTML": "<p>A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own.</p><p>Princess Irene has a wonderful piece of news for her nurse. There is somebody living at the top of the house. She is a queen, she keeps pigeons, and she knows all about Irene. Lootie is quite sure the princess has been dreaming.</p><p>Down in the mine, young Curdie Peterson has made a discovery of his own. A few more strokes of his pickaxe will bring him into the home of a family of goblins. If he can get through the wall without being heard, he may learn what their king has in store for the people who live up in the sunlight.</p>",
-      "cover": null,
+      "cover": "/assets/images/cover-gmd001-en.jpg",
       "publication_date": null,
       "pricing": {},
       "availability": "COMING_SOON",
@@ -90,11 +90,11 @@
       },
       "formats": {},
       "description": {
-        "short": "A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness.",
-        "long": "A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness."
+        "short": "A young miner is sent to the rescue of an ailing king. In this sequel to The Princess and the Goblin, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see.",
+        "long": "A young miner is sent to the rescue of an ailing king.\n\nIn this sequel to The Princess and the Goblin, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see. Irene’s mysterious grandmother calls him back, gives him the power to tell by the touch of a hand what a person is becoming, and sends him to the capital, where the life of the king and the future of a realm are at stake.\n\nGeorge MacDonald writes here more gravely and more boldly than in the first book: of faith and conscience, of the courage of a simple man, and of what one generation leaves to the next. A story for older children, for families, and for grown readers willing to be surprised by a fairy tale once more.\n\nThe AETERNUS edition includes a foreword, a life of George MacDonald, a guide to the characters, a chronology and an extended essay, The Pillars Beneath the City."
       },
-      "publisherDescriptionHTML": "<p>A king afraid to go to sleep. A little girl keeping watch beside him. And on the road to the capital, a young miner with a mattock over his shoulder and a travelling companion of almost indescribable ugliness.</p><p>Curdie has a very good opinion of Lina. He knows something about her that nobody passing them on the road could possibly guess.</p><p>In this sequel to The Princess and the Goblin, George MacDonald brings two old friends together in a time of danger. The secret life of a royal household, a company of improbable allies and a magnificent city poised above a divided river give the story a landscape of its own. Readers who grew up with the first book will find that the questions have grown up with them.</p>",
-      "cover": null,
+      "publisherDescriptionHTML": "<p>A young miner is sent to the rescue of an ailing king.</p><p>In this sequel to <em>The Princess and the Goblin</em>, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see. Irene’s mysterious grandmother calls him back, gives him the power to tell by the touch of a hand what a person is becoming, and sends him to the capital, where the life of the king and the future of a realm are at stake.</p><p>George MacDonald writes here more gravely and more boldly than in the first book: of faith and conscience, of the courage of a simple man, and of what one generation leaves to the next. A story for older children, for families, and for grown readers willing to be surprised by a fairy tale once more.</p><p>The AETERNUS edition includes a foreword, a life of George MacDonald, a guide to the characters, a chronology and an extended essay, <em>The Pillars Beneath the City</em>.</p>",
+      "cover": "/assets/images/cover-gmd002-en.jpg",
       "publication_date": null,
       "pricing": {},
       "availability": "COMING_SOON",
@@ -146,11 +146,11 @@
       },
       "formats": {},
       "description": {
-        "short": "The AETERNUS edition is in preparation.",
-        "long": "The AETERNUS edition is in preparation."
+        "short": "A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable.",
+        "long": "A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable."
       },
-      "publisherDescriptionHTML": "<p>The AETERNUS edition is in preparation.</p>",
-      "cover": null,
+      "publisherDescriptionHTML": "<p>A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable.</p>",
+      "cover": "/assets/images/cover-gmd003-en.jpg",
       "publication_date": null,
       "pricing": {},
       "availability": "COMING_SOON",

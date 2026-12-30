@@ -2279,5 +2279,51 @@ module.exports.push({
   "metaDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
   "ogDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
   "worksIntro": "In Vorbereitung bei AETERNUS: „Die Prinzessin und die Kobolde“, „Die Prinzessin und Curdie“ und „Hinter dem Nordwind“.",
-  "books": []
+  "books": [
+  {
+    "cover": {
+      "img": "cover-gmd001-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Die Prinzessin und die Kobolde",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Die achtjährige Prinzessin Irene wächst fern vom Hof in einem alten Haus am Berghang auf. Unter dem Berg aber schmieden die Kobolde ihre Pläne gegen das Königshaus.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-gmd002-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Die Prinzessin und Curdie",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Ein junger Bergmann wird ausgesandt, einem kranken König beizustehen. Curdie ist älter geworden, seit er mit Prinzessin Irene den Kobolden entkam, und hat beinahe verlernt, an das zu glauben, was er nicht sehen kann.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-gmd003-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Hinter dem Nordwind",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Ein Kind fragt, was hinter dem Sturm liegt, und wagt sich hin. Diamond ist der Sohn eines Londoner Kutschers, ein Junge ohne Arg und ohne Furcht, der über dem Pferdestall im Heu schläft.",
+      "sample": "",
+      "amazon": ""
+    }
+  }
+]
 });

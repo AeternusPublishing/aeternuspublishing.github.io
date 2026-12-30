@@ -323,7 +323,7 @@
     "sourceUrl": "https://archive.org/details/lifelettersofcar00colluoft",
     "rights": "Public domain: photograph by Lewis Carroll (1832–1898), 1863.",
     "provenance": "Stuart Dodgson Collingwood, The Life and Letters of Lewis Carroll, 1898, p. 98.",
-    "processing": "Web derivative of the GMD_002 print portrait (greyscale, cleaned), resized to 900 px width, JPEG.",
+    "processing": "Web derivative of the GMD_002 print portrait (restored with the GPT image tool, compared with the scan, greyscale), resized to 900 px width, JPEG.",
     "caption": {
       "de": "George MacDonald. Aufnahme von Lewis Carroll, 1863.",
       "en": "George MacDonald. Photograph by Lewis Carroll, 1863."

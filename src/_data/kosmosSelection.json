@@ -1112,6 +1112,69 @@
       "landingUrl": "https://aeternus-verlag.de/autoren/colmar-von-der-goltz/#werke",
       "amazonUrl": "",
       "sourceUrl": "https://aeternus-verlag.de/autoren/colmar-von-der-goltz/"
+    },
+    {
+      "id": "gmd-kobolde",
+      "title": "Die Prinzessin und die Kobolde",
+      "author": "George MacDonald",
+      "year": "1872",
+      "region": "europe",
+      "location": [
+        -2.79,
+        57.45
+      ],
+      "place": "Huntly, Schottland",
+      "status": "In Vorbereitung",
+      "statusDetail": "In Vorbereitung",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-gmd001-de.webp",
+      "subtitle": "Märchen von George MacDonald",
+      "summary": "In Vorbereitung bei AETERNUS.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/george-macdonald/",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/george-macdonald/"
+    },
+    {
+      "id": "gmd-curdie",
+      "title": "Die Prinzessin und Curdie",
+      "author": "George MacDonald",
+      "year": "1883",
+      "region": "europe",
+      "location": [
+        -2.79,
+        57.45
+      ],
+      "place": "Huntly, Schottland",
+      "status": "In Vorbereitung",
+      "statusDetail": "In Vorbereitung",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-gmd002-de.webp",
+      "subtitle": "Märchen von George MacDonald",
+      "summary": "In Vorbereitung bei AETERNUS.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/george-macdonald/",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/george-macdonald/"
+    },
+    {
+      "id": "gmd-nordwind",
+      "title": "Hinter dem Nordwind",
+      "author": "George MacDonald",
+      "year": "1871",
+      "region": "europe",
+      "location": [
+        -2.79,
+        57.45
+      ],
+      "place": "Huntly, Schottland",
+      "status": "In Vorbereitung",
+      "statusDetail": "In Vorbereitung",
+      "language": "Deutsch",
+      "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-gmd003-de.webp",
+      "subtitle": "Märchen von George MacDonald",
+      "summary": "In Vorbereitung bei AETERNUS.",
+      "landingUrl": "https://aeternus-verlag.de/autoren/george-macdonald/",
+      "amazonUrl": "",
+      "sourceUrl": "https://aeternus-verlag.de/autoren/george-macdonald/"
     }
   ],
   "links": [

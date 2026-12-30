@@ -141,8 +141,13 @@
       "title": "The Princess and the Goblin",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": null,
-      "assets": [],
+      "front_url": "/assets/images/cover-gmd001-en.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gmd001-en.jpg",
+          "sha256": "d3e068bf1c175dbc69043f06b90ccf1e830709a1a178ebc5743d524e4bfb67af"
+        }
+      ],
       "formats": [],
       "binding": {
         "date": "20261228",
@@ -156,8 +161,13 @@
       "title": "The Princess and Curdie",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": null,
-      "assets": [],
+      "front_url": "/assets/images/cover-gmd002-en.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gmd002-en.jpg",
+          "sha256": "213434954d05672bef7affe3e0054673b63649b1f969cbb491862f8d6c5ce26d"
+        }
+      ],
       "formats": [],
       "binding": {
         "date": "20261228",
@@ -171,8 +181,13 @@
       "title": "At the Back of the North Wind",
       "language": "en",
       "primary_isbn13": null,
-      "front_url": null,
-      "assets": [],
+      "front_url": "/assets/images/cover-gmd003-en.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-gmd003-en.jpg",
+          "sha256": "b1074c25ae1e877864359dc4b46438f1434c65686656a445f767765186aed725"
+        }
+      ],
       "formats": [],
       "binding": {
         "date": "20261228",
