@@ -22,6 +22,12 @@ module.exports = function(eleventyConfig){
             '<meta http-equiv="refresh" content="0; url=' + target + '"></head>' +
             '<body><p><a href="' + target + '">' + label + '</a></p></body></html>';
     });
+    // Cookie-free visitor count (Cloudflare Web Analytics). The site id is public by design.
+    // Redirect stubs are skipped: the visit is counted on the target page.
+    eleventyConfig.addTransform('visitor-count', function(html) {
+        if (!this.page.outputPath?.endsWith('.html') || /http-equiv=["']?refresh/i.test(html)) return html;
+        return require('./catalog/visitor-count.cjs').inject(html);
+    });
     eleventyConfig.addPlugin(require('./catalog/author-worlds.cjs').plugin);
     eleventyConfig.addPlugin(require('./catalog/thumbs.cjs'));
     eleventyConfig.addFilter('authorImage', (name, modern, cover) => {
