@@ -9,3 +9,4 @@ docs/author-worlds/*.json text eol=lf
 docs/author-worlds/*.md text eol=lf
 docs/author-worlds/*.html text eol=lf
 docs/author-worlds/comparisons/*.png binary
+*.pdf binary
