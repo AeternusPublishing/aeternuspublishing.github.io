@@ -1,0 +1,477 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "ernst-theodor-amadeus-hoffmann",
+  "name": "Ernst Theodor Amadeus Hoffmann",
+  "dates": "1776–1822",
+  "depth": "compact",
+  "scope": {
+    "de": true,
+    "en": false,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "Staatsbibliothek zu Berlin, E.T.A. Hoffmann Portal · Biogramm (Jörg Petzel)",
+      "url": "https://etahoffmann.staatsbibliothek-berlin.de/leben-und-werk/biografisches/biogramm/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis ETAH_001"
+    },
+    {
+      "id": "Q02",
+      "title": "Staatsbibliothek zu Berlin, E.T.A. Hoffmann Portal · Kurzbiografie",
+      "url": "https://etahoffmann.staatsbibliothek-berlin.de/unterrichten/wissenswertes/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis ETAH_001"
+    },
+    {
+      "id": "Q03",
+      "title": "Staatsbibliothek zu Berlin, E.T.A. Hoffmann Portal · Nussknacker und Mausekönig, Entstehung und Rezeption",
+      "url": "https://etahoffmann.staatsbibliothek-berlin.de/rezitation-nussknacker-und-mausekoenig/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis ETAH_001"
+    },
+    {
+      "id": "Q04",
+      "title": "Staatsbibliothek zu Berlin, E.T.A. Hoffmann Portal · Werkinterpretation Nussknacker und Mausekönig",
+      "url": "https://etahoffmann.staatsbibliothek-berlin.de/portfolio-item/nussknacker-und-mausekoenig/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis ETAH_001"
+    },
+    {
+      "id": "Q05",
+      "title": "Staatsbibliothek zu Berlin, E.T.A. Hoffmann Portal · Meister Floh",
+      "url": "https://etahoffmann.staatsbibliothek-berlin.de/leben-und-werk/jurist/meister-floh/",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis ETAH_001"
+    },
+    {
+      "id": "Q06",
+      "title": "Deutsche Biographie · Karl Albert von Kamptz",
+      "url": "https://www.deutsche-biographie.de/sfz39705.html",
+      "checked": "2026-12-26",
+      "note": "Faktenbasis ETAH_001"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Geburtsname Ernst Theodor Wilhelm Hoffmann; den Vornamen Wilhelm ersetzte er aus Verehrung für Mozart durch Amadeus.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Geboren am 24. Januar 1776 in Königsberg als Sohn des Hofgerichtsadvokaten Christoph Ludwig Hoffmann und der Luise Albertine Doerffer.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Die Eltern trennten sich zwei Jahre nach seiner Geburt; er lebte mit der Mutter im Haus der Großmutter.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Besuch der reformierten Burgschule in Königsberg; Freundschaft mit Theodor Gottlieb von Hippel.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Drittes juristisches Examen 1800 mit der Note „vorzüglich“; Versetzung als Assessor nach Posen.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Wegen Karikaturen auf die preußische Verwaltung in Posen 1802 nach Płock strafversetzt.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1804 als Regierungsrat nach Warschau versetzt.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "In Warschau Freundschaft mit Julius Eduard Itzig (später Hitzig); Hoffmann komponierte und dirigierte.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "28. November 1806: französische Besetzung Warschaus; die preußischen Behörden werden aufgelöst, Hoffmann verweigert den Eid.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1807 in Berlin vergebliche Stellensuche und Not.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1808 Kapellmeisterstelle in Bamberg.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F12",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1813 Theaterkapellmeister bei Joseph Seconda in Dresden und Leipzig.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F13",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1814 Rückkehr in den Staatsdienst am Berliner Kammergericht.",
+      "sources": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "F14",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Am 22. April 1816 zum Kammergerichtsrat ernannt.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F15",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Uraufführung der Oper „Undine“ am 3. August 1816 im Königlichen Schauspielhaus, Bühne von Karl Friedrich Schinkel.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F16",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1819 Mitglied der Immediat-Untersuchungskommission; Konflikt mit von Kamptz.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F17",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Karl Albert von Kamptz war seit 1817 Direktor im preußischen Polizeiministerium.",
+      "sources": [
+        "Q06"
+      ]
+    },
+    {
+      "id": "F18",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Das Manuskript des „Meister Floh“ wurde beschlagnahmt; das Buch erschien 1822 zensiert.",
+      "sources": [
+        "Q01",
+        "Q05"
+      ]
+    },
+    {
+      "id": "F19",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Gestorben am 25. Juni 1822 in Berlin; in den letzten Monaten gelähmt, diktierte er seine letzten Erzählungen.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F20",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Fantasiestücke in Callots Manier (1814/15), Die Elixiere des Teufels (1815/16), Nachtstücke (1816/17), Die Serapions-Brüder (1819–1821).",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F21",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "„Nussknacker und Mausekönig“ entstand zwischen dem 29. Oktober und dem 16. November 1816.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F22",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Nach Julius Eduard Hitzigs Überlieferung wurde das Märchen für seine Kinder geschrieben.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F23",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Erstdruck noch vor Weihnachten 1816 im ersten Bändchen der „Kinder-Mährchen“ mit Contessa und Fouqué; Vignetten von Hoffmann.",
+      "sources": [
+        "Q03",
+        "Q04"
+      ]
+    },
+    {
+      "id": "F24",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1819 mit wenigen Änderungen im ersten Band der „Serapions-Brüder“.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F25",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Alexandre Dumas d. Ä. bearbeitete den Stoff (1845); darauf beruht das Ballett Tschaikowskis, 1892 uraufgeführt.",
+      "sources": [
+        "Q03",
+        "Q04"
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Namen der Kinder Hitzigs",
+      "decision": "Die Quellen nennen Marie und Fritz beziehungsweise Clara und Friedrich; die Seite nennt keine Namen der Kinder."
+    },
+    {
+      "status": "EINGESCHRAENKT",
+      "claim": "Stellenverlust in Warschau",
+      "decision": "Biogramm datiert die Besetzung auf 1806, die Kurzbiografie den Stellenverlust auf 1807; die Seite nennt die Besetzung am 28. November 1806."
+    },
+    {
+      "status": "OFFEN",
+      "claim": "Zeichner des Bildnisses",
+      "decision": "Die Bildvorlage nennt keinen Zeichner; die Seite spricht nicht von einem Selbstbildnis."
+    }
+  ],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical quotation."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Am Tage saß er über den Akten, in der Nacht öffnete er den Glasschrank.",
+      "intro": "Ernst Theodor Amadeus Hoffmann war Jurist am Berliner Kammergericht, Kapellmeister, Komponist, Zeichner und Dichter. Im Herbst 1816 schrieb er „Nussknacker und Mausekönig“: eine Weihnachtsnacht, in der die Wanduhr nicht schlagen kann, die Dielen sich öffnen und ein hölzerner Mann um sein Leben kämpft.",
+      "orientation": "Hoffmanns Weg führt von Königsberg über Posen, Płock und Warschau nach Bamberg, Dresden und Berlin. Krieg und Amtsgewalt warfen ihn mehr als einmal aus der Bahn. Aus Akten, Partituren und Zeichenblättern stieg eine Dichtung, die bis heute in jedem Advent wach wird.",
+      "origin": [
+        "Ernst Theodor Wilhelm Hoffmann wurde am 24. Januar 1776 in Königsberg geboren, als Sohn des Hofgerichtsadvokaten Christoph Ludwig Hoffmann und der Luise Albertine Doerffer. Den dritten Vornamen legte er später fort und wählte Amadeus, aus Verehrung für Wolfgang Amadeus Mozart. Die Eltern trennten sich früh; der Knabe wuchs im Haus der Großmutter auf. An der reformierten Burgschule fand er in Theodor Gottlieb von Hippel den Freund fürs Leben.",
+        "Er studierte die Rechte, zeichnete, komponierte und schrieb. 1800 bestand er in Berlin sein drittes juristisches Examen mit der Note „vorzüglich“ und wurde als Assessor nach Posen versetzt."
+      ],
+      "career": [
+        "Die Feder wurde ihm in Posen zum Verhängnis. Seine Karikaturen trafen die Spitzen der preußischen Verwaltung so scharf, dass man ihn 1802 nach Płock an der Weichsel strafversetzte. 1804 kam er als Regierungsrat nach Warschau, wo er komponierte und dirigierte und in Julius Eduard Itzig, später Hitzig, einen Freund gewann, der ihn in die Dichtung seiner Zeit einführte. Am 28. November 1806 rückten die Franzosen ein, die preußischen Behörden wurden aufgelöst, und Hoffmann verweigerte den Eid auf die neue Regierung.",
+        "Es folgten bittere Jahre. In Berlin hungerte er, 1808 trat er in Bamberg eine Stelle als Kapellmeister an, 1813 ging er als Theaterkapellmeister zu Joseph Secondas Truppe nach Dresden und Leipzig, mitten in die napoleonischen Kriegswirren. 1814 kehrte er in den Staatsdienst zurück, an das Kammergericht in Berlin. Am 22. April 1816 wurde er zum Kammergerichtsrat ernannt, und am 3. August desselben Jahres erklang im Königlichen Schauspielhaus zum ersten Mal seine Oper „Undine“, mit Bühnenbildern von Karl Friedrich Schinkel.",
+        "1819 berief man ihn in die königliche Immediat-Untersuchungskommission. Dort geriet er mit Karl Albert von Kamptz, Direktor im preußischen Polizeiministerium, in Konflikt. Das Manuskript des „Meister Floh“ wurde beschlagnahmt, 1822 erschien das Buch zensiert. Gelähmt diktierte Hoffmann seine letzten Erzählungen. Am 25. Juni 1822 ist er in Berlin gestorben, sechsundvierzig Jahre alt."
+      ],
+      "literature": [
+        "Die „Fantasiestücke in Callots Manier“ (1814 und 1815) machten den Musiker als Erzähler bekannt. Es folgten „Die Elixiere des Teufels“ (1815 und 1816), die „Nachtstücke“ (1816 und 1817) und „Die Serapions-Brüder“ (1819 bis 1821).",
+        "„Nussknacker und Mausekönig“ schrieb Hoffmann zwischen dem 29. Oktober und dem 16. November 1816, nach einer Überlieferung für die Kinder seines Freundes Hitzig. Noch vor Weihnachten erschien das Märchen im ersten Bändchen der „Kinder-Mährchen“, gemeinsam mit Erzählungen von Carl Wilhelm Salice-Contessa und Friedrich Baron de la Motte Fouqué; die Vignetten entwarf Hoffmann selbst. 1819 nahm er es in „Die Serapions-Brüder“ auf. Über die Nacherzählung von Alexandre Dumas dem Älteren fand der Stoff seinen Weg auf die Ballettbühne, wo Peter Iljitsch Tschaikowskis „Nussknacker“ 1892 uraufgeführt wurde."
+      ],
+      "legacy": "Hoffmann stellt das Wunderbare mitten in die Wohnstube. Der Glasschrank, das Puppenbett, die Schachtel Husaren bleiben, was sie sind, und werden doch zum Schlachtfeld. Ein Kind hält zu einem Beschädigten, über den die anderen lachen. Davon lebt das Buch, seit die erste Kerze darüber brannte.",
+      "bridge": "Die AETERNUS-Ausgabe bringt den ungekürzten Text nach dem Erstdruck von 1816 in behutsam modernisierter Rechtschreibung, mit Frontispiz und vierzehn Bildtafeln.",
+      "description": "Ernst Theodor Amadeus Hoffmann (1776–1822): Richter, Kapellmeister und Dichter, dessen „Nussknacker und Mausekönig“ seit 1816 durch die Weihnachtsnächte zieht.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25"
+      ]
+    }
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-hoffmann.webp",
+    "caption": {
+      "de": "Ernst Theodor Amadeus Hoffmann. Bildnis aus der Werkausgabe im Deutschen Verlagshaus Bong, Berlin, um 1912; der Zeichner ist nicht gesichert.",
+      "en": "Ernst Theodor Amadeus Hoffmann. Portrait from the edition of his works published by Deutsches Verlagshaus Bong, Berlin, circa 1912; the draughtsman is not established."
+    },
+    "approval": {
+      "date": "2026-12-25",
+      "authority": "Autorenbild ETAH_001 aus der Buchproduktion; Veroeffentlichung auf der Website noch nicht entschieden",
+      "sha256": "7ed9477368330759609c94cb3ddb507267d01af8d897bed3b7f1cccd7cbea379"
+    },
+    "rights": "Portrait made before 1822, reproduced circa 1912; public domain (Polona: Domena Publiczna).",
+    "provenance": "Frontispiece of E. T. A. Hoffmanns Werke, Phantasiestuecke in Callots Manier, Berlin: Deutsches Verlagshaus Bong, [1912]; Biblioteka Narodowa, Polona b043cf9c-5def-4a9a-acba-ca00e1ef13a2, scan 8; source file sha256 366fa2f91e5171eeeffa16224b0309c12a4340eaedbc2aaa70ddc734e8c45498",
+    "processing": "Greyscale, median and Gaussian filtering, unsharp mask, slight auto contrast; cropped at both sides to 5:7 for the web."
+  },
+  "timeline": [
+    [
+      "1776",
+      "",
+      "Geburt in Königsberg"
+    ],
+    [
+      "1800",
+      "",
+      "Drittes juristisches Examen; Assessor in Posen"
+    ],
+    [
+      "1802",
+      "",
+      "Strafversetzung nach Płock"
+    ],
+    [
+      "1804",
+      "",
+      "Regierungsrat in Warschau"
+    ],
+    [
+      "1806",
+      "",
+      "Französische Besetzung Warschaus; Verlust der Stellung"
+    ],
+    [
+      "1808",
+      "",
+      "Kapellmeister in Bamberg"
+    ],
+    [
+      "1813",
+      "",
+      "Theaterkapellmeister in Dresden und Leipzig"
+    ],
+    [
+      "1814",
+      "",
+      "Rückkehr an das Berliner Kammergericht"
+    ],
+    [
+      "1816",
+      "",
+      "Kammergerichtsrat; „Undine“; „Nussknacker und Mausekönig“"
+    ],
+    [
+      "1819",
+      "",
+      "„Die Serapions-Brüder“, erster Band; Immediat-Untersuchungskommission"
+    ],
+    [
+      "1822",
+      "",
+      "„Meister Floh“; Tod in Berlin"
+    ]
+  ],
+  "places": [
+    {
+      "de": [
+        "Königsberg",
+        "Hier wurde Hoffmann am 24. Januar 1776 geboren und besuchte die Burgschule."
+      ]
+    },
+    {
+      "de": [
+        "Warschau",
+        "Regierungsrat, Komponist und Dirigent, bis die Franzosen 1806 einrückten."
+      ]
+    },
+    {
+      "de": [
+        "Bamberg",
+        "Seit 1808 Kapellmeister, Musiklehrer und angehender Erzähler."
+      ]
+    },
+    {
+      "de": [
+        "Berlin",
+        "Kammergericht, „Undine“, „Nussknacker und Mausekönig“; hier starb er 1822."
+      ]
+    }
+  ]
+}
