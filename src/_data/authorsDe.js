@@ -2259,3 +2259,93 @@ module.exports.push({
     }
   ]
 });
+
+// ETAH_001. Der gedruckte Kurzweg /qr/hoffmann/ fuehrt laut Verlegerwort 29.12. zu Heinrich Hoffmann. Kein Kaufweg, solange nicht LIVE beobachtet.
+module.exports.push({
+  "slug": "ernst-theodor-amadeus-hoffmann",
+  "name": "Ernst Theodor Amadeus Hoffmann",
+  "monogram": "ETAH",
+  "dates": "1776–1822",
+  "seriesClass": "",
+  "preview": false,
+  "portrait": {
+    "file": "portrait-hoffmann",
+    "alt": "Ernst Theodor Amadeus Hoffmann, Bildnis, Zeichner nicht gesichert"
+  },
+  "schema": {
+    "birthDate": "1776-01-24",
+    "deathDate": "1822-06-25",
+    "description": "Deutscher Jurist, Komponist, Zeichner und Schriftsteller, Verfasser von „Nussknacker und Mausekönig“ (1816)."
+  },
+  "eyebrow": "Bernstein · Jugend & Abenteuer",
+  "tagline": "Am Tage saß er über den Akten, in der Nacht öffnete er den Glasschrank.",
+  "intro": "Ernst Theodor Amadeus Hoffmann war Jurist am Berliner Kammergericht, Kapellmeister, Komponist, Zeichner und Dichter. Im Herbst 1816 schrieb er „Nussknacker und Mausekönig“: eine Weihnachtsnacht, in der die Wanduhr nicht schlagen kann, die Dielen sich öffnen und ein hölzerner Mann um sein Leben kämpft.",
+  "metaDescription": "Ernst Theodor Amadeus Hoffmann (1776–1822): Leben zwischen Königsberg, Warschau, Bamberg und Berlin, und „Nussknacker und Mausekönig“ von 1816 ungekürzt bei AETERNUS.",
+  "ogDescription": "Leben und Werk von Ernst Theodor Amadeus Hoffmann.",
+  "bioKicker": "Biografie",
+  "bioTitle": "Von Königsberg<br>nach Berlin",
+  "bioLede": "Hoffmanns Weg führt von Königsberg über Posen, Płock und Warschau nach Bamberg, Dresden und Berlin. Krieg und Amtsgewalt warfen ihn mehr als einmal aus der Bahn. Aus Akten, Partituren und Zeichenblättern stieg eine Dichtung, die bis heute in jedem Advent wach wird.",
+  "blocks": [
+    {
+      "h": "Herkunft",
+      "p": [
+        "Ernst Theodor Wilhelm Hoffmann wurde am 24. Januar 1776 in Königsberg geboren, als Sohn des Hofgerichtsadvokaten Christoph Ludwig Hoffmann und der Luise Albertine Doerffer. Den dritten Vornamen legte er später fort und wählte Amadeus, aus Verehrung für Wolfgang Amadeus Mozart. Die Eltern trennten sich früh; der Knabe wuchs im Haus der Großmutter auf. An der reformierten Burgschule fand er in Theodor Gottlieb von Hippel den Freund fürs Leben.",
+        "Er studierte die Rechte, zeichnete, komponierte und schrieb. 1800 bestand er in Berlin sein drittes juristisches Examen mit der Note „vorzüglich“ und wurde als Assessor nach Posen versetzt."
+      ]
+    },
+    {
+      "h": "Lebensweg",
+      "p": [
+        "Die Feder wurde ihm in Posen zum Verhängnis. Seine Karikaturen trafen die Spitzen der preußischen Verwaltung so scharf, dass man ihn 1802 nach Płock an der Weichsel strafversetzte. 1804 kam er als Regierungsrat nach Warschau, wo er komponierte und dirigierte und in Julius Eduard Itzig, später Hitzig, einen Freund gewann, der ihn in die Dichtung seiner Zeit einführte. Am 28. November 1806 rückten die Franzosen ein, die preußischen Behörden wurden aufgelöst, und Hoffmann verweigerte den Eid auf die neue Regierung.",
+        "Es folgten bittere Jahre. In Berlin hungerte er, 1808 trat er in Bamberg eine Stelle als Kapellmeister an, 1813 ging er als Theaterkapellmeister zu Joseph Secondas Truppe nach Dresden und Leipzig, mitten in die napoleonischen Kriegswirren. 1814 kehrte er in den Staatsdienst zurück, an das Kammergericht in Berlin. Am 22. April 1816 wurde er zum Kammergerichtsrat ernannt, und am 3. August desselben Jahres erklang im Königlichen Schauspielhaus zum ersten Mal seine Oper „Undine“, mit Bühnenbildern von Karl Friedrich Schinkel.",
+        "1819 berief man ihn in die königliche Immediat-Untersuchungskommission. Dort geriet er mit Karl Albert von Kamptz, Direktor im preußischen Polizeiministerium, in Konflikt. Das Manuskript des „Meister Floh“ wurde beschlagnahmt, 1822 erschien das Buch zensiert. Gelähmt diktierte Hoffmann seine letzten Erzählungen. Am 25. Juni 1822 ist er in Berlin gestorben, sechsundvierzig Jahre alt."
+      ]
+    },
+    {
+      "h": "Das Werk",
+      "p": [
+        "Die „Fantasiestücke in Callots Manier“ (1814 und 1815) machten den Musiker als Erzähler bekannt. Es folgten „Die Elixiere des Teufels“ (1815 und 1816), die „Nachtstücke“ (1816 und 1817) und „Die Serapions-Brüder“ (1819 bis 1821).",
+        "„Nussknacker und Mausekönig“ schrieb Hoffmann zwischen dem 29. Oktober und dem 16. November 1816, nach einer Überlieferung für die Kinder seines Freundes Hitzig. Noch vor Weihnachten erschien das Märchen im ersten Bändchen der „Kinder-Mährchen“, gemeinsam mit Erzählungen von Carl Wilhelm Salice-Contessa und Friedrich Baron de la Motte Fouqué; die Vignetten entwarf Hoffmann selbst. 1819 nahm er es in „Die Serapions-Brüder“ auf. Über die Nacherzählung von Alexandre Dumas dem Älteren fand der Stoff seinen Weg auf die Ballettbühne, wo Peter Iljitsch Tschaikowskis „Nussknacker“ 1892 uraufgeführt wurde."
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Reihe",
+      "Bernstein"
+    ],
+    [
+      "Erstes Erscheinen",
+      "Berlin, 1816"
+    ],
+    [
+      "Ausgaben",
+      "Taschenbuch · Hardcover · E-Book"
+    ],
+    [
+      "Status",
+      "In Vorbereitung"
+    ]
+  ],
+  "worksKicker": "Neu bei Aeternus",
+  "worksTitle": "Nussknacker und Mausekönig",
+  "worksIntro": "Ungekürzter Text nach dem Erstdruck von 1816, mit Frontispiz, vierzehn Bildtafeln, Verlagsvorwort, Nachwort, Glossar und Personenverzeichnis.",
+  "gridClass": "single-item",
+  "books": [
+    {
+      "cover": {
+        "img": "cover-hoffmann-nussknacker"
+      },
+      "meta": "Nussknacker und Mausekönig · 1816 · 104 Seiten",
+      "title": "Nussknacker und Mausekönig",
+      "subtitle": "Ein Weihnachtsmärchen",
+      "modal": {
+        "metadata": "Aeternus Verlag · Bernstein · Taschenbuch ISBN 978-3-67605-588-8 · Hardcover ISBN 978-3-67605-589-5 · E-Book ISBN 978-3-67605-590-1",
+        "summary": "Es geht auf Mitternacht am Heiligen Abend. Die kleine Marie Stahlbaum wickelt einen verwundeten Nussknacker in ihr Taschentuch, da schnurrt die Wanduhr, hinter dem Ofen wispert es, und aus den Dielen steigt ein Mausekönig mit sieben gekrönten Köpfen.",
+        "sample": "Ungekürzter Text nach dem Erstdruck von 1816 in behutsam modernisierter Rechtschreibung, mit Frontispiz, vierzehn Bildtafeln, Verlagsvorwort, Autorenkapitel, Nachwort, Glossar und Personenverzeichnis.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    }
+  ]
+});
