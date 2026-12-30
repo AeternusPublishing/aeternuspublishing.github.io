@@ -33,6 +33,7 @@ const BLOCKING = [
   ['history DE+EN', node, ['scripts/check-history.cjs']],
   ['editorial DE', node, ['scripts/check-editorial.cjs']],
   ['QR targets (printed in books)', node, ['scripts/check-qr-targets.js']],
+  ['QR scans counted, short addresses stable', node, ['scripts/check-qr-count.cjs'], prod],
   ['Heidi live (price confirmed 23.11.)', node, ['scripts/check-heidi-live.cjs']],
   ['quality ratchet', node, ['scripts/check-quality-ratchet.cjs']],
 ];

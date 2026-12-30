@@ -23,10 +23,14 @@ module.exports = function(eleventyConfig){
             '<body><p><a href="' + target + '">' + label + '</a></p></body></html>';
     });
     // Cookie-free visitor count (Cloudflare Web Analytics). The site id is public by design.
-    // Redirect stubs are skipped: the visit is counted on the target page.
+    // Printed QR addresses are counted before they forward; other redirect stubs are skipped,
+    // their visit is counted on the target page.
     eleventyConfig.addTransform('visitor-count', function(html) {
-        if (!this.page.outputPath?.endsWith('.html') || /http-equiv=["']?refresh/i.test(html)) return html;
-        return require('./catalog/visitor-count.cjs').inject(html);
+        if (!this.page.outputPath?.endsWith('.html')) return html;
+        const { countScan, isQrForward } = require('./catalog/qr-count.cjs');
+        const { inject } = require('./catalog/visitor-count.cjs');
+        if (isQrForward(html, this.page.url)) return inject(countScan(html, this.page.url));
+        return /http-equiv=["']?refresh/i.test(html) ? html : inject(html);
     });
     eleventyConfig.addPlugin(require('./catalog/author-worlds.cjs').plugin);
     eleventyConfig.addPlugin(require('./catalog/thumbs.cjs'));

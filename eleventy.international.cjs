@@ -39,6 +39,12 @@ module.exports = function(config) {
     const url = catalog.directShopUrl(book, 'en');
     return url ? { '@context': 'https://schema.org', '@type': 'Product', name: book.title, sku: book.id, url } : null;
   });
+  // Printed QR addresses wait for the visitor count (added by Cloudflare Pages) before forwarding.
+  config.addTransform('qr-count', function(html) {
+    return typeof this.page.outputPath === 'string' && this.page.outputPath.endsWith('.html')
+      ? require('./catalog/qr-count.cjs').countScan(html, this.page.url)
+      : html;
+  });
   config.addPlugin(require('./catalog/thumbs.cjs'));
   // Typography: straight apostrophes inside words (Broadfoot's) become ’ in visible text only.
   // Tags, attributes, scripts and styles stay untouched.
