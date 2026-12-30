@@ -1871,6 +1871,84 @@ haggard.sisterLabel = 'Zu den englischsprachigen Ausgaben';
 module.exports.push(require('../../catalog/cd001-author-r9-20261026.cjs').de);
 module.exports.push(require('../../catalog/acy001-author-de.cjs'));
 
+const cooperDe = [
+  {
+    "cover": {
+      "img": "cover-coo001-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 1",
+    "status": "In Vorbereitung",
+    "title": "Der Wildtöter",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Am Glimmerglas, einem See tief in den Wäldern der Kolonie New York, beginnt um das Jahr 1740 die Geschichte des Mannes, den die Welt als Lederstrumpf kennt. Nathaniel Bumppo ist jung.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo002-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 2",
+    "status": "In Vorbereitung",
+    "title": "Der letzte Mohikaner",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Nordamerika im Sommer 1757. Großbritannien und Frankreich ringen um die Herrschaft über einen Erdteil, und der Weg nach Kanada führt durch endlose Wälder.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo003-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 3",
+    "status": "In Vorbereitung",
+    "title": "Der Pfadfinder",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Mitten im Krieg zwischen England und Frankreich reist Mabel Dunham durch die Wildnis an den Ontariosee. Dort dient ihr Vater als Sergeant in einem Fort am Rande der bekannten Welt.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo004-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 4",
+    "status": "In Vorbereitung",
+    "title": "Die Ansiedler",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Im Winter des Jahres 1793 kehrt Elizabeth Temple zu ihrem Vater an den Otsegosee zurück. Richter Marmaduke Temple hat dort in wenigen Jahren ein ganzes Dorf aus dem Wald wachsen lassen.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo005-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 5",
+    "status": "In Vorbereitung",
+    "title": "Die Prärie",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Der Wald seiner Jugend ist gefallen. Fast neunzig Jahre alt, lebt Nathaniel Bumppo als Fallensteller auf den baumlosen Ebenen jenseits des Mississippi, allein mit seinem alten Hund.",
+      "sample": "",
+      "amazon": ""
+    }
+  }
+];
+
 // German author worlds for the existing English catalogue entries.
 for (const [slug, eyebrow, birthDate, deathDate] of [
   ['william-robertson', 'GRÜNE REIHE · AETERNUS', '1860-01-29', '1933-02-12'],
@@ -1883,10 +1961,11 @@ for (const [slug, eyebrow, birthDate, deathDate] of [
     slug, name, dates, eyebrow,
     tagline: de.tagline, intro: de.intro, metaDescription: de.description,
     portrait: { modern: false }, preview: false,
-    editionLanguage: 'en',
+    // Cooper: fuenf deutsche Lederstrumpf-Baende, Ziel des gedruckten Kurzwegs /qr/cooper/. Ohne Kaufweg bis LIVE.
+    editionLanguage: slug === 'james-fenimore-cooper' ? undefined : 'en',
     sisterUrl: 'https://aeternuspublishing.com/authors/' + slug + '/',
     sisterLabel: 'Zur englischen Autorenseite',
-    books: [],
+    books: slug === 'james-fenimore-cooper' ? cooperDe : [],
     schema: { birthDate, deathDate, description: de.description },
   });
 }
