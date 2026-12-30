@@ -1,0 +1,1481 @@
+{
+  "schema": "AETERNUS_WEB_COVER_SYNC_V1",
+  "date": "20261222",
+  "sources": [
+    {
+      "id": "en-charles-william-wilson-from-korti-to-khartum-illustrated",
+      "title": "From Korti to Khartum (Illustrated)",
+      "current": "/assets/images/cover-cww001-en-r3g-20261111.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\CWW_CHARLES_WILLIAM_WILSON\\02_WERKE\\CWW_001_FROM_KORTI_TO_KHARTUM_1885\\05_UMSCHLAG\\V2_TITULATUR_20261118\\UPLOADPAKET_EN_V3_ZITAT_20261118\\CWW001_EN_KDP_TASCHENBUCH_UMSCHLAG_244.pdf",
+      "source_sha256": "f9c75c8a3c148c87461e66d2840fe39ad0b938f98a59ee96cce1728a9430fd34",
+      "register_event": "CWW_001|en|kdp_paperback|V3_ZITAT_LIVE_20261222",
+      "register_status": "LIVE",
+      "register_utc": "2026-12-22T09:00:00Z",
+      "page_pt": [
+        925.9199829101562,
+        666.0
+      ],
+      "front_clip_pt": [
+        484.91998291015625,
+        9.0,
+        916.9199829101562,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.jpg",
+          "sha256": "9a1da32cb3c7e9a9c97159d16a1974f49ba0a74d08c5ccaeb808e9ef73e7393e",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.webp",
+          "sha256": "7e7a5b667e7b4f9a52e1a07e726628dbab4f55901e319c000f00d54f31eb030a",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-ernest-thompson-seton-wild-animals-i-have-known-annotated",
+      "title": "Wild Animals I Have Known (Annotated)",
+      "current": "/assets/images/cover-ets001-en-20260923.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER\\ETS_ERNEST_THOMPSON_SETON\\02_WERKE\\ETS_001_WILDE_TIERE_DIE_ICH_KANNTE_1898\\EN_MASTER\\07_EXPORT_EN\\RELAUNCH_PAKET_20260925_SCHLUSSSTAND4_INNEN_V7_UMSCHLAG_V14\\INGRAM\\9783912883763_cov.pdf",
+      "source_sha256": "99dafffc3fc5cba3a4797c32c12ce54900d108892deb98b7c59a85a76697ebbf",
+      "register_event": "ETS_001|en|ingram_paperback|V14_INGRAM_UPLOAD_20260925T185939Z",
+      "register_status": "HOCHGELADEN",
+      "register_utc": "2026-09-25T18:59:39Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.0030517578125,
+        9.0040283203125,
+        1071.0030517578125,
+        657.0040283203125
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.jpg",
+          "sha256": "1e2f97d9f3c8cade1fe8fa19643b4c70da3129d0f76292e12a44193c017ac48d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.webp",
+          "sha256": "bb541979ed8b85798c1d555ddc1c8ff41951041abf29ef5ae796b7e1efefee2f",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated",
+      "title": "The Biography of a Grizzly (Annotated)",
+      "current": "/assets/images/cover-ets002-en-20260923.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER\\ETS_ERNEST_THOMPSON_SETON\\02_WERKE\\ETS_002_WAHB_1900\\EN_MASTER\\07_EXPORT_EN\\RELAUNCH_PAKET_20260925_INNEN_V7_UMSCHLAG_V1\\KDP\\ETS002_EN_KDP_PAPERBACK_6X9_COVER_ISBN_9783912883794.pdf",
+      "source_sha256": "2091620d75ca8c3a4aeffed1a3606fc8ad0d8f09acee46e9a5a988e2b754e8f1",
+      "register_event": "ETS_002|en|kdp_paperback|V7_UPLOAD_20260926T122001Z",
+      "register_status": "HOCHGELADEN",
+      "register_utc": "2026-09-26T12:20:01Z",
+      "page_pt": [
+        895.6799926757812,
+        666.0
+      ],
+      "front_clip_pt": [
+        454.67999267578125,
+        9.0,
+        886.6799926757812,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.jpg",
+          "sha256": "1ffcc7c8202e538daed853310063f742888313a311873c78e5088ff65b797697",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.webp",
+          "sha256": "0c756806bd1195feb0426e9c098db2ff2b882247ca2416d5fcac8248193c10dc",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-ernest-thompson-seton-lives-of-the-hunted-annotated",
+      "title": "Lives of the Hunted (Annotated)",
+      "current": "/assets/images/cover-ets003-en-20260923.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER\\ETS_ERNEST_THOMPSON_SETON\\02_WERKE\\ETS_003_LEBEN_DER_GEJAGTEN\\EN_MASTER\\07_EXPORT_EN\\RELAUNCH_PAKET_20260926_INNEN_V5_UMSCHLAG_V1_KDP\\KDP\\ETS003_EN_KDP_PAPERBACK_6X9_COVER_ISBN_9783912883824.pdf",
+      "source_sha256": "6197f4664c663039faf4cfd19072de552baf6ef044e413cf13b98c710592bf12",
+      "register_event": "ETS_003|en|kdp_paperback|V5_KDP_UPLOAD_20260926T181454Z",
+      "register_status": "HOCHGELADEN",
+      "register_utc": "2026-09-26T18:14:54Z",
+      "page_pt": [
+        919.4400024414062,
+        666.0
+      ],
+      "front_clip_pt": [
+        478.44000244140625,
+        9.0,
+        910.4400024414062,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.jpg",
+          "sha256": "00e0b2d842f936f20231cf68a9a7e71300b90030cb6562ca24e6ad1fbf3d4c8b",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.webp",
+          "sha256": "5cbd3750fff94cd3921df858a16510303679891f153b3aff39f3d3d404db366a",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated",
+      "title": "Monarch, the Big Bear of Tallac (Annotated)",
+      "current": "/assets/images/cover-ets007-en-20260923.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER\\ETS_ERNEST_THOMPSON_SETON\\02_WERKE\\ETS_007_MONARCH_1904\\EN_MASTER\\07_EXPORT_EN\\RELAUNCH_PAKET_20260929_INNEN_V5_INGRAM300_UMSCHLAG_V2\\KDP\\ETS007_EN_KDP_PAPERBACK_6X9_COVER_ISBN_9783912883732.pdf",
+      "source_sha256": "4f11524d53ac21d32b2b678ae7c6f756024772ed96c1162eb551d5a47a63c498",
+      "register_event": "ETS_007|en|kdp_paperback|RELAUNCH_PAKET_20260929_INNEN_V5_INGRAM300_UMSCHLAG_V2_UPLOAD",
+      "register_status": "HOCHGELADEN",
+      "register_utc": "2026-09-29T12:28:56Z",
+      "page_pt": [
+        902.1599731445312,
+        666.0
+      ],
+      "front_clip_pt": [
+        461.15997314453125,
+        9.0,
+        893.1599731445312,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.jpg",
+          "sha256": "b5360054e46489226932d3f3e8e8d1c808ec16741abd7e92d6c4904a510cc436",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.webp",
+          "sha256": "c63d0d26205b24c94106e0520312f44dbad7018a0f683de3a3a626315ec52740",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-arthur-conan-doyle-the-white-company-volume-i",
+      "title": "The White Company · Volume I",
+      "current": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER/ACD_ARTHUR_CONAN_DOYLE/02_WERKE/ACD_001_THE_WHITE_COMPANY/ENG/10_UEBERGABE/UPLOADPAKET_V5_EN_INGRAM_BAND_1_20261009/INGRAM/9783676051446_cov.pdf",
+      "source_sha256": "98a0fc69438cb7f16ce1cc5eaca1a701ea38d6e103281df15405d7707f58d0b0",
+      "register_event": "ACD_001_BAND_I|en|ingram_paperback|INGRAM_EPROOF_FREIGABE_20261021",
+      "register_status": "LIVE",
+      "register_utc": "2026-10-21T14:48:09Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.0030517578125,
+        9.0040283203125,
+        1071.0030517578125,
+        657.0040283203125
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.jpg",
+          "sha256": "35b8a46f7f2388aeaa209a5a88731bd283cda3ba5fba10ca835d5b37014bbe18",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.webp",
+          "sha256": "cdda6d3b8e4e4e074ec8ef6f3c7333cbb04aa05a4d186e347f99eebb92d65f74",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-arthur-conan-doyle-the-white-company-volume-ii",
+      "title": "The White Company · Volume II",
+      "current": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER/ACD_ARTHUR_CONAN_DOYLE/02_WERKE/ACD_001_THE_WHITE_COMPANY/ENG/10_UEBERGABE/UPLOADPAKET_V5_EN_INGRAM_BAND_2_20261009/INGRAM/9783676051477_cov.pdf",
+      "source_sha256": "5e45d2eda3f5ac7c36849b08b4d5d98d97a165aff6443bfb429fb75ae7392f31",
+      "register_event": "ACD_001_BAND_II|en|ingram_paperback|INGRAM_EPROOF_FREIGABE_20261021",
+      "register_status": "LIVE",
+      "register_utc": "2026-10-21T14:48:09Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.0030517578125,
+        9.0040283203125,
+        1071.0030517578125,
+        657.0040283203125
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.jpg",
+          "sha256": "6eb1ffc789b8fe09c32769ad19695522d020f236789835886ed3d6a4d8ff19fb",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.webp",
+          "sha256": "916f4fedab363e4dc6f05433c86bc2d2b842f12ab2a10fea2aba26f163561271",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-arthur-conan-doyle-the-white-company-volume-iii",
+      "title": "The White Company · Volume III",
+      "current": "/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
+      "source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER/ACD_ARTHUR_CONAN_DOYLE/02_WERKE/ACD_001_THE_WHITE_COMPANY/ENG/10_UEBERGABE/UPLOADPAKET_V5_EN_INGRAM_BAND_3_20261009/INGRAM/9783676051507_cov.pdf",
+      "source_sha256": "8650a2f2598ca36611d750b402df38fc1d96f2b2a3523f191400c61e60222d9f",
+      "register_event": "ACD_001_BAND_III|en|ingram_paperback|INGRAM_EPROOF_FREIGABE_20261021",
+      "register_status": "LIVE",
+      "register_utc": "2026-10-21T14:48:09Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.0030517578125,
+        9.0040283203125,
+        1071.0030517578125,
+        657.0040283203125
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.jpg",
+          "sha256": "7e7a0c2b17e236978013381f38331704ef20ecb4900733629dea1b35670c0456",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.webp",
+          "sha256": "f7098cdf65f2fb704800a64d3502e81bc1a0b532ac5b359f96064e177f4506f8",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-h-rider-haggard-king-solomons-mines",
+      "title": "King Solomon’s Mines",
+      "current": "/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HRH_NEUSATZ_20261209\\HRH_001\\PAKET\\INGRAM\\9783676050685_cov.pdf",
+      "source_sha256": "c6d227ebd19a903ef80b4d74eeeefcc4def13631d4101085df95a4a69c1277d9",
+      "register_event": "HRH_001|en|ingram_paperback|KETTE_INGRAM_REVISE_EINGEREICHT_20261221",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-21T18:44:49Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
+          "sha256": "2e9631ce92a44fa927b92cdd09ebea34095837bf23110bf15a97b9938ac94908",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.webp",
+          "sha256": "d081e8c2378e0eea7ab1acd6bc04400356f6b9bddc5db0370843898182bdc5c8",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
+          "sha256": "8b89dc04ec2f4edc5ba4116d0b280f23b52895ca1376cd0a6f7858acabe06271",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-king-solomons-mines-trade-20261222.webp",
+          "sha256": "40b5de8449020f99411469a87e46bdd323b9715546e360ca332de2c176d39c4d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-h-rider-haggard-allan-quatermain",
+      "title": "Allan Quatermain",
+      "current": "/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HRH_NEUSATZ_20261209\\HRH_002\\PAKET\\INGRAM\\9783676050845_cov.pdf",
+      "source_sha256": "9eed5803cf3f0eb252d53bee266c27e73de3acabb7c4dd01e250e0ac9568b247",
+      "register_event": "HRH_002|en|ingram_paperback|PAKET_INGRAM_REVISE_EINGEREICHT_K2_20261221",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-21T13:40:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
+          "sha256": "ca4d9bf16471e0d5f33167b9371220abf8be1462c207bdcc9c0e4436a95dd004",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.webp",
+          "sha256": "6a7bf8fcc1b8ce39d5a722fbca7b2b8d850edc3d7a333ab5cfa31b70780a91f6",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
+          "sha256": "153a1fc18544c53345d5deb1f47e5e9097ec7866597602292e9ff1d0b7a69bad",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-allan-quatermain-trade-20261222.webp",
+          "sha256": "fd0ba7c0b5b2930b6c16a342c4a3692cbcaf97a186dab092064d2f4a7b9cc642",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-h-rider-haggard-nada-the-lily",
+      "title": "Nada the Lily",
+      "current": "/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HRH_NEUSATZ_20261209\\HRH_003\\PAKET\\UPLOADPAKET_V12_EN_INGRAM_EBOOK_RELAUNCH_V5_20261210\\INGRAM\\9783676050920_cov.pdf",
+      "source_sha256": "92ddf5a9c4c36e3f6e058af7eedf3bce5672850369dab23bb67d1423888eeeb8",
+      "register_event": "HRH_003|en|ingram_paperback|KETTE_INGRAM_REVISE_EINGEREICHT_20261221",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-21T18:44:49Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
+          "sha256": "58354aee1dd1ba201248f9ec9177bef4ad54083494b55e6cfc690a539b2e04e5",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.webp",
+          "sha256": "76f72b45915ddad2b11b8a746fee56d87d6f34db4bafee31581348e16f8bfdb2",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
+          "sha256": "e76f119b06d34337eac05a87c65e686823dba837c600171af8746f74a139e3fb",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-nada-the-lily-trade-20261222.webp",
+          "sha256": "da1400b38f64aa15466c0a6d1a0e9203743c546c516a2b2367fb2c5d019a6a73",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-h-rider-haggard-she",
+      "title": "She",
+      "current": "/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HRH_NEUSATZ_20261209\\HRH_005\\PAKET\\UPLOADPAKET_V12_EN_INGRAM_EBOOK_RELAUNCH_PARATEXT_20261210\\INGRAM\\9783676050807_cov.pdf",
+      "source_sha256": "034c586c4a5db2b0c392eb5d1fbf7b964a88eead9e0b632884482ce2bc027046",
+      "register_event": "HRH_005|en|ingram_paperback|KETTE_INGRAM_REVISE_EINGEREICHT_20261221",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-21T18:44:49Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261222.jpg",
+          "sha256": "e91d2806aaffc2ec24d65c45a80a0c6899e7aedfb1b0fc113f5363865c764f40",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-she-trade-20261222.webp",
+          "sha256": "2d7a612b9b0645a0fa7216176b87b8998363aa79dc78eaf34dd0ab0b87270d19",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-she-trade-20261222.jpg",
+          "sha256": "e633c42e27e363d15852a3d8f1ae534947f0e62c5f409fb817f520eb4b2de89d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-she-trade-20261222.webp",
+          "sha256": "f77b384537364dabe867b02be1be627fcdd094710b75a3b2e03fc5d871ad348e",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-h-rider-haggard-ayesha",
+      "title": "Ayesha",
+      "current": "/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\HRH_NEUSATZ_20261209\\HRH_006\\PAKET\\UPLOADPAKET_V16_EN_INGRAM_EBOOK_RELAUNCH_PARATEXT_20261210\\INGRAM\\9783676050876_cov.pdf",
+      "source_sha256": "bfe370d27712407d8032f227eb3d1194b42f9c8ee61bf0ee61ab575822b11751",
+      "register_event": "HRH_006|en|ingram_paperback|KETTE_INGRAM_REVISE_EINGEREICHT_20261221",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-21T18:44:49Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.jpg",
+          "sha256": "132d4ad1e0c5651120bfda5385b005cbefaa4590ecc9029ccdaf9987698bebdf",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.webp",
+          "sha256": "1c7534e03c77641bd8f7408f9c0843796d9a4ad5612e321ccb3fdc958275f0ff",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-ayesha-trade-20261222.jpg",
+          "sha256": "22119ae60b76998f229fb5983aedb862f98da71e1dd8d1e92c8a45e5bde8ef16",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-h-rider-haggard-ayesha-trade-20261222.webp",
+          "sha256": "4d1d5fe00799a0ad8322ff2eec17b557771e735ede3f0aeb4b8dc3c4be20ce13",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-melliss-lion-hunting-in-somali-land-annotated",
+      "title": "Lion-Hunting in Somali-land (Annotated)",
+      "current": "/assets/images/cover-cjm001-en-v5-20261018.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\CJM_CHARLES_JOHN_MELLISS\\02_WERKE\\CJM_001_LION_HUNTING_IN_SOMALI_LAND_1895\\09_HANDEL\\UPLOADPAKET_CJM001_EN_INGRAM_V7\\INGRAM\\9783676052023_cov.pdf",
+      "source_sha256": "c553f5bbe4b1570b28460423f5b187efc74fab8d66b29f69553ffd5d2a10cd1a",
+      "register_event": "CJM_001|en|ingram_paperback|INGRAM_EPROOF_FREIGEGEBEN_UPLOADPAKET_CJM001_EN_INGRAM_V7_20261123",
+      "register_status": "LIVE",
+      "register_utc": "2026-11-23T13:55:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.jpg",
+          "sha256": "2eec3519e67e3dfd3f1a96176c2ef3eddef6433b35b72971c2534b01b9ef1362",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.webp",
+          "sha256": "3535fd4472fa9c385ace745c85e3445c3e876d317ed3388307f11d14ca56b9d3",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-robert-baden-powell-aids-to-scouting",
+      "title": "Aids to Scouting for N.-C.Os. & Men",
+      "current": "/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\BP_ROBERT_BADEN_POWELL\\02_WERKE\\BP_002_AIDS_TO_SCOUTING_1899\\EN_EDITION_20260924\\09_HANDEL\\UPLOADPAKET_BP002_EN_KDP_V4\\BP002_EN_KDP_TASCHENBUCH_UMSCHLAG_140.pdf",
+      "source_sha256": "5b76f1b03420738428493045badc35d572fdaef8e2383183e57938db2d576da3",
+      "register_event": "BP_002|en|kdp_paperback|KDP_V4_TB_EINGEREICHT_20261123T1409Z_LIVE_K1_20261205",
+      "register_status": "LIVE",
+      "register_utc": "2026-12-05T11:53:00Z",
+      "page_pt": [
+        907.2000122070312,
+        666.0
+      ],
+      "front_clip_pt": [
+        466.20001220703125,
+        9.0,
+        898.2000122070312,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
+          "sha256": "b450ceed1cf432670fad15e9cc437747ffbfdf597229fae3866bdbf04e334901",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.webp",
+          "sha256": "a3e6601adec00be3e1bf865870b85f06b91dc54b46fafea6faae144b05601000",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
+          "sha256": "4d370213f5e025e8e7b9e9c8b10d36573e78a20ff2d0ff847d4a2c615bfc7532",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-robert-baden-powell-aids-to-scouting-trade-20261222.webp",
+          "sha256": "27542e59f6d6d52ac89e7af6ea7e9a08f0cf3e302f3bf3d77d6c7d81bccd28ad",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i",
+      "title": "Forty-One Years in India (Annotated)",
+      "current": "/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\FSR_FREDERICK_SLEIGH_ROBERTS\\02_WERKE\\FSR_001_FORTY_ONE_YEARS_IN_INDIA_1897\\07_EXPORT\\UPLOADPAKET_BD1_V26_INGRAM_20261123\\INGRAM\\9783676051989_cov.pdf",
+      "source_sha256": "2b390d807500d96b8785ebe3efca7e6e3c72692f95fd8f3d70043aa4280d3fc5",
+      "register_event": "FSR_001_BAND_I|en|ingram_paperback|INGRAM_EPROOF_FREIGEGEBEN_UPLOADPAKET_BD1_V26_INGRAM_20261123_20261123",
+      "register_status": "LIVE",
+      "register_utc": "2026-11-23T16:30:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.jpg",
+          "sha256": "6f2fd0f1979899fdfe1d28f8dc3e585de69f1132f9290e074a20f139c3a77637",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.webp",
+          "sha256": "c51f5de744f2cc588241df2c8c683e898fb4277d3dcab36b152a786b80d45232",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii",
+      "title": "Forty-One Years in India (Annotated)",
+      "current": "/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\FSR_FREDERICK_SLEIGH_ROBERTS\\02_WERKE\\FSR_001_FORTY_ONE_YEARS_IN_INDIA_1897\\07_EXPORT\\UPLOADPAKET_BD2_V26_INGRAM_20261123\\INGRAM\\9783676052009_cov.pdf",
+      "source_sha256": "f246abc5462f82cdaf98d693d3859464238be81864604570800fa263ff5948d3",
+      "register_event": "FSR_001_BAND_II|en|ingram_paperback|INGRAM_EPROOF_FREIGEGEBEN_UPLOADPAKET_BD2_V26_INGRAM_20261123_20261123",
+      "register_status": "LIVE",
+      "register_utc": "2026-11-23T16:30:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.jpg",
+          "sha256": "ab9f944fc3c17698296a9d3370738f5d3383ceea3b3ac6c2779199820280abde",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.webp",
+          "sha256": "ab291d1b8bb5cedc63c1b49ea42f8db325908b0d2ad1b78e391a49c2f84a9d34",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-charles-metcalfe-macgregor-life-and-opinions-volume-i",
+      "title": "The Life and Opinions of Major-General Sir Charles Metcalfe MacGregor, Volume I (Annotated)",
+      "current": "/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
+      "source": "C:/AETERNUS/02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/CMM_CHARLES_METCALFE_MACGREGOR/02_WERKE/CMM_003_LIFE_AND_OPINIONS_1888/07_PAKETE/FINAL_B1_V5_V17_20261119/INGRAM/9783676052559_cov.pdf",
+      "source_sha256": "59605a27428b73679bc59c669d0b6cad8c7871cb45837c9142fcbc720fc9a265",
+      "register_event": "CMM_003|en|ingram_paperback|B1_V17_EINGEREICHT_20261119T155320Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-19T15:53:20.228489+00:00",
+      "page_pt": [
+        1368.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        747.0001220703125,
+        9.00006103515625,
+        1251.0001220703125,
+        729.0000762939453
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.jpg",
+          "sha256": "25728ebcaa6733c1af088b0fe32a44edee236d95101c6340fb510ce96d6632e9",
+          "dimensions": [
+            901,
+            1286
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.webp",
+          "sha256": "e5903f88b89dadf1457ba02bf781abd60a644c4f062b889540fba90d8e6163bd",
+          "dimensions": [
+            901,
+            1286
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-charles-metcalfe-macgregor-life-and-opinions-volume-ii",
+      "title": "The Life and Opinions of Major-General Sir Charles Metcalfe MacGregor, Volume II (Annotated)",
+      "current": "/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
+      "source": "C:/AETERNUS/02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN/CMM_CHARLES_METCALFE_MACGREGOR/02_WERKE/CMM_003_LIFE_AND_OPINIONS_1888/07_PAKETE/FINAL_B2_V9_V17_20261119/INGRAM/9783676052580_cov.pdf",
+      "source_sha256": "ed4539e38d53f8574bcae6220d8a1b983af31d9d3d5839f2438b8454d416fb9c",
+      "register_event": "CMM_003_VOL_2|en|ingram_paperback|B2_V17_EINGEREICHT_20261119T155320Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-19T15:53:20.228489+00:00",
+      "page_pt": [
+        1368.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        747.0001220703125,
+        9.00006103515625,
+        1251.0001220703125,
+        729.0000762939453
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
+          "sha256": "7d517ab3633b0af0ca872ea16dff911560e9a15b0f5034a9aebd6fc750fea0c2",
+          "dimensions": [
+            901,
+            1286
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.webp",
+          "sha256": "3120e42e5e891812a6efd422fc43abf5c4ceff83dbce76833caa61a2f8a2a024",
+          "dimensions": [
+            901,
+            1286
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
+          "sha256": "89241033b1eed053266a2346771da568898c49cdb1c3cc4bc21d7b35688ad6b5",
+          "dimensions": [
+            901,
+            1286
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.webp",
+          "sha256": "16fb05db2f2c07fbdc146206b281a6ce69ceb58b662f934474e24466b9df0d33",
+          "dimensions": [
+            901,
+            1286
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-robert-baden-powell-the-downfall-of-prempeh",
+      "title": "The Downfall of Prempeh (Illustrated)",
+      "current": "/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\BP_ROBERT_BADEN_POWELL\\02_WERKE\\BP_005_DOWNFALL_OF_PREMPEH_1896\\VERTRIEB_KDP_INGRAM_20260929\\UPLOADPAKET_V11_EN_TITULATUR_V21_20261118\\INGRAM\\9783676051071_cov.pdf",
+      "source_sha256": "c9e0cc43eaccd0306457ca33d6a16b4bd7fbc670904f2dac14a38b24776ff027",
+      "register_event": "BP_005|en|ingram_paperback|UMSCHLAG_REVISION_UPLOADPAKET_V11_EN_TITULATUR_V21_20261118_EINGEREICHT_20261122T1900Z",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-23T13:50:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
+          "sha256": "aa2b334d331099e539a3d20aea2171123fb7ce3af7cd5c816ecd45cd7eabb8d1",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.webp",
+          "sha256": "1392f6d01a8c417edbe45869a5f4ce07a5c37aa80e70a93211bb9c980777982d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
+          "sha256": "c2f4080f79972c731ff478991b9d153c4ce88a9395c68c835e29190206eecece",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.webp",
+          "sha256": "8c5b06af4a4e6c94b38ac91a39009626c5950498d08a7ff2d041614e523154ec",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-samuel-benfield-steele-forty-years-in-canada",
+      "title": "Forty Years in Canada (Illustrated)",
+      "current": "/assets/images/cover-sbs001-en-v19c-20261122.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\SBS_SAMUEL_BENFIELD_STEELE\\02_WERKE\\SBS_001_FORTY_YEARS_IN_CANADA_1915\\00_PRODUCTION_METADATA\\SATZ_V19_IMPRESSUM_ISBN_20261122\\UPLOADPAKET_SBS001_EN_INGRAM_TB_V19C_20261122\\INGRAM\\9783676052405_cov.pdf",
+      "source_sha256": "7e7cfef7288cec4fbe6ff932385f0e57e0f5f1f0705cb4ab53ddd915d1999bc3",
+      "register_event": "SBS_001|en|ingram_paperback|INGRAM_EPROOF_FREIGEGEBEN_UPLOADPAKET_SBS001_EN_INGRAM_TB_V19C_20261122_20261123",
+      "register_status": "LIVE",
+      "register_utc": "2026-11-23T13:55:00Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.0030517578125,
+        9.0040283203125,
+        1071.0030517578125,
+        657.0040283203125
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
+          "sha256": "bb9b58667b73b54b15dd745e39ab08b2950184c6a777c5c59f549e5ee28891cc",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.webp",
+          "sha256": "bb4bac49bb426124aee9c8d95369a170dd86570398bb8338335aa0435e203ddd",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
+          "sha256": "efb3c7d32f283107666bcd1232064145ff0bd6637081f7c5a79517d5f2733b5a",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.webp",
+          "sha256": "26eb40d09c506b70761b1bef88f73c630b46d2083d0b283895716dbbb49d3f9e",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-william-birdwood-khaki-and-gown",
+      "title": "Khaki and Gown (Annotated)",
+      "current": "/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\WRB_001_VOLLE_NAMEN_20261214\\PAKET_INGRAM_V9F_20261214\\INGRAM\\9783676053112_cov.pdf",
+      "source_sha256": "970cb318e546fd13ace782a4fad19b85ca4fbeab64cee67107368ba41367b219",
+      "register_event": "WRB_WILLIAM_RIDDELL_BIRDWOOD/WRB_001|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V9F_20261214",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-15T07:03:33Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.jpg",
+          "sha256": "ceb54561140f690badd35337fa2596ac69cab5fec0203c70aa6ea13df537647a",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.webp",
+          "sha256": "9126051b16731b5f07f4091cec1a0281dcd34dd8f33ce13e2dbcf5bbe0a4984f",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-leonard-julius-shadwell-lockharts-advance-through-tirah",
+      "title": "Lockhart's Advance Through Tirah (Annotated)",
+      "current": "/assets/images/cover-ljs001-20261205.jpg",
+      "source": "E:/AETERNUS/Arbeitsdaten/LJS_001_CLAUDE_20261202/KETTE_V17/PAKET_INGRAM_V17C/INGRAM/9783676053501_cov.pdf",
+      "source_sha256": "79a05c5434c4d66030c7bb8e37b625d69fffa67caf05c993fa2ad854028e8417",
+      "register_event": "LJS_001|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V17C",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-05T18:34:37Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.jpg",
+          "sha256": "c5905e9126a295b8c47b6fb3fd66a7102d122fc81b6aa54e6d1d2b6b3de0c589",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.webp",
+          "sha256": "c1bd16005ad12d1c4e54795651b3ea2b4c1f06783561456d7d017804af35745d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-lionel-james-trotter-the-life-of-john-nicholson",
+      "title": "The Life of John Nicholson (Annotated)",
+      "current": "/assets/images/cover-ljt001-20261205.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\LJT_001\\PAKET_INGRAM_V4\\INGRAM\\9783676053426_cov.pdf",
+      "source_sha256": "70126e5f8d87387ad2247fcbdffebd9f589e653391a9bfed807032e32d3419cb",
+      "register_event": "LJT_LIONEL_JAMES_TROTTER/LJT_001|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V4",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-04T18:21:44Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.jpg",
+          "sha256": "0196edaebeb6b93086d492a40d06e861f1586deaaf5ad904b1ffef7a74e65794",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.webp",
+          "sha256": "4a0f4bd7809f574624e385715cb31dd1e454ece859f90c15124e169b343bc4af",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-evelyn-wood-from-midshipman-to-field-marshal-volume-i",
+      "title": "From Midshipman to Field Marshal, Volume I (Annotated)",
+      "current": "/assets/images/cover-ew001-i-20261205.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\EW_001_VOLLE_NAMEN_20261214_V2\\PAKETWEG_V3\\K\\PAKET\\EW001_EN_BAND_I_V2\\INGRAM\\9783676053365_cov.pdf",
+      "source_sha256": "325b50bc04d3fd1bda0758e4db605fd3f59b9e24552d7444939578cb1894e250",
+      "register_event": "EW_001_BAND_1|en|ingram_paperback|FREIGABE_EW001_EN_BAND_I_V2",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-15T07:06:14Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.jpg",
+          "sha256": "e737ee1a599c6e9220bf4d627e6a56362e3308a5c1c4713f8d088ea3a6ec7ed4",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.webp",
+          "sha256": "453fe05d17de251ef78ad1a171e3a55ed203316a1adbc190a2e49604b8745fc2",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-philip-h-sheridan-personal-memoirs-volume-i",
+      "title": "Personal Memoirs of P. H. Sheridan, Volume I",
+      "current": "/assets/images/cover-phs001-i-20261205.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\PHS_001\\UMSCHLAG_ENDBAU_B1_V3_20261204\\9783676053532_cov.pdf",
+      "source_sha256": "55ba06ed6f5251f34dc6f8ad5d64bb0f1b23b5363920239a9ff6f8aa5ec97cab",
+      "register_event": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001_BAND_I|en|ingram_paperback|FREIGABE_PHS001_EN_BAND_I_E3_DELTA_V3_20261205_PREISFELD",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-10T08:12:30Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
+          "sha256": "15a1f2c7fb5f7b28892e33bba18ccf9ac291a23e9d947c7a838cb6a65ebf810a",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.webp",
+          "sha256": "cdf1ebb9a6bcb602ccdec3e6850ad51314fdb146beb436420135c8bf12b24ca0",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "title": "Personal Memoirs of P. H. Sheridan, Volume II",
+      "current": "/assets/images/cover-phs001-ii-20261205.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\PHS_001\\UMSCHLAG_ENDBAU_B2_V3_20261204\\9783676053563_cov.pdf",
+      "source_sha256": "ecc6f1a5c0f01e87eb69b896cc27d551538fae999b95fa3d972dcb1dc7f36103",
+      "register_event": "PHS_PHILIP_HENRY_SHERIDAN/PHS_001_BAND_II|en|ingram_paperback|FREIGABE_PHS001_EN_BAND_II_E3_DELTA_V3_20261205_PREISFELD",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-10T08:12:30Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
+          "sha256": "46499ebe4ea64d9bdf8c9e0983173078ee7547e0ab154d802d926e66f761596b",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.webp",
+          "sha256": "6f59be3ecb86ccd74269f8861f6e977d3612309e3d38f2a9a019993529f8169c",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-george-john-younghusband-indian-frontier-warfare",
+      "title": "Indian Frontier Warfare (Annotated)",
+      "current": "/assets/images/cover-gjy002-en-20261210.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\GJY_002_VOLLE_NAMEN_20261214\\PAKET_INGRAM_V5\\INGRAM\\9783676053662_cov.pdf",
+      "source_sha256": "f3fcb09462975eef6685fecc1b979122ca4bc1403a1701895a73003f488b0810",
+      "register_event": "GJY_002|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V5",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-15T06:53:59Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.jpg",
+          "sha256": "1b823e004ee397cae525f7368da50b0a496602fe12c4956d69d861cd129d9e90",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.webp",
+          "sha256": "7900d7becba412c1adc51ffeb04fac6430120a599336ac43552a9ee54ad06755",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-owen-tudor-burne-clyde-and-strathnairn",
+      "title": "Clyde and Strathnairn (Annotated)",
+      "current": "/assets/images/cover-otb001-en-20261210.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\OTB1_CLYDE_CLAUDE_K2\\PAKET_INGRAM_V7\\INGRAM\\9783676053334_cov.pdf",
+      "source_sha256": "e4736db12d2fb79b6b54267a4a67e8912dcce0aadb90efed2cb388c6e4adb0ac",
+      "register_event": "OTB_OWEN_TUDOR_BURNE/OTB_001|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V7",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-08T09:38:27Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.jpg",
+          "sha256": "321b91922c11a2b07be02b1f1ed67bb7d879f371fc9b4d8313efa2e42e9b472f",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.webp",
+          "sha256": "76b74d91833db08aab81ea3ef953295de1a6d604ad256ad080df3a115cb1dff4",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-robert-falcon-scott-scotts-last-expedition-volume-i",
+      "title": "Scott’s Last Expedition, Volume I (Annotated)",
+      "current": "/assets/images/cover-rfs001-en-20261210.jpg",
+      "source": "E:/AETERNUS/Arbeitsdaten/RFS_001_ABSCHLUSS_CLAUDE_K2_20261204/PAKETE/UPLOADPAKET_RFS001_EN_KDP_V16/RFS001_EN_KDP_TASCHENBUCH_UMSCHLAG_762.pdf",
+      "source_sha256": "e0ccc20518ad5f62ecea49cd5076f0ee288cd540eadfa98af21151cecfd5f77b",
+      "register_event": "RFS_001|en|kdp_paperback|V16_KDP_EINGEREICHT_GMWAFE1ZDGV_20261221",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-21T19:37:37Z",
+      "page_pt": [
+        1163.1600341796875,
+        738.0
+      ],
+      "front_clip_pt": [
+        650.1600341796875,
+        9.0,
+        1154.1600341796875,
+        729.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.jpg",
+          "sha256": "b3ad1de3d196143567d184799d6723f16ec06504b25a0b7b38923439e6d9fea8",
+          "dimensions": [
+            900,
+            1286
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.webp",
+          "sha256": "874488428dbe0d6589346f0ddb34d78607913b514cfb66282cc20fb0681e2a28",
+          "dimensions": [
+            900,
+            1286
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-arthur-campbell-yate-lieutenant-colonel-john-haughton",
+      "title": "Lieutenant-Colonel John Haughton",
+      "current": "/assets/images/cover-acy001-en-20261205-v2.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\ACY_001_VOLLE_NAMEN_20261214\\PAKET_INGRAM_V5\\INGRAM\\9783676053631_cov.pdf",
+      "source_sha256": "5e08fe33faa85ac1126353e5b7c6178b32db361eb1e01c7d294905ee23d9df7e",
+      "register_event": "ACY_001|en|ingram_paperback|FREIGABE_PAKET_INGRAM_V5",
+      "register_status": "FREIGEGEBEN",
+      "register_utc": "2026-12-15T06:51:59Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.jpg",
+          "sha256": "c3ce3319d0c014eef58b47de0c90c43af9bad430fefe06ee71598056e2d2fc9b",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.webp",
+          "sha256": "e35523bcc1afc2b914b8565bd10f324636e198511ea92bbfcb2f417ec6d5c3d9",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-theodore-roosevelt-through-the-brazilian-wilderness",
+      "title": "Through the Brazilian Wilderness (Annotated)",
+      "current": "/assets/images/cover-tr004-en-20261221.jpg",
+      "source": "01_SAEULE_I_ANTHRAZIT_WELTLITERATUR\\TR_THEODORE_ROOSEVELT\\02_WERKE\\TR_004_THROUGH_THE_BRAZILIAN_WILDERNESS_1914\\07_EXPORT\\UPLOADPAKET_INGRAM_V4_20261010\\INGRAM\\9783676051712_cov.pdf",
+      "source_sha256": "768f73f9435e17c5e5f892a49a27a8040c1f78941bea680ed7851a2c4d140557",
+      "register_event": "TR_004|en|ingram_hardcover|INGRAM_EPROOF_FREIGABE_20261021",
+      "register_status": "LIVE",
+      "register_utc": "2026-10-21T14:48:09Z",
+      "page_pt": [
+        1296.0,
+        900.0
+      ],
+      "front_clip_pt": [
+        774.074462890625,
+        90.0205078125,
+        1206.074462890625,
+        738.0205230712891
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.jpg",
+          "sha256": "132ddcfa26be26dd4a5c7bedc9db68a25e9764485a907f873ea20b710b82288a",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.webp",
+          "sha256": "c2853b49a5bf099dc87c1a1b6de174ee9bf7f30ed2cd2c5182a5c0e636817f20",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    }
+  ],
+  "not_synced": []
+}

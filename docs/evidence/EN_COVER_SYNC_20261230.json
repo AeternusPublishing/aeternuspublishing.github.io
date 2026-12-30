@@ -1,0 +1,289 @@
+{
+  "schema": "AETERNUS_WEB_COVER_SYNC_V1",
+  "date": "20261230",
+  "sources": [
+    {
+      "id": "en-ernest-thompson-seton-edition-rolf",
+      "title": "Rolf in the Woods (Illustrated)",
+      "current": "/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261122.jpg",
+      "source": "E:\\AETERNUS\\Archiv\\20261115_C_ENTLASTUNG\\AETERNUS\\05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER\\ETS_ERNEST_THOMPSON_SETON\\02_WERKE\\ETS_005_ROLF_IN_THE_WOODS_1911\\EN_MASTER\\RELAUNCH_J01_20261103\\ENDSATZ_V3_20261222\\UPLOADPAKET_V6\\KDP\\ETS005_EN_PAPERBACK_COVER_9783912883633.pdf",
+      "source_sha256": "eed847819212043cbb9f0257ad7919b89d1228d0b04816c217b4e67481dc111f",
+      "register_event": "ETS_005|en|kdp_paperback|KDP_LIVE_2FBBGDM3QG4_TB_20261225",
+      "register_status": "LIVE",
+      "register_utc": "2026-12-25T14:37:27Z",
+      "page_pt": [
+        969.8400268554688,
+        666.0
+      ],
+      "front_clip_pt": [
+        528.8400268554688,
+        9.0,
+        960.8400268554688,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261230.jpg",
+          "sha256": "1f1eebf76dddbcfda5c7cc8435fb1a658b9e3fff44f1788acbeaed7745cad806",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261230.webp",
+          "sha256": "3a9947f9a4b6fb97b37b8d5584fe433ebe15e72cbcdc98bd804b9ee3a23ef832",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-ernest-thompson-seton-edition-arctic-prairies",
+      "title": "The Arctic Prairies (Illustrated)",
+      "current": "/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261122.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\ETS_006_KARTE_20261227\\PAKETE\\PAKET_V15_KDP_EN\\KDP\\PAPERBACK_COVER_9783912883657.pdf",
+      "source_sha256": "18480562c82c66a885e0b9b44b7cdb726667563fc3a16ecaf0c408ef8decb1a6",
+      "register_event": "ETS_006|en|kdp_paperback|KDP_EINGEREICHT_8NK45EVY302_TB_20261227",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-27T14:54:19Z",
+      "page_pt": [
+        958.6799926757812,
+        666.0
+      ],
+      "front_clip_pt": [
+        517.6799926757812,
+        9.0,
+        949.6799926757812,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261230.jpg",
+          "sha256": "c0077cd212125955a27c72db99de31ee3ba169e4d43d341574110fb2968c395e",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261230.webp",
+          "sha256": "7a5cc73eac6f987c326601385f42a6003a9c98f1c0ea3cd485fed777e0181313",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-george-washington-sears-woodcraft-illustrated",
+      "title": "Woodcraft (Illustrated)",
+      "current": "/assets/images/cover-woodcraft-en-fallback.jpg",
+      "source": "E:\\AETERNUS\\Arbeitsdaten\\GWS001_CHECKOUT_20261229\\PAKET\\UPLOADPAKET_GWS001_EN_V14\\KDP\\GWS001_EN_KDP_PAPERBACK_6X9_COVER_ISBN_9783912883596.pdf",
+      "source_sha256": "2e30f0263939a0b418028e3404a9963a997012baacc563ed13e3c6210168e00f",
+      "register_event": "GWS_001|en|kdp_paperback|KDP_LIVE_V14_20261229",
+      "register_status": "LIVE",
+      "register_utc": "2026-12-30T06:09:39Z",
+      "page_pt": [
+        915.8400268554688,
+        666.0
+      ],
+      "front_clip_pt": [
+        474.84002685546875,
+        9.0,
+        906.8400268554688,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-george-washington-sears-woodcraft-illustrated-trade-20261230.jpg",
+          "sha256": "abc3801b4dbb72036364bbec5754f05293f3d76331b2924c74aa53e261f105fb",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-george-washington-sears-woodcraft-illustrated-trade-20261230.webp",
+          "sha256": "d4790a06e13e804c1b08368a53ab8db3aae497f1988f89206b40a37e1ade7a22",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-richard-jefferies-edition-bevis",
+      "title": "Bevis (Annotated)",
+      "current": "/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261122.jpg",
+      "source": "_STAGING_OUTDOOR_CLASSICS_PILLAR_PENDING\\JEFFERIES\\02_WERKE\\RJE_001_BEVIS_1882\\07_EXPORT\\UPLOADPAKET_EN_KDP_V34_20261227\\RJE_001_EN_KDP_PAPERBACK_6X9_COVER_ISBN_9783912883954.pdf",
+      "source_sha256": "af377b291e0d49dd7aaa6cb5f72b6cd6679f36f2da71dc1cabe978091fbd0923",
+      "register_event": "RJE_001|en|kdp_paperback|KDP_EINGEREICHT_MTFJWFJA5QV_V34_TB_20261228",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-12-28T03:00:24Z",
+      "page_pt": [
+        1015.739990234375,
+        666.0
+      ],
+      "front_clip_pt": [
+        574.739990234375,
+        9.0,
+        1006.739990234375,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261230.jpg",
+          "sha256": "8c9e0e49361defb085fcde7bef45cfd805c75bcc65b1d8175d3901c930ab2eae",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261230.webp",
+          "sha256": "b452ae3b0ca848b3fb554ab05137b4f53abc1a482fe612396763037f32bcf55d",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-charles-edward-callwell-the-life-of-sir-stanley-maude",
+      "title": "The Life of Sir Stanley Maude",
+      "current": "/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261122.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\CEC_CHARLES_EDWARD_CALLWELL\\02_WERKE\\CEC_001_THE_LIFE_OF_SIR_STANLEY_MAUDE_1920\\09_HANDEL\\UPLOADPAKET_CEC001_EN_INGRAM_V6\\INGRAM\\9783676051897_cov.pdf",
+      "source_sha256": "5f406e8fdc630269ccb0c60f423703cefecc9fa2821a9a4aa88ed9e819c03ce0",
+      "register_event": "CEC_001|en|ingram_paperback|EINGEREICHT_UPLOADPAKET_CEC001_EN_INGRAM_V6",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-19T13:42:14Z",
+      "page_pt": [
+        1080.0,
+        864.0
+      ],
+      "front_clip_pt": [
+        639.025146484375,
+        8.98223876953125,
+        1071.025146484375,
+        656.9822235107422
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.jpg",
+          "sha256": "599591210240ac91423f1a62c6b9724fe8c3697fdae0c694979202a359eb8581",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.webp",
+          "sha256": "ef88ec786681ea5daa5fc6736808f6d7ab85a2cee36cb53ce5221aaac3b29e68",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.jpg",
+          "sha256": "de7b15e8c3e88ba83b211a3f747f6a18feaa4518f862206bc45ef70381e096c4",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.webp",
+          "sha256": "b65ccc4853d959f89912b7a5275c3c92f973887a3499f7a76a0b287435cf28e8",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    },
+    {
+      "id": "en-robert-baden-powell-the-matabele-campaign-1896",
+      "title": "The Matabele Campaign, 1896 (Illustrated)",
+      "current": "/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261122.jpg",
+      "source": "02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\BP_ROBERT_BADEN_POWELL\\02_WERKE\\BP_009_MATABELE_CAMPAIGN_1897\\09_HANDEL\\UPLOADPAKET_BP009_EN_KDP_V9\\BP009_EN_KDP_TASCHENBUCH_UMSCHLAG_390.pdf",
+      "source_sha256": "700d20501e62c3265920f0633355352d1f9dde4752bb6ed61cebffe9b23d8cd5",
+      "register_event": "BP_009|en|kdp_paperback|EINGEREICHT_UPLOADPAKET_BP009_EN_KDP_V9",
+      "register_status": "EINGEREICHT",
+      "register_utc": "2026-11-20T11:50:00Z",
+      "page_pt": [
+        952.2000122070312,
+        666.0
+      ],
+      "front_clip_pt": [
+        511.20001220703125,
+        9.0,
+        943.2000122070312,
+        657.0
+      ],
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.jpg",
+          "sha256": "3715b9a760b4fbb6f1083509a21dfc3b54a76db74c635ca05a5c7d363723ade5",
+          "dimensions": [
+            900,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.webp",
+          "sha256": "28e4d1abd96378608dbd4933011fe1c07c1d7e9dd1c933376baad647657965ef",
+          "dimensions": [
+            900,
+            1351
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/back-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.jpg",
+          "sha256": "b73dff2263c12dda12d90966816bcd86e4725d0514b8548c956e2b4d755739df",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        },
+        {
+          "path": "src/assets/images/back-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.webp",
+          "sha256": "2144797cc06f72191fd6030986fa900cc74b08402185778b05cd48d168d30815",
+          "dimensions": [
+            901,
+            1351
+          ],
+          "side": "back"
+        }
+      ],
+      "operation": "Render the front trim face of the hash-verified register cover PDF; no retouching."
+    }
+  ],
+  "not_synced": []
+}

@@ -1,0 +1,30 @@
+{
+  "en-ernest-thompson-seton-edition-rolf": {
+    "cover": "/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261230.jpg",
+    "coverWebp": "/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261230.webp"
+  },
+  "en-ernest-thompson-seton-edition-arctic-prairies": {
+    "cover": "/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261230.jpg",
+    "coverWebp": "/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261230.webp"
+  },
+  "en-george-washington-sears-woodcraft-illustrated": {
+    "cover": "/assets/images/cover-en-george-washington-sears-woodcraft-illustrated-trade-20261230.jpg",
+    "coverWebp": "/assets/images/cover-en-george-washington-sears-woodcraft-illustrated-trade-20261230.webp"
+  },
+  "en-richard-jefferies-edition-bevis": {
+    "cover": "/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261230.jpg",
+    "coverWebp": "/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261230.webp"
+  },
+  "en-charles-edward-callwell-the-life-of-sir-stanley-maude": {
+    "cover": "/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.jpg",
+    "coverWebp": "/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.webp",
+    "backcover": "/assets/images/back-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.jpg",
+    "backcoverWebp": "/assets/images/back-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.webp"
+  },
+  "en-robert-baden-powell-the-matabele-campaign-1896": {
+    "cover": "/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.jpg",
+    "coverWebp": "/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.webp",
+    "backcover": "/assets/images/back-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.jpg",
+    "backcoverWebp": "/assets/images/back-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.webp"
+  }
+}
