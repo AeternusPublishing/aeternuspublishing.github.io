@@ -10,7 +10,7 @@
     "portrait": {
       "modern": true,
       "file": "portrait-coo-cooper-jarvis-1822-20261008",
-      "alt": "James Fenimore Cooper, portrait by John Wesley Jarvis, 1822"
+      "alt": "James Fenimore Cooper, portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery"
     },
     "blocks": [
       {
@@ -24,7 +24,7 @@
       }
     ],
     "publisherEditionHTML": "<h2>The Leatherstocking Tales</h2><p>The five Leatherstocking novels are presented in the chronological order of Natty Bumppo’s life rather than in the sequence of original publication.</p><p>This arrangement reveals the complete dramatic movement of the cycle:</p><p>from youth to age,<br>from forest to settlement,<br>from initiation to memory,<br>from the first war-path to the final trail.</p><p>The reader therefore encounters Leatherstocking not as Cooper’s first readers did, but as a single life unfolding across five acts.</p><ul><li>I — The Deerslayer</li><li>II — The Last of the Mohicans</li><li>III — The Pathfinder</li><li>IV — The Pioneers</li><li>V — The Prairie</li></ul><p>Volume I, The Deerslayer, is forthcoming in two parts.</p>",
-    "publisherPortraitCaption": "Portrait by John Wesley Jarvis, 1822."
+    "publisherPortraitCaption": "Portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery."
   },
   "book": {
     "id": "en-james-fenimore-cooper-the-deerslayer",
