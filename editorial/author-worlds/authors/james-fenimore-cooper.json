@@ -147,8 +147,8 @@
     "status": "publisher-approved",
     "file": "/assets/images/portrait-james-fenimore-cooper-coloured-20261122.webp",
     "caption": {
-      "de": "James Fenimore Cooper; digital koloriert",
-      "en": "James Fenimore Cooper, portrait by John Wesley Jarvis, 1822; digitally colourised"
+      "de": "James Fenimore Cooper, Gemälde von John Wesley Jarvis, um 1820 bis 1830, Yale University Art Gallery; digital koloriert",
+      "en": "James Fenimore Cooper, portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery; digitally colourised"
     },
     "approval": {
       "date": "2026-11-22",
@@ -157,8 +157,8 @@
     },
     "provenance": "Digital colourisation (GPT image tool, Codex thread web_en_welle2_portraet_kolorierung) of the previously approved portrait /assets/images/portrait-coo-cooper-jarvis-1822-20261008.webp. Colourised master james-fenimore-cooper_KOLORIERT_V1.png (sha256 02010827dae70fdd767b0b64a69ccb3bde4f8ace987ca9bcb345e4d666029e9c).",
     "processing": "Colourised master converted to WebP (quality 88, longest side at most 1400 px, 1127x1396). Colours are an interpretation, not a record.",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_Fenimore_Cooper_by_Jarvis.jpg",
-    "rights": "John Wesley Jarvis (d. 1840), painting of 1822, public domain. The website reproduces the publisher-approved colourised derivative.",
+    "sourceUrl": "https://artgallery.yale.edu/collections/objects/2742",
+    "rights": "John Wesley Jarvis (d. 1840), oil on canvas, circa 1820 to 1830, Yale University Art Gallery, gift of Edward Stephen Harkness, 1926.22, public domain. The website reproduces the publisher-approved colourised derivative.",
     "checked": "2026-12-05"
   },
   "previous_image": {
@@ -166,7 +166,7 @@
     "file": "/assets/images/portrait-coo-cooper-jarvis-1822-20261008.webp",
     "caption": {
       "de": "James Fenimore Cooper",
-      "en": "James Fenimore Cooper, portrait by John Wesley Jarvis, 1822"
+      "en": "James Fenimore Cooper, portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery"
     },
     "approval": {
       "date": "2026-10-21",
@@ -180,9 +180,9 @@
         "portrait": {
           "modern": true,
           "file": "portrait-coo-cooper-jarvis-1822-20261008",
-          "alt": "James Fenimore Cooper, portrait by John Wesley Jarvis, 1822"
+          "alt": "James Fenimore Cooper, portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery"
         },
-        "caption": "Portrait by John Wesley Jarvis, 1822."
+        "caption": "Portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery."
       }
     ]
   },
