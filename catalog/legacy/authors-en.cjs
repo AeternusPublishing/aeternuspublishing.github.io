@@ -1200,7 +1200,7 @@ module.exports.push({
     {
       "h": "Frontier service and Lhasa",
       "p": [
-        "The Royal Geographical Society made him a Fellow while he was still in his twenties and awarded him its Founder’s Medal. He served as a political officer on the north-western approaches to India, in Hunza and Chitral, and rose within the Indian Political Department.",
+        "The Royal Geographical Society made him a Fellow while he was still in his twenties and awarded him its Patron’s Medal. He served as a political officer on the north-western approaches to India, in Hunza and Chitral, and rose within the Indian Political Department.",
         "In 1903–1904 he led the British mission to Tibet, which reached Lhasa. He afterwards served as British Resident in Kashmir before withdrawing from imperial administration."
       ]
     },
