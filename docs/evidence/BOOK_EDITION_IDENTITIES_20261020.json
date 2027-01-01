@@ -2190,11 +2190,11 @@
       "assets": [
         {
           "path": "src/assets/images/cover-heidi-spyri.webp",
-          "sha256": "2b47fb467383dd0ef3182bbafe4a5f51eb4f1bf82134d8443c3a68cb9332ea20"
+          "sha256": "3da0ea46dc9ba7dc318d280b380127ba5643f0c377ec11570291e4ad10ca9392"
         },
         {
           "path": "src/assets/images/cover-heidi-spyri-fallback.jpg",
-          "sha256": "cc27323911bd9693e343367bac82ef98a476e484ded31bf54fa6f96fe85a9834"
+          "sha256": "dbc9201a69b5be80d605dc3236927c0ae26d234e65056f3ce5ed3baa1c931996"
         }
       ],
       "formats": [
@@ -2255,7 +2255,26 @@
             }
           ]
         }
-      ]
+      ],
+      "previous_cover_binding": {
+        "front_url": "/assets/images/cover-heidi-spyri-fallback.jpg",
+        "assets": [
+          {
+            "path": "src/assets/images/cover-heidi-spyri.webp",
+            "sha256": "2b47fb467383dd0ef3182bbafe4a5f51eb4f1bf82134d8443c3a68cb9332ea20"
+          },
+          {
+            "path": "src/assets/images/cover-heidi-spyri-fallback.jpg",
+            "sha256": "cc27323911bd9693e343367bac82ef98a476e484ded31bf54fa6f96fe85a9834"
+          }
+        ]
+      },
+      "cover_rebind": {
+        "date": "20270101",
+        "reason": "Same artwork with the ornamental frame of the edition on sale (R8), rendered from the hash-verified print cover in the Buchregister.",
+        "source_sha256": "296db1c333693ea620112a532f16f3233d57ab593550ad8f0d3bce3bfef41426",
+        "register_event": "JSP_001|de|kdp_paperback|KDP_LIVE_JSP001_DE_R8_20261231"
+      }
     },
     {
       "site": "de",
