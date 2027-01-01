@@ -1,3 +1,4 @@
+import {checkoutNotice} from './checkout-notice.js';
 const $=s=>document.querySelector(s);
 const node=(tag,text,cls)=>{const n=document.createElement(tag); if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 let lang=new URL(location.href).searchParams.get('lang') || localStorage.getItem('aeternus-language') || 'de';
@@ -50,6 +51,7 @@ $('#address').onsubmit=async event=>{event.preventDefault();try{
   quote=await api('/api/quote',{email,language:lang,address:form,items:Object.entries(cart).map(([sku,quantity])=>({sku,quantity}))});
   active=quote.id;sessionStorage.setItem('aeternus-active-order',active);sessionStorage.setItem(`aeternus-order-${active}`,quote.token);
   const area=$('#quote');area.replaceChildren();area.append(node('p',`${tr('Bücher','Books')}: ${money(quote.merchandise,quote.currency)} · ${tr('Versand','Shipping')}: ${money(quote.delivery,quote.currency)}`),node('p',tr('Gesamt: ','Total: ')+money(quote.total,quote.currency),'total'));
+  const notice=checkoutNotice($('#country').value,lang);if(notice){const box=node('div',undefined,'checkout-notice');box.append(node('strong',notice.title),...notice.lines.map(line=>node('p',line)));area.append(box);}
   const label=node('label');const check=node('input');check.type='checkbox';label.append(check);
   if(catalog.live){const link=(href,text)=>{const a=node('a',text);a.href=href;a.target='_blank';a.rel='noopener';return a;};
     label.append(document.createTextNode(tr(' Ich habe die ',' I have read the ')),link(catalog.legal.terms,tr('AGB','terms of sale')),document.createTextNode(tr(' und die ',' and the ')),link(catalog.legal.withdrawal,tr('Widerrufsbelehrung','cancellation policy')),document.createTextNode(tr(' gelesen und akzeptiere die AGB.',' and accept the terms of sale.')));}
