@@ -12,14 +12,14 @@
   "sources": [
     {
       "id": "PERSEUS",
-      "title": "Perseus, Tufts University · Germania editions",
+      "title": "Perseus, Tufts University · Germania editions", "title_de": "Perseus, Tufts University · Ausgaben der Germania",
       "url": "https://catalog.perseus.tufts.edu/catalog/urn%3Acts%3AlatinLit%3Aphi1351.phi002",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
     },
     {
       "id": "ANCIENT",
-      "title": "Tacitus · Agricola, opening chapters",
+      "title": "Tacitus · Agricola, opening chapters", "title_de": "Tacitus · Agricola, Anfangskapitel",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Tac.%20Ag.%201",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -93,8 +93,8 @@
       "literature": [
         "Agricola, Germania, Historien und Annalen erschließen unterschiedliche Räume der römischen Welt. Die Germania ordnet fremde Völker aus römischer Perspektive; die großen Geschichtswerke verfolgen die Machtkämpfe im Inneren des Reiches."
       ],
-      "legacy": "Tacitus bewahrt keine unbeteiligte Chronik. Auswahl, Verdichtung und scharfes Urteil machen seine Geschichtsschreibung zu einem Werk politischer Erkenntnis. Darin liegt ihre fortdauernde Herausforderung.",
-      "bridge": "Die Ausgaben führen zur Sprache und Gedankenführung eines Autors, der Herrschaft aus der Nähe ihrer Institutionen kannte.",
+      "legacy": "Tacitus schreibt keine unbeteiligte Chronik. Auswahl, Verdichtung und scharfes Urteil machen seine Geschichtsschreibung zu einem Werk politischer Erkenntnis.",
+      "bridge": "Die Ausgaben führen zur Sprache und Gedankenführung eines Autors, der die Herrschaft und ihre Einrichtungen aus der Nähe kannte.",
       "description": "Tacitus schrieb aus der Führungsschicht des Reiches über die Bedingungen römischer Herrschaft. Sein Werk misst Macht an ihren Folgen für Urteil, Sprache und Handlungsfreiheit.",
       "claimRefs": [
         "F01",

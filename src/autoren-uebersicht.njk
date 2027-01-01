@@ -22,7 +22,7 @@ permalink: /autoren/index.html
       <li><a class="ai-card" href="{{ a.url }}">
         <span class="ai-portrait">{% if a.portrait %}<img src="{{ a.portrait | thumb(320) }}" width="320" height="400" loading="lazy" decoding="async" alt="">{% else %}<span class="ai-monogram" aria-hidden="true">{{ a.monogram }}</span>{% endif %}</span>
         <span class="ai-name">{{ a.name }}</span>
-        <span class="ai-meta">{{ a.dates }}{% if a.germanEditions %} · {{ a.germanEditions }} {% if a.germanEditions == 1 %}deutsche Ausgabe{% else %}deutsche Ausgaben{% endif %}{% elif a.englishEditions %} · englische Ausgabe{% endif %}</span>
+        <span class="ai-meta">{{ a.dates }}{% if a.germanEditions %} · {{ a.germanEditions }} {% if a.germanEditions == 1 %}deutsche Ausgabe{% else %}deutsche Ausgaben{% endif %}{% if a.germanUpcoming == a.germanEditions %} in Vorbereitung{% elif a.germanUpcoming %}, davon {{ a.germanUpcoming }} in Vorbereitung{% endif %}{% elif a.englishEditions %} · englische Ausgabe{% endif %}</span>
       </a></li>
     {%- endfor %}
     </ul>

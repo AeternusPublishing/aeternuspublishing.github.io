@@ -68,7 +68,7 @@ const entries = [
       region: 'Sudan · Khartum, Nil und Omdurman', title: 'Mahdistischer Aufstand und Rückeroberung des Sudan',
       account: 'Der mahdistische Aufstand begann 1881; Khartum fiel 1885 nach langer Belagerung, und Charles Gordon kam ums Leben. Kitcheners späteren Vormarsch trugen Eisenbahn und Niltransporte. Bei Omdurman wurde 1898 die Hauptmacht des Khalifen geschlagen; die letzten größeren Kämpfe folgten 1899.',
       people: 'Charles Gordon · Charles William Wilson · Herbert Kitchener · Abdallahi ibn Muhammad',
-      sources: ['Charles William Wilson, From Korti to Khartum (1885) — Augenzeuge des Entsatzversuchs', 'George Arthur, Life of Lord Kitchener (1920) — zeitgenössische Biografie zum späteren Feldzug'],
+      sources: ['Charles William Wilson, From Korti to Khartum (1885): Augenzeuge des Entsatzversuchs', 'George Arthur, Life of Lord Kitchener (1920): zeitgenössische Biografie zum späteren Feldzug'],
       connection: 'Kitchener führte später britische Truppen im Zweiten Burenkrieg; beide Feldzüge verlangten weitreichende Transport- und Sicherungssysteme.',
       connectionId: 'second-boer-war'
     },
@@ -108,7 +108,7 @@ const entries = [
       region: 'Südafrika · Mafeking und die Burenrepubliken', title: 'Zweiter Burenkrieg',
       account: 'Die Belagerung Mafekings von 1899 bis 1900 machte Baden-Powell bekannt. Nach den großen Feldschlachten ging der Krieg in bewegliche Operationen über; unter Kitchener stützte sich die britische Führung auf Eisenbahnen, Blockhauslinien und großflächige Sicherung. Die Einnahme einzelner Städte entschied diese spätere Kriegsphase nicht.',
       people: 'Robert Baden-Powell · Herbert Kitchener · Louis Botha',
-      sources: ['Robert Baden-Powell, Scouting for Boys (1908) — Rückblicke auf Mafeking', 'George Arthur, Life of Lord Kitchener (1920) — zeitgenössische Biografie'],
+      sources: ['Robert Baden-Powell, Scouting for Boys (1908): Rückblicke auf Mafeking', 'George Arthur, Life of Lord Kitchener (1920): zeitgenössische Biografie'],
       connection: 'Baden-Powell verbindet Asante mit Mafeking; Kitchener verbindet den Sudan mit Südafrika.',
       connectionId: 'mahdist-sudan'
     },

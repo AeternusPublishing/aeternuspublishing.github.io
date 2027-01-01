@@ -66,7 +66,7 @@ const DE = {
     ['1869', 'Kapitän Nemos Nautilus gleitet durch die Meere, von Elektrizität getrieben. Am 21. Januar 1954 läuft das erste Unterseeboot mit Kernantrieb vom Stapel. Auch dieses Boot heißt Nautilus.'],
     ['1888', 'André Laurie will den Mond nicht besuchen, sondern herabholen, mit einem Berg, der zum Magneten wird. Es ist nie geschehen. Aber wer den Roman gelesen hat, sieht den Mond ein wenig anders an.'],
     ['1895', 'Wells baut eine Maschine, die nicht durch den Raum fährt, sondern durch die Zeit. Auf diese Abreise warten wir noch.']] },
-  onward: { title: 'Die Reise ist noch nicht zu Ende', lead: 'Hinter jedem dieser Bücher wartet ein weiteres. Manchmal führt der Weg zurück zu seinem Ursprung, manchmal tiefer in dieselbe Welt — und manchmal dorthin, wo man ihn am wenigsten vermutet hätte.',
+  onward: { title: 'Die Reise ist noch nicht zu Ende', lead: 'Hinter jedem dieser Bücher wartet ein weiteres. Manchmal führt der Weg zurück zu seinem Ursprung, manchmal tiefer in dieselbe Welt, und manchmal dorthin, wo man ihn am wenigsten vermutet hätte.',
     labels: { thread: 'Dem unsichtbaren Faden folgen', stay: 'Im selben Reich verweilen', turn: 'Einen neuen Horizont entdecken' } }
 };
 const EN = {

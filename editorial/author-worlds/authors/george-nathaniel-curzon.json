@@ -41,7 +41,7 @@
     },
     {
       "id": "GAZ",
-      "title": "London Gazette, issue 28547, p. 7951",
+      "title": "London Gazette, issue 28547, p. 7951", "title_de": "London Gazette, Nr. 28547, S. 7951",
       "url": "https://www.thegazette.co.uk/London/issue/28547/page/7951/data.pdf",
       "note": "Attestation of the Knight Grand Commander grades of the Star of India and of the Indian Empire in 1911.",
       "checked": "2026-12-05"
@@ -139,7 +139,7 @@
       "literature": [
         "Russia in Central Asia erschien 1889. Persia and the Persian Question folgte 1892. In beiden Werken stehen Beobachtungen zu Verkehr, Handel und Herrschaft neben Überlegungen zur Sicherheit Britisch-Indiens."
       ],
-      "legacy": "Curzons Bücher halten fest, wie ein bedeutender britischer Staatsmann das Verhältnis von Nachbarschaft und Macht aus den bereisten Landschaften heraus las.",
+      "legacy": "Curzons Bücher halten fest, was ein bedeutender britischer Staatsmann auf seinen Reisen über Nachbarschaft und Macht erkannte.",
       "bridge": "Die beiden englischen Werke führen nach Zentralasien und Persien in den Jahren vor Curzons Amtsantritt in Indien.",
       "description": "George Nathaniel Curzon schrieb über Zentralasien und Persien, bevor er Vizekönig von Indien und britischer Außenminister wurde. Die Wege, die er bereiste, erschienen ihm auch als Verbindungen zwischen den Machtzentren seiner Zeit.",
       "claimRefs": [
@@ -240,7 +240,8 @@
     {
       "name": "Order of the Star of India · Knight Grand Commander",
       "year": "attested 1911",
-      "localYear": { "en": "by 1911" },
+      "localYear": { "de": "spätestens 1911", "en": "by 1911" },
+      
       "category": "order",
       "sources": [
         "GAZ"
@@ -249,7 +250,8 @@
     {
       "name": "Order of the Indian Empire · Knight Grand Commander",
       "year": "attested 1911",
-      "localYear": { "en": "by 1911" },
+      "localYear": { "de": "spätestens 1911", "en": "by 1911" },
+      
       "category": "order",
       "sources": [
         "GAZ"

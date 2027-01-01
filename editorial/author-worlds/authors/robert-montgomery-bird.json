@@ -128,20 +128,20 @@
     },
     "de": {
       "tagline": "Die dunkle Seite des amerikanischen Grenzlandromans.",
-      "intro": "Ein Arzt aus Philadelphia wurde zum Dramatiker für Edwin Forrest und danach zum Romancier bedrohter Siedlungen, verborgener Identitäten und gewaltsamer Vergeltung. Robert Montgomery Bird führte den historischen Roman in eine amerikanische Landschaft, in der die Furcht ebenso mächtig sein konnte wie der Mut.",
-      "orientation": "Bird schrieb aus der literarischen Welt der Ostküstenstädte über das Grenzland. Seine Romane gestalten frühere Konflikte. Sie sind keine Feldtagebücher eigener Grenzlandkämpfe. Diese Unterscheidung schärft den Blick für ihre besondere Leistung.",
+      "intro": "Ein Arzt aus Philadelphia schrieb Dramen für Edwin Forrest und danach Romane über bedrohte Siedlungen, verborgene Identitäten und gewaltsame Vergeltung. Robert Montgomery Bird führte den historischen Roman in eine amerikanische Landschaft, in der die Furcht ebenso mächtig sein konnte wie der Mut.",
+      "orientation": "Bird schrieb aus der literarischen Welt der Ostküstenstädte über das Grenzland. Seine Romane gestalten frühere Konflikte, keine eigenen Kämpfe.",
       "origin": [
         "In New Castle im Staat Delaware geboren, studierte Bird Medizin an der University of Pennsylvania und schloss 1827 ab. Nach kurzer ärztlicher Tätigkeit wandte er sich dem Schreiben zu. Zeichnung, Musik und später die Fotografie begleiteten seine literarische Arbeit; der erhaltene Nachlass zeigt die Breite seiner Interessen."
       ],
       "career": [
-        "Die Wettbewerbe des Schauspielers Edwin Forrest eröffneten ihm den Weg zur Bühne. Bird schrieb The Gladiator und weitere Dramen, bis die Zusammenarbeit zerbrach. In den 1830er Jahren trat der Roman in den Vordergrund: historische Stoffe aus Mexiko, das Pennsylvania der Falken von Falkenhorst und das gewaltsame Kentucky von Nick of the Woods. Später folgten medizinische Lehre, Landwirtschaft und Zeitungsarbeit."
+        "Die Wettbewerbe des Schauspielers Edwin Forrest eröffneten ihm den Weg zur Bühne. Bird schrieb The Gladiator und weitere Dramen, bis die Zusammenarbeit zerbrach. In den 1830er Jahren trat der Roman in den Vordergrund: historische Stoffe aus Mexiko, das Pennsylvania der Falken von Hawk-Hollow und das gewaltsame Kentucky des Waldteufels (Nick of the Woods). Später folgten medizinische Lehre, Landwirtschaft und Zeitungsarbeit."
       ],
       "literature": [
-        "Die Falken von Falkenhorst führen die Spaltungen der Revolutionszeit in einen Roman über Erbe, Zugehörigkeit und Gesetzlosigkeit. Nick of the Woods von 1837 macht die Gewalt an der Grenze Kentuckys zum Motor der Handlung. Das Indianerbild gehört zur parteilichen Welt des Siedlerromans. Die Verwandlung eines scheinbar friedfertigen Mannes zum Rächer verleiht dem Buch seine verstörende Spannung."
+        "Die Falken von Hawk-Hollow führen die Spaltungen der Revolutionszeit in einen Roman über Erbe, Zugehörigkeit und Gesetzlosigkeit. Nick of the Woods von 1837 macht die Gewalt an der Grenze Kentuckys zum Motor der Handlung. Das Indianerbild gehört zur parteilichen Welt des Siedlerromans. Die Verwandlung eines scheinbar friedfertigen Mannes zum Rächer verleiht dem Buch seine verstörende Spannung."
       ],
-      "legacy": "Bird erschloss dem amerikanischen historischen Roman zerrissene Gemeinschaften, verdeckte Lebensgeschichten und die Nähe häuslicher Sicherheit zum Schrecken. Seine erzählerische Kraft und sein begrenzter Blick auf das Grenzland lassen sich nicht voneinander lösen. Gerade darin liegt ein Grund, seine Romane erneut zu lesen.",
-      "bridge": "Die Ausgaben erschließen die Romane als Geschichten gespaltener Gemeinschaften, bedrohter Häuser und widerstreitender Rechtsansprüche. Ihr historischer Schauplatz gibt dem Abenteuer sein Gewicht.",
-      "description": "Ein Arzt aus Philadelphia wurde zum Dramatiker für Edwin Forrest und danach zum Romancier bedrohter Siedlungen, verborgener Identitäten und gewaltsamer Vergeltung. Robert Montgomery Bird führte den historischen Roman in eine amerikanische Landschaft, in der die Furcht ebenso mächtig sein konnte wie der Mut.",
+      "legacy": "Bird brachte zerrissene Gemeinschaften und verdeckte Lebensgeschichten in den amerikanischen historischen Roman und zeigte, wie dicht der Schrecken neben der häuslichen Sicherheit liegt. Seine erzählerische Kraft und sein begrenzter Blick auf das Grenzland lassen sich nicht voneinander lösen. Gerade darin liegt ein Grund, seine Romane erneut zu lesen.",
+      "bridge": "Die Romane erzählen von gespaltenen Gemeinschaften, bedrohten Häusern und widerstreitenden Rechtsansprüchen. Ihr historischer Schauplatz gibt dem Abenteuer sein Gewicht.",
+      "description": "Ein Arzt aus Philadelphia schrieb Dramen für Edwin Forrest und danach Romane über bedrohte Siedlungen, verborgene Identitäten und gewaltsame Vergeltung. Robert Montgomery Bird führte den historischen Roman in eine amerikanische Landschaft, in der die Furcht ebenso mächtig sein konnte wie der Mut.",
       "claimRefs": [
         "F01",
         "F02",
@@ -223,7 +223,7 @@
       "slug": "james-fenimore-cooper",
       "kind": "thematic-comparison",
       "en": "Two distinct forms of the American frontier romance.",
-      "de": "Zwei unterschiedliche Formen des amerikanischen Grenzlandromans; ein Werkvergleich, kein behaupteter persönlicher Einfluss.",
+      "de": "Zwei unterschiedliche Formen des amerikanischen Grenzlandromans.",
       "sources": [
         "PAPERS"
       ]

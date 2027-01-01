@@ -54,6 +54,9 @@ const monarch = catalogue.books.find(b => b.id === "monarch");
 // Audit der Ausgabenidentitaeten) zeigt er auf das Hardcover; die Regel prueft genau diese Bindung.
 assert(monarch.amazon.endsWith("/dp/3912883378"), "Monarch must link the hardcover directly");
 assert(monarch.searchIsbns.includes("978-3-912883-36-7"));
+// Eine Textquelle: Die Leseprobe stammt aus dem verkauften E-Book und wird nie von Hand geaendert.
+assert(sample.source.fassung && /^[0-9a-f]{64}$/.test(sample.source.sha256), 'Reading sample must name the sold edition it is taken from');
+assert.equal(require('node:crypto').createHash('sha256').update(sample.paragraphs.join('\n')).digest('hex'), sample.textSha256, 'Reading sample was edited by hand; run scripts/sync-reading-sample.py');
 assert(sample.paragraphs.length >= 4 && sample.paragraphs.join(" ").length > 2000, "Real reading sample required");
 const reader = read("/buecher/wilde-tiere-die-ich-kannte/");
 assert(reader.includes(sample.paragraphs[0]));

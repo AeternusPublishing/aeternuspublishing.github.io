@@ -103,7 +103,7 @@
     "de": {
       "tagline": "Der ältere Younghusband und der Dienst an der indischen Grenze.",
       "intro": "George John Younghusband diente in der britisch-indischen Armee. Die Erfahrungen, die er in Afghanistan, Burma und an der Nordwestgrenze sammelte, stehen hinter seinen Büchern über diesen Dienst.",
-      "orientation": "Indian Frontier Warfare blickt auf die Gelände- und Versorgungsfragen, die sich bei Feldzügen in den Gebirgen an der Grenze stellten.",
+      "orientation": "Indian Frontier Warfare behandelt die Fragen des Geländes und der Versorgung, die sich bei Feldzügen in den Gebirgen an der Grenze stellten.",
       "origin": [
         "George John Younghusband wurde 1859 geboren. 1878 trat er in die Armee ein. Sein jüngerer Bruder Francis Edward ging einen eigenen militärischen und politischen Weg."
       ],
@@ -111,7 +111,7 @@
         "Younghusband diente in Afghanistan, im Sudan und in Burma. 1895 gehörte er zur Entsatztruppe von Chitral. Im Ersten Weltkrieg befehligte er eine Division der indischen Armee, bevor er 1917 in den Ruhestand trat."
       ],
       "literature": [
-        "Indian Frontier Warfare erschien 1898 unter George John Younghusbands Namen. Die gemeinsam geführte Autorenwelt im Verlag verzeichnet die Laufbahnen beider Brüder."
+        "Indian Frontier Warfare erschien 1898. Eine gemeinsame Autorenseite stellt die Laufbahnen beider Brüder vor."
       ],
       "legacy": "Das Buch hält fest, was ein Offizier aus früheren Grenzfeldzügen für den Dienst seiner Zeit ableitete.",
       "bridge": "Indian Frontier Warfare gehört zu George John Younghusbands Schriften über die Nordwestgrenze.",
@@ -204,7 +204,7 @@
       "sources": [
         "AIM"
       ],
-      "de": "Gemeinsame Autorenwelt der Brüder George John und Francis Edward.",
+      "de": "Gemeinsame Seite der Brüder George John und Francis Edward.",
       "en": "The shared author page for brothers George John and Francis Edward Younghusband."
     },
     {
@@ -213,7 +213,7 @@
       "sources": [
         "AIM"
       ],
-      "de": "Die eigene Autorenwelt seines Bruders Francis Edward.",
+      "de": "Die Seite seines Bruders Francis Edward.",
       "en": "The separate author page of his brother Francis Edward."
     }
   ]

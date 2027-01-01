@@ -352,7 +352,7 @@ module.exports = {
           slug: "robert-montgomery-bird",
           landingUrl: { de: "/autoren/robert-montgomery-bird/", en: "/en/authors/robert-montgomery-bird/" },
           bio: {
-            de: "Robert Montgomery Bird verbindet historischen Grenzroman, psychologische Spannung und die Konflikte der frühen Vereinigten Staaten. Seine wiederentdeckten Werke erscheinen in der Reihe Anthrazit.",
+            de: "Robert Montgomery Bird verbindet historischen Grenzlandroman, psychologische Spannung und die Konflikte der frühen Vereinigten Staaten. Seine wiederentdeckten Werke erscheinen in der Reihe Anthrazit.",
             en: "Robert Montgomery Bird combines historical frontier fiction, psychological tension, and the conflicts of the early United States. His rediscovered works appear in the Anthracite series."
           },
           books: [
@@ -364,7 +364,7 @@ module.exports = {
               originalTitle: "Nick of the Woods, 1837",
               title: { de: "Der Waldteufel", en: "Nick of the Woods" },
               desc: {
-                de: "Ein vergessener Klassiker der amerikanischen Literatur — erstmals vollständig auf Deutsch, ungekürzt und historisch eingeordnet.",
+                de: "Ein vergessener Klassiker der amerikanischen Literatur — vollständig auf Deutsch, ungekürzt und historisch eingeordnet.",
                 en: "A forgotten classic of American literature — presented complete, unabridged, and historically contextualized."
               }
             }
@@ -393,7 +393,7 @@ module.exports = {
               originalTitle: "The Winning of the West, Vol. I, 1889",
               title: { de: "Die Eroberung des Westens · Band I", en: "The Winning of the West · Vol. I (German)" },
               desc: {
-                de: "Band I von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band I von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume I of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             },
@@ -408,7 +408,7 @@ module.exports = {
               originalTitle: "The Winning of the West, Vol. II, 1889",
               title: { de: "Die Eroberung des Westens · Band II", en: "The Winning of the West · Vol. II (German)" },
               desc: {
-                de: "Band II von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band II von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume II of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             },
@@ -423,7 +423,7 @@ module.exports = {
               originalTitle: "The Winning of the West, Vol. III, 1894",
               title: { de: "Die Eroberung des Westens · Band III", en: "The Winning of the West · Vol. III (German)" },
               desc: {
-                de: "Band III von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band III von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume III of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             },
@@ -438,7 +438,7 @@ module.exports = {
               originalTitle: "The Winning of the West, Vol. IV, 1896",
               title: { de: "Die Eroberung des Westens · Band IV", en: "The Winning of the West · Vol. IV (German)" },
               desc: {
-                de: "Band IV von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band IV von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume IV of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             }
@@ -471,7 +471,7 @@ module.exports = {
               originalTitle: "The California and Oregon Trail, New York 1849",
               title: { de: "Der Oregon Trail", en: "Der Oregon Trail (German edition)" },
               desc: {
-                de: "Neue deutsche Übersetzung nach der Erstausgabe von 1849, mit vollständigem Mottobestand, 13 eigens geschaffenen Tafeln, Autorenporträt und editorischem Apparat.",
+                de: "Neue deutsche Übersetzung nach der Erstausgabe von 1849, mit vollständigem Mottobestand, 13 eigens geschaffenen Tafeln, Autorenporträt und Begleittexten.",
                 en: "A new German translation based on the 1849 first edition, with the complete set of chapter epigraphs, 13 newly created plates, an author portrait, and editorial apparatus."
               }
             }
@@ -583,7 +583,7 @@ module.exports = {
           slug: "banastre-tarleton",
           landingUrl: { de: "/autoren/banastre-tarleton/", en: "/autoren/banastre-tarleton/" },
           bio: {
-            de: "Banastre Tarleton führte die British Legion durch die Karolinas und Virginia. Sein 1787 veröffentlichter Bericht über den südlichen Feldzug erscheint bei AETERNUS erstmals vollständig auf Deutsch.",
+            de: "Banastre Tarleton führte die British Legion durch die Karolinas und Virginia. Sein 1787 veröffentlichter Bericht über den südlichen Feldzug erscheint bei AETERNUS vollständig auf Deutsch.",
             en: "Banastre Tarleton led the British Legion through the Carolinas and Virginia. His 1787 account of the southern campaign is being published by AETERNUS in a complete German translation."
           },
           books: [
@@ -865,7 +865,7 @@ module.exports = {
               originalTitle: "Animal Heroes, 1905",
               title: { de: "Tierhelden. Portraits aus der Wildnis", en: "Animal Heroes" },
               desc: {
-                de: "Acht Lebensbilder aus Setons Spätwerk — von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt und eingerichtet.",
+                de: "Acht Lebensbilder, von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt.",
                 en: "Eight animal portraits from Seton's later work — from the slum cat to the Winnipeg wolf. Newly translated and edited."
               }
             },
@@ -991,7 +991,7 @@ module.exports = {
                 en: "The Book of Woodcraft and Indian Lore · German Edition, Volume II"
               },
               desc: {
-                de: "Das Handwerk des Waldläufers: Feuer, Fährtenlesen, Naturkunde, Zufluchten und Kanubau.",
+                de: "Das Handwerk des Waldläufers: Feuer, Fährtenlesen, Naturkunde, Unterstände und Kanubau.",
                 en: "The Woodcrafter's Practice: fire, tracking, natural history, shelters, and canoe building."
               }
             }
@@ -1081,7 +1081,7 @@ module.exports = {
               originalTitle: "Heidis Lehr- und Wanderjahre, 1880 · Heidi kann brauchen, was es gelernt hat, 1881",
               title: { de: "Heidi", en: "Heidi" },
               desc: {
-                de: "Beide Originalbände ungekürzt in einer Gesamtausgabe, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn neuen Bildtafeln und editorischem Apparat.",
+                de: "Beide Originalbände ungekürzt in einer Gesamtausgabe, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn neuen Bildtafeln und Begleittexten.",
                 en: "Both original volumes complete in one edition, with gently modernised spelling, a frontispiece, seventeen new full-page plates, and editorial apparatus."
               },
               status: { de: "Jetzt erhältlich", en: "Available now" }
@@ -1150,7 +1150,7 @@ module.exports = {
           slug: "afanassjew-erben",
           landingUrl: { de: "/bernstein-maerchen/", en: "/bernstein-maerchen/" },
           bio: {
-            de: "Alexander Afanassjew und Karel Jaromír Erben sammelten die Volksmärchen Russlands und Böhmens. Band III der Schreckensmärchen führt die Märchenlinie in die slawische Überlieferung.",
+            de: "Alexander Afanassjew und Karel Jaromír Erben sammelten die Volksmärchen Russlands und Böhmens. Band III der Schreckensmärchen führt in die slawische Überlieferung.",
             en: "Alexander Afanasyev and Karel Jaromír Erben collected the folk tales of Russia and Bohemia. Volume III of the Tales of Terror carries the fairy-tale line into the Slavic tradition."
           },
           books: [
@@ -1497,7 +1497,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       "originalTitle": "Bambi. Eine Lebensgeschichte aus dem Walde, 1923",
       "title": { "de": "Bambi", "en": "Bambi" },
       "desc": {
-        "de": "Der Weg eines jungen Rehs durch die Jahreszeiten, im ungekürzten deutschen Originaltext mit zwölf neuen Innenillustrationen, historischem Autorenporträt sowie Vor- und Nachwort.",
+        "de": "Der Weg eines jungen Rehs durch die Jahreszeiten, im ungekürzten deutschen Originaltext mit zwölf neuen Illustrationen, historischem Autorenporträt sowie Vor- und Nachwort.",
         "en": "A young deer's way through the seasons, in the unabridged German original with twelve new illustrations, a historical author portrait, foreword, and afterword."
       },
       "status": { "de": "Jetzt erhältlich", "en": "Available now" }
@@ -1566,7 +1566,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       "originalTitle": "Le avventure di Pinocchio, 1883",
       "title": { "de": "Pinocchio", "en": "Pinocchio" },
       "desc": {
-        "de": "Collodis unverkürzte Geschichte einer Holzpuppe in vollständiger deutscher Neuübersetzung — mit Frontispiz, zwölf Innenillustrationen sowie Vorwort und Nachwort des Verlags.",
+        "de": "Collodis unverkürzte Geschichte einer Holzpuppe in vollständiger deutscher Neuübersetzung — mit Frontispiz, zwölf Illustrationen sowie Vorwort und Nachwort des Verlags.",
         "en": "Collodi's unabridged story of a wooden puppet in a complete new German translation — with frontispiece, twelve interior illustrations, and a publisher's preface and afterword."
       }
     }

@@ -19,7 +19,7 @@ const books = programme.seriesItems.flatMap(series => series.authors.flatMap(aut
   const formats = detail?.formats?.map(f => ({ name: f.name, isbn: f.isbn, price: f.price, url: !pending ? f.links?.[0]?.url : "" })) ||
     Object.keys(formatNames).filter(key => book.isbns?.[key] || (key === "ebook" && book.asin?.ebook)).map(key => ({
       name: formatNames[key], isbn: book.isbns?.[key] || null, asin: book.isbns?.[key] ? null : book.asin[key],
-      price: book.pricesEur?.[key] ? book.pricesEur[key] + " €" : "",
+      price: book.announced?.includes(key) ? "folgt" : book.pricesEur?.[key] ? book.pricesEur[key] + " €" : "",
       url: !pending && book.asin?.[key] ? `https://www.amazon.de/dp/${book.asin[key]}` : ""
     }));
   // An ISBN-specific search can belong to a different binding than the cover.
@@ -30,7 +30,7 @@ const books = programme.seriesItems.flatMap(series => series.authors.flatMap(aut
     language, languageLabel: language === 'en' ? 'Englisch' : 'Deutsch',
     authorUrl: author.landingUrl.de, authorSlug: authorData?.slug,
     portrait: authorData?.portrait, authorIntro: clean(authorData?.intro) || clean(author.bio?.de),
-    cover: book.cover, description, summary: clean(detail?.modal?.summary) || description,
+    cover: book.cover, description, summary: clean(book.summary?.de) || clean(detail?.modal?.summary) || description,
     subtitle: clean(detail?.subtitle), original: book.originalTitle || "",
     series: series.slug, seriesName: series.colorName.de, seriesColor: series.colorHex,
     isbn: book.isbn, searchIsbns: [book.isbn, ...formats.map(f => f.isbn)].filter(Boolean).join(" "), pages: book.pages, formats, amazon,

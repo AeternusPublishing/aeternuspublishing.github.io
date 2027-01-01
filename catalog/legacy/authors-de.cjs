@@ -24,7 +24,7 @@ module.exports = [
     "eyebrow": "Bernstein · Naturerzählung & Charakterbildung",
     "tagline": "Die Wildnis als Schule der Beobachtung.",
     "intro": "Naturforscher, Tierzeichner und Erzähler: Seton verband Feldbeobachtung mit einer Ethik der Verantwortung und prägte die moderne Outdoor-Pädagogik.",
-    "metaDescription": "Ernest Thompson Seton: Biografie, Werke und die Ausgaben seiner Tiergeschichten in der Bernsteinlinie des Aeternus Verlags.",
+    "metaDescription": "Ernest Thompson Seton: Biografie, Werke und die Ausgaben seiner Tiergeschichten in der Bernstein-Reihe des AETERNUS Verlags.",
     "ogDescription": "Die Wildnis als Schule der Beobachtung. Leben und Werk von Ernest Thompson Seton.",
     "bioKicker": "Autor & Kontext",
     "bioTitle": "Beobachten,<br>erzählen,<br>bewahren",
@@ -65,7 +65,7 @@ module.exports = [
         "title": "Wilde Tiere, die ich kannte",
         "subtitle": "Acht Tiergeschichten aus der nordamerikanischen Wildnis",
         "modal": {
-          "metadata": "229 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 26,99 €",
+          "metadata": "232 Seiten · E-Book 9,99 € · Taschenbuch 14,99 € · Hardcover 26,99 €",
           "summary": "Vom Wolfskönig Lobo bis zur Krähe Silverspot: Setons berühmtester Band verbindet genaue Naturbeobachtung mit dramatischer Erzählkunst.",
           "sample": "Lobo beherrscht das Currumpaw-Tal nicht als Fabelwesen, sondern durch Erfahrung, Vorsicht und die Bindung an sein Rudel.",
           "amazon": "https://www.amazon.de/dp/3912883009"
@@ -79,8 +79,8 @@ module.exports = [
         "title": "Wahb. Lebensgeschichte eines Grizzlybären",
         "subtitle": "Ein Tierleben ohne Vermenschlichung",
         "modal": {
-          "metadata": "Aeternus Verlag · Hardcover & Kindle",
-          "summary": "Die Lebensgeschichte des Grizzlys Wahb von der Jugend bis ins Alter, hart, präzise und mit außergewöhnlicher Nähe zur Wildnis erzählt.",
+          "metadata": "AETERNUS Verlag · Hardcover und E-Book",
+          "summary": "Ein Jäger erschießt dem jungen Wahb Mutter und Geschwister. Allein schlägt er sich am Greybull durch, wird zum größten Grizzly der Gegend und macht die Täler ringsum zu seinem Reich. Seton folgt ihm bis ins Alter, in dem die Kräfte nachlassen und ein Fremder ihm das Revier streitig macht.",
           "sample": "Wahbs Welt besteht aus Geruch, Erinnerung und Gelände. Jede Spur verändert die unsichtbare Karte, nach der er lebt.",
           "amazon": "https://www.amazon.de/dp/3912883017"
         }
@@ -93,9 +93,9 @@ module.exports = [
         "title": "Leben der Gejagten",
         "subtitle": "Wahrhaftige Berichte über das Tun fünf vierfüßiger und dreier gefiederter Geschöpfe",
         "modal": {
-          "metadata": "238 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 24,98 €",
-          "summary": "In acht ungeschönten Chroniken folgt Seton den Gejagten der Wildnis – dem Widder, der Kojotin, dem Bären, dem treuen Hund – durch ein Leben, in dem jeder Tag ein Entkommen und jeder Atemzug ein Aufschub ist. Seton schreibt nicht von Opfern, sondern von Gejagten, die kämpfen – listig, ausdauernd, stolz und wachsam. So wird das Leben der Gejagten zur Chronik von Mut und List in einer Welt, die keine Gnade kennt und doch von herber Schönheit durchdrungen ist.",
-          "sample": "Vollständige Neuübersetzung der acht Erzählungen von 1901 mit Lebensbild Ernest Thompson Setons, Verlagsvorwort, Setons Vorwort an den Leser und Nachwort, Glossar mit 53 Einträgen, acht Erzähltafeln und Editorischer Notiz.",
+          "metadata": "238 Seiten · E-Book 9,99 € · Taschenbuch 14,99 € · Hardcover 24,98 €",
+          "summary": "In acht ungeschönten Erzählungen folgt Seton den Gejagten der Wildnis – dem Widder, der Kojotin, dem Bären, dem treuen Hund – durch ein Leben, in dem jeder Tag ein Entkommen ist. Opfer sind sie für ihn nicht: Sie kämpfen, listig, ausdauernd und wachsam, in einer Welt, die keine Gnade kennt und doch von herber Schönheit ist.",
+          "sample": "Vollständige Neuübersetzung der acht Erzählungen von 1901 mit acht Bildtafeln, einem Lebensbild Setons, seinem eigenen Vorwort an den Leser, Vor- und Nachwort des Verlags, Glossar und Editorischer Notiz.",
           "amazon": "https://www.amazon.de/dp/3912883165"
         }
       },
@@ -107,8 +107,8 @@ module.exports = [
         "title": "Tierhelden. Portraits aus der Wildnis",
         "subtitle": "Acht Lebensbilder aus Setons Spätwerk",
         "modal": {
-          "metadata": "Aeternus Verlag · Band IV der Bernsteinlinie",
-          "summary": "Acht Lebensbilder aus Setons Spätwerk — von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt und eingerichtet.",
+          "metadata": "AETERNUS Verlag · Band IV der Bernstein-Reihe",
+          "summary": "Eine Katze aus den Hinterhöfen, eine Brieftaube, zwei Wölfe, ein Luchs, ein Hase, ein Bullterrier und ein weißes Rentier: Acht Tiere müssen sich behaupten, in der Stadt wie in der Wildnis. Seton erzählt, was ihnen dabei hilft und woran manche scheitern.",
           "sample": "Seton sucht das Heldenhafte nicht im Ungewöhnlichen, sondern in der Zähigkeit, mit der ein Tier seinen Platz behauptet.",
           "amazon": "https://www.amazon.de/dp/B0HFDJS2L6"
         }
@@ -121,9 +121,9 @@ module.exports = [
         "title": "Zwei kleine Wilde",
         "subtitle": "Die Abenteuer zweier Knaben, die als Indianer lebten und das Waldläuferhandwerk lernten",
         "modal": {
-          "metadata": "548 Seiten · eBook 9,99 € · Taschenbuch 22,99 € · Hardcover 32,99 €",
-          "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft — in einer umfangreich illustrierten Neuausgabe.",
-          "sample": "Was als Spiel beginnt, wird zur Schule der Aufmerksamkeit: Spuren, Wetter und Gelände geben die Aufgaben vor.",
+          "metadata": "548 Seiten · E-Book 9,99 € · Taschenbuch 22,99 € · Hardcover 32,99 €",
+          "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft – in einer umfangreich illustrierten Neuausgabe.",
+          "sample": "Spuren, Wetter und Gelände geben dem Spiel die Aufgaben vor.",
           "amazon": "https://www.amazon.de/dp/3912883289"
         }
       },
@@ -135,9 +135,9 @@ module.exports = [
         "title": "Rolf in der Wildnis",
         "subtitle": "Ein epischer Wildnisroman über Freundschaft, Spurenlesen und Selbstständigkeit",
         "modal": {
-          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
-          "summary": "Rolf flieht vor seinem trunksüchtigen Onkel in die Wälder von Vermont. An der Seite Quonabs und des Hundes Skookum lernt er Spurenlesen, Kanubau und das Überleben in der Wildnis.",
-          "sample": "Was als Flucht beginnt, wird zu einer Schule der Aufmerksamkeit, Selbstständigkeit und Freundschaft — bis Rolf als Kundschafter in den Krieg von 1812 zieht.",
+          "metadata": "509 Seiten · E-Book 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "summary": "Rolf flieht in Connecticut vor seinem trunksüchtigen Onkel zu Quonab, dem letzten seines Stammes. Zusammen mit dem Hund Skookum ziehen die beiden nach Norden in die Wälder der Adirondacks. Dort lernt Rolf Spurenlesen, Kanubau und das Überleben in der Wildnis.",
+          "sample": "Auf der Flucht lernt Rolf, auf eigenen Füßen zu stehen, und findet Freunde. Im Krieg von 1812 dient er als Kundschafter.",
           "amazon": "https://www.amazon.de/dp/3912883300"
         }
       },
@@ -149,8 +149,8 @@ module.exports = [
         "title": "Die arktischen Prärien",
         "subtitle": "Zweitausend Meilen im Kanu auf der Suche nach dem Karibu",
         "modal": {
-          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
-          "summary": "Setons sechsmonatige Reise in den kanadischen Norden verbindet Feldtagebuch, Tierbeobachtung, Kartierung und Begegnungen entlang der Handelsrouten.",
+          "metadata": "498 Seiten · E-Book 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "summary": "Sechs Monate lang reist Seton durch den kanadischen Norden. Er führt Tagebuch, beobachtet Tiere, zeichnet Karten und erzählt von Begegnungen entlang der Handelsrouten.",
           "sample": "Hinter den letzten Handelsposten öffnet sich ein Land, in dem Entfernung wieder in Wochen, Wetterwechseln und Flussbiegungen gemessen wird.",
           "amazon": "https://www.amazon.de/s?k=9783912883336"
         }
@@ -163,9 +163,9 @@ module.exports = [
         "title": "Monarch",
         "subtitle": "Der große Bär vom Tallac",
         "modal": {
-          "metadata": "121 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 24,99 €",
-          "summary": "Vom verwaisten Bärenjungen zum Herrscher am Mount Tallac: Seton erzählt ein Tierleben zwischen Wildnis, Legende und Gefangenschaft.",
-          "sample": "Der Bär wächst in die Wildnis hinein und wird zum Monarchen der Weiden — bis ein Preisgeld die Jagd auf ihn eröffnet.",
+          "metadata": "122 Seiten · E-Book 9,99 € · Taschenbuch 14,99 € · Hardcover 24,99 €",
+          "summary": "Der Jäger Lan Kellyan zieht am Mount Tallac ein verwaistes Bärenjunges auf und verkauft es, was er bald bereut. Jahre später macht ein gewaltiger Grizzly die Sierra unsicher, und Kellyan soll ihn lebend fangen. Er ahnt nicht, wem er folgt.",
+          "sample": "Der Bär wächst in die Wildnis hinein und wird zum Monarchen der Weiden – bis ein Kopfgeld auf ihn ausgesetzt wird und die Jagd beginnt.",
           "amazon": "https://www.amazon.de/s?k=9783912883367"
         }
       },
@@ -178,7 +178,7 @@ module.exports = [
         "subtitle": "Erster Band: Die Weisheit des Stammes",
         "modal": {
           "metadata": "352 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover 27,99 €",
-          "summary": "Band I erschließt Setons Naturphilosophie, Stammesordnung und Charakterbildung in der ersten vollständigen deutschen Ausgabe dieses Grundwerks von 1912.",
+          "summary": "Der erste Band des Grundwerks von 1912 führt in Setons Naturphilosophie, seine Stammesordnung und seine Gedanken zur Charakterbildung ein.",
           "sample": "Woodcraft beginnt für Seton nicht beim Werkzeug, sondern bei Aufmerksamkeit: sehen lernen, bevor man handelt.",
           "amazon": "https://www.amazon.de/dp/3676050096"
         }
@@ -192,7 +192,7 @@ module.exports = [
         "subtitle": "Zweiter Band: Das Handwerk des Waldläufers",
         "modal": {
           "metadata": "406 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover 27,99 €",
-          "summary": "Band II führt von Feuer ohne Streichholz über Fährtenlesen, Botanik und Sternkunde bis zum Bau von Zufluchten und Holzkanus.",
+          "summary": "Band II führt von Feuer ohne Streichholz über Fährtenlesen, Botanik und Sternkunde bis zum Bau von Unterständen und Holzkanus.",
           "sample": "Jede Kunst beginnt mit genauer Beobachtung und wird durch Übung zu verlässlichem Können.",
           "amazon": "https://www.amazon.de/dp/3676050126"
         }
@@ -250,20 +250,20 @@ module.exports = [
     ],
     "worksKicker": "Ausgewählte Werke",
     "worksTitle": "Die Grenze unter Druck",
-    "worksIntro": "Zwei illustrierte deutsche Ausgaben: ein Grenzroman aus Kentucky und ein historischer Roman um geteilte Loyalitäten in Pennsylvania. Hier finden Sie Inhalt, Ausstattung und die verfügbaren Formate.",
+    "worksIntro": "Zwei illustrierte deutsche Ausgaben: ein Grenzlandroman aus Kentucky und ein historischer Roman um geteilte Loyalitäten in Pennsylvania. Hier finden Sie Inhalt, Ausstattung und die verfügbaren Formate.",
     "gridClass": "single-row",
     "books": [
       {
         "cover": {
           "img": "cover-waldteufel"
         },
-        "meta": "Grenzroman · Kentucky · 1837",
+        "meta": "Grenzlandroman · Kentucky · 1837",
         "title": "Der Waldteufel",
         "subtitle": "Eine Erzählung aus Kentucky",
         "modal": {
-          "metadata": "AETERNUS Verlag · Deutsch · Illustriert · Kindle & Hardcover",
+          "metadata": "AETERNUS Verlag · Deutsch · Illustriert · E-Book & Hardcover",
           "summary": "Kentucky, 1782. Eine Reisegesellschaft gerät in einen Wald, in dem der Name Jibbenainosay Angst verbreitet. Ihr Führer Nathan Slaughter scheint als Quäker jeder Gewalt abzuschwören. Doch je größer die Gefahr wird, desto rätselhafter erscheint er. Bird verbindet das Grenzabenteuer mit einer Geschichte um verborgene Identität und Vergeltung.",
-          "sample": "Vollständige deutsche Übersetzung mit Illustrationen und editorischem Begleitmaterial. Birds Darstellung der Grenzkriege und seine feindseligen Bilder indigener Menschen werden als Teil der historischen Perspektive des Romans lesbar gemacht.",
+          "sample": "Vollständige deutsche Übersetzung mit Illustrationen und Begleittexten. Sie ordnen Birds Darstellung der Grenzkriege und seine feindseligen Bilder indigener Menschen in die Entstehungszeit des Romans ein.",
           "amazon": "#edition-nick"
         },
         "id": "edition-nick",
@@ -302,8 +302,8 @@ module.exports = [
         "subtitle": "Eine Tradition aus Pennsylvania",
         "modal": {
           "metadata": "AETERNUS Verlag · Deutsch · 530 Druckseiten · Illustriert",
-          "summary": "In Pennsylvania hat die Revolution geteilte Loyalitäten und offene Rechnungen hinterlassen. Die Rückkehr einer enteigneten Familie verknüpft Liebe, Erbe und Vergeltung. Ein geheimnisvoller Fremder und der Ruf der geächteten Falken verwandeln das Tal in einen Ort, an dem jede Bindung ihren Preis hat.",
-          "sample": "Der vollständige Roman in deutscher Übersetzung, beide ursprünglichen Bände in einer Ausgabe. Illustrationen und editorisches Begleitmaterial erschließen die historischen Konflikte und die Welt des Romans.",
+          "summary": "In Pennsylvania hat die Revolution Zwietracht und offene Rechnungen hinterlassen. Die Rückkehr einer enteigneten Familie verknüpft Liebe, Erbe und Vergeltung. Ein geheimnisvoller Fremder und der Ruf der geächteten Falken bringen Unruhe in das Tal.",
+          "sample": "Der vollständige Roman in deutscher Übersetzung, beide ursprünglichen Bände in einer Ausgabe. Illustrationen und Begleittexte führen in die historischen Konflikte und die Welt des Romans ein.",
           "amazon": "#edition-hawks"
         },
         "id": "edition-hawks",
@@ -345,7 +345,7 @@ module.exports = [
         ]
       }
     ],
-    "brand": "Aeternus Verlag",
+    "brand": "AETERNUS Verlag",
     "sampleLabel": "Zur Ausgabe",
     "editionSection": true,
     "editionsTitle": "Die Ausgaben im Überblick",
@@ -374,12 +374,12 @@ module.exports = [
     },
     "eyebrow": "Blau · Wirtschaft, Industrie und die Titanen des Fortschritts",
     "tagline": "Die Fabrik als Argument.",
-    "intro": "Mechaniker, Fabrikant, Weltveränderer und Streitfall: Ford beschrieb in eigenen Büchern, wie Arbeit, Maschine und Lohn ineinandergreifen sollten — knapp, unbeirrbar und in einer Sprache, die keine Umschweife kennt.",
-    "metaDescription": "Henry Ford: Leben, Werk und die neue deutsche Ausgabe von Mein Leben und Werk in der Blauen Reihe des Aeternus Verlags — als Paperback und Kindle-eBook bei Amazon erhältlich.",
+    "intro": "Mechaniker, Fabrikant, Weltveränderer und Streitfall: Ford beschrieb in eigenen Büchern, wie Arbeit, Maschine und Lohn ineinandergreifen sollten – knapp, unbeirrbar und in einer Sprache, die keine Umschweife kennt.",
+    "metaDescription": "Henry Ford: Leben, Werk und die neue deutsche Ausgabe von Mein Leben und Werk in der Blauen Reihe des AETERNUS Verlags – als Paperback und Kindle-E-Book bei Amazon erhältlich.",
     "ogDescription": "Die Fabrik als Argument. Leben und Werk von Henry Ford.",
     "bioKicker": "Biografie",
     "bioTitle": "Ein Handwerker,<br>der die Arbeit<br>neu ordnete",
-    "bioLede": "Zwischen Werkbank und Weltmarkt: die Geschichte eines Mannes, dessen Ideen die Arbeitswelt des zwanzigsten Jahrhunderts prägten — im Guten wie im Schlechten.",
+    "bioLede": "Zwischen Werkbank und Weltmarkt: die Geschichte eines Mannes, dessen Ideen die Arbeitswelt des zwanzigsten Jahrhunderts prägten – im Guten wie im Schlechten.",
     "blocks": [
       {
         "h": "Leben und Zeit",
@@ -392,7 +392,7 @@ module.exports = [
         "h": "Denkweise",
         "p": [
           "Fords Prosa ist kein Erzählen, sondern Beweisführung. Er argumentiert mit Stückzahlen, Löhnen, Preisen und Handgriffen; Zahlen sind bei ihm keine Zierde, sondern das Argument selbst.",
-          "Seine Sätze sind auffällig kurz und aphoristisch — eine Schreibweise, die seine eigene Effizienzlehre spiegelt."
+          "Seine Sätze sind auffällig kurz und aphoristisch – eine Schreibweise, die seine eigene Effizienzlehre spiegelt."
         ]
       },
       {
@@ -414,7 +414,7 @@ module.exports = [
       ],
       [
         "Ausgaben",
-        "Paperback · Kindle-eBook"
+        "Paperback · E-Book-E-Book"
       ],
       [
         "Status",
@@ -423,7 +423,7 @@ module.exports = [
     ],
     "worksKicker": "Neu bei Aeternus",
     "worksTitle": "Das Werk hinter dem Werk",
-    "worksIntro": "Ein industrielles Selbstzeugnis, das zugleich Autobiografie, Fertigungslehre und wirtschaftspolitische Streitschrift ist — quellennah übersetzt und historisch eingeordnet.",
+    "worksIntro": "Ein industrielles Selbstzeugnis, das zugleich Autobiografie, Fertigungslehre und wirtschaftspolitische Streitschrift ist – quellennah übersetzt und historisch eingeordnet.",
     "gridClass": "single-item",
     "books": [
       {
@@ -434,9 +434,9 @@ module.exports = [
         "title": "Mein Leben und Werk",
         "subtitle": "Die Autobiographie",
         "modal": {
-          "metadata": "Aeternus Verlag · BLAUE REIHE · Paperback 15,99 € · Kindle 11,99 € · Hardcover",
+          "metadata": "AETERNUS Verlag · Blaue Reihe · Paperback 15,99 € · E-Book 11,99 € · Hardcover",
           "summary": "Ford erzählt seinen Weg von der Werkstatt zum Weltkonzern und legt dabei ein vollständiges System offen: wie ein Produkt entsteht, was Arbeit kosten darf und warum ein niedriger Preis für ihn kein Zugeständnis, sondern eine Rechnung ist.",
-          "sample": "Die deutsche Ausgabe folgt dem Wortlaut der Erstausgabe von 1922. Zahlen, Preise, Löhne und Maße bleiben unverändert stehen; Umrechnungen und historische Einordnung gehören in den verlegerischen Apparat, nicht in den Werktext.",
+          "sample": "Die deutsche Ausgabe folgt dem Wortlaut der Erstausgabe von 1922. Zahlen, Preise, Löhne und Maße bleiben unverändert stehen; Umrechnungen und historische Einordnung finden Sie in den Beigaben der Ausgabe.",
           "amazon": "https://www.amazon.de/dp/3912883394"
         }
       }
@@ -462,12 +462,12 @@ module.exports = [
     },
     "eyebrow": "Grün · Militär, Expeditionen, Grenzräume",
     "tagline": "Ein Tagebuch aus dem Zusammenbruch.",
-    "intro": "Sie schrieb mitten in der Katastrophe weiter: Tag für Tag hält Florentia Sale fest, wie eine britische Armee in Afghanistan zerfällt — nüchtern, genau und ohne den Schutz der späteren Erklärung.",
-    "metaDescription": "Lady Florentia Sale: Leben, Tagebuch und die bei Amazon lieferbare deutsche Ausgabe Tagebuch der Katastrophe in der Grünen Linie des Aeternus Verlags.",
+    "intro": "Sie schrieb mitten in der Katastrophe weiter: Tag für Tag hält Florentia Sale fest, wie eine britische Armee in Afghanistan zerfällt – nüchtern, genau und ohne den Schutz der späteren Erklärung.",
+    "metaDescription": "Lady Florentia Sale: Leben, Tagebuch und die bei Amazon lieferbare deutsche Ausgabe Tagebuch der Katastrophe in der Grünen Linie des AETERNUS Verlags.",
     "ogDescription": "Ein Tagebuch aus dem Zusammenbruch. Leben und Werk von Lady Florentia Sale.",
     "bioKicker": "Biografie",
     "bioTitle": "Die Zeugin<br>des Untergangs",
-    "bioLede": "Eine Frau im Hauptquartier eines scheiternden Feldzugs — und die einzige Stimme, die ihn Tag für Tag mitschrieb, ohne zu wissen, wie er ausgeht.",
+    "bioLede": "Eine Frau im Hauptquartier eines scheiternden Feldzugs – und die einzige Stimme, die ihn Tag für Tag mitschrieb, ohne zu wissen, wie er ausgeht.",
     "blocks": [
       {
         "h": "Leben und Zeit",
@@ -494,7 +494,7 @@ module.exports = [
     "facts": [
       [
         "Reihe",
-        "Grüne Linie · Säule II"
+        "Grüne Reihe · Säule II"
       ],
       [
         "Originalausgabe",
@@ -502,7 +502,7 @@ module.exports = [
       ],
       [
         "Formate",
-        "Paperback · Kindle eBook"
+        "Paperback · E-Book E-Book"
       ],
       [
         "Status",
@@ -511,20 +511,20 @@ module.exports = [
     ],
     "worksKicker": "Bei Amazon lieferbar",
     "worksTitle": "Tagebuch der Katastrophe",
-    "worksIntro": "Ein datiertes Augenzeugentagebuch aus dem Ersten Anglo-Afghanischen Krieg, mit den Anhängen und Dokumenten der Erstausgabe — quellennah übersetzt und historisch eingeordnet.",
+    "worksIntro": "Ein datiertes Augenzeugentagebuch aus dem Ersten Anglo-Afghanischen Krieg, mit den Anhängen und Dokumenten der Erstausgabe – quellennah übersetzt und historisch eingeordnet.",
     "gridClass": "single-item",
     "books": [
       {
         "cover": {
           "img": "cover-sale"
         },
-        "meta": "Tagebuch · Paperback 19,99 € · Kindle 11,99 €",
+        "meta": "Tagebuch · Taschenbuch 19,99 € · E-Book 11,99 €",
         "title": "Tagebuch der Katastrophe",
         "subtitle": "Afghanistan 1841–1842",
         "modal": {
-          "metadata": "Aeternus Verlag · Grüne Linie · Paperback 19,99 € · Kindle 11,99 €",
-          "summary": "Kabul, Winter 1841: Eine britische Besatzungsarmee verliert die Kontrolle, verhandelt, zieht ab und wird auf dem Marsch durch die Pässe vernichtet. Florentia Sale schreibt das alles mit, während es geschieht — Datum für Datum, bis in die Gefangenschaft hinein.",
-          "sample": "Die deutsche Ausgabe folgt der Erstausgabe London 1843 einschließlich Einleitung, Anmerkungen, Addenda und Anhang. Die Tagebuchstimme wird bewahrt; sie in eine distanzierte Chronistensprache zu überführen wäre Substanzverlust.",
+          "metadata": "AETERNUS Verlag · Grüne Reihe · Taschenbuch 19,99 € · E-Book 11,99 €",
+          "summary": "Kabul, Winter 1841: Eine britische Besatzungsarmee verliert die Kontrolle, verhandelt, zieht ab und wird auf dem Marsch durch die Pässe vernichtet. Florentia Sale schreibt das alles mit, während es geschieht – Datum für Datum, bis in die Gefangenschaft hinein.",
+          "sample": "Die deutsche Ausgabe folgt der Londoner Erstausgabe von 1843 mit Einleitung, Anmerkungen, Nachträgen und Anhang. Der persönliche Ton des Tagebuchs bleibt erhalten.",
           "amazon": "https://www.amazon.de/dp/3912883424"
         }
       }
@@ -550,12 +550,12 @@ module.exports = [
     },
     "eyebrow": "Grün · Militär, Expeditionen, Grenzräume",
     "tagline": "Ein Handbuch, das eine Weltbewegung auslöste.",
-    "intro": "Offizier, Kundschafter, Zeichner und Erzähler: Baden-Powell schrieb 1908 ein Anleitungsbuch für Jungen — und begründete damit unabsichtlich eine der größten Jugendbewegungen der Welt.",
+    "intro": "Offizier, Kundschafter, Zeichner und Erzähler: Baden-Powell schrieb 1908 ein Anleitungsbuch für Jungen – und begründete damit unabsichtlich eine der größten Jugendbewegungen der Welt.",
     "metaDescription": "Robert Baden-Powell bei AETERNUS: Scouting for Boys in vollständiger deutscher Übersetzung, als Taschenbuch und Hardcover bei Amazon erhältlich.",
     "ogDescription": "Ein Handbuch, das eine Weltbewegung ausloeste. Leben und Werk von Robert Baden-Powell.",
     "bioKicker": "Biografie",
     "bioTitle": "Vom Spähtrupp<br>zur Bewegung",
-    "bioLede": "Ein Militärhandbuch für Kundschafter, umgeschrieben für Vierzehnjährige — und aus diesem Umweg entstand eine weltweite Jugendbewegung.",
+    "bioLede": "Ein Militärhandbuch für Kundschafter, umgeschrieben für Vierzehnjährige – und aus diesem Umweg entstand eine weltweite Jugendbewegung.",
     "blocks": [
       {
         "h": "Leben und Zeit",
@@ -568,7 +568,7 @@ module.exports = [
         "h": "Die Form",
         "p": [
           "<i>Scouting for Boys</i> ist kein Traktat, sondern ein Handbuch: Lagerfeuergeschichten, Spiele, Proben, Merksätze und Zeichnungen wechseln in kurzen, praktisch gedachten Einheiten.",
-          "Der Ton ist direkt an junge Leser gerichtet — anschaulich, fordernd, oft mit trockenem Humor. Genau dieses Register muss eine Übersetzung halten."
+          "Der Ton ist direkt an junge Leser gerichtet – anschaulich, fordernd, oft mit trockenem Humor. Genau dieses Register muss eine Übersetzung halten."
         ]
       },
       {
@@ -599,7 +599,7 @@ module.exports = [
     ],
     "worksKicker": "Neuerscheinung",
     "worksTitle": "Der Gründungstext",
-    "worksIntro": "Das Handbuch von 1908 in vollem Umfang: Lagerkunde, Spurenlesen, Proben und Erzählungen — vollständig übersetzt, mit den Zeichnungen der Erstausgabe, 41 neuen Tafeln und editorischer Einordnung. Taschenbuch und Hardcover sind bei Amazon erhältlich.",
+    "worksIntro": "Das Handbuch von 1908 in vollem Umfang: Lagerkunde, Spurenlesen, Proben und Erzählungen – vollständig übersetzt, mit den Zeichnungen der Erstausgabe, 41 neuen Tafeln und editorischer Einordnung. Taschenbuch und Hardcover sind bei Amazon erhältlich.",
     "gridClass": "single-item",
     "books": [
       {
@@ -610,9 +610,9 @@ module.exports = [
         "title": "Der Sturz Prempehs",
         "subtitle": "Tagebuch des Aschanti-Feldzugs 1895–96",
         "modal": {
-          "metadata": "208 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 24,99 €",
-          "summary": "Britische Truppen rücken durch Westafrikas undurchdringlichen Urwald auf Kumasi vor, um König Prempeh I. die britische Oberhoheit aufzuzwingen. An der Spitze der Vorhut steht der britische Kavallerieoffizier Major Robert Baden-Powell – beauftragt, mitten im Vormarsch aus einheimischen Stämmen eine schlagkräftige Truppe zu formen: die Native Levy. Sein Tagebuch ist kein nachträglich geschönter Bericht, sondern das eiskalte Protokoll eines Feldzugs im Morast: geschlagene Schneisen durch den Urwald, Behelfsbrücken über reißende Flüsse, ständige Späheraktivität im dichten Busch – festgehalten mit der Präzision eines geschulten Aufklärungsoffiziers, nüchtern im Urteil und durchzogen von trockenem britischem Humor. Hier liegt das ungeschönte Fundament praktischer Aufklärung im Feld vor, aus dem später die weltweite Pfadfinderbewegung hervorging.",
-          "sample": "Vollständige deutsche Übersetzung der Erstausgabe London 1896 mit allen 22 Originaltafeln, jede Legende datiert, und dem Anhang Sir George Baden-Powells über Aschanti 1895. Dazu Gliederung der Streitkräfte, Personenverzeichnis, Glossar und Editorische Notiz sowie Vorwort, Nachwort und biografischer Apparat mit Belegen der London Gazette.",
+          "metadata": "208 Seiten · E-Book 9,99 € · Taschenbuch 14,99 € · Hardcover 24,99 €",
+          "summary": "Britische Truppen rücken durch den dichten Urwald Westafrikas auf Kumasi vor, um König Prempeh I. die britische Oberhoheit aufzuzwingen. An der Spitze der Vorhut steht der britische Kavallerieoffizier Major Robert Baden-Powell – beauftragt, mitten im Vormarsch aus einheimischen Stämmen eine schlagkräftige Truppe zu formen: die Native Levy. Sein Tagebuch hält den Feldzug im Morast fest: Schneisen werden in den Urwald geschlagen und Behelfsbrücken über reißende Flüsse gebaut, Späher sind unablässig im dichten Busch unterwegs. Baden-Powell notiert es mit der Genauigkeit des geschulten Aufklärungsoffiziers, nüchtern im Urteil und mit trockenem britischem Humor. Hier zeigt sich die praktische Aufklärung im Feld, aus der später die weltweite Pfadfinderbewegung hervorging.",
+          "sample": "Vollständige deutsche Übersetzung der Erstausgabe London 1896 mit allen 22 Originaltafeln und dem Anhang Sir George Baden-Powells über Aschanti 1895. Dazu Gliederung der Streitkräfte, Personenverzeichnis, Glossar und Editorische Notiz sowie Vorwort, Nachwort und ein Lebensbild des Autors.",
           "amazon": "https://www.amazon.de/dp/3912883483"
         }
       },
@@ -624,8 +624,8 @@ module.exports = [
         "title": "Scouting for Boys (Übersetzt)",
         "subtitle": "Das Original-Handbuch der Pfadfinderbewegung",
         "modal": {
-          "metadata": "504 Seiten · Taschenbuch 19,99 € · Hardcover 34,99 €",
-          "summary": "London 1908: Ein Offizier schreibt sein Militärhandbuch für Kundschafter zu einem Buch für Jungen um. Lagerkunde, Spurenlesen, Erste Hilfe, Mutproben und Lagerfeuergeschichten stehen nebeneinander — und wurden zum Gründungstext der Pfadfinderbewegung.",
+          "metadata": "548 Seiten · Taschenbuch 24,98 € · Hardcover 34,99 €",
+          "summary": "London 1908: Ein Offizier schreibt sein Militärhandbuch für Kundschafter zu einem Buch für Jungen um. Lagerkunde, Spurenlesen, Erste Hilfe, Mutproben und Lagerfeuergeschichten stehen nebeneinander – und wurden zum Gründungstext der Pfadfinderbewegung.",
           "sample": "Vollständige deutsche Übersetzung der Erstausgabe von 1908 mit den Zeichnungen des Autors, 41 neuen Tafeln, 29 redaktionellen Anmerkungen, Glossar, Autorenporträt, Verlagsvorwort und Editorischem Nachwort. Taschenbuch: ISBN 978-3-67605-007-4. Hardcover: ISBN 978-3-67605-008-1."
         }
       }
@@ -650,8 +650,8 @@ module.exports = [
     },
     "eyebrow": "Bernstein · Jugend, Abenteuer, Charakterbildung",
     "tagline": "Wer Haggards Afrika betritt, betritt kein Phantasieprodukt aus dem Arbeitszimmer. Er ritt durch das Veldt, als die Speere der Zulu den Horizont verdunkelten – und schrieb auf, was er sah.",
-    "intro": "Kolonialbeamter, Farmer, Jurist und Erzähler: Haggard schrieb 1885 einen Roman auf eine Wette hin – und erfand damit das Genre der verlorenen Welt.",
-    "metaDescription": "H. Rider Haggard: Leben, Werk und die bei Amazon lieferbare deutsche Ausgabe von König Salomos Schatzkammer in der Bernsteinlinie des Aeternus Verlags.",
+    "intro": "Kolonialbeamter, Farmer, Jurist und Erzähler: Haggard schrieb 1885 auf eine Wette hin den Roman, der als Ursprung der Erzählungen von verlorenen Welten gilt.",
+    "metaDescription": "H. Rider Haggard: Leben, Werk und die bei Amazon lieferbare deutsche Ausgabe von König Salomos Schatzkammer in der Bernstein-Reihe des AETERNUS Verlags.",
     "ogDescription": "Der Mann, der die Landkarte zur Handlung machte. Leben und Werk von H. Rider Haggard.",
     "bioKicker": "Biografie",
     "bioTitle": "Im Pulverdampf<br>des Empire",
@@ -666,7 +666,7 @@ module.exports = [
       {
         "h": "Die Haltung",
         "p": [
-          "Wo seine Zeitgenossen den Kontinent zur bloßen Statisterie herabwürdigten, zeichnete Haggard Gestalten von tragischem, homerischem Format. Ein König wie Ignosi steht den Engländern nicht als Unterworfener gegenüber, sondern als ebenbürtige Figur. Das Werk trägt das ungeglättete Siegel seiner Epoche – der Aeternus Verlag macht diese Spannung im verlegerischen Apparat greifbar, ohne den Quelltext zu korrigieren."
+          "Wo seine Zeitgenossen den Kontinent zur bloßen Statisterie herabwürdigten, zeichnete Haggard Gestalten von tragischem, homerischem Format. Ein König wie Ignosi steht den Engländern nicht als Unterworfener gegenüber, sondern als ebenbürtige Figur. Das Werk trägt das ungeglättete Siegel seiner Epoche – der AETERNUS Verlag macht diese Spannung im verlegerischen Apparat greifbar, ohne den Quelltext zu korrigieren."
         ]
       },
       {
@@ -689,9 +689,9 @@ module.exports = [
         "title": "König Salomos Schatzkammer",
         "subtitle": "Roman einer Expedition in das unentdeckte Afrika",
         "modal": {
-          "metadata": "Aeternus Verlag · Bernsteinlinie · Taschenbuch 17,99 € · Hardcover 27,99 €",
-          "summary": "Eine vergilbte, mit Blut gezeichnete Karte, die Legende von unermeßlichen Diamantenfeldern und das spurlose Verschwinden eines englischen Edelmanns: Das sind die Stücke, die den gealterten Elefantenjäger Allan Quatermain in das gefährlichste Unternehmen seines Lebens führen. Der Weg geht durch glühende Wüste und über die eiskalten Zwillingsgipfel der Königin von Saba in ein von der Welt vergessenes Reich.",
-          "sample": "Die deutsche Ausgabe folgt der Fassung Cassell 1887 einschließlich der Einleitung und der neun Tafeln von Walter Paget. Der historische Wortlaut bleibt erhalten; Begriffe und Weltbild der Entstehungszeit werden im verlegerischen Apparat sichtbar gemacht, nicht im Werktext korrigiert.",
+          "metadata": "AETERNUS Verlag · Bernstein-Reihe · Taschenbuch 17,99 € · Hardcover 27,99 €",
+          "summary": "Eine vergilbte, mit Blut gezeichnete Karte, die Legende von unermesslichen Diamantenfeldern und das spurlose Verschwinden eines englischen Edelmanns führen den gealterten Elefantenjäger Allan Quatermain in das gefährlichste Unternehmen seines Lebens. Der Weg geht durch glühende Wüste und über die eiskalten Zwillingsgipfel der Königin von Saba in ein von der Welt vergessenes Reich.",
+          "sample": "Die deutsche Ausgabe folgt der Ausgabe bei Cassell von 1887 mit der Einleitung und den neun Tafeln von Walter Paget. Begriffe und Weltbild der Entstehungszeit bleiben im Text unverändert stehen und werden in den Beigaben erläutert.",
           "amazon": "https://www.amazon.de/dp/3912883548"
         }
       }
@@ -706,7 +706,7 @@ module.exports = [
     "preview": false,
     "portrait": {
       "file": "portrait-sears",
-      "alt": "George Washington Sears, »Nessmuk«, Holzstich nach einer Fotografie, um 1887",
+      "alt": "George Washington Sears, „Nessmuk“, Holzstich nach einer Fotografie, um 1887",
       "modern": true
     },
     "schema": {
@@ -716,12 +716,12 @@ module.exports = [
     },
     "eyebrow": "Bernstein · Jugend, Abenteuer, Charakterbildung",
     "tagline": "Reist leicht; je leichter, desto besser.",
-    "intro": "Schuhmacher, Kanufahrer und Waldläufer: Sears schrieb 1884 unter dem Namen »Nessmuk« das erste Buch, das nicht den Überfluss lehrt, sondern das Weglassen — leichte Ausrüstung, ein offenes Lager, ein richtig gebautes Feuer.",
-    "metaDescription": "George Washington Sears (Nessmuk): Leben, Werk und die deutsche Ausgabe von Woodcraft (1884) als Waldhandwerk in der Bernsteinlinie des Aeternus Verlags — als Taschenbuch und Kindle-eBook lieferbar.",
+    "intro": "Schuhmacher, Kanufahrer und Waldläufer: Sears schrieb 1884 unter dem Namen „Nessmuk“ das erste Buch, das nicht den Überfluss lehrt, sondern das Weglassen – leichte Ausrüstung, ein offenes Lager, ein richtig gebautes Feuer.",
+    "metaDescription": "George Washington Sears (Nessmuk): Leben, Werk und die deutsche Ausgabe von Woodcraft (1884) als Waldhandwerk in der Bernstein-Reihe des AETERNUS Verlags – als Taschenbuch und Kindle-E-Book lieferbar.",
     "ogDescription": "Der Mann, der das Weglassen lehrte. Leben und Werk von George Washington Sears, genannt Nessmuk.",
     "bioKicker": "Biografie",
     "bioTitle": "Mit wenig<br>durch den Wald",
-    "bioLede": "Ein kleiner, kränklicher Schuhmacher aus Pennsylvania wurde zur bekanntesten Stimme des amerikanischen Freiluftlebens — weil er nicht viel tragen konnte und deshalb klug tragen musste.",
+    "bioLede": "Ein kleiner, kränklicher Schuhmacher aus Pennsylvania wurde zur bekanntesten Stimme des amerikanischen Freiluftlebens – weil er nicht viel tragen konnte und deshalb klug tragen musste.",
     "blocks": [
       {
         "h": "Leben und Zeit",
@@ -734,7 +734,7 @@ module.exports = [
         "h": "Die Haltung",
         "p": [
           "Sears schrieb für die »Ausflügler«: Handwerker, Angestellte, Kaufleute, die einmal im Jahr Erholung brauchen und sie sich nicht durch Führer, Packkörbe und Waldhotels teuer erkaufen wollen. Sein Rat ist einfach: Reist leicht, baut ein offenes Lager mit einem Feuer davor, kocht schlicht, und schießt nicht mehr, als ihr essen könnt.",
-          "Er sah den Raubbau seiner Zeit und beklagte ihn mit bitteren Worten — in einem Buch, das sonst vor trockenem Humor und Erfahrung nur so funkelt."
+          "Er sah den Raubbau seiner Zeit und beklagte ihn mit bitteren Worten – in einem Buch, das sonst vor trockenem Humor und Erfahrung nur so funkelt."
         ]
       },
       {
@@ -748,7 +748,7 @@ module.exports = [
     "facts": [
       [
         "Reihe",
-        "Bernsteinlinie · Säule V"
+        "Bernstein-Reihe · Säule V"
       ],
       [
         "Originalausgabe",
@@ -765,7 +765,7 @@ module.exports = [
     ],
     "worksKicker": "Lieferbar",
     "worksTitle": "Das Buch vom Weglassen",
-    "worksIntro": "Die deutsche Ausgabe folgt der Erstausgabe von 1884 in vollem Umfang: Ausrüstung, Lagerbau, Feuer, Angeln, Lagerküche, eine Wildnisfahrt und das leichte Kanu — quellennah übersetzt, mit den zehn Abbildungen der Erstausgabe als Rekonstruktionen und historischer Einordnung.",
+    "worksIntro": "Die deutsche Ausgabe folgt der Erstausgabe von 1884 in vollem Umfang: Ausrüstung, Lagerbau, Feuer, Angeln, Lagerküche, eine Wildnisfahrt und das leichte Kanu – quellennah übersetzt, mit den zehn Abbildungen der Erstausgabe als Rekonstruktionen und historischer Einordnung.",
     "gridClass": "single-item",
     "books": [
       {
@@ -774,11 +774,11 @@ module.exports = [
         },
         "meta": "Ratgeber · New York · 1884",
         "title": "Waldhandwerk",
-        "subtitle": "Woodcraft — die Kunst, mit wenig im Wald zu leben",
+        "subtitle": "Woodcraft – die Kunst, mit wenig im Wald zu leben",
         "modal": {
-          "metadata": "177 Seiten · Kindle 9,99 € · Taschenbuch 14,99 €",
-          "summary": "New York 1884: Ein Schuhmacher, der kaum hundert Pfund wiegt, schreibt auf, wie man mit sechsundzwanzig Pfund Gepäck wochenlang durch die Wildnis zieht. Rucksack, Beil und Messer, das Shanty-Zelt, das richtig gebaute Lagerfeuer, Froschfang und Lagerküche, ein zehntägiger Alleingang durch Michigan und das federleichte Zedernkanu — Sears' Buch ist Anleitung und Erzählung in einem.",
-          "sample": "Die deutsche Ausgabe folgt dem Wortlaut der Erstausgabe von 1884. Maße, Preise und Gerätenamen bleiben im Bezugssystem der Zeit; ein Glossar und eine Übersicht der Maße erschließen sie. Die zehn Holzschnitte des Originals sind als fotorealistische Rekonstruktionen neu geschaffen. Taschenbuch ISBN 978-3-912883-57-2 · eBook ISBN 978-3-912883-58-9.",
+          "metadata": "175 Seiten · E-Book 9,99 € · Taschenbuch 14,99 €",
+          "summary": "New York 1884: Ein Schuhmacher, der kaum hundert Pfund wiegt, schreibt auf, wie man mit sechsundzwanzig Pfund Gepäck wochenlang durch die Wildnis zieht. Rucksack, Beil und Messer, das Shanty-Zelt, das richtig gebaute Lagerfeuer, Froschfang und Lagerküche, ein zehntägiger Alleingang durch Michigan und das federleichte Zedernkanu – Sears’ Buch ist Anleitung und Erzählung in einem.",
+          "sample": "Die deutsche Ausgabe folgt dem Wortlaut der Erstausgabe von 1884. Maße, Preise und Gerätenamen bleiben, wie sie damals üblich waren; ein Glossar und eine Übersicht der Maße erklären sie. Die zehn Holzschnitte des Originals sind für diese Ausgabe als fotografisch wirkende Bilder neu geschaffen. Taschenbuch ISBN 978-3-912883-57-2 · E-Book ISBN 978-3-912883-58-9.",
           "amazon": "https://www.amazon.de/dp/3912883572"
         }
       }
@@ -869,8 +869,8 @@ module.exports = [
         "subtitle": "Von den Alleghenies zum Mississippi, 1769–1776",
         "modal": {
           "metadata": "AETERNUS Verlag · Hardcover · ISBN 978-3-912883-91-6",
-          "summary": "Jenseits der Alleghenies lag ein Land, das keine Karte verzeichnete. Zwischen 1769 und 1776 schoben sich Jäger, Siedler und Abenteurer über die Bergkette nach Westen – in Wildnis, in fremdes Jagdland, in einen Krieg ohne Front. Roosevelt erzählt vom Aufbruch der Grenzer, von Boone und den Long Hunters, von Lord Dunmores Krieg und der Gründung Kentuckys. Der erste Band seines großen Geschichtswerks von 1889, erstmals vollständig auf Deutsch.",
-          "sample": "„Der Westen war für Roosevelt nicht bloß ein Raum, sondern eine historische Schule des Charakters.“ — Aus dem Verlagsvorwort",
+          "summary": "Jenseits der Alleghenies lag ein Land, das keine Karte verzeichnete. Zwischen 1769 und 1776 schoben sich Jäger, Siedler und Abenteurer über die Bergkette nach Westen – in Wildnis, in fremdes Jagdland, in einen Krieg ohne Front. Roosevelt erzählt vom Aufbruch der Grenzer, von Boone und den Long Hunters, von Lord Dunmores Krieg und der Gründung Kentuckys. Der erste Band seines großen Geschichtswerks von 1889, vollständig auf Deutsch.",
+          "sample": "",
           "amazon": "https://www.amazon.de/dp/3912883912"
         }
       },
@@ -883,8 +883,8 @@ module.exports = [
         "subtitle": "Im Strom der Revolution, 1777–1783",
         "modal": {
           "metadata": "AETERNUS Verlag · Hardcover · ISBN 978-3-912883-92-3",
-          "summary": "Während an der Küste um die Unabhängigkeit gekämpft wurde, brannte im Westen ein zweiter Krieg. Von Detroit aus warb der britische Vizegouverneur Hamilton die Stämme an; in Kentucky hielten die Blockhausforts stand. George Rogers Clark zog mit einer Handvoll Männer ins Illinois-Land und nahm Vincennes im Winterhochwasser. Im Süden überrannten die Backwoodsmen die Cherokee und schlugen bei King's Mountain.",
-          "sample": "„Hamilton und seine Untergebenen, rote wie weiße, waren mit dem beschäftigt, was im Wesentlichen der Versuch war, die Grenzlandsiedler auszutilgen.“ — Theodore Roosevelt",
+          "summary": "Während an der Küste um die Unabhängigkeit gekämpft wurde, brannte im Westen ein zweiter Krieg. Von Detroit aus warb der britische Vizegouverneur Hamilton die Stämme an; in Kentucky hielten die Blockhausforts stand. George Rogers Clark zog mit einer Handvoll Männer ins Illinois-Land und nahm Vincennes im Winterhochwasser. Im Süden überrannten die Backwoodsmen die Cherokee und siegten bei King’s Mountain.",
+          "sample": "„Hamilton und seine Untergebenen, rote wie weiße, waren mit dem beschäftigt, was im Wesentlichen der Versuch war, die Grenzlandsiedler auszutilgen.“ – Theodore Roosevelt",
           "amazon": "https://www.amazon.de/dp/3912883920"
         }
       },
@@ -897,8 +897,8 @@ module.exports = [
         "subtitle": "Die Wiege des Grenzlandes, 1784–1790",
         "modal": {
           "metadata": "AETERNUS Verlag · Hardcover · ISBN 978-3-912883-93-0",
-          "summary": "Der Krieg war vorbei, und der Andrang begann. Jahr um Jahr strömten Siedler über die Pässe: nach Kentucky, an den Cumberland, in das eben erst gewonnene Land. Die Indianerkriege gingen weiter, die Mündung des Mississippi lag in spanischer Hand, und am Holston rief sich mit dem Staat Franklin ein Gemeinwesen aus, das die Union nie anerkannte. Der dritte Band des Geschichtswerks, erstmals vollständig auf Deutsch.",
-          "sample": "„Die Zeit war für die ganze Nation von entscheidender Bedeutung, für das Volk der binnenländischen Siedlungsgrenze so gut wie für das der Küste.“ — Theodore Roosevelt",
+          "summary": "Der Krieg war vorbei, und der Andrang begann. Jahr um Jahr strömten Siedler über die Pässe: nach Kentucky, an den Cumberland, in das eben erst gewonnene Land. Die Indianerkriege gingen weiter, die Mündung des Mississippi lag in spanischer Hand, und am Holston rief sich mit dem Staat Franklin ein Gemeinwesen aus, das die Union nie anerkannte. Der dritte Band des Geschichtswerks, vollständig auf Deutsch.",
+          "sample": "„Die Zeit war für die ganze Nation von entscheidender Bedeutung, für die Menschen der binnenländischen Grenze ebenso wie für jene der Küste.“ – Theodore Roosevelt",
           "amazon": "https://www.amazon.de/dp/3912883939"
         }
       },
@@ -911,8 +911,8 @@ module.exports = [
         "subtitle": "Der Vorstoß nach Louisiana, 1791–1807",
         "modal": {
           "metadata": "AETERNUS Verlag · Hardcover · ISBN 978-3-912883-94-7",
-          "summary": "Zwei Niederlagen, ein Sieg – und ein Kontinent wechselte den Besitzer. St. Clairs Heer wurde 1791 am Wabash vernichtet; vier Jahre später schlug Anthony Wayne die Stämme an den Fallen Timbers. Tennessee wurde Staat, die Verträge von Jay und Pinckney öffneten Strom und Grenze, und mit dem Kauf Louisianas reichte die Republik bis an die Rocky Mountains.",
-          "sample": "„Jahr für Jahr wirkte jede Schar rauher Siedler und rauher Soldaten ihren Teil an dem großen Epos der Wildniseroberung.“ — Theodore Roosevelt",
+          "summary": "Zwei Niederlagen, ein Sieg – und ein gewaltiges Gebiet wechselte den Besitzer. St. Clairs Heer wurde 1791 am Wabash vernichtet; drei Jahre später schlug Anthony Wayne die Stämme an den Fallen Timbers. Tennessee wurde Staat, die Verträge von Jay und Pinckney öffneten Strom und Grenze, und mit dem Kauf Louisianas reichte die Republik bis an die Rocky Mountains.",
+          "sample": "„Jahr für Jahr wirkte jede Schar rauer Siedler und rauer Soldaten ihren Teil an dem großen Epos der Wildniseroberung.“ – Theodore Roosevelt",
           "amazon": "https://www.amazon.de/dp/3912883947"
         }
       }
@@ -1003,8 +1003,8 @@ module.exports = [
         "subtitle": "Skizzen aus dem Leben der Prärien und Rocky Mountains",
         "modal": {
           "metadata": "AETERNUS Verlag · 528 Seiten · Hardcover, Taschenbuch und E-Book",
-          "summary": "Sommer 1846: Zwei junge Bostoner reiten von Missouri aus in die Prärie, das Platte-Tal hinauf bis Fort Laramie, und leben Wochen in einem Lager der Oglala. Parkmans Bericht zeigt die Great Plains im Jahr der großen Auswanderung – Büffeljagd, Handelsposten, Trapper und Stämme, gesehen ohne spätere Verklärung.",
-          "sample": "Die deutsche Ausgabe folgt der Erstausgabe von 1849, nicht dem verbreiteten Digitaltext: Parkmans eigene Schreibungen der Völker- und Ortsnamen, der vollständige Mottobestand und die Schlussanmerkung über Henry Chatillon bleiben erhalten."
+          "summary": "Sommer 1846: Zwei junge Bostoner reiten von Missouri aus in die Prärie, das Platte-Tal hinauf bis Fort Laramie, und leben wochenlang in einem Lager der Oglala. Parkmans Bericht zeigt die Great Plains im Jahr der großen Auswanderung – Büffeljagd, Handelsposten, Trapper und Stämme, gesehen ohne spätere Verklärung.",
+          "sample": "Die deutsche Ausgabe folgt der Erstausgabe von 1849. Parkmans eigene Schreibung der Völker- und Ortsnamen, alle Mottos und die Schlussanmerkung über Henry Chatillon bleiben erhalten."
         }
       }
     ]
@@ -1028,8 +1028,8 @@ module.exports = [
     },
     "eyebrow": "Rot · Imperien, Herrscher und Staatskunst",
     "tagline": "Ohne Zorn und Eifer.",
-    "intro": "Senator, Konsul, Prokonsul der Provinz Asia und der schärfste Beobachter des frühen Prinzipats: Tacitus schrieb die Geschichte der Kaiser von Tiberius bis Nero als Mann aus der Mitte der Macht — kalt, verknappt, ohne Rücksicht auf den Ruf der Herrschenden.",
-    "metaDescription": "Tacitus: Leben, Werk und die erschienene zweibändige deutsche Ausgabe der Annalen in der Roten Linie des Aeternus Verlags.",
+    "intro": "Senator, Konsul, Prokonsul der Provinz Asia und der schärfste Beobachter des frühen Prinzipats: Tacitus schrieb die Geschichte der Kaiser von Tiberius bis Nero als Mann aus der Mitte der Macht – kalt, verknappt, ohne Rücksicht auf den Ruf der Herrschenden.",
+    "metaDescription": "Tacitus: Leben, Werk und die erschienene zweibändige deutsche Ausgabe der Annalen in der Roten Linie des AETERNUS Verlags.",
     "ogDescription": "Die Zerlegung der Herrschaftsarchitektur von Tiberius bis Nero. Leben und Werk des Cornelius Tacitus.",
     "bioKicker": "Biografie",
     "bioTitle": "Ein Senator<br>seziert das Prinzipat",
@@ -1039,14 +1039,14 @@ module.exports = [
         "h": "Leben und Zeit",
         "p": [
           "Cornelius Tacitus wurde wohl um 56 n. Chr. geboren; sein Geburtsort ist nicht sicher überliefert. Unter den flavischen Kaisern durchlief er die Ämterlaufbahn, war 97 Suffektkonsul und verwaltete später als Prokonsul die Provinz Asia.",
-          "Er kannte die Mechanismen des Prinzipats aus eigener Anschauung — die Denunziationen unter Domitian ebenso wie die vorsichtige Öffnung unter Nerva und Trajan. Seine großen Werke, die <i>Historien</i> und die <i>Annalen</i>, entstanden in dieser späten Zeit. Er starb vermutlich nach 117."
+          "Er kannte die Mechanismen des Prinzipats aus eigener Anschauung – die Denunziationen unter Domitian ebenso wie die vorsichtige Öffnung unter Nerva und Trajan. Seine großen Werke, die <i>Historien</i> und die <i>Annalen</i>, entstanden in dieser späten Zeit. Er starb vermutlich nach 117."
         ]
       },
       {
         "h": "Die Sprache",
         "p": [
           "Wo Cicero die harmonische, ausbalancierte Periode suchte, schuf Tacitus ein dunkles, monumentales Latein: asymmetrisch, überraschend, voller Auslassungen und jäher Wendungen. Verblose Ellipsen, harte Antithesen und peitschenhiebartige Sentenzen legen die Nacktheit der Macht offen.",
-          "Seine Sprache gleicht dem Staat, den er beschreibt — unberechenbar, gefährlich, ohne leeren Prunk. Die Aeternus-Ausgabe stellt dem Leser diese <i>brevitas</i> nicht geglättet gegenüber."
+          "Seine Sprache gleicht dem Staat, den er beschreibt – unberechenbar, gefährlich, ohne leeren Prunk. Die Aeternus-Ausgabe stellt dem Leser diese <i>brevitas</i> nicht geglättet gegenüber."
         ]
       },
       {
@@ -1060,7 +1060,7 @@ module.exports = [
     "facts": [
       [
         "Reihe",
-        "Rote Linie · Säule III"
+        "Rote Reihe · Säule III"
       ],
       [
         "Entstehung",
@@ -1088,7 +1088,7 @@ module.exports = [
         "title": "Die Annalen · Band I",
         "subtitle": "Tiberische Epoche · Bücher I–VI",
         "modal": {
-          "metadata": "Aeternus Verlag · Rote Linie · Hardcover · erschienen",
+          "metadata": "AETERNUS Verlag · Rote Reihe · Hardcover · erschienen",
           "summary": "Rom nach Augustus. Unter Tiberius wird die Republik zur Fassade, der Senat zum Schauplatz von Furcht, Ehrgeiz und Verrat. Tacitus schreibt Geschichte als Machtanalyse: knapp, kalt und psychologisch unerbittlich.",
           "sample": "Die deutsche Ausgabe folgt dem Wortlaut der Oxforder Edition von 1906. Textverluste der Überlieferung bleiben sichtbar; nichts wird ergänzt, nichts geglättet.",
           "amazon": "https://www.amazon.de/dp/3676050525",
@@ -1103,8 +1103,8 @@ module.exports = [
         "title": "Die Annalen · Band II",
         "subtitle": "Klaudisch-neronische Epoche · Bücher XI–XVI",
         "modal": {
-          "metadata": "Aeternus Verlag · Rote Linie · Hardcover · erschienen",
-          "summary": "Unter Claudius und Nero wird die römische Republik endgültig zur blutigen Fassade. Der Senat verkommt zum Schauplatz von Unterwerfung, Furcht und Verrat. Tacitus kannte diese Welt als Senator aus nächster Nähe – und schreibt doch, wie er verspricht, ohne Zorn und Eifer: Geschichte als Psychologie der Macht, knapp, unbarmherzig und frei von Illusionen.",
+          "metadata": "AETERNUS Verlag · Rote Reihe · Hardcover · erschienen",
+          "summary": "Unter Claudius und Nero ist von der römischen Republik nur noch die Fassade geblieben. Der Senat verkommt zum Schauplatz von Unterwerfung, Furcht und Verrat. Tacitus kannte diese Welt als Senator aus nächster Nähe – und schreibt doch, wie er verspricht, ohne Zorn und Eifer: Geschichte als Psychologie der Macht, knapp, unbarmherzig und frei von Illusionen.",
           "sample": "Der zweite Band umfasst die erhaltenen Bücher XI–XVI, von den Intrigen der Messalina bis zum Tod des Thrasea Paetus. Textverluste bleiben sichtbar; Band II schließt mit den Registern der Personen, Orte und Sachen.",
           "amazon": "https://www.amazon.de/dp/3676050533",
           "status": "Erschienen · im Buchhandel bestellbar unter ISBN 978-3-67605-053-1"
@@ -1160,7 +1160,7 @@ module.exports.push({
       "h": "Das Buch vor dem Film",
       "p": [
         "Walt Disneys Zeichentrickfilm von 1942 hat das Bild von Bambi weltweit geprägt. Saltens Roman besitzt seinen eigenen Ton und seine eigenen Gestalten. Gobo und das Gespräch der beiden Herbstblätter gehören zu den Begegnungen, die den Lesern des Buches vorbehalten bleiben.",
-        "Unsere Ausgabe bewahrt den ungekürzten deutschen Originaltext. Zwölf neue Innenillustrationen, ein Verlagsvorwort und ein Nachwort begleiten die Lektüre."
+        "Unsere Ausgabe bewahrt den ungekürzten deutschen Originaltext. Zwölf neue Illustrationen, ein Verlagsvorwort und ein Nachwort begleiten die Lektüre."
       ]
     },
     {
@@ -1173,7 +1173,7 @@ module.exports.push({
   ],
   "worksKicker": "Ausgewählte Werke",
   "worksTitle": "Bambi ist der Anfang",
-  "worksIntro": "Bambis Kinder führt die Geschichte fort: deutscher Originaltext, sechs Bildtafeln sowie ausführliches Vor- und Nachwort. Die Ausgabe ist als eBook, Taschenbuch und Hardcover lieferbar.",
+  "worksIntro": "Bambis Kinder führt die Geschichte fort: deutscher Originaltext, sechs Bildtafeln sowie ausführliches Vor- und Nachwort. Die Ausgabe ist als E-Book, Taschenbuch und Hardcover lieferbar.",
   "gridClass": "single-row",
   "books": [
 {
@@ -1184,9 +1184,9 @@ module.exports.push({
     "img": "cover-bambis-kinder"
   },
   "modal": {
-    "metadata": "248 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 25,00 €",
-    "summary": "Das düstere Vermächtnis des großen Wald-Epos Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
-    "sample": "Deutscher Originaltext mit sechs Bildtafeln, Verlagsvorwort und Nachwort. E-Book 9,99 € (ISBN 978-3-67605-003-6) · Paperback 14,99 € (ISBN 978-3-67605-004-3) · Hardcover 25,00 € (ISBN 978-3-67605-005-0). Druckausgaben: 248 Seiten. Deutsche Endpreise.",
+    "metadata": "248 Seiten · E-Book 9,99 € · Taschenbuch 14,99 € · Hardcover 25,00 €",
+    "summary": "Bambi ist erwachsen geworden, der Wald nicht friedlicher. Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, wachsen zwischen Hunger, Gefahren und den Nachstellungen des Jägers heran. Als Gurri in die Hände des Menschen gerät und aus der Rettung Gefangenschaft wird, tritt Bambi, nun der unnahbare Fürst des Waldes, aus dem Schatten. Wer in der Wildnis überleben will, so lehrt er, darf sich niemals der Macht unterwerfen. Felix Saltens Fortsetzung von Bambi erschien 1940 in deutscher Sprache. Die Ausgabe bringt den deutschen Originaltext mit neuen Bildtafeln.",
+    "sample": "Deutscher Originaltext mit sechs Bildtafeln, Verlagsvorwort und Nachwort. E-Book ISBN 978-3-67605-003-6 · Taschenbuch ISBN 978-3-67605-004-3 · Hardcover ISBN 978-3-67605-005-0.",
     "amazon": "https://www.amazon.de/dp/3676050045"
   }
 },
@@ -1199,8 +1199,8 @@ module.exports.push({
       },
       "modal": {
         "metadata": "AETERNUS Verlag · Taschenbuch und Hardcover",
-        "summary": "Der Weg eines jungen Rehs durch die Jahreszeiten: vom Schutz der Mutter über die erste Wiese bis zu den Erfahrungen, die sein Leben verändern.",
-        "sample": "Ungekürzter deutscher Originaltext, zwölf neue Innenillustrationen, historisches Autorenporträt sowie Vor- und Nachwort.",
+        "summary": "Bambi wächst im Schutz seiner Mutter auf, lernt die Wiese, die Freunde, den ersten Winter und die Gefahr kennen, die mit dem Jäger in den Wald kommt. Am Ende muss er allein bestehen, wie der alte Fürst es ihn gelehrt hat.",
+        "sample": "Ungekürzter deutscher Originaltext, zwölf neue Illustrationen, historisches Autorenporträt sowie Vor- und Nachwort.",
         "status": "Jetzt erhältlich",
         "amazon": "https://www.amazon.de/dp/391288398X"
       }
@@ -1278,7 +1278,7 @@ module.exports.push({
   },
   "eyebrow": "Bernstein · Carlo Collodi",
   "tagline": "Pinocchio. Geschichte einer Holzpuppe.",
-  "intro": "Das unzensierte Original der Menschwerdung. Jenseits der späteren Verfilmungen: die Geschichte, wie Carlo Collodi sie schrieb.",
+  "intro": "Carlo Lorenzini wurde 1826 in Florenz geboren. Den Namen Collodi entlehnte er dem Ort, mit dem die Herkunft seiner Mutter verbunden war.",
   "metaDescription": "Carlo Collodi bei AETERNUS: Pinocchio in vollständiger deutscher Neuübersetzung, mit neuen Illustrationen und historischen Begleittexten.",
   "ogDescription": "Pinocchio in der Bernstein-Reihe des AETERNUS Verlags.",
   "bioKicker": "Autor und Werk",
@@ -1290,7 +1290,7 @@ module.exports.push({
       "p": [
         "Bevor Pinocchio durch spätere Bearbeitungen zur bloßen Kinderbuchfigur wurde, schuf Carlo Collodi 1883 eine der vielschichtigsten Parabeln der europäischen Literatur. Seine Holzpuppe ist kein angepasstes Kind, sondern ein eigensinniger Rebell, der sich zunächst jeder Ordnung, Arbeit und Einsicht verweigert.",
         "In einer Welt von Armut, Täuschung und strengen Gesetzen muss die Figur am eigenen Leib erfahren, dass Freiheit ohne Verantwortung keine Heimat findet. Vom frühen Ende der sprechenden Grille über die Bedrohung an der Großen Eiche bis hin zu den Irrwegen im Spielzeugland zeigt Collodis Original unbeschönigt die Mühen und die Würde des Erwachsenwerdens.",
-        "Eine bibliophile Ausgabe in vollständiger deutscher Neuübersetzung — mit eigens für diese Ausgabe geschaffenen Illustrationen."
+        "Eine bibliophile Ausgabe in vollständiger deutscher Neuübersetzung – mit eigens für diese Ausgabe geschaffenen Illustrationen."
       ]
     },
     {
@@ -1303,7 +1303,7 @@ module.exports.push({
   ],
   "worksKicker": "Bernstein-Reihe",
   "worksTitle": "Pinocchio",
-  "worksIntro": "Vollständige deutsche Neuübersetzung mit Frontispiz, zwölf Innenillustrationen sowie Vorwort und Nachwort des Verlags. Lieferbar als Kindle eBook für 10,99 €, Taschenbuch für 19,99 € und Hardcover für 28,99 € — jeweils inklusive deutscher MwSt.",
+  "worksIntro": "Vollständige deutsche Neuübersetzung mit Frontispiz, zwölf Illustrationen sowie Vorwort und Nachwort des Verlags. Lieferbar als Kindle E-Book für 10,99 €, Taschenbuch für 19,99 € und Hardcover für 28,99 € – jeweils inklusive deutscher MwSt.",
   "gridClass": "count-1",
   "books": [
     {
@@ -1315,7 +1315,7 @@ module.exports.push({
       },
       "modal": {
         "metadata": "Kindle 10,99 € · Taschenbuch 19,99 € · Hardcover 28,99 € · inkl. deutscher MwSt.",
-        "summary": "Das unzensierte Original der Menschwerdung Jenseits der späteren Verfilmungen. Dies ist die Geschichte, wie Carlo Collodi sie schrieb.",
+        "summary": "Aus einem Holzscheit schnitzt der arme Geppetto eine Puppe, die läuft, lügt und davonrennt, kaum dass sie Beine hat. Pinocchio verkauft seine Fibel für eine Vorstellung im Puppentheater, fällt auf Fuchs und Kater herein und lernt durch Schaden, was es heißt, ein richtiger Junge zu werden. Collodis Buch ist rauer und komischer als die Verfilmungen.",
         "sample": "Die Druckausgaben umfassen 192 Seiten. Kindle: ISBN 978-3-67605-000-5 · Taschenbuch: ISBN 978-3-67605-001-2 · Hardcover: ISBN 978-3-67605-002-9. Alle drei Ausgaben sind lieferbar.",
         "amazon": "https://www.amazon.de/dp/3676050010"
       }
@@ -1395,7 +1395,7 @@ module.exports.push({
       "modal": {
         "metadata": "Vollständige Neuübersetzung · Veröffentlichung in Vorbereitung",
         "summary": "Im Pulverdampf der Karolinas: das Protokoll eines unerbittlichen Feldzugs. Tarletons Bericht dokumentiert Gefechte, Eilmärsche und Befehle – ohne Schonung des Gegners und ohne Schonung des eigenen Oberbefehlshabers Lord Cornwallis.",
-        "sample": "E-Book ISBN 978-3-912883-72-5 · Paperback ISBN 978-3-912883-70-1 · Hardcover ISBN 978-3-912883-71-8. Die Freischaltung bei Amazon steht noch aus."
+        "sample": "E-Book ISBN 978-3-912883-72-5 · Taschenbuch ISBN 978-3-912883-70-1 · Hardcover ISBN 978-3-912883-71-8. Die Freischaltung bei Amazon steht noch aus."
       }
     }
   ]
@@ -1424,7 +1424,7 @@ module.exports.push({
   "eyebrow": "Bernstein · Johanna Spyri",
   "tagline": "Die Heimat in den Bergen, das Heimweh in der Stadt und die Kraft menschlicher Bindung.",
   "intro": "Johanna Spyri schuf mit Heidi eine der großen Erzählungen der Weltliteratur. Die AETERNUS-Ausgabe vereint beide Teile von 1880 und 1881 ungekürzt in einem Band.",
-  "metaDescription": "Johanna Spyri bei AETERNUS: Heidi als ungekürzte Gesamtausgabe beider Teile, mit Frontispiz, siebzehn neuen Bildtafeln und editorischem Apparat.",
+  "metaDescription": "Johanna Spyri bei AETERNUS: Heidi als ungekürzte Gesamtausgabe beider Teile, mit Frontispiz, siebzehn neuen Bildtafeln und Begleittexten.",
   "ogDescription": "Heidi als ungekürzte Gesamtausgabe beider Teile in der Bernstein-Reihe des AETERNUS Verlags.",
   "bioKicker": "Autorin & Werk",
   "bioTitle": "Johanna Spyri<br>1827–1901",
@@ -1453,7 +1453,7 @@ module.exports.push({
     }
   ],
   "facts": [
-    ["Reihe", "Bernsteinlinie · Säule V"],
+    ["Reihe", "Bernstein-Reihe · Säule V"],
     ["Textgrundlage", "Erstausgaben Gotha 1880 und 1881"],
     ["Ausgabe", "308 Seiten · Frontispiz und 17 Tafeln · Hardcover, Taschenbuch und E-Book"],
     ["Stand", "Jetzt erhältlich · Hardcover, Taschenbuch und E-Book"]
@@ -1471,7 +1471,7 @@ module.exports.push({
       "modal": {
         "metadata": "AETERNUS Verlag · 308 Seiten · Hardcover, Taschenbuch und E-Book",
         "summary": "Von der rauen Ankunft auf der Alm über das Frankfurter Heimweh bis zu Klaras Weg zurück ins Leben: Johanna Spyris zweibändiges Werk vollständig in einem Band.",
-        "sample": "Nach den Erstausgaben von 1880 und 1881, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn eigens geschaffenen Bildtafeln und editorischem Apparat. E-Book 9,99 € · Taschenbuch 16,99 € · Hardcover 27,99 €.",
+        "sample": "Nach den Erstausgaben von 1880 und 1881, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn eigens geschaffenen Bildtafeln und Begleittexten. E-Book 9,99 € · Taschenbuch 16,99 € · Hardcover 27,99 €.",
         "status": "Jetzt erhältlich",
         "amazon": "https://www.amazon.de/dp/3676050363"
       }
@@ -1533,9 +1533,9 @@ module.exports.push({
     }
   ],
   "facts": [
-    ["Reihe", "Bernsteinlinie · Säule V"],
+    ["Reihe", "Bernstein-Reihe · Säule V"],
     ["Textgrundlage", "<i>The Jungle Book</i> (1894) und <i>The Second Jungle Book</i> (1895)"],
-    ["Ausgabe", "376 Seiten · Frontispiz, großformatige Bildtafeln und historisches Autorenporträt"],
+    ["Ausgabe", "360 Seiten · Frontispiz, großformatige Bildtafeln und historisches Autorenporträt"],
     ["ISBN", "Paperback 978-3-67605-043-2 · Hardcover 978-3-67605-044-9"]
   ],
   "worksKicker": "Im Programm",
@@ -1545,12 +1545,12 @@ module.exports.push({
   "books": [
     {
       "cover": { "img": "cover-dschungelbuch-kipling" },
-      "meta": "Illustrierte Gesamtausgabe · 1894/1895 · 376 Seiten",
+      "meta": "Illustrierte Gesamtausgabe · 1894/1895 · 360 Seiten",
       "title": "Das Dschungelbuch",
       "subtitle": "Illustrierte Gesamtausgabe",
       "modal": {
-        "metadata": "AETERNUS Verlag · 376 Seiten · Paperback und Hardcover",
-        "summary": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat bestehen ihre je eigene Prüfung um Leben, Zugehörigkeit und Schicksal.",
+        "metadata": "AETERNUS Verlag · 360 Seiten · Paperback und Hardcover",
+        "summary": "Mowgli wächst im Wolfsrudel heran; Kotick, Rikki-Tikki-Tavi, Toomai und Purun Bhagat haben jeder eine eigene Prüfung zu bestehen, in der es um Leben, Zugehörigkeit und Schicksal geht.",
         "sample": "Vollständig neu ins Deutsche übertragen: alle fünfzehn Erzählungen, Gedichte, Lieder und Gesänge sowie Kiplings Vorrede von 1894 und die abweichenden Passagen der amerikanischen Parallelausgabe.",
         "status": "Druckdaten abgeschlossen · Bestelllinks folgen nach Freischaltung"
       }
@@ -1636,7 +1636,7 @@ module.exports.push({
       "subtitle": "Eine Legende aus Kentucky",
       "modal": {
         "metadata": "AETERNUS Verlag · 298 Seiten · E-Book, Taschenbuch und Hardcover",
-        "summary": "Wo die Zivilisation endet, herrscht das Gesetz des Urwalds. Die Gebrüder Harpe ziehen eine Spur aus Feuer und Mord durch die Ansiedlungen der Pioniere – und die Jagd durch die Wildnis am Ohio wird zum unerbittlichen Kampf um Leben und Vernichtung.",
+        "summary": "Wo die Zivilisation endet, herrscht das Gesetz des Urwalds. Die Gebrüder Harpe ziehen eine Spur aus Feuer und Mord durch die Ansiedlungen der Pioniere – und die Jagd durch die Wildnis am Ohio wird zum unerbittlichen Kampf auf Leben und Tod.",
         "sample": "Ungekürzte Neuausgabe mit Frontispiz und neun Tafeln, Verlagsvorwort, Autorenporträt, historischem Nachwort, Anhang zur Textgrundlage und Übersetzung sowie einem Glossar mit 34 Stichworten.",
         "status": "Verlagsfreigegeben · Bestelllinks folgen nach Freischaltung"
       }
@@ -1663,16 +1663,16 @@ module.exports.push({
   "schema": {
     "birthDate": "1856-11-04",
     "deathDate": "1937-06-11",
-    "description": "Texas Ranger, City Marshal von El Paso, Viehz\u00fcchter und Chronist der texanischen Frontier."
+    "description": "Texas Ranger, City Marshal von El Paso, Viehz\u00fcchter und Chronist des texanischen Grenzlands."
   },
   "eyebrow": "Gr\u00fcne Reihe \u00b7 Grenzland & Ordnungsdienst",
   "tagline": "Sechs Jahre im Sattel, aufgeschrieben vierzig Jahre sp\u00e4ter.",
   "intro": "Mit achtzehn Jahren trat Gillett in das Frontier Battalion der Texas Rangers ein. Sein Bericht von 1921 ist keine Geschichtsschreibung, sondern die Erinnerung eines Beteiligten: unmittelbar, konkret und ohne erfundene Abenteuer.",
-  "metaDescription": "James B. Gillett bei AETERNUS: Sechs Jahre bei den Texas Rangers, 1875 bis 1881 \u2014 die Erinnerungen eines Ranger des Frontier Battalion in neuer deutscher \u00dcbersetzung.",
+  "metaDescription": "James B. Gillett bei AETERNUS: Sechs Jahre bei den Texas Rangers, 1875 bis 1881. Die Erinnerungen eines Rangers des Frontier Battalion in neuer deutscher \u00dcbersetzung.",
   "ogDescription": "Texas Ranger, City Marshal, Viehz\u00fcchter: Leben und Werk von James B. Gillett.",
   "bioKicker": "Autor & Kontext",
   "bioTitle": "Sechs Jahre<br>im Frontier<br>Battalion",
-  "bioLede": "Ein Zeuge aus dem Inneren des Dienstes \u2014 ohne Ausschm\u00fcckung, ohne Dime-Novel-Firnis.",
+  "bioLede": "Ein Zeuge, der selbst im Sattel sa\u00df und nichts ausschm\u00fcckt.",
   "blocks": [
     {
       "h": "Herkunft & Dienstantritt",
@@ -1691,7 +1691,7 @@ module.exports.push({
     {
       "h": "El Paso, Ranch und Buch",
       "p": [
-        "Gillett schied am 26. Dezember 1881 auf eigenen Wunsch und im Rang eines First Sergeant aus dem Ranger-Dienst. Nach einer kurzen T\u00e4tigkeit bei der Santa Fe Railroad wurde er Assistant City Marshal von El Paso und 1882 City Marshal. Das Amt verlangte dieselbe Entschlossenheit wie die Frontier, doch unter anderen Bedingungen: in einer rasch wachsenden Eisenbahnstadt, in der Handel, Gl\u00fccksspiel, Einwanderung und Gewalt auf engem Raum zusammentrafen.",
+        "Gillett schied am 26. Dezember 1881 auf eigenen Wunsch und im Rang eines First Sergeant aus dem Ranger-Dienst. Nach einer kurzen T\u00e4tigkeit bei der Santa Fe Railroad wurde er Assistant City Marshal von El Paso und 1882 City Marshal. Das Amt verlangte dieselbe Entschlossenheit wie das Grenzland, doch unter anderen Bedingungen: in einer rasch wachsenden Eisenbahnstadt, in der Handel, Gl\u00fccksspiel, Einwanderung und Gewalt auf engem Raum zusammentrafen.",
         "1885 gab Gillett den Polizeidienst auf und kehrte zur Viehwirtschaft zur\u00fcck. In Westtexas baute er sich als Rancher eine zweite Laufbahn auf; 1923 zog er sich nach Marfa zur\u00fcck. Der sp\u00e4ter gebr\u00e4uchliche Titel Captain war eine Ehrenbezeichnung und nicht sein letzter Dienstrang bei den Rangers.",
         "1921 ver\u00f6ffentlichte Gillett <i>Six Years with the Texas Rangers, 1875 to 1881</i>. Statt einer vollst\u00e4ndigen Geschichte bot er die Erinnerungen eines Beteiligten: unmittelbar, konkret und ohne erfundene Abenteuer. Am 11. Juni 1937 starb James B. Gillett in Temple, Texas. Sein Buch blieb als eines der bedeutenden pers\u00f6nlichen Zeugnisse aus der Zeit des Frontier Battalion im Druck."
       ]
@@ -1701,7 +1701,7 @@ module.exports.push({
     ["Reihe", "Gr\u00fcne Reihe \u00b7 S\u00e4ule II"],
     ["Textgrundlage", "<i>Six Years with the Texas Rangers, 1875 to 1881</i>, Erstausgabe 1921"],
     ["Ausgabe", "285 Seiten \u00b7 Frontispiz, acht Originaltafeln, Karte, Zeittafel, Glossar und Personenverzeichnis"],
-    ["ISBN", "Taschenbuch 978-3-67605-045-6 \u00b7 Hardcover 978-3-67605-094-4"]
+    ["ISBN", "Taschenbuch 978-3-67605-045-6"]
   ],
   "worksKicker": "Im Programm",
   "worksTitle": "Sechs Jahre bei den Texas Rangers",
@@ -1716,7 +1716,7 @@ module.exports.push({
       "modal": {
         "metadata": "AETERNUS Verlag \u00b7 285 Seiten \u00b7 E-Book, Taschenbuch und Hardcover",
         "summary": "Am 1. Juni 1875 tritt der achtzehnj\u00e4hrige Gillett in Company D des Frontier Battalion ein. Vor ihm liegen Tage im Sattel, die Verfolgung von Viehdieben und M\u00f6rdern, Gefechte mit Kiowa, Comanchen und Apachen und sp\u00e4ter das Amt des City Marshal von El Paso.",
-        "sample": "Vierzig Jahre danach schrieb Gillett diese Erinnerungen nieder \u2014 in einer Sprache, die schlicht und konkret bleibt und ohne Dime-Novel-Firnis auskommt.",
+        "sample": "Vierzig Jahre danach schrieb Gillett diese Erinnerungen nieder, schlicht und anschaulich, ohne den Firnis der Groschenromane.",
         "amazon": "https://www.amazon.de/dp/3676050452"
       }
     }

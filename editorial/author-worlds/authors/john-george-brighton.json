@@ -2,7 +2,7 @@
   "schema": "AETERNUS_AUTHOR_WORLD_V1",
   "slug": "john-george-brighton",
   "name": "John George Brighton",
-  "dates": "fl. 1866–1892",
+  "dates": "fl. 1866–1892", "localDates": {"de": "tätig 1866–1892"},
   "depth": "expanded",
   "scope": {
     "de": true,
@@ -27,7 +27,7 @@
     },
     {
       "id": "EXAM",
-      "title": "The Examiner, 28 April 1866, p. 261",
+      "title": "The Examiner, 28 April 1866, p. 261", "title_de": "The Examiner, 28. April 1866, S. 261",
       "title_en": "The Examiner, April 28, 1866, p. 261",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Examiner_1866-04-28-_Iss_3039_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1866-04-28_3039%29.pdf#page=5",
       "note": "Review of the Broke memoir. Names Brighton as rector of Kentstown and describes Wallis’s contribution.",
@@ -113,16 +113,16 @@
       "intro": "John George Brighton schrieb über die britischen Marineoffiziere Philip Broke und Provo Wallis. Seine Bücher verbinden die Lebensgeschichte beider Männer mit dem Gefecht zwischen Shannon und Chesapeake.",
       "orientation": "Brightons erstes Buch sammelt Zeugnisse aus dem Umfeld Brokes. Darunter findet sich der Bericht des beteiligten Offiziers Provo Wallis, dem Brighton später ein eigenes Buch widmete.",
       "origin": [
-        "Geburts- und Todesdatum sind für den Verfasser offen. Die Ausgabe von 1866 weist ihn als Geistlichen mit medizinischem Doktorgrad und als Rektor von Kentstown aus."
+        "Brightons Geburts- und Todesdatum sind nicht bekannt. Die Ausgabe von 1866 weist ihn als Geistlichen mit medizinischem Doktorgrad und als Pfarrer von Kentstown aus."
       ],
       "career": [
         "1866 erschien seine aus Briefen und Journalen zusammengestellte Lebensbeschreibung Sir Philip Brokes. Hutchinson brachte 1892 in London Brightons Biografie des Admirals Provo Wallis heraus."
       ],
       "literature": [
-        "Die beiden Bücher führen in die Segelmarine und zu den persönlichen Aufzeichnungen, auf die ihre Geschichte angewiesen ist."
+        "Die beiden Bücher führen in die Segelmarine und zu den persönlichen Aufzeichnungen, aus denen sie schöpfen."
       ],
-      "legacy": "Ein Ereignis lässt sich durch zwei Offiziersleben verfolgen, deren Wege sich auf der Shannon kreuzten.",
-      "bridge": "Admiral of the Fleet, Sir Provo W. P. Wallis verfolgt das lange Dienstleben des Admirals.",
+      "legacy": "Dasselbe Ereignis lässt sich im Leben zweier Offiziere verfolgen, deren Wege sich auf der Shannon kreuzten.",
+      "bridge": "Admiral of the Fleet, Sir Provo W. P. Wallis verfolgt die lange Dienstzeit des Admirals.",
       "description": "John George Brighton schrieb über die britischen Marineoffiziere Philip Broke und Provo Wallis. Seine Bücher verbinden die Lebensgeschichte beider Männer mit dem Gefecht zwischen Shannon und Chesapeake.",
       "claimRefs": [
         "F01",

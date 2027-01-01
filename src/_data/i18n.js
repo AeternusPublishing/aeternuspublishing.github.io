@@ -53,19 +53,19 @@ module.exports = {
     en: "AETERNUS VERLAG is an independent editorial house for works that ask not for brief attention, but for endurance. Our programme is devoted to texts that speak from the depth of history: nature observation, wilderness, frontier experience, war, enterprise, statecraft, architecture, character formation, and civilization." 
   },
   "about.text2": { 
-    de: "AETERNUS veröffentlicht Neuübersetzungen und neu eingerichtete Ausgaben älterer Werke. Viele bedeutende Werke sind nicht deshalb verschwunden, weil sie inhaltlich überholt wären, sondern weil ihre Sprache, ihre Satzführung, ihre historischen Begriffe und ihre fremde Welt den Zugang erschweren.",
+    de: "AETERNUS verlegt ältere Werke in neuen Ausgaben. Viele bedeutende Bücher sind nicht deshalb verschwunden, weil sie überholt wären, sondern weil ihre Sprache, ihre Begriffe und ihre fremd gewordene Welt den Zugang erschweren.",
     en: "At the centre of our work stands the recovery of older texts for modern readers. Many important works have disappeared not because their substance has become obsolete, but because their language, sentence structure, historical terminology, and unfamiliar world make access difficult. This is precisely where AETERNUS begins." 
   },
   "about.text3": { 
-    de: "Jede Ausgabe wird anhand einer festgelegten Textgrundlage übersetzt, sprachlich bearbeitet und in mehreren Prüfschritten mit dem Ausgangstext abgeglichen. Lange Satzgefüge werden gegliedert, unklare Bezüge aufgelöst und überholte Wendungen verständlich übertragen. Verschachtelte Perioden werden, soweit nötig, in klarere Satzfolgen gegliedert, und historische sowie fremdsprachige Begriffe knapp erläutert. Aussage, Perspektive und historischer Ton des Originals bleiben erhalten.",
+    de: "Fremdsprachige Werke übersetzen wir neu. Ältere deutsche Texte modernisieren wir behutsam, wo ihre Sprache heutigen Lesern im Weg steht. Und wo ein Text keiner Hilfe bedarf, drucken wir ihn so, wie der Autor ihn geschrieben hat.",
     en: "We work with highly qualified translators, editors, and language specialists who are trained in historical texts, syntactic modernization, terminological precision, and careful restoration of readability. Older sentence structures are not mechanically simplified, but thoughtfully reshaped. Dense periods are opened, unclear references are ordered, outdated expressions are clarified, and culturally specific terms are explained organically. The intellectual character of the original remains decisive." 
   },
   "about.text4": { 
-    de: "Wir veröffentlichen daher keine bloßen Nachdrucke und keine hastigen Rohübersetzungen. Jede Ausgabe wird textkritisch geprüft, neu gesetzt und sprachlich so bearbeitet, dass sie ohne vermeidbare Verständnishürden gelesen werden kann, ohne dass der Kern des Werkes modernisiert, geglättet oder entstellt wird. Notwendige Erläuterungen erscheinen als kurze Anmerkungen, Zusätze oder Glossareinträge. Wo das Original hart, fremd oder altertümlich ist, bleibt seine Eigenart erhalten.",
+    de: "Jeder Text wird mit seiner Vorlage verglichen und neu gesetzt. Notwendige Erläuterungen stehen im Glossar, in den Anmerkungen oder in den Begleittexten. Wo das Original hart, fremd oder altertümlich ist, bleibt seine Eigenart erhalten.",
     en: "We therefore do not publish mere reprints or hurried raw translations. Each edition is examined, prepared, and guided in language so that modern readers can enter the work without having its core modernized, softened, or distorted. Where explanation is necessary, it is given with restraint. Where the original is severe, unfamiliar, or archaic, its character is preserved." 
   },
   "about.text5": { 
-    de: "Das Programm richtet sich auf Werke, die historisch oder literarisch weiterhin bedeutsam sind, im deutschen Buchhandel jedoch fehlen, nur in veralteten Übersetzungen vorliegen oder bislang schwer zugänglich waren.",
+    de: "Unser Programm gilt Werken, die historisch oder literarisch bedeutsam geblieben sind, im deutschen Buchhandel aber fehlen, nur in veralteten Übersetzungen vorliegen oder schwer zugänglich waren. Daneben stehen Klassiker, die eine sorgfältige neue Ausgabe verdienen.",
     en: "Our aim is not literary fashion. Our aim is transmission: books that can be read again because they contain more than entertainment, namely experience, perception, discipline, and a form of truth that outlives the moment." 
   },
   "about.signature": {
@@ -117,27 +117,27 @@ module.exports = {
     en: "A manifesto on the shape of a text."
   },
   "edition.p1": {
-    de: "Eine Übersetzung ist bei AETERNUS kein nachgelagerter Arbeitsschritt, sondern das Herzstück der Edition. Wer historische Literatur, militärische Tagebücher, Reiseberichte oder frühe Dokumente der Wirtschafts- und Naturgeschichte neu vorlegt, steht vor einer doppelten Verantwortung: Ein Text muss für heutige Leser unmittelbar verständlich werden — ohne seine historische Gravität, seine Härte und seinen charakteristischen Ton einzubüßen.",
+    de: "Wir übersetzen historische Literatur so, dass sie sich im Deutschen natürlich und lebendig liest, ohne ihre Herkunft zu verleugnen. Maßgeblich bleiben der Gedanke, der Ton und die unverwechselbare Stimme des Autors. Ein Buch aus dem neunzehnten Jahrhundert darf nach seiner Zeit klingen. Nach Übersetzung klingen soll es nicht.",
     en: "At AETERNUS, translation is not a downstream production step. It is the heart of the edition. Anyone who republishes historical literature, military diaries, travel accounts or early documents of economic and natural history carries a double responsibility: the text must become immediately intelligible to today's readers — without surrendering its historical gravity, its hardness and its characteristic tone."
   },
   "edition.p2": {
-    de: "Dafür genügt keine wörtliche Übertragung, die in unlesbarem Museumsstaub erstarrt. Ebenso fern liegt uns eine flache Modernisierung, die alles Fremde glattbügelt. AETERNUS verbindet kompromisslose Sinntreue mit präziser architektonischer Erneuerung.",
+    de: "Fremdsprachige Werke übersetzen wir neu und ungekürzt. Bei jeder neuen Übersetzung prüfen wir zweierlei, und zwar getrennt vom Übersetzen selbst: ob der deutsche Satz den Sinn des Originals trifft und ob er auch ohne das Original besteht. Was hart, fremd oder unbequem ist, bleibt stehen.",
     en: "A literal transfer that sets hard in museum dust will not do. Just as remote from us is a flat modernization that irons out everything unfamiliar. AETERNUS joins uncompromising fidelity of meaning to a precise renewal of architecture."
   },
   "edition.p3": {
-    de: "In jeder Ausgabe prüfen wir nicht nur Wortwahl und Nomenklatur, sondern Satzbau, historische Bezüge und die Rhythmik des Fließtexts. Schachtelperioden und ineinander verschachtelte Nebensatzketten des 18. und 19. Jahrhunderts werden dort aufgemacht, wo sie den Lesefluss hemmen — doch immer unter der Doktrin absoluter Bedeutungstreue. Umbauen heißt entwirren, niemals kürzen.",
+    de: "Ältere deutsche Texte modernisieren wir nur, wo Schreibung und Satzbau heutigen Lesern im Weg stehen. So erscheint Grimmelshausens „Simplicissimus“ von 1669 in einer behutsam modernisierten Lesefassung. Handlung, Bilder und Ton bleiben die des Autors.",
     en: "In every edition we examine not only diction and nomenclature, but sentence architecture, historical reference and the rhythm of running text. The nested periods and interlocking subordinate chains of the eighteenth and nineteenth centuries are opened up wherever they impede the flow of reading — always under the doctrine of absolute fidelity of meaning. To rebuild means to disentangle, never to cut."
   },
   "edition.p4": {
-    de: "Historische Begriffe, militärische Ränge, geografische Bezeichnungen und kulturelle Fachausdrücke werden nicht durch moderne Konsumvokabeln ersetzt, sondern im Text verankert, geschützt und, wo nötig, organisch im Satzbild oder im Editionsapparat aufgeschlüsselt.",
+    de: "Andere Werke brauchen keine solche Hilfe. Felix Saltens „Bambi“ oder Ernst Theodor Amadeus Hoffmanns „Nussknacker und Mausekönig“ drucken wir ungekürzt im deutschen Originaltext. Welche Bearbeitung ein Text erfahren hat, erläutern wir in der jeweiligen Ausgabe.",
     en: "Historical terms, military ranks, geographical designations and cultural idioms are not replaced by modern consumer vocabulary. They are anchored in the text, protected, and where necessary unlocked — organically within the sentence or through the editorial apparatus."
   },
   "edition.p5": {
-    de: "Die leitende Doktrin jeder unserer Ausgaben lautet: Welcher Eingriff ist zwingend nötig, um den Text heute flüssig lesbar zu machen — und welches historische Detail muss zwingend unangetastet bleiben, um seine Seele zu wahren?",
+    de: "Wo alte Drucke beschädigt, schwer lesbar oder fehlerhaft sind, prüfen wir den Text anhand der überlieferten Quellen. Historische Begriffe und Zusammenhänge erläutern wir dort, wo sie dem Leser den Zugang zum Werk erleichtern: im Glossar, in den Anmerkungen, in Vor- und Nachwort.",
     en: "The guiding doctrine of every edition we make is this: which intervention is strictly necessary to make the text read fluently today — and which historical detail must remain strictly untouched in order to preserve its soul?"
   },
   "edition.p6": {
-    de: "AETERNUS überträgt nicht in billige Umgangssprache. AETERNUS schafft Ausgaben von dauerhaftem Wert, die ohne wissenschaftliche Vorkenntnisse packend zu lesen sind und vor jedem quellkritischen Blick bestehen.",
+    de: "Sorgfältige Übersetzung, unabhängige Prüfung, restaurierte oder neu geschaffene Illustrationen und ein hochwertiger Buchsatz dienen einem gemeinsamen Ziel: dem bestmöglichen Leseerlebnis bei größtmöglicher Treue zum Original.",
     en: "AETERNUS does not translate into cheap colloquial speech. AETERNUS makes editions of lasting value — gripping to read without scholarly preparation, and able to withstand any source-critical eye."
   },
 
@@ -155,11 +155,11 @@ module.exports = {
     en: "Ernest Thompson Seton · Volume I of the Seton Edition "
   },
   "hunted.text1": {
-    de: "In „Wilde Tiere, die ich kannte“ erzählt Ernest Thompson Seton acht Tierleben aus der nordamerikanischen Wildnis — vom Wolfskönig Lobo bis zur Krähe Silverspot. Seine Tiere sind keine austauschbaren Typen, sondern unverwechselbare Gestalten mit Erfahrung, Strategie und Bindung.",
+    de: "In „Wilde Tiere, die ich kannte“ erzählt Ernest Thompson Seton acht Tierleben aus der nordamerikanischen Wildnis – vom Wolfskönig Lobo bis zur Krähe Silverspot. Seine Tiere sind keine austauschbaren Typen, sondern unverwechselbare Gestalten mit Erfahrung, Strategie und Bindung.",
     en: "In “Wild Animals I Have Known,” Ernest Thompson Seton tells eight animal lives from the North American wild — from Lobo the wolf king to Silverspot the crow. His animals are not interchangeable types, but distinct individuals shaped by experience, strategy, and attachment."
   },
   "hunted.text2": {
-    de: "Die neu eingerichtete AETERNUS-Ausgabe verbindet den vollständigen deutschen Text mit neun eigens für diese Ausgabe geschaffenen Bildtafeln. Die Printausgaben umfassen 229 Seiten; eBook, Taschenbuch und Hardcover bilden nun einen harmonisierten Editionsstand.",
+    de: "Die neu eingerichtete AETERNUS-Ausgabe verbindet den vollständigen deutschen Text mit neun eigens für diese Ausgabe geschaffenen Bildtafeln. Die Printausgaben umfassen 232 Seiten; E-Book, Taschenbuch und Hardcover bilden nun einen harmonisierten Editionsstand.",
     en: "The newly prepared AETERNUS edition combines the complete German text with nine plates created specifically for this edition. The print editions comprise 229 pages; eBook, paperback, and hardcover now share one harmonized editorial state."
   },
   
@@ -210,7 +210,7 @@ module.exports = {
     en: "A catalogue in formation."
   },
   "catalogue.intro1": {
-    de: "Der Katalog von AETERNUS VERLAG wächst aus wenigen sorgfältig gewählten Linien. Am Anfang steht Ernest Thompson Seton: ein Autor, dessen Werk Naturbeobachtung, Erzählkunst und moralische Schärfe verbindet. Weitere Reihen folgen aus den Bereichen Grenzliteratur, Strategie, Geschichte, Unternehmertum und Zivilisation.",
+    de: "Der Katalog von AETERNUS VERLAG wächst aus wenigen, sorgfältig gewählten Reihen. Am Anfang steht Ernest Thompson Seton: ein Autor, dessen Werk Naturbeobachtung, Erzählkunst und moralische Schärfe verbindet. Hinzu kommen Werke aus Grenzliteratur, Strategie, Geschichte, Unternehmertum und Zivilisation.",
     en: "The catalogue of AETERNUS VERLAG grows from a small number of carefully chosen lines. It begins with Ernest Thompson Seton: an author whose work unites natural observation, narrative power, and moral clarity. Further series will follow in the fields of frontier literature, strategy, history, enterprise, and civilization."
   },
   "catalogue.intro2": {
@@ -245,7 +245,7 @@ module.exports = {
       title: { de: "Leben der Gejagten", en: "Lives of the Hunted" },
       cover: "cover-leben-der-gejagten-r3",
       desc: {
-        de: "Acht Tierleben zwischen Verfolgung, Anpassung und Überlebenskunst — beobachtet mit Setons naturkundlicher Genauigkeit und erzählerischer Spannung.",
+        de: "Acht Tierleben zwischen Verfolgung, Anpassung und Überlebenskunst – beobachtet mit Setons naturkundlicher Genauigkeit und erzählerischer Spannung.",
         en: "Eight animal lives shaped by pursuit, adaptation, and survival — observed with Seton's naturalistic precision and narrative force."
       }
     },
@@ -290,7 +290,7 @@ module.exports = {
   "series.authorCount": { de: "Autor", en: "Author" },
   "series.authorCountPlural": { de: "Autoren", en: "Authors" },
   "series.noAuthorsYet": {
-    de: "Noch keine Autoren zugeordnet — diese Reihe eröffnet demnächst.",
+    de: "Noch keine Autoren zugeordnet – diese Reihe eröffnet demnächst.",
     en: "No authors assigned yet — this series opens soon."
   },
 
@@ -352,7 +352,7 @@ module.exports = {
           slug: "robert-montgomery-bird",
           landingUrl: { de: "/autoren/robert-montgomery-bird/", en: "/en/authors/robert-montgomery-bird/" },
           bio: {
-            de: "Robert Montgomery Bird verbindet historischen Grenzroman, psychologische Spannung und die Konflikte der frühen Vereinigten Staaten. Seine wiederentdeckten Werke erscheinen in der Reihe Anthrazit.",
+            de: "Robert Montgomery Bird verbindet historischen Grenzlandroman, psychologische Spannung und die Konflikte der frühen Vereinigten Staaten. Seine wiederentdeckten Werke erscheinen in der Reihe Anthrazit.",
             en: "Robert Montgomery Bird combines historical frontier fiction, psychological tension, and the conflicts of the early United States. His rediscovered works appear in the Anthracite series."
           },
           books: [
@@ -388,12 +388,12 @@ module.exports = {
               isbn: "978-3-912883-91-6",
               isbns: { hardcover: "978-3-912883-91-6" },
               asin: { hardcover: "3912883912" },
-              pages: 448,
+              pages: 466,
               amazonUrl: "https://www.amazon.de/dp/3912883912",
               originalTitle: "The Winning of the West, Vol. I, 1889",
               title: { de: "Die Eroberung des Westens · Band I", en: "The Winning of the West · Vol. I (German)" },
               desc: {
-                de: "Band I von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band I von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume I of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             },
@@ -403,12 +403,12 @@ module.exports = {
               isbn: "978-3-912883-92-3",
               isbns: { hardcover: "978-3-912883-92-3" },
               asin: { hardcover: "3912883920" },
-              pages: 502,
+              pages: 514,
               amazonUrl: "https://www.amazon.de/dp/3912883920",
               originalTitle: "The Winning of the West, Vol. II, 1889",
               title: { de: "Die Eroberung des Westens · Band II", en: "The Winning of the West · Vol. II (German)" },
               desc: {
-                de: "Band II von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band II von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume II of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             },
@@ -418,12 +418,12 @@ module.exports = {
               isbn: "978-3-912883-93-0",
               isbns: { hardcover: "978-3-912883-93-0" },
               asin: { hardcover: "3912883939" },
-              pages: 392,
+              pages: 404,
               amazonUrl: "https://www.amazon.de/dp/3912883939",
               originalTitle: "The Winning of the West, Vol. III, 1894",
               title: { de: "Die Eroberung des Westens · Band III", en: "The Winning of the West · Vol. III (German)" },
               desc: {
-                de: "Band III von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band III von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume III of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             },
@@ -433,12 +433,12 @@ module.exports = {
               isbn: "978-3-912883-94-7",
               isbns: { hardcover: "978-3-912883-94-7" },
               asin: { hardcover: "3912883947" },
-              pages: 430,
+              pages: 436,
               amazonUrl: "https://www.amazon.de/dp/3912883947",
               originalTitle: "The Winning of the West, Vol. IV, 1896",
               title: { de: "Die Eroberung des Westens · Band IV", en: "The Winning of the West · Vol. IV (German)" },
               desc: {
-                de: "Band IV von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, erstmals vollständig auf Deutsch. Hardcover.",
+                de: "Band IV von Theodore Roosevelts Geschichtswerk über die Grenzwelt jenseits der Alleghenies, vollständig auf Deutsch. Hardcover.",
                 en: "Volume IV of Theodore Roosevelt's history of the frontier beyond the Alleghenies, complete in German for the first time. Hardcover."
               }
             }
@@ -471,7 +471,7 @@ module.exports = {
               originalTitle: "The California and Oregon Trail, New York 1849",
               title: { de: "Der Oregon Trail", en: "Der Oregon Trail (German edition)" },
               desc: {
-                de: "Neue deutsche Übersetzung nach der Erstausgabe von 1849, mit vollständigem Mottobestand, 13 eigens geschaffenen Tafeln, Autorenporträt und editorischem Apparat.",
+                de: "Neue deutsche Übersetzung nach der Erstausgabe von 1849, mit allen Kapitelmottos, 13 eigens geschaffenen Tafeln, Autorenporträt und Begleittexten.",
                 en: "A new German translation based on the 1849 first edition, with the complete set of chapter epigraphs, 13 newly created plates, an author portrait, and editorial apparatus."
               }
             }
@@ -617,7 +617,7 @@ module.exports = {
                   "de": "Auslieferung in Vorbereitung",
                   "en": "Forthcoming German edition"
                 },
-                "pages": 376,
+                "pages": 360,
                 "isbn": "978-3-67605-027-2",
                 "isbns": {
                   "paperback": "978-3-67605-027-2",
@@ -632,7 +632,7 @@ module.exports = {
           slug: "lady-florentia-sale",
           landingUrl: { de: "/autoren/lady-florentia-sale/", en: "/en/authors/lady-florentia-sale/" },
           bio: {
-            de: "Lady Florentia Sale schrieb mitten im Zusammenbruch des britischen Feldzugs in Afghanistan weiter — Tag für Tag, ohne zu wissen, wie er ausgeht. Ihr Tagebuch eröffnet die Reihe Grün.",
+            de: "Lady Florentia Sale schrieb mitten im Zusammenbruch des britischen Feldzugs in Afghanistan weiter – Tag für Tag, ohne zu wissen, wie er ausgeht. Ihr Tagebuch eröffnet die Reihe Grün.",
             en: "Lady Florentia Sale kept writing through the collapse of the British campaign in Afghanistan — day by day, without knowing how it would end. Her journal opens the Green series."
           },
           books: [
@@ -657,7 +657,7 @@ module.exports = {
           slug: "robert-baden-powell",
           landingUrl: { de: "/autoren/robert-baden-powell/", en: "/en/authors/robert-baden-powell/" },
           bio: {
-            de: "Robert Baden-Powell schrieb als Offizier ueber Feldzuege und Kundschafterarbeit — und schuf 1908 mit Scouting for Boys das Handbuch einer Weltbewegung. Beide deutschen Ausgaben erscheinen in der GRUENEN REIHE.",
+            de: "Robert Baden-Powell schrieb als Offizier ueber Feldzuege und Kundschafterarbeit – und schuf 1908 mit Scouting for Boys das Handbuch einer Weltbewegung. Beide deutschen Ausgaben erscheinen in der GRUENEN REIHE.",
             en: "Robert Baden-Powell wrote as an officer about campaigns and scouting — and in 1908 created the handbook of a worldwide movement. Both German editions appear in the Green series."
           },
           books: [
@@ -679,7 +679,7 @@ module.exports = {
               cover: "cover-scouting-for-boys",
               title: { de: "Scouting for Boys (Übersetzt)", en: "Scouting for Boys (Translated)" },
               desc: {
-                de: "Das Original-Handbuch der Pfadfinderbewegung in vollständiger deutscher Übersetzung, mit den Zeichnungen der Erstausgabe und neuem editorischem Apparat.",
+                de: "Das Original-Handbuch der Pfadfinderbewegung in vollständiger deutscher Übersetzung, mit den Zeichnungen der Erstausgabe und neuen Begleittexten.",
                 en: "The original handbook of the Scout movement in a complete German translation, with the first edition drawings and new editorial material."
               },
               isbn: "978-3-67605-007-4",
@@ -712,7 +712,7 @@ module.exports = {
               },
               "originalTitle": "Das Volk in Waffen, Berlin 1883",
               "desc": {
-                "de": "Goltz’ Buch über Heerwesen und Kriegführung nach der Berliner Erstausgabe von 1883, mit Nachwort, geostrategischem Essay, biographischem Apparat, Glossar und Personenverzeichnis. In Vorbereitung.",
+                "de": "Goltz’ Buch über Heerwesen und Kriegführung nach der Berliner Erstausgabe von 1883, mit Nachwort, geostrategischem Essay, biografischem Anhang, Glossar und Personenverzeichnis. In Vorbereitung.",
                 "en": "Goltz’s book on armies and the conduct of war, after the Berlin first edition of 1883. German edition in preparation."
               },
               "status": {
@@ -733,7 +733,7 @@ module.exports = {
           slug: "banastre-tarleton",
           landingUrl: { de: "/autoren/banastre-tarleton/", en: "/autoren/banastre-tarleton/" },
           bio: {
-            de: "Banastre Tarleton führte die British Legion durch die Karolinas und Virginia. Sein 1787 veröffentlichter Bericht über den südlichen Feldzug erscheint bei AETERNUS erstmals vollständig auf Deutsch.",
+            de: "Banastre Tarleton führte die British Legion durch die Karolinas und Virginia. Sein 1787 veröffentlichter Bericht über den südlichen Feldzug erscheint bei AETERNUS vollständig auf Deutsch.",
             en: "Banastre Tarleton led the British Legion through the Carolinas and Virginia. His 1787 account of the southern campaign is being published by AETERNUS in a complete German translation."
           },
           books: [
@@ -843,7 +843,7 @@ module.exports = {
       colorRgb: "28, 61, 90",
       label: { de: "Wirtschaft, Industrie und Titanen", en: "Economy, Industry, and Titans" },
       desc: {
-        de: "Aufstieg und Wirken der großen Industriellen und Unternehmer — Kapitalbildung, Wettbewerb und die Formung der modernen Wirtschaft.",
+        de: "Aufstieg und Wirken der großen Industriellen und Unternehmer – Kapitalbildung, Wettbewerb und die Formung der modernen Wirtschaft.",
         en: "The rise and work of the great industrialists and entrepreneurs—capital formation, competition, and the shaping of the modern economy."
       },
       mood: {
@@ -875,7 +875,7 @@ module.exports = {
           slug: "henry-ford",
           landingUrl: { de: "/autoren/henry-ford/", en: "/en/authors/henry-ford/" },
           bio: {
-            de: "Henry Ford beschrieb in eigenen Büchern, wie Arbeit, Maschine und Lohn ineinandergreifen sollten — knapp, unbeirrbar und in einer Sprache, die keine Umschweife kennt. Seine industrielle Selbstdarstellung eröffnet die Reihe Blau.",
+            de: "Henry Ford beschrieb in eigenen Büchern, wie Arbeit, Maschine und Lohn ineinandergreifen sollten – knapp, unbeirrbar und in einer Sprache, die keine Umschweife kennt. Seine industrielle Selbstdarstellung eröffnet die Reihe Blau.",
             en: "In his own books Henry Ford set out how work, machine, and wage should interlock — terse, unwavering, and in a language that wastes no words. His industrial self-portrait opens the Blue series."
           },
           books: [
@@ -892,7 +892,7 @@ module.exports = {
               originalTitle: "My Life and Work, 1922",
               title: { de: "Mein Leben und Werk", en: "Mein Leben und Werk (German edition)" },
               desc: {
-                de: "Henry Fords Autobiographie nach dem Wortlaut der Erstausgabe von 1922 — der Weg von der Werkstatt zum Weltkonzern.",
+                de: "Henry Fords Autobiographie nach dem Wortlaut der Erstausgabe von 1922 – der Weg von der Werkstatt zum Weltkonzern.",
                 en: "Henry Ford's autobiography following the wording of the 1922 first edition — the road from workshop to global enterprise."
               }
             }
@@ -919,7 +919,8 @@ module.exports = {
                 paperback: "978-3-67605-109-5",
                 hardcover: "978-3-67605-110-1"
               },
-              pricesEur: { ebook: "10,99", paperback: "19,99", hardcover: "27,99" },
+              pricesEur: { paperback: "19,99" },
+              announced: ["ebook", "hardcover"],
               pages: 408,
               originalTitle: "Lebenserinnerungen, 1892",
               title: { de: "Lebenserinnerungen", en: "Lebenserinnerungen (German edition)" },
@@ -986,14 +987,14 @@ module.exports = {
                 paperback: "978-3-912883-20-6",
                 hardcover: "978-3-912883-00-8"
               },
-              pages: 229,
+              pages: 232,
               pricesEur: { ebook: "9,99", paperback: "14,99", hardcover: "26,99" },
               asin: { ebook: "B0HDTYK2Y6", paperback: "3912883203", hardcover: "3912883009" },
               amazonUrl: "https://www.amazon.de/dp/3912883009",
               originalTitle: "Wild Animals I Have Known, 1898",
               title: { de: "Wilde Tiere, die ich kannte", en: "Wild Animals I Have Known" },
               desc: {
-                de: "Acht Tiergeschichten aus der nordamerikanischen Wildnis — vom Wolfskönig Lobo bis zur Krähe Silverspot. Neu übersetzt und eingerichtet.",
+                de: "Acht Tiergeschichten aus der nordamerikanischen Wildnis – vom Wolfskönig Lobo bis zur Krähe Silverspot. Neu übersetzt.",
                 en: "Eight animal stories from the North American wilderness — from the wolf king Lobo to the crow Silverspot. Newly translated and edited."
               }
             },
@@ -1007,7 +1008,7 @@ module.exports = {
               originalTitle: "The Biography of a Grizzly, 1900",
               title: { de: "Wahb. Lebensgeschichte eines Grizzlybären", en: "Wahb. The Biography of a Grizzly" },
               desc: {
-                de: "Die Lebensgeschichte eines Grizzlybären von der Jugend bis zum Alter — ungeschönt und ohne Vermenschlichung erzählt.",
+                de: "Die Lebensgeschichte eines Grizzlybären von der Jugend bis ins Alter, ungeschönt erzählt.",
                 en: "The life story of a grizzly bear from youth to old age — told plainly, without anthropomorphizing."
               }
             },
@@ -1027,7 +1028,7 @@ module.exports = {
               originalTitle: "Lives of the Hunted, 1901",
               title: { de: "Leben der Gejagten", en: "Lives of the Hunted" },
               desc: {
-                de: "Acht Tierleben zwischen Verfolgung, Anpassung und Überlebenskunst — beobachtet mit Setons naturkundlicher Genauigkeit und erzählerischer Spannung.",
+                de: "Acht Tierleben zwischen Verfolgung, Anpassung und Überlebenskunst – beobachtet mit Setons naturkundlicher Genauigkeit und erzählerischer Spannung.",
                 en: "Eight animal lives shaped by pursuit, adaptation, and survival — observed with Seton's naturalistic precision and narrative force."
               }
             },
@@ -1047,7 +1048,7 @@ module.exports = {
               originalTitle: "Animal Heroes, 1905",
               title: { de: "Tierhelden. Portraits aus der Wildnis", en: "Animal Heroes" },
               desc: {
-                de: "Acht Lebensbilder aus Setons Spätwerk — von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt und eingerichtet.",
+                de: "Acht Lebensbilder, von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt.",
                 en: "Eight animal portraits from Seton's later work — from the slum cat to the Winnipeg wolf. Newly translated and edited."
               }
             },
@@ -1067,7 +1068,7 @@ module.exports = {
               originalTitle: "Two Little Savages, 1903",
               title: { de: "Zwei kleine Wilde", en: "Two Little Savages" },
               desc: {
-                de: "Setons großer Jugend- und Entwicklungsroman über Waldkunst, Aufmerksamkeit und Freundschaft — neu übersetzt, illustriert und historisch eingeordnet.",
+                de: "Setons großer Jugend- und Entwicklungsroman über Waldkunst, Aufmerksamkeit und Freundschaft – neu übersetzt, illustriert und historisch eingeordnet.",
                 en: "Seton's great coming-of-age novel about woodcraft, close attention, and friendship — newly translated, illustrated, and historically contextualized."
               }
             },
@@ -1087,7 +1088,7 @@ module.exports = {
               originalTitle: "Rolf in the Woods, 1911",
               title: { de: "Rolf in der Wildnis", en: "Rolf in the Woods" },
               desc: {
-                de: "Ein epischer Wildnisroman über Freundschaft, Spurenlesen und Selbstständigkeit — neu übersetzt, illustriert und historisch eingeordnet.",
+                de: "Setons Roman von 1911 über einen Waisenjungen und den Indianer Quonab, der ihn das Leben im Wald lehrt. Neu übersetzt, illustriert und historisch eingeordnet.",
                 en: "An epic wilderness novel about friendship, tracking, and self-reliance — newly translated, illustrated, and historically contextualized."
               }
             },
@@ -1107,7 +1108,7 @@ module.exports = {
               originalTitle: "The Arctic Prairies, 1911",
               title: { de: "Die arktischen Prärien", en: "The Arctic Prairies" },
               desc: {
-                de: "Setons große Kanureise durch den kanadischen Norden auf der Suche nach dem Karibu — Expeditionsbericht, Naturbeobachtung und Abenteuer in einem Band.",
+                de: "Setons große Kanureise durch den kanadischen Norden auf der Suche nach dem Karibu – Expeditionsbericht, Naturbeobachtung und Abenteuer in einem Band.",
                 en: "Seton's great canoe journey through northern Canada in search of the caribou — expedition narrative, natural history, and adventure in one volume."
               }
             },
@@ -1120,7 +1121,7 @@ module.exports = {
                 paperback: "978-3-912883-36-7",
                 hardcover: "978-3-912883-37-4"
               },
-              pages: 121,
+              pages: 122,
               pricesEur: { ebook: "9,99", paperback: "14,99", hardcover: "24,99" },
               asin: { ebook: "B0HGFK9NXM", paperback: "391288336X", hardcover: "3912883378" },
               amazonUrl: "https://www.amazon.de/dp/3912883378",
@@ -1150,7 +1151,7 @@ module.exports = {
                 en: "The Book of Woodcraft and Indian Lore · German Edition, Volume I"
               },
               desc: {
-                de: "Die Weisheit des Stammes: Setons Naturphilosophie, Stammesordnung und Charakterbildung in deutscher Erstübersetzung.",
+                de: "Die Weisheit des Stammes: Setons Naturphilosophie, Stammesordnung und Gedanken zur Charakterbildung, neu ins Deutsche übersetzt.",
                 en: "The Wisdom of the Tribe in the first German translation."
               }
             },
@@ -1173,7 +1174,7 @@ module.exports = {
                 en: "The Book of Woodcraft and Indian Lore · German Edition, Volume II"
               },
               desc: {
-                de: "Das Handwerk des Waldläufers: Feuer, Fährtenlesen, Naturkunde, Zufluchten und Kanubau.",
+                de: "Das Handwerk des Waldläufers: Feuer, Fährtenlesen, Naturkunde, Unterstände und Kanubau.",
                 en: "The Woodcrafter's Practice: fire, tracking, natural history, shelters, and canoe building."
               }
             }
@@ -1185,11 +1186,11 @@ module.exports = {
           // als Taschenbuch und Hardcover bei Amazon lieferbar (ISBN -54-1 / -55-8).
           // landingUrl fuehrt bewusst nur Deutsch: die englische Autorenseite existiert
           // noch nicht, und ein Link auf eine 404 waere schaedlicher als keiner.
-          name: "H. Rider Haggard",
+          name: "Henry Rider Haggard",
           slug: "henry-rider-haggard",
           landingUrl: { de: "/autoren/henry-rider-haggard/", en: "/autoren/henry-rider-haggard/" },
           bio: {
-            de: "H. Rider Haggard schrieb 1885 auf eine Wette hin einen Roman — und erfand damit das Genre der verlorenen Welt. König Salomos Schatzkammer erscheint in der Reihe Bernstein.",
+            de: "Henry Rider Haggard schrieb 1885 auf eine Wette hin den Roman, der als Ursprung der Erzählungen von verlorenen Welten gilt. König Salomos Schatzkammer erscheint in der Reihe Bernstein.",
             en: "In 1885 H. Rider Haggard wrote a novel on a wager — and invented the lost-world genre. King Solomon’s Mines appears in the Amber series."
           },
           books: [
@@ -1199,10 +1200,10 @@ module.exports = {
               isbns: { ebook: null, paperback: "978-3-912883-54-1", hardcover: "978-3-912883-55-8" },
               asin: { ebook: "B0HHYSSKRW", paperback: "3912883548", hardcover: "3912883556" },
               amazonUrl: "https://www.amazon.de/dp/3912883548",
-              originalTitle: "King Solomon's Mines, 1885",
+              originalTitle: "King Solomon’s Mines, 1885",
               title: { de: "König Salomos Schatzkammer", en: "King Solomon's Mines" },
               desc: {
-                de: "Eine Schatzkarte, ein verschollener Adliger und ein vergessenes Königreich hinter der Wüste: Haggards Roman von 1885 erfand das Genre der verlorenen Welt.",
+                de: "Eine Schatzkarte, ein verschollener Adliger und ein vergessenes Königreich hinter der Wüste: Haggards Roman von 1885 gilt als Ursprung der Erzählungen von verlorenen Welten.",
                 en: "A treasure map, a vanished nobleman, and a forgotten kingdom beyond the desert: Haggard's 1885 novel invented the lost-world genre."
               }
             }
@@ -1226,14 +1227,14 @@ module.exports = {
                 ebook: "978-3-912883-58-9",
                 paperback: "978-3-912883-57-2"
               },
-              pages: 177,
+              pages: 175,
               pricesEur: { ebook: "9,99", paperback: "14,99" },
               asin: { ebook: "B0HHTG8QRH", paperback: "3912883572" },
               amazonUrl: "https://www.amazon.de/dp/3912883572",
               originalTitle: "Woodcraft, New York 1884",
               title: { de: "Waldhandwerk", en: "Waldhandwerk" },
               desc: {
-                de: "Nessmuks Klassiker von 1884: mit sechsundzwanzig Pfund Gepäck wochenlang durch die Wildnis — Ausrüstung, Shanty-Zelt, Lagerfeuer, Lagerküche und Zedernkanu, Anleitung und Erzählung in einem.",
+                de: "Nessmuks Klassiker von 1884: mit sechsundzwanzig Pfund Gepäck wochenlang durch die Wildnis – Ausrüstung, Shanty-Zelt, Lagerfeuer, Lagerküche und Zedernkanu, Anleitung und Erzählung in einem.",
                 en: "The German edition of Nessmuk's 1884 classic Woodcraft: weeks in the wilderness with twenty-six pounds of kit — outfit, shanty tent, campfire, camp cookery, and cedar canoe, instruction and narrative in one."
               }
             }
@@ -1264,7 +1265,7 @@ module.exports = {
               originalTitle: "Heidis Lehr- und Wanderjahre, 1880 · Heidi kann brauchen, was es gelernt hat, 1881",
               title: { de: "Heidi", en: "Heidi" },
               desc: {
-                de: "Beide Originalbände ungekürzt in einer Gesamtausgabe, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn neuen Bildtafeln und editorischem Apparat.",
+                de: "Beide Originalbände ungekürzt in einer Gesamtausgabe, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn neuen Bildtafeln und Begleittexten.",
                 en: "Both original volumes complete in one edition, with gently modernised spelling, a frontispiece, seventeen new full-page plates, and editorial apparatus."
               },
               status: { de: "Jetzt erhältlich", en: "Available now" }
@@ -1291,7 +1292,7 @@ module.exports = {
               },
               "originalTitle": "Die Biene Maja und ihre Abenteuer, Berlin 1912",
               "desc": {
-                "de": "Ungekürzter Text nach dem Druck von 1919, mit Frontispiz, siebzehn Bildtafeln und editorischem Apparat. In Vorbereitung.",
+                "de": "Ungekürzter Text nach dem Druck von 1919, mit Frontispiz, siebzehn Bildtafeln und Begleittexten. In Vorbereitung.",
                 "en": "Complete German text after the 1919 printing. German edition in preparation."
               },
               "status": {
@@ -1328,7 +1329,7 @@ module.exports = {
               },
               "originalTitle": "Nussknacker und Mausekönig, Berlin 1816",
               "desc": {
-                "de": "Ungekürzter Text nach dem Erstdruck von 1816, mit Frontispiz, vierzehn Bildtafeln und editorischem Apparat. In Vorbereitung.",
+                "de": "Ungekürzter Text nach dem Erstdruck von 1816, mit Frontispiz, vierzehn Bildtafeln und Begleittexten. In Vorbereitung.",
                 "en": "Complete German text after the first printing of 1816. German edition in preparation."
               },
               "status": {
@@ -1360,6 +1361,7 @@ module.exports = {
           books: [
             {
               cover: "cover-grimm-band-i",
+              summary: { de: "Hänsel und Gretel werden in den Wald geschickt, weil das Brot nicht reicht, und im Haus des Hexenmeisters wartet hinter der verbotenen Tür eine blutige Kammer. Zwanzig Märchen aus der Sammlung der Brüder Grimm erzählen von Hunger, Neid und Mord und davon, wer am Ende davonkommt. Für Leser, die diese Geschichten so kennenlernen wollen, wie sie vor ihrer Verharmlosung erzählt wurden." },
               band: "I",
               isbn: "978-3-912883-44-2",
               isbns: {
@@ -1381,6 +1383,7 @@ module.exports = {
             },
             {
               cover: "cover-grimm-band-ii",
+              summary: { de: "Der Teufel führt Buch, der Tod steht Pate, und jede Rettung hat ihren Preis. Vom Froschkönig über Rumpelstilzchen und Blaubart bis zum wilden Mann versammelt der zweite Band fünfundzwanzig Märchen der Brüder Grimm, bekannte neben fast vergessenen." },
               band: "II",
               isbn: "978-3-67605-033-3",
               isbns: {
@@ -1388,7 +1391,7 @@ module.exports = {
                 paperback: "978-3-67605-033-3",
                 hardcover: "978-3-67605-034-0"
               },
-              pages: 134,
+              pages: 132,
               pricesEur: { ebook: "9,99" },
               asin: { ebook: "B0HJPB9WDP", paperback: "3676050339", hardcover: "3676050347" },
               amazonUrl: "https://www.amazon.de/dp/3676050339",
@@ -1407,12 +1410,13 @@ module.exports = {
           slug: "afanassjew-erben",
           landingUrl: { de: "/bernstein-maerchen/", en: "/bernstein-maerchen/" },
           bio: {
-            de: "Alexander Afanassjew und Karel Jaromír Erben sammelten die Volksmärchen Russlands und Böhmens. Band III der Schreckensmärchen führt die Märchenlinie in die slawische Überlieferung.",
+            de: "Alexander Afanassjew und Karel Jaromír Erben sammelten die Volksmärchen Russlands und Böhmens. Band III der Schreckensmärchen führt in die slawische Überlieferung.",
             en: "Alexander Afanasyev and Karel Jaromír Erben collected the folk tales of Russia and Bohemia. Volume III of the Tales of Terror carries the fairy-tale line into the Slavic tradition."
           },
           books: [
             {
               cover: "cover-slawische-schreckensmaerchen",
+              summary: { de: "Zwanzig Märchen aus Russland, Polen und der Ukraine, aus Böhmen und der Lausitz, von Bulgaren, Serben, Kroaten und Slowenen. Die Welt der Geister liegt in ihnen oft nur eine Türbreite von der Menschenstube entfernt. Alexander Afanassjew und Karel Jaromír Erben haben sie im neunzehnten Jahrhundert gesammelt; hier erscheinen sie ungekürzt und neu übersetzt, mit zwanzig Bildtafeln." },
               band: "III",
               isbn: "978-3-67605-039-5",
               isbns: {
@@ -1447,7 +1451,7 @@ module.exports = {
       colorRgb: "216, 213, 205",
       label: { de: "Die nordische Welt", en: "The Northern World" },
       desc: {
-        de: "Sagen, Seefahrt, Entdeckung und Alltag des Nordens — von der Polarforschung bis zu den Überlieferungen Skandinaviens und Islands.",
+        de: "Sagen, Seefahrt, Entdeckung und Alltag des Nordens – von der Polarforschung bis zu den Überlieferungen Skandinaviens und Islands.",
         en: "Sagas, seafaring, discovery, and everyday life in the North — from polar exploration to the traditions of Scandinavia and Iceland."
       },
       mood: {
@@ -1485,7 +1489,7 @@ module.exports = {
         en: "Human Passions, Society, and Romantic Tragedies"
       },
       desc: {
-        de: "Klassische Belletristik, großangelegte Romane, Gesellschaftsdramen und Liebesgeschichten — Literatur über Gefühl, Stand, Schicksal und die Ordnungen, in denen Menschen einander suchen und verfehlen.",
+        de: "Klassische Belletristik, großangelegte Romane, Gesellschaftsdramen und Liebesgeschichten – Literatur über Gefühl, Stand, Schicksal und die Ordnungen, in denen Menschen einander suchen und verfehlen.",
         en: "Classic fiction, sweeping novels, social dramas, and love stories—literature of feeling, rank, fate, and the orders within which people find and lose one another."
       },
       mood: {
@@ -1522,7 +1526,7 @@ module.exports = {
   // unter "Aktuelle Ausgaben" und darf nur Lieferbares fuehren.
   "author.upcomingTitles": { de: "Vorschau", en: "Forthcoming" },
   "author.intro": {
-    de: "Die Autoren, deren Werke wir derzeit erschließen — von den lieferbaren Bänden bis zu den Ausgaben in Vorbereitung.",
+    de: "Die Autoren, deren Werke wir derzeit erschließen – von den lieferbaren Bänden bis zu den Ausgaben in Vorbereitung.",
     en: "The authors whose work we are currently opening up — from the volumes in print to the editions in preparation."
   },
   "seton.button": { de: "Bei Amazon ansehen", en: "View on Amazon" },
@@ -1540,7 +1544,7 @@ module.exports = {
   "authors.eyebrow": { de: "✦ AUTOREN IM PROGRAMM", en: "✦ AUTHORS IN THE PROGRAMME" },
   "authors.title": { de: "Ausgewählte Autoren", en: "Selected authors" },
   "authors.intro": {
-    de: "Das Programm verbindet Autoren, Reihen und Ausgaben. Ernest Thompson Seton prägt die Reihe Bernstein, Robert Montgomery Bird eröffnet Anthrazit, Henry Fords Mein Leben und Werk die Reihe Blau — und Lady Florentia Sales Tagebuch der Katastrophe ist für die Reihe Grün bei Amazon lieferbar.",
+    de: "Das Programm verbindet Autoren, Reihen und Ausgaben. Ernest Thompson Seton prägt die Reihe Bernstein, Robert Montgomery Bird eröffnet Anthrazit, Henry Fords Mein Leben und Werk die Reihe Blau – und Lady Florentia Sales Tagebuch der Katastrophe ist für die Reihe Grün bei Amazon lieferbar.",
     en: "The programme connects authors, series, and editions. Ernest Thompson Seton shapes the Amber series, Robert Montgomery Bird opens Anthracite, Henry Ford's Mein Leben und Werk opens the Blue series — and Lady Florentia Sale's Tagebuch der Katastrophe is available from Amazon for the Green series."
   },
   "authors.viewTitles": { de: "Titel ansehen", en: "View titles" },
@@ -1556,7 +1560,7 @@ module.exports = {
   "pillars.eyebrow": { de: "EDITIO PERPETUA · MMXXVI", en: "EDITIO PERPETUA · MMXXVI" },
   "pillars.title": { de: "Bücher, die Bestand haben sollen.", en: "Books built to outlast." },
   "pillars.text": {
-    de: "AETERNUS VERLAG arbeitet nach einfachen, strengen Grundsätzen. Ein Werk wird weder ideologisch umgedeutet noch nachträglich an gegenwärtige Wertvorstellungen angepasst. Es wird geprüft, geordnet, übersetzt, sprachlich erschlossen und mit Achtung vor seiner Herkunft neu vorgelegt.",
+    de: "Ein Werk wird bei uns weder umgedeutet noch an gegenwärtige Wertvorstellungen angepasst. Wir prüfen es, erschließen seine Sprache und legen es mit Achtung vor seiner Herkunft neu vor.",
     en: "AETERNUS VERLAG works according to simple and rigorous principles. A work is not appropriated, ideologically rewritten, or sacrificed to the taste of the moment. It is examined, ordered, translated, linguistically recovered, and presented anew with respect for its origin."
   },
   "pillars.closing": { de: "Sechs Reihen für Literatur, Geschichte, Natur, Staat, Wirtschaft und die großen menschlichen Leidenschaften.", en: "Six series. One measure. Books against oblivion." },
@@ -1567,55 +1571,55 @@ module.exports = {
       num: "I",
       title: { de: "Quellentreue", en: "Fidelity to the Source" },
       desc: {
-        de: "Der ursprüngliche Gedanke des Werkes bleibt maßgeblich. Keine Umdeutung, keine künstliche Aktualisierung, keine moralische Überformung.",
+        de: "Maßgeblich bleibt, was der Autor geschrieben hat. Auch Stellen, die heute Anstoß erregen, drucken wir unverändert.",
         en: "The original thought of the work remains decisive. No reinterpretation, no artificial updating, no moral overpainting."
       }
     },
     {
       num: "II",
-      title: { de: "Sprachliche Wiedererschließung", en: "Linguistic Recovery" },
+      title: { de: "Lebendiges Deutsch", en: "Linguistic Recovery" },
       desc: {
-        de: "Historische Texte werden so bearbeitet, dass heutige Leser Sprache, Satzbau und historische Bezüge nachvollziehen können. Das betrifft nicht nur einzelne Wörter, sondern auch Rhythmus, Begriffe und Leseführung.",
+        de: "Übersetzt wird der Gedanke, nicht die Wortfolge. Ein Werk soll sich im Deutschen natürlich lesen und doch die Stimme seines Autors behalten.",
         en: "Historical texts are prepared so that they become open again to modern readers. This concerns not only words, but syntax, rhythm, references, terminology, and reading guidance."
       }
     },
     {
       num: "III",
-      title: { de: "Syntaxmodernisierung", en: "Syntactic Modernization" },
+      title: { de: "Behutsame Modernisierung", en: "Syntactic Modernization" },
       desc: {
-        de: "Schwere, lange oder altertümliche Satzgefüge werden behutsam geordnet. Die Struktur wird geklärt, aber der Ton bleibt würdig. Verständlichkeit bedeutet nicht Verflachung.",
+        de: "Schwer zugängliche ältere deutsche Texte passen wir in Schreibung und Satzbau vorsichtig an. Lange Sätze werden geordnet, ihr Ton bleibt. Verständlich heißt nicht verflacht.",
         en: "Difficult, long, or archaic sentence structures are carefully ordered. The structure is clarified, but the tone remains dignified. Clarity does not mean flattening."
       }
     },
     {
       num: "IV",
-      title: { de: "Terminologische Präzision", en: "Terminological Precision" },
+      title: { de: "Genaue Begriffe", en: "Terminological Precision" },
       desc: {
-        de: "Orte, Fachbegriffe, Landschaftsbezeichnungen, militärische Ausdrücke und kulturelle Eigenheiten werden nicht beliebig ersetzt. Sie werden geprüft, bewahrt und bei Bedarf knapp erläutert oder in einem Glossar erklärt.",
+        de: "Orte, Fachwörter, militärische Ausdrücke und Eigenheiten einer Zeit werden nicht beliebig ersetzt. Wir prüfen und bewahren sie und erklären sie, wo es nötig ist, knapp in der Ausgabe.",
         en: "Places, technical terms, landscape designations, military expressions, and cultural particulars are not replaced arbitrarily. They are examined, preserved, and, where necessary, explained organically."
       }
     },
     {
       num: "V",
-      title: { de: "Mehrstufige Textprüfung", en: "Editing with Conviction" },
+      title: { de: "Mehrfache Prüfung", en: "Editing with Conviction" },
       desc: {
-        de: "Jede Ausgabe durchläuft eine sorgfältige sprachliche Prüfung. Geprüft werden Sinn, Grammatik, Satzbezüge, Begriffe, Eigennamen und die Übereinstimmung mit der festgelegten Editionsgrundlage.",
+        de: "Sinn, Grammatik, Namen, Zahlen und Begriffe werden in mehreren Durchgängen geprüft und mit der Textgrundlage verglichen. Bestätigte Fehler berichtigen wir, auch wenn ein Buch schon erschienen ist.",
         en: "Each edition undergoes careful linguistic review. The aim is not smooth interchangeability, but a readable, durable, and unmistakable textual form."
       }
     },
     {
       num: "VI",
-      title: { de: "Gestalt", en: "Form" },
+      title: { de: "Gestaltung", en: "Form" },
       desc: {
-        de: "Satz, Umschlag und Reihengestaltung folgen einem zurückhaltenden, wiedererkennbaren Gestaltungsraster.",
+        de: "Satz und Umschlag geben jeder Reihe ein ruhiges, wiedererkennbares Gesicht.",
         en: "Book design, typesetting, cover, and series identity follow a calm and durable measure. No short-lived visual noise."
       }
     },
     {
       num: "VII",
-      title: { de: "Herstellung und Bestand", en: "Permanence" },
+      title: { de: "Bestand", en: "Permanence" },
       desc: {
-        de: "Eine AETERNUS-Ausgabe soll sorgfältig gesetzt, dauerhaft benutzbar und innerhalb ihrer Reihe eindeutig wiedererkennbar sein.",
+        de: "Ein Buch von AETERNUS soll gut gesetzt sein, lange Freude machen und im Regal als Teil seiner Reihe zu erkennen sein.",
         en: "An AETERNUS edition should not feel like a disposable product, but like an object of transmission."
       }
     }
@@ -1626,7 +1630,7 @@ module.exports = {
   "press.eyebrow": { de: "PRESSE", en: "PRESS" },
   "press.title": { de: "Für Rezensionen, Buchhandel und redaktionelle Anfragen.", en: "For reviews, booksellers, and editorial enquiries." },
   "press.body": {
-    de: "AETERNUS VERLAG baut ein Verlagsprogramm mit klassischen und historischen Werken auf. Im Mittelpunkt der ersten Veröffentlichungen steht die Seton-Edition: Werke des Naturforschers, Zeichners und Erzählers Ernest Thompson Seton, neu eingerichtet für ein deutschsprachiges Publikum.<br><br>Presseinformationen, Rezensionsexemplare, Bildmaterial und Hintergrundtexte werden mit den einzelnen Veröffentlichungen bereitgestellt. Anfragen von Redaktionen, Buchhändlern, Bibliotheken und Kulturinstitutionen sind willkommen.",
+    de: "AETERNUS ist ein unabhängiger Verlag aus Zarrentin am Schaalsee. In seinen Reihen erscheinen klassische und wiederentdeckte Werke aus Geschichte, Literatur, Naturbeobachtung und Unternehmertum, in deutschen und englischen Ausgaben. Zum deutschen Programm gehören Bücher von Ernest Thompson Seton, Theodore Roosevelt, Johanna Spyri, Felix Salten, Henry Ford und Tacitus.<br><br>Presseinformationen, Rezensionsexemplare, Bildmaterial und Hintergrundtexte stellen wir auf Anfrage bereit. Wir freuen uns über Nachrichten aus Redaktionen, Buchhandlungen, Bibliotheken und Kulturinstitutionen.",
     en: "AETERNUS VERLAG is building a curated programme of classic and historical editions. The first publications are centred on the Seton Edition: works by the naturalist, artist, and storyteller Ernest Thompson Seton, newly prepared for German-language readers.<br><br>Press information, review copies, visual material, and editorial background notes will be provided alongside individual releases. Enquiries from editors, booksellers, libraries, and cultural institutions are welcome."
   },
   "press.button": { de: "Presseanfrage senden", en: "Send a Press Enquiry" },
@@ -1634,12 +1638,12 @@ module.exports = {
 
   // Array for structural Press Notes loop layout
   "pressNotes": [
-    { de: "Der Pressebereich stellt überprüfbare Angaben zu Werk, Autor, Ausgabe und Editionsgrundlage bereit.", en: "Only reliable information on work, author, edition, and editorial principle." }
+    { de: "ISBN, Umfang und Formate finden Sie hier auf der Seite des jeweiligen Buches. Weitere Angaben zu Werk, Autor und Textgrundlage senden wir gern zu.", en: "Only reliable information on work, author, edition, and editorial principle." }
   ],
 
   // --- FOOTER STRINGS ---
   "footer.text": {
-    de: "AETERNUS VERLAG veröffentlicht historische Quellen, Literaturklassiker und wiederentdeckte Werke in neu übersetzten und sorgfältig bearbeiteten Ausgaben.",
+    de: "Der AETERNUS Verlag veröffentlicht historische Quellen, Literaturklassiker und wiederentdeckte Werke in neuen, sorgfältig bearbeiteten Ausgaben.",
     en: "AETERNUS VERLAG publishes classic and historical works in carefully prepared editions for readers who value origin, measure, and permanence above the noise of the moment."
   },
   
@@ -1754,7 +1758,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       "originalTitle": "Bambi. Eine Lebensgeschichte aus dem Walde, 1923",
       "title": { "de": "Bambi", "en": "Bambi" },
       "desc": {
-        "de": "Der Weg eines jungen Rehs durch die Jahreszeiten, im ungekürzten deutschen Originaltext mit zwölf neuen Innenillustrationen, historischem Autorenporträt sowie Vor- und Nachwort.",
+        "de": "Der Weg eines jungen Rehs durch die Jahreszeiten, im ungekürzten deutschen Originaltext mit zwölf neuen Illustrationen, historischem Autorenporträt sowie Vor- und Nachwort.",
         "en": "A young deer's way through the seasons, in the unabridged German original with twelve new illustrations, a historical author portrait, foreword, and afterword."
       },
       "status": { "de": "Jetzt erhältlich", "en": "Available now" }
@@ -1774,7 +1778,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       "originalTitle": "Bambis Kinder. Eine Familie im Walde, 1940",
       "title": { "de": "Bambis Kinder", "en": "Bambis Kinder" },
       "desc": {
-        "de": "Saltens Fortsetzung von Bambi im deutschen Originaltext: Geno und Gurri behaupten sich in einem Wald, der nicht friedlicher geworden ist — mit sechs Bildtafeln, Verlagsvorwort und Nachwort.",
+        "de": "Saltens Fortsetzung von Bambi im deutschen Originaltext: Geno und Gurri behaupten sich in einem Wald, der nicht friedlicher geworden ist – mit sechs Bildtafeln, Verlagsvorwort und Nachwort.",
         "en": "Salten's sequel to Bambi in the German original: Geno and Gurri hold their own in a forest that has grown no gentler — with six plates, a publisher's preface, and an afterword."
       }
     }
@@ -1804,7 +1808,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
     "en": "/autoren/carlo-collodi/"
   },
   "bio": {
-    "de": "Carlo Collodi schrieb 1881 die Geschichte einer Holzpuppe, die ein Mensch werden will — bis heute eines der meistübersetzten Bücher der Welt. Pinocchio erscheint in der Reihe Bernstein.",
+    "de": "Carlo Collodi schrieb 1881 die Geschichte einer Holzpuppe, die ein Mensch werden will – bis heute eines der meistübersetzten Bücher der Welt. Pinocchio erscheint in der Reihe Bernstein.",
     "en": "In 1881 Carlo Collodi wrote the story of a wooden puppet who wants to become a boy — to this day one of the most translated books in the world. Pinocchio appears in the Amber series."
   },
   "books": [
@@ -1823,7 +1827,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       "originalTitle": "Le avventure di Pinocchio, 1883",
       "title": { "de": "Pinocchio", "en": "Pinocchio" },
       "desc": {
-        "de": "Collodis unverkürzte Geschichte einer Holzpuppe in vollständiger deutscher Neuübersetzung — mit Frontispiz, zwölf Innenillustrationen sowie Vorwort und Nachwort des Verlags.",
+        "de": "Collodis Geschichte einer Holzpuppe, ungekürzt und neu ins Deutsche übersetzt, mit Frontispiz, zwölf Illustrationen sowie Vorwort und Nachwort des Verlags.",
         "en": "Collodi's unabridged story of a wooden puppet in a complete new German translation — with frontispiece, twelve interior illustrations, and a publisher's preface and afterword."
       }
     }
@@ -1843,6 +1847,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
   books: [
     {
       cover: "cover-white-company-vol-i",
+              summary: { de: "England im vierzehnten Jahrhundert. Alleyne Edricson ist im Kloster aufgewachsen und kennt die Welt nur aus Büchern. In einem Wirtshaus am Weg lernt er Hordle John und den Bogenschützen Samkin Aylward kennen und zieht mit ihnen zu Sir Nigel Loring, der Männer für den Krieg sammelt. Mit diesem Band beginnt Arthur Conan Doyles Ritterroman von 1891, in drei Bänden und im englischen Originaltext." },
       language: "en",
       isbn: "978-3-67605-144-6",
       isbns: { paperback: "978-3-67605-144-6", hardcover: "978-3-67605-145-3" },
@@ -1850,13 +1855,14 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band I", en: "The White Company · Volume I" },
       desc: {
-        de: "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort.",
+        de: "„Out of the Cloister“: Alleyne Edricson verlässt das Kloster Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort.",
         en: "Out of the Cloister: Alleyne Edricson leaves Beaulieu and meets the men who will become his companions. Original English text, frontispiece, four plates, foreword and afterword."
       },
-      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
+      status: { de: "Erschienen · im Buchhandel bestellbar", en: "Published" }
     },
     {
       cover: "cover-white-company-vol-ii",
+              summary: { de: "Alleyne Edricson ist nun Knappe Sir Nigel Lorings. Die Überfahrt nach Frankreich wird zum Seegefecht, in Bordeaux, am Hof des Schwarzen Prinzen, reiten die Ritter zum Turnier, und im verheerten Land warten Räuber und aufständische Bauern. Der zweite Band von Arthur Conan Doyles Roman, im englischen Originaltext." },
       language: "en",
       isbn: "978-3-67605-147-7",
       isbns: { paperback: "978-3-67605-147-7", hardcover: "978-3-67605-148-4" },
@@ -1864,13 +1870,14 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band II", en: "The White Company · Volume II" },
       desc: {
-        de: "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat.",
+        de: "„Under the Banner“: Die Kompanie fährt über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext mit Frontispiz, vier Bildtafeln und Begleittexten.",
         en: "Under the Banner: the company crosses the sea to Bordeaux and enters the world of the Black Prince. Original English text, frontispiece, four plates and editorial material."
       },
-      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
+      status: { de: "Erschienen · im Buchhandel bestellbar", en: "Published" }
     },
     {
       cover: "cover-white-company-vol-iii",
+              summary: { de: "Die Kompanie überschreitet die Pyrenäen, um Peter von Kastilien wieder auf den Thron zu bringen. Was als Ritterfahrt begann, endet auf einer Höhe in Spanien, umstellt von einem übermächtigen Gegner. Der Schlussband von Arthur Conan Doyles Roman, im englischen Originaltext." },
       language: "en",
       isbn: "978-3-67605-150-7",
       isbns: { paperback: "978-3-67605-150-7", hardcover: "978-3-67605-151-4" },
@@ -1878,10 +1885,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band III", en: "The White Company · Volume III" },
       desc: {
-        de: "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays.",
+        de: "„Beyond the Pyrenees“: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays.",
         en: "Beyond the Pyrenees: the road leads to the Castilian campaign and the company's final trial. Original English text, frontispiece, four plates and historical essays."
       },
-      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
+      status: { de: "Erschienen · im Buchhandel bestellbar", en: "Published" }
     }
   ]
 });
@@ -1900,6 +1907,7 @@ module.exports.seriesItems.find(series => series.slug === "blau").authors.push({
   books: [
     {
       cover: "cover-strassen-des-fortschritts-hill-de",
+              summary: { de: "James Jerome Hill, der Erbauer der Great Northern Railway, zieht 1910 Bilanz. Er schreibt über Landwirtschaft, Handel, Bewässerung, Wasserstraßen und den Umgang mit den Bodenschätzen und fragt, wovon ein Land leben soll, dessen Boden erschöpft wird. Ein grundlegendes Buch zur amerikanischen Wirtschaftsgeschichte, für Leser, die wissen wollen, wie Schiene, Farm und Hafen zusammenhängen." },
       isbn: "978-3-67605-122-4",
       isbns: { paperback: "978-3-67605-121-7", hardcover: "978-3-67605-122-4" },
       asin: { hardcover: "367605122X" },

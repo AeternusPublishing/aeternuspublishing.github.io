@@ -26,7 +26,7 @@
     },
     {
       "id": "GAZETTE",
-      "title": "London Gazette · Robertson, honours style in 1918",
+      "title": "London Gazette · Robertson, honours style in 1918", "title_de": "London Gazette · Robertson, Titel und Ehrungen 1918",
       "url": "https://www.thegazette.co.uk/London/issue/30891/supplement/10645/data.pdf",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -40,7 +40,7 @@
     },
     {
       "id": "GCVO",
-      "title": "Edinburgh Gazette · Royal Victorian Order, 3 June 1931, published 5 June, p. 614",
+      "title": "Edinburgh Gazette · Royal Victorian Order, 3 June 1931, published 5 June, p. 614", "title_de": "Edinburgh Gazette · Royal Victorian Order, 3. Juni 1931, veröffentlicht am 5. Juni, S. 614",
       "title_en": "Edinburgh Gazette · Royal Victorian Order, June 3, 1931, published June 5, p. 614",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/14762/page/614/data.pdf",
       "note": "Promotion to GCVO; the appointment notice also attests GCB, GCMG and DSO.",
@@ -134,7 +134,7 @@
     "de": {
       "tagline": "Der Weg aus dem Glied an die Spitze des Generalstabs.",
       "intro": "William Robert Robertson trat 1877 als einfacher Soldat in die britische Armee ein. Im Ersten Weltkrieg wurde er Chef des Imperial General Staff. Seinen Aufstieg bis zum Feldmarschall hielt er in seinen Erinnerungen fest.",
-      "orientation": "Robertsons Laufbahn führt vom Regimentsdienst in die Auseinandersetzung darüber, wo Großbritannien seine Kräfte im Weltkrieg einsetzen sollte.",
+      "orientation": "Als Generalstabschef stand Robertson mitten in der Auseinandersetzung darüber, wo Großbritannien seine Kräfte im Weltkrieg einsetzen sollte.",
       "origin": [
         "Robertson stammte aus Lincolnshire. 1877 trat er in die Kavallerie ein. Aus dem Dienst in der Truppe führte sein Weg über das Offizierspatent in den Stab."
       ],
@@ -144,7 +144,7 @@
       "literature": [
         "In From Private to Field-Marshal schrieb Robertson über die Jahre, in denen er sich das Handwerk des Offiziers aneignete, und über die Entscheidungen, die er später als Generalstabschef zu vertreten hatte."
       ],
-      "legacy": "In seinen Erinnerungen lässt sich verfolgen, wie ein Soldat sich das Wissen erwarb, dem er in Fragen der Kriegführung Gewicht beimaß.",
+      "legacy": "In seinen Erinnerungen lässt sich verfolgen, wie sich ein einfacher Soldat das Wissen erwarb, auf das er in Fragen der Kriegführung baute.",
       "bridge": "From Private to Field-Marshal erschien 1921. Die englische Ausgabe führt durch Robertsons Laufbahn vom Regiment bis in den Generalstab.",
       "description": "William Robert Robertson trat 1877 als einfacher Soldat in die britische Armee ein. Im Ersten Weltkrieg wurde er Chef des Imperial General Staff. Seinen Aufstieg bis zum Feldmarschall hielt er in seinen Erinnerungen fest.",
       "claimRefs": [
@@ -216,7 +216,8 @@
     {
       "name": "Order of the Bath · Knight Grand Cross (GCB)",
       "year": "attested 1918",
-      "localYear": { "en": "by 1918" },
+      "localYear": { "de": "spätestens 1918", "en": "by 1918" },
+      
       "category": "order",
       "sources": [
         "GAZETTE"
@@ -228,7 +229,8 @@
     {
       "name": "Order of St Michael and St George · Knight Grand Cross (GCMG)",
       "year": "attested 1931",
-      "localYear": { "en": "by 1931" },
+      "localYear": { "de": "spätestens 1931", "en": "by 1931" },
+      
       "category": "order",
       "sources": [
         "GCVO"
@@ -248,7 +250,8 @@
     {
       "name": "Distinguished Service Order (DSO)",
       "year": "attested 1918",
-      "localYear": { "en": "by 1918" },
+      "localYear": { "de": "spätestens 1918", "en": "by 1918" },
+      
       "category": "decoration",
       "sources": [
         "GAZETTE"

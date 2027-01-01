@@ -13,7 +13,7 @@
   "sources": [
     {
       "id": "TIRAH",
-      "title": "Leonard Julius Shadwell · Lockhart’s Advance Through Tirah (1898), University of Toronto copy",
+      "title": "Leonard Julius Shadwell · Lockhart’s Advance Through Tirah (1898), University of Toronto copy", "title_de": "Leonard Julius Shadwell · Lockhart’s Advance Through Tirah (1898), Exemplar der University of Toronto",
       "url": "https://archive.org/details/lockhartsadvance00shad",
       "note": "Title page, preface, list of illustrations and narrative of the Dargai operations.",
       "checked": "2026-12-05"
@@ -27,14 +27,14 @@
     },
     {
       "id": "GAZ",
-      "title": "The London Gazette, 1917, supplement to issue 30136, p. 6030",
+      "title": "The London Gazette, 1917, supplement to issue 30136, p. 6030", "title_de": "The London Gazette, 1917, Beilage zu Nr. 30136, S. 6030",
       "url": "https://www.thegazette.co.uk/London/issue/30136/supplement/6030/data.pdf",
       "note": "Appointment dated 23 April 1917.",
       "checked": "2026-12-05"
     },
     {
       "id": "BURKE",
-      "title": "Burke’s Peerage, 107th ed., vol. II, p. 2703, cited in The Peerage · Leonard Julius Shadwell",
+      "title": "Burke’s Peerage, 107th ed., vol. II, p. 2703, cited in The Peerage · Leonard Julius Shadwell", "title_de": "Burke’s Peerage, 107. Aufl., Bd. II, S. 2703, zitiert nach The Peerage · Leonard Julius Shadwell",
       "url": "https://thepeerage.com/p51322.htm#i513219",
       "note": "Identifies Shadwell as Vicar at Woolacombe. The local memorial is separately attested by the publisher’s citation to the North Devon Journal, 30 October 1930, p. 7.",
       "checked": "2026-12-05"
@@ -129,13 +129,13 @@
         "Shadwell wurde 1860 geboren. Als sein Buch über Tirah erschien, nannte ihn das Titelblatt Hauptmann des Suffolk Regiment und Sonderkorrespondent des Pioneer und der London Daily News."
       ],
       "career": [
-        "1917 verzeichnete die London Gazette den bereits im Ruhestand geführten Lieutenant-Colonel als Deputy Assistant Director of Labour. Später war Shadwell nach Burke’s Peerage Pfarrer in Woolacombe in Devon."
+        "1917 führte ihn die London Gazette als Deputy Assistant Director of Labour; er war inzwischen Lieutenant-Colonel im Ruhestand. Später war Shadwell nach Burke’s Peerage Pfarrer in Woolacombe in Devon."
       ],
       "literature": [
-        "Shadwell schrieb das Buch an Bord eines Schiffes. Für seinen Bericht über Dargai erhielt er Auskünfte von Lord Methuen. Karten und Bildtafeln gehören zum Aufbau des Bandes. Das Frontispiz zeigt das Fort von Saragarhi."
+        "Shadwell schrieb das Buch an Bord eines Schiffes. Für seinen Bericht über Dargai erhielt er Auskünfte von Lord Methuen. Der Band enthält Karten und Bildtafeln. Das Frontispiz zeigt das Fort von Saragarhi."
       ],
-      "legacy": "Der Bericht erschließt Tirah als Gebirge, in dem Gelände und Versorgung jede Bewegung bestimmten.",
-      "bridge": "Lockhart’s Advance Through Tirah erschien 1898. Die englische Ausgabe begleitet den Bericht mit historischem Apparat.",
+      "legacy": "Der Bericht zeigt Tirah als ein Gebirge, in dem Gelände und Versorgung jede Bewegung bestimmten.",
+      "bridge": "Lockhart’s Advance Through Tirah erschien 1898. Die englische Ausgabe ergänzt den Bericht um historische Begleittexte.",
       "description": "Leonard Julius Shadwell schrieb als Hauptmann des Suffolk Regiment und Korrespondent über den Feldzug von 1897 und 1898 im Tirah-Gebirge.",
       "claimRefs": [
         "F01",
@@ -221,7 +221,7 @@
       "sources": [
         "TIRAH"
       ],
-      "de": "Yate erschließt denselben Feldzug durch die Laufbahn John Haughtons.",
+      "de": "Yate schildert denselben Feldzug anhand der Laufbahn John Haughtons.",
       "en": "Yate approaches the same campaign through the life of John Haughton."
     },
     {

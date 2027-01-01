@@ -13,96 +13,96 @@
   "sources": [
     {
       "id": "ADB",
-      "title": "A. J. Hill, 'Birdwood, William Riddell (Baron Birdwood) (1865–1951)', Australian Dictionary of Biography, vol. 7 (Melbourne University Press, 1979)",
+      "title": "A. J. Hill, 'Birdwood, William Riddell (Baron Birdwood) (1865–1951)', Australian Dictionary of Biography, vol. 7 (Melbourne University Press, 1979)", "title_de": "A. J. Hill, „Birdwood, William Riddell (Baron Birdwood) (1865–1951)“, Australian Dictionary of Biography, Bd. 7 (Melbourne University Press, 1979)",
       "url": "https://adb.anu.edu.au/biography/birdwood-william-riddell-baron-birdwood-5240",
       "checked": "2026-11-22",
       "note": "Read for the publisher's fact lane of WRB_002 (FACT_BASE_WRB_002_V1, 23 November 2026): birth at Kirkee 13 September 1865; Clifton and Sandhurst; 12th Lancers 1885, 11th Bengal Lancers 1887; marriage 1894; C.I.E. and D.S.O. 1908; major-general 1911; command in Egypt November 1914; Anzac landing 25 April 1915; I ANZAC Corps and Australian Corps, handed to Monash 31 May 1918; Fifth Army; field marshal and Commander-in-Chief in India 1925–30; Master of Peterhouse 1931; barony 1938; Khaki and Gown and In My Time; death at Hampton Court Palace 17 May 1951."
     },
     {
       "id": "PEERAGE",
-      "title": "thePeerage.com, person page 14257, citing G. E. Cokayne, The Complete Peerage",
+      "title": "thePeerage.com, person page 14257, citing G. E. Cokayne, The Complete Peerage", "title_de": "thePeerage.com, Personenseite 14257, nach G. E. Cokayne, The Complete Peerage",
       "url": "https://thepeerage.com/p14257.htm",
       "checked": "2026-11-22",
       "note": "Marriage on 5 March 1894 at Lahore to Janetta Hope Gonville Bromhead, daughter of Sir Benjamin Parnell Bromhead, 4th Baronet. A genealogical compilation; used only alongside the ADB."
     },
     {
       "id": "WA",
-      "title": "Westminster Abbey, commemoration of William Birdwood",
+      "title": "Westminster Abbey, commemoration of William Birdwood", "title_de": "Westminster Abbey, Gedenken an William Birdwood",
       "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/william-birdwood",
       "checked": "2026-11-22",
       "note": "Burial at Twickenham. Gives 19 May 1951 as the date of death, against 17 May in the ADB."
     },
     {
       "id": "GAZ_CIE1908",
-      "title": "The London Gazette, issue 28095, supplement, p. 2 (1908): Companion of the Order of the Indian Empire",
+      "title": "The London Gazette, issue 28095, supplement, p. 2 (1908): Companion of the Order of the Indian Empire", "title_de": "The London Gazette, Nr. 28095, Beilage, S. 2 (1908): Companion of the Order of the Indian Empire",
       "url": "https://www.thegazette.co.uk/London/issue/28095/supplement/2",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_DSO1908",
-      "title": "The London Gazette, issue 28168, supplement, p. 6066 (1908): Distinguished Service Order for the operations against the Zakka Khel and Mohmands, dated 18 July 1908",
+      "title": "The London Gazette, issue 28168, supplement, p. 6066 (1908): Distinguished Service Order for the operations against the Zakka Khel and Mohmands, dated 18 July 1908", "title_de": "The London Gazette, Nr. 28168, Beilage, S. 6066 (1908): Distinguished Service Order für die Operationen gegen die Zakka Khel und Mohmand, datiert 18. Juli 1908",
       "title_en": "The London Gazette, issue 28168, supplement, p. 6066 (1908): Distinguished Service Order for the operations against the Zakka Khel and Mohmands, dated July 18, 1908",
       "url": "https://www.thegazette.co.uk/London/issue/28168/supplement/6066",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_BE1917",
-      "title": "The Edinburgh Gazette, issue 13052, p. 367 (1917): Belgian Order of the Crown, Grand Officer",
+      "title": "The Edinburgh Gazette, issue 13052, p. 367 (1917): Belgian Order of the Crown, Grand Officer", "title_de": "The Edinburgh Gazette, Nr. 13052, S. 367 (1917): Belgischer Kronenorden, Großoffizier",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/13052/page/367",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_BECG1918",
-      "title": "The London Gazette, issue 30568, supplement, p. 3095 (1918): Belgian Croix de Guerre",
+      "title": "The London Gazette, issue 30568, supplement, p. 3095 (1918): Belgian Croix de Guerre", "title_de": "The London Gazette, Nr. 30568, Beilage, S. 3095 (1918): Belgisches Croix de Guerre",
       "url": "https://www.thegazette.co.uk/London/issue/30568/supplement/3095",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_GCMG1919",
-      "title": "The London Gazette, issue 31092, supplement, p. 3 (1919): Knight Grand Cross of the Order of St Michael and St George, dated 1 January 1919",
+      "title": "The London Gazette, issue 31092, supplement, p. 3 (1919): Knight Grand Cross of the Order of St Michael and St George, dated 1 January 1919", "title_de": "The London Gazette, Nr. 31092, Beilage, S. 3 (1919): Knight Grand Cross of the Order of St Michael and St George, datiert 1. Januar 1919",
       "title_en": "The London Gazette, issue 31092, supplement, p. 3 (1919): Knight Grand Cross of the Order of St Michael and St George, dated January 1, 1919",
       "url": "https://www.thegazette.co.uk/London/issue/31092/supplement/3",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_FRCG1919",
-      "title": "The London Gazette, issue 31222, supplement, p. 3281 (1919): French Croix de Guerre with palm",
+      "title": "The London Gazette, issue 31222, supplement, p. 3281 (1919): French Croix de Guerre with palm", "title_de": "The London Gazette, Nr. 31222, Beilage, S. 3281 (1919): Französisches Croix de Guerre mit Palme",
       "url": "https://www.thegazette.co.uk/London/issue/31222/supplement/3281",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_USDSM1919",
-      "title": "The London Gazette, issue 31451, supplement, p. 8937 (1919): United States Distinguished Service Medal",
+      "title": "The London Gazette, issue 31451, supplement, p. 8937 (1919): United States Distinguished Service Medal", "title_de": "The London Gazette, Nr. 31451, Beilage, S. 8937 (1919): Distinguished Service Medal der Vereinigten Staaten",
       "url": "https://www.thegazette.co.uk/London/issue/31451/supplement/8937",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_PT1919",
-      "title": "The London Gazette, issue 31514, supplement, p. 10614 (1919): Portuguese Military Order of the Tower and Sword, Grand Cross",
+      "title": "The London Gazette, issue 31514, supplement, p. 10614 (1919): Portuguese Military Order of the Tower and Sword, Grand Cross", "title_de": "The London Gazette, Nr. 31514, Beilage, S. 10614 (1919): Portugiesischer Orden vom Turm und Schwert, Großkreuz",
       "url": "https://www.thegazette.co.uk/London/issue/31514/supplement/10614",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_JP1921",
-      "title": "The Edinburgh Gazette, issue 13673, p. 138 (1921): Japanese Order of the Rising Sun, First Class",
+      "title": "The Edinburgh Gazette, issue 13673, p. 138 (1921): Japanese Order of the Rising Sun, First Class", "title_de": "The Edinburgh Gazette, Nr. 13673, S. 138 (1921): Japanischer Orden der Aufgehenden Sonne, Erste Klasse",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/13673/page/138",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_GCB1923",
-      "title": "The Edinburgh Gazette, issue 13881, p. 18 (1923): Knight Grand Cross of the Order of the Bath; styled Colonel, 12th Lancers, General Officer Commanding-in-Chief, Northern Command, India",
+      "title": "The Edinburgh Gazette, issue 13881, p. 18 (1923): Knight Grand Cross of the Order of the Bath; styled Colonel, 12th Lancers, General Officer Commanding-in-Chief, Northern Command, India", "title_de": "The Edinburgh Gazette, Nr. 13881, S. 18 (1923): Knight Grand Cross of the Order of the Bath; bezeichnet als Colonel, 12th Lancers, General Officer Commanding-in-Chief, Northern Command, India",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/13881/page/18",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_GCSI1930",
-      "title": "The Edinburgh Gazette, issue 14615, p. 16 (1930): Knight Grand Commander of the Order of the Star of India; styled Field Marshal, Commander-in-Chief in India",
+      "title": "The Edinburgh Gazette, issue 14615, p. 16 (1930): Knight Grand Commander of the Order of the Star of India; styled Field Marshal, Commander-in-Chief in India", "title_de": "The Edinburgh Gazette, Nr. 14615, S. 16 (1930): Knight Grand Commander of the Order of the Star of India; bezeichnet als Field Marshal, Commander-in-Chief in India",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/14615/page/16",
       "checked": "2026-11-22"
     },
     {
       "id": "GAZ_GCVO1937",
-      "title": "The London Gazette, issue 34396, supplement, p. 3084 (1937): Knight Grand Cross of the Royal Victorian Order",
+      "title": "The London Gazette, issue 34396, supplement, p. 3084 (1937): Knight Grand Cross of the Royal Victorian Order", "title_de": "The London Gazette, Nr. 34396, Beilage, S. 3084 (1937): Knight Grand Cross of the Royal Victorian Order",
       "url": "https://www.thegazette.co.uk/London/issue/34396/supplement/3084",
       "checked": "2026-11-22"
     },
@@ -389,6 +389,7 @@
       "sources": [
         "ADB"
       ],
+      "de": "Gemeinsamer Feldzug: Birdwood führte 1915 auf Gallipoli die australischen und neuseeländischen Truppen; den Oberbefehl hatte Sir Ian Hamilton.",
       "en": "Shared campaign: Birdwood commanded the Australian and New Zealand troops at Gallipoli in 1915 in the campaign commanded by Sir Ian Hamilton."
     }
   ],
@@ -409,7 +410,7 @@
     "width": 990,
     "height": 1200,
     "caption": {
-      "de": "William Riddell Birdwood, James Peter Quinn, 1918 (Australian War Memorial, ART03339). Digital bearbeitet. Das Rising-Sun-Abzeichen wurde für das Umschlagmotiv entfernt.",
+      "de": "William Riddell Birdwood, gemalt von James Peter Quinn, 1918 (Australian War Memorial, ART03339). Digital bearbeitet.",
       "en": "William Riddell Birdwood, James Peter Quinn, 1918 (Australian War Memorial, ART03339). Digitally prepared. The Rising Sun badge was removed for the cover artwork."
     }
   },
@@ -437,7 +438,7 @@
       }
     },
     {
-      "name": "Order of the Crown (Belgium), Grand Officer",
+      "name": "Order of the Crown (Belgium), Grand Officer", "localName": {"de": "Belgischer Kronenorden, Großoffizier"},
       "year": "1917",
       "category": "order",
       "sources": [
@@ -448,7 +449,7 @@
       }
     },
     {
-      "name": "Croix de Guerre (Belgium)",
+      "name": "Croix de Guerre (Belgium)", "localName": {"de": "Croix de Guerre (Belgien)"},
       "year": "1918",
       "category": "decoration",
       "sources": [
@@ -470,7 +471,7 @@
       }
     },
     {
-      "name": "Croix de Guerre with palm (France)",
+      "name": "Croix de Guerre with palm (France)", "localName": {"de": "Croix de Guerre mit Palme (Frankreich)"},
       "year": "1919",
       "category": "decoration",
       "sources": [
@@ -481,7 +482,7 @@
       }
     },
     {
-      "name": "Distinguished Service Medal (United States)",
+      "name": "Distinguished Service Medal (United States)", "localName": {"de": "Distinguished Service Medal (Vereinigte Staaten)"},
       "year": "1919",
       "category": "decoration",
       "sources": [
@@ -492,7 +493,7 @@
       }
     },
     {
-      "name": "Military Order of the Tower and Sword (Portugal), Grand Cross",
+      "name": "Military Order of the Tower and Sword (Portugal), Grand Cross", "localName": {"de": "Orden vom Turm und Schwert (Portugal), Großkreuz"},
       "year": "1919",
       "category": "order",
       "sources": [
@@ -514,7 +515,7 @@
       }
     },
     {
-      "name": "Order of the Rising Sun (Japan), First Class",
+      "name": "Order of the Rising Sun (Japan), First Class", "localName": {"de": "Orden der Aufgehenden Sonne (Japan), Erste Klasse"},
       "year": "1921",
       "category": "order",
       "sources": [
@@ -619,7 +620,7 @@
         "In Frankreich übergab er das Australian Corps im Mai 1918 an John Monash und übernahm die Fifth Army. 1925 wurde Birdwood Feldmarschall und Oberbefehlshaber in Indien. Später leitete er Peterhouse in Cambridge. 1938 wurde er als Baron Birdwood of Anzac and of Totnes in den Adelsstand erhoben."
       ],
       "literature": [
-        "Das Manuskript zu Khaki and Gown reicht von Birdwoods Kindheit in Indien über Südafrika und Gallipoli bis zu seinem Oberbefehl in Indien. In My Time versammelt kürzere Erinnerungen und Begegnungen."
+        "Khaki and Gown reicht von Birdwoods Kindheit in Indien über Südafrika und Gallipoli bis zu seinem Oberbefehl in Indien. In My Time versammelt kürzere Erinnerungen und Begegnungen."
       ],
       "legacy": "Den Namen des Landungsorts trug Birdwood später in seinem Adelstitel. In seinem Lebenslauf verbindet Anzac den Dienst in der britisch-indischen Armee mit der Geschichte der australischen und neuseeländischen Truppen.",
       "bridge": "Khaki and Gown ist Birdwoods Autobiografie. In My Time führt in kürzeren Szenen durch seine Erinnerungen.",

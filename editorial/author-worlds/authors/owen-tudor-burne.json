@@ -27,7 +27,7 @@
     },
     {
       "id": "BOOK",
-      "title": "Owen Tudor Burne · Clyde and Strathnairn, Oxford edition",
+      "title": "Owen Tudor Burne · Clyde and Strathnairn, Oxford edition", "title_de": "Owen Tudor Burne · Clyde and Strathnairn, Oxforder Ausgabe",
       "url": "https://archive.org/details/clydestrathnairn00burnrich",
       "note": "Title page and structure of the original work.",
       "checked": "2026-12-05"
@@ -111,7 +111,7 @@
   "locales": {
     "de": {
       "tagline": "Vom Feldzug in den Council of India.",
-      "intro": "Owen Tudor Burne diente im Aufstand von 1857 in Indien und schrieb später über die Feldherren Colin Campbell und Hugh Rose.",
+      "intro": "Owen Tudor Burne diente während des Aufstands von 1857 in Indien und schrieb später über die Feldherren Colin Campbell und Hugh Rose.",
       "orientation": "In seiner Doppelbiografie treffen die Entscheidungen der Oberbefehlshaber auf die Erfahrungen eines Offiziers, der Hugh Roses Stab aus eigener Anschauung kannte.",
       "origin": [
         "Burne wurde 1837 in Plymouth geboren. 1855 erhielt er sein Offizierspatent im 20th Regiment of Foot."
@@ -124,7 +124,7 @@
       ],
       "legacy": "Das Buch überliefert, wie sich ein Offizier aus dem britischen Verwaltungsapparat an die militärische Niederschlagung des Aufstands erinnerte.",
       "bridge": "Clyde and Strathnairn führt in die Feldzüge Colin Campbells und Hugh Roses.",
-      "description": "Owen Tudor Burne diente im Aufstand von 1857 in Indien und schrieb später über die Feldherren Colin Campbell und Hugh Rose.",
+      "description": "Owen Tudor Burne diente während des Aufstands von 1857 in Indien und schrieb später über die Feldherren Colin Campbell und Hugh Rose.",
       "claimRefs": [
         "F01",
         "F02",
@@ -215,7 +215,7 @@
       "sources": [
         "BOOK"
       ],
-      "de": "Trotters Biografie John Nicholsons erschließt eine weitere Laufbahn aus dem Aufstand von 1857.",
+      "de": "Trotters Biografie John Nicholsons schildert eine weitere Laufbahn aus der Zeit des Aufstands von 1857.",
       "en": "Trotter’s biography of John Nicholson traces another career from the uprising of 1857."
     }
   ]

@@ -35,7 +35,7 @@
     },
     {
       "id": "VC",
-      "title": "London Gazette, issue 22419, 4 September 1860, p. 3257",
+      "title": "London Gazette, issue 22419, 4 September 1860, p. 3257", "title_de": "London Gazette, Nr. 22419, 4. September 1860, S. 3257",
       "title_en": "London Gazette, issue 22419, September 4, 1860, p. 3257",
       "url": "https://www.thegazette.co.uk/London/issue/22419/page/3257/data.pdf",
       "note": "Official notice of the Victoria Cross for actions in India.",
@@ -189,7 +189,7 @@
     "width": 908,
     "height": 1200,
     "caption": {
-      "de": "Henry Evelyn Wood, Lock & Whitfield, veröffentlicht 1883. Digital koloriert.",
+      "de": "Henry Evelyn Wood. Aufnahme von Lock & Whitfield, veröffentlicht 1883. Digital koloriert.",
       "en": "Henry Evelyn Wood, Lock & Whitfield, published 1883. Digitally colorized."
     }
   },
@@ -229,12 +229,13 @@
     {
       "name": "Victoria Cross",
       "year": "gazetted 1860",
+      "localYear": { "de": "1860" },
       "category": "decoration",
       "sources": [
         "VC"
       ],
       "note": {
-        "de": "Bekanntmachung 1860, für Taten in Indien.",
+        "de": "Für Taten in Indien.",
         "en": "Gazetted in 1860 for actions in India."
       }
     }

@@ -12,14 +12,14 @@
   "sources": [
     {
       "id": "NOBEL",
-      "title": "Nobel Foundation · Rudyard Kipling, biography",
+      "title": "Nobel Foundation · Rudyard Kipling, biography", "title_de": "Nobel Foundation · Rudyard Kipling, Biografie",
       "url": "https://www.nobelprize.org/prizes/literature/1907/kipling/biographical/",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
     },
     {
       "id": "BIB",
-      "title": "Nobel Foundation · Kipling bibliography",
+      "title": "Nobel Foundation · Kipling bibliography", "title_de": "Nobel Foundation · Kipling-Bibliografie",
       "url": "https://www.nobelprize.org/prizes/literature/1907/kipling/bibliography/",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -68,7 +68,7 @@
   "locales": {
     "de": {
       "tagline": "Die vielen Stimmen einer imperialen Welt.",
-      "intro": "Kipling schrieb mit dem Ohr für Berufe, Milieus und wechselnde Sprechweisen. Soldaten, Kinder, Reisende und Tiere gewinnen ihre Gestalt durch die Regeln und Bindungen ihrer jeweiligen Welt.",
+      "intro": "Kipling hatte ein Ohr für Berufe, Milieus und wechselnde Sprechweisen. Soldaten, Kinder, Reisende und Tiere gewinnen ihre Gestalt durch die Regeln und Bindungen ihrer jeweiligen Welt.",
       "orientation": "Seine Erzählkunst steht mitten in der Geschichte des britischen Empire. Dessen Selbstgewissheit, Arbeitsethos und Konflikte sind Stoff und Voraussetzung seiner Literatur.",
       "origin": [
         "1865 in Bombay geboren, verbrachte Kipling Kindheitsjahre in England und kehrte als junger Mann nach Indien zurück."
@@ -77,11 +77,11 @@
         "Die journalistische Arbeit schulte die knappe Beobachtung und den Wechsel zwischen unterschiedlichen Lebenswelten. Gedichte und Erzählungen machten ihn international bekannt. 1907 erhielt er den Literaturnobelpreis."
       ],
       "literature": [
-        "Das Dschungelbuch und Kim entfalten Gemeinschaften mit eigenen Gesetzen, Wissensformen und Loyalitäten. Hinter der raschen Handlung steht eine genaue Konstruktion von Zugehörigkeit und Verantwortung."
+        "Im Dschungelbuch und in Kim hat jede Gemeinschaft ihre eigenen Gesetze, ihr eigenes Wissen und ihre eigenen Bindungen. Hinter der raschen Handlung ist genau durchdacht, wer wohin gehört und wer für wen einsteht."
       ],
-      "legacy": "Kiplings Werk bewahrt die sprachliche Energie einer weitgespannten, widersprüchlichen Welt. Seine Stärke liegt im einzelnen Tonfall, in der Arbeit am Satz und in der Fähigkeit, eine Ordnung durch ihre Bewohner sichtbar zu machen.",
-      "bridge": "Die Ausgaben führen in diese erzählten Ordnungen zurück, mit ihrer Fremdheit, ihrem Witz und ihrem Ernst.",
-      "description": "Kipling schrieb mit dem Ohr für Berufe, Milieus und wechselnde Sprechweisen. Soldaten, Kinder, Reisende und Tiere gewinnen ihre Gestalt durch die Regeln und Bindungen ihrer jeweiligen Welt.",
+      "legacy": "In Kiplings Werk ist die Sprachkraft einer weitgespannten, widersprüchlichen Welt lebendig geblieben. Seine Stärke liegt im einzelnen Tonfall, in der Arbeit am Satz und in der Fähigkeit, eine Ordnung durch ihre Bewohner sichtbar zu machen.",
+      "bridge": "Die Ausgaben führen in diese Welten zurück, in ihre Fremdheit, ihren Witz und ihren Ernst.",
+      "description": "Kipling hatte ein Ohr für Berufe, Milieus und wechselnde Sprechweisen. Soldaten, Kinder, Reisende und Tiere gewinnen ihre Gestalt durch die Regeln und Bindungen ihrer jeweiligen Welt.",
       "claimRefs": [
         "F01",
         "F02"

@@ -33,7 +33,7 @@
     },
     {
       "id": "AWARDS",
-      "title": "Ernest Thompson Seton Institute · Awards and honours held by Seton",
+      "title": "Ernest Thompson Seton Institute · Awards and honours held by Seton", "title_de": "Ernest Thompson Seton Institute · Auszeichnungen und Ehrungen Setons",
       "url": "https://etsetoninstitute.org/awards/",
       "checked": "2026-10-20",
       "note": "Institutional inventory with photographs of the actual awards; Elliot year is the award year, not an asserted presentation date."
@@ -163,12 +163,12 @@
         "In England geboren und in Kanada aufgewachsen, lernte Seton die Landschaften um Toronto und in Manitoba kennen. Die künstlerische Ausbildung gab seinen Beobachtungen eine zweite Sprache. Seine Zeichnungen erläutern Bewegung, Haltung und Spur; sie sind Teil des Wissens, das seine Bücher vermitteln."
       ],
       "career": [
-        "Die Jagd auf einen Wolf in New Mexico lieferte den Stoff für Lobo, später eine der Erzählungen in Wild Animals I Have Known von 1898. Jagd und Aufmerksamkeit für das einzelne Tier geraten hier in eine Spannung, die der Text selbst austrägt. 1907 reiste Seton mit dem Naturforscher Edward Preble durch den kanadischen Norden; aus dieser Fahrt ging The Arctic Prairies hervor. Neben solchen Erzählungen und Reisebüchern stehen umfangreiche naturkundliche Arbeiten."
+        "Die Jagd auf einen Wolf in New Mexico lieferte den Stoff für Lobo, später eine der Erzählungen in Wild Animals I Have Known von 1898. Die Jagd und der aufmerksame Blick auf das einzelne Tier geraten hier in einen Widerstreit, den die Erzählung offen austrägt. 1907 reiste Seton mit dem Naturforscher Edward Preble durch den kanadischen Norden; aus dieser Fahrt ging The Arctic Prairies hervor. Neben solchen Erzählungen und Reisebüchern stehen umfangreiche naturkundliche Arbeiten."
       ],
       "literature": [
         "Zwei kleine Wilde verwandelt die praktische Unterweisung in die Geschichte von Jungen, die sich ihre Kenntnisse selbst erarbeiten. Die Birch Bark Roll gab Woodcraft eine organisierte Form. Dabei griff Seton auf seine Vorstellung indianischer Überlieferungen zurück und gestaltete sie für einen eigenen pädagogischen Entwurf um. Woodcraft ist deshalb als Setons Schöpfung zu lesen; es bildet keine einheitliche indianische Tradition ab."
       ],
-      "legacy": "Die Begegnung mit Baden-Powell 1906 gehört zur belegten Vorgeschichte der Pfadfinderbewegung. 1910 wurde Seton Chief Scout der Boy Scouts of America. Nach dem Ende dieses Amtes 1915 führte er Woodcraft eigenständig weiter. Sein literarisches Vermächtnis liegt in einer Schule der Aufmerksamkeit: Spuren werden lesbar, Landschaften gewinnen Zusammenhang, Tiere treten als einzelne Lebewesen hervor.",
+      "legacy": "Die Begegnung mit Baden-Powell 1906 gehört zur Vorgeschichte der Pfadfinderbewegung. 1910 wurde Seton Chief Scout der Boy Scouts of America. Nach dem Ende dieses Amtes 1915 führte er Woodcraft eigenständig weiter. Seine Bücher lehren, Spuren zu lesen und im Tier das einzelne Lebewesen zu sehen.",
       "bridge": "Tiergeschichten, Reiseberichte und Wildnishandbücher erschließen verschiedene Seiten desselben Werks. Die Ausgaben führen zum einzelnen Tier, auf die Fährte durch den Wald und zu den Anfängen selbstständiger Naturbeobachtung.",
       "description": "Seton betrachtete wilde Tiere mit einer Ausdauer, die Erzähler sonst ihren menschlichen Gestalten vorbehalten. Der Blick des Zeichners, das Notizbuch des Naturforschers und der dramatische Sinn des Schriftstellers finden in seinen Büchern zusammen.",
       "claimRefs": [
@@ -324,7 +324,7 @@
       ],
       "note": {
         "en": "National Academy of Sciences.",
-        "de": "National Academy of Sciences; Auszeichnungsjahr."
+        "de": "National Academy of Sciences"
       }
     },
     {
@@ -335,8 +335,7 @@
         "AWARDS"
       ],
       "note": {
-        "en": "Honorary degree.",
-        "de": "Ehrengrad."
+        "en": "Honorary degree."
       },
       "localName": {
         "en": "Master of Humanics · International YMCA College (now Springfield College)",

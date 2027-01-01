@@ -12,14 +12,14 @@
   "sources": [
     {
       "id": "EAGLE",
-      "title": "The Eagle (St John’s College, Cambridge): obituary of Arthur Campbell Yate, pp. 342–343",
+      "title": "The Eagle (St John’s College, Cambridge): obituary of Arthur Campbell Yate, pp. 342–343", "title_de": "The Eagle (St John’s College, Cambridge): Nachruf auf Arthur Campbell Yate, S. 342–343",
       "url": "https://web.archive.org/web/20220419131114/https://www.joh.cam.ac.uk/sites/default/files/Eagle/Eagle%20Volumes/1930s/1930/Eagle_1929_Michaelmas.pdf#page=34",
       "checked": "2026-12-05",
       "note": "Contemporary college obituary: birth, parentage, schooling, regiments, Boundary Commission, journalism, St John Ambulance, Baluchi command, Central Asian Society, Order of St John, death."
     },
     {
       "id": "YATE1887",
-      "title": "A. C. Yate, England and Russia Face to Face in Asia: Travels with the Afghan Boundary Commission, Edinburgh and London: William Blackwood and Sons, 1887 (digitised copy)",
+      "title": "A. C. Yate, England and Russia Face to Face in Asia: Travels with the Afghan Boundary Commission, Edinburgh and London: William Blackwood and Sons, 1887 (digitised copy)", "title_de": "A. C. Yate, England and Russia Face to Face in Asia: Travels with the Afghan Boundary Commission, Edinburgh and London: William Blackwood and Sons, 1887 (Digitalisat)",
       "title_en": "A. C. Yate, England and Russia Face to Face in Asia: Travels with the Afghan Boundary Commission, Edinburgh and London: William Blackwood and Sons, 1887 (digitized copy)",
       "url": "https://archive.org/details/englandrussiafac00yate",
       "checked": "2026-12-05",
@@ -27,14 +27,14 @@
     },
     {
       "id": "MEMOIR1900",
-      "title": "A. C. Yate, Lieutenant-Colonel John Haughton, Commandant of the 36th Sikhs, London: John Murray, 1900 (Cornell University Library copy)",
+      "title": "A. C. Yate, Lieutenant-Colonel John Haughton, Commandant of the 36th Sikhs, London: John Murray, 1900 (Cornell University Library copy)", "title_de": "A. C. Yate, Lieutenant-Colonel John Haughton, Commandant of the 36th Sikhs, London: John Murray, 1900 (Exemplar der Cornell University Library)",
       "url": "https://archive.org/details/cu31924021024306",
       "checked": "2026-12-03",
       "note": "The memoir itself: title page, preface and the author’s own account of the Northern Shan Column (p. 145)."
     },
     {
       "id": "GYRANK",
-      "title": "London Gazette, issue 27498, 25 November 1902, p. 7941",
+      "title": "London Gazette, issue 27498, 25 November 1902, p. 7941", "title_de": "London Gazette, Nr. 27498, 25. November 1902, S. 7941",
       "title_en": "London Gazette, issue 27498, November 25, 1902, p. 7941",
       "url": "https://www.thegazette.co.uk/London/issue/27498/page/7941/data.pdf",
       "checked": "2026-12-03",
@@ -42,14 +42,14 @@
     },
     {
       "id": "USI",
-      "title": "United Service Institution of India, Gold Medal Essay Competition, list of winners (USI Journal, October–December 2020, p. 610)",
+      "title": "United Service Institution of India, Gold Medal Essay Competition, list of winners (USI Journal, October–December 2020, p. 610)", "title_de": "United Service Institution of India, Gold Medal Essay Competition, Liste der Preisträger (USI Journal, Oktober–Dezember 2020, S. 610)",
       "url": "https://usiofindia.org/pdf/USI-Journal-Oct-Dec-2020.pdf#page=240",
       "checked": "2026-12-03",
       "note": "List kept by the awarding institution; Lt A. C. Yate, 1887."
     },
     {
       "id": "GSTJOHN",
-      "title": "London Gazette, issue 33284, 14 June 1927, p. 3836",
+      "title": "London Gazette, issue 33284, 14 June 1927, p. 3836", "title_de": "London Gazette, Nr. 33284, 14. Juni 1927, S. 3836",
       "title_en": "London Gazette, issue 33284, June 14, 1927, p. 3836",
       "url": "https://www.thegazette.co.uk/London/issue/33284/page/3836/data.pdf",
       "checked": "2026-12-03",
@@ -229,16 +229,16 @@
   },
   "locales": {
     "de": {
-      "tagline": "Ein Offizier der indischen Grenze bewahrt das Leben eines Regimentskommandeurs.",
+      "tagline": "Ein Offizier der indischen Grenze erzählt das Leben eines Regimentskommandeurs.",
       "intro": "Arthur Campbell Yate diente in der indischen Armee, begleitete die afghanische Grenzkommission und führte später ein Belutschenregiment. 1900 veröffentlichte er die Lebensgeschichte von Lieutenant-Colonel John Haughton, dem Kommandeur der 36th Sikhs, der im Januar 1898 am Shinkamar-Pass fiel.",
-      "orientation": "Yate stellte Haughtons Briefe neben amtliche Unterlagen und die Erinnerungen seiner Kameraden. So verfolgte er den Weg des Offiziers von den Stellungen auf dem Samana-Gebirge bis zum letzten Gefecht des Tirah-Feldzugs.",
+      "orientation": "Yate stellte Haughtons Briefe neben amtliche Unterlagen und die Erinnerungen seiner Kameraden. So verfolgte er den Weg des Offiziers von den Stellungen im Samana-Gebirge bis zum letzten Gefecht des Tirah-Feldzugs.",
       "originHeading": "Shrewsbury, Cambridge und das Bombay Staff Corps",
       "careerHeading": "Grenzkommission, Burma und der Johanniterorden",
       "origin": ["Arthur Campbell Yate wurde am 28. Februar 1853 als Sohn des Geistlichen Charles Yate geboren. Er besuchte die Shrewsbury School und das St John’s College in Cambridge. 1875 trat er in die Armee ein, diente zunächst im 1st West India Regiment und wechselte später zum Bombay Staff Corps."],
       "career": ["Yate nahm am Zweiten Afghanischen Krieg teil und gehörte anschließend der afghanischen Grenzkommission an. Während dieser Zeit berichtete er für The Pioneer und The Daily Telegraph. Im Winter 1887/1888 war er Nachrichtenoffizier der Northern Shan Column in Burma.", "Ab 1900 wirkte er ehrenamtlich als Organisationskommissar der St John Ambulance Association in Indien. Seine Beförderung zum Lieutenant-Colonel galt ab dem 22. September 1902; von 1903 bis 1905 befehligte er die 129th (Duke of Connaught’s Own) Baluchis. Von 1918 bis 1923 war er Ehrensekretär der Central Asian Society. Im Order of St John wurde er Knight of Justice und mit Wirkung vom 12. Juni 1926 Bailiff Grand Cross. Yate starb am 11. Juni 1929 in Beckbury Hall bei Shifnal."],
       "literature": ["England and Russia Face to Face in Asia erschien 1887 und ging aus seinen Reisen mit der Grenzkommission hervor. Im selben Jahr erhielt ein Aufsatz Yates über ein Eisenbahnkorps die Goldmedaille der United Service Institution of India.", "Für seine Biografie John Haughtons nutzte Yate Unterlagen, die ihm dessen Witwe überließ, und Berichte von Offizieren, die mit Haughton gedient hatten. Die beiden kannten sich seit 1890 aus London, wo Haughton in der Nachrichtenabteilung des Kriegsministeriums arbeitete."],
-      "legacy": "Yate hielt die Laufbahn eines Regimentskommandeurs fest, dessen Beispiel er für die Ausbildung von Offizieren bedeutsam fand.",
-      "bridge": "Lieutenant-Colonel John Haughton begleitet die 36th Sikhs über Saragarhi und Gulistan durch den Tirah-Feldzug bis zum Shinkamar-Pass.",
+      "legacy": "Yate hielt die Laufbahn eines Regimentskommandeurs fest, dessen Beispiel ihm für die Ausbildung von Offizieren wichtig schien.",
+      "bridge": "Das Buch Lieutenant-Colonel John Haughton begleitet die 36th Sikhs über Saragarhi und Gulistan durch den Tirah-Feldzug bis zum Shinkamar-Pass.",
       "description": "Arthur Campbell Yate (1853–1929): Offizier der indischen Armee, Autor über Zentralasien und Biograf von John Haughton.",
       "claimRefs": ["F01", "F02", "F03", "F04", "F05", "F06", "F07", "F08", "F09", "F10", "F11"]
     },

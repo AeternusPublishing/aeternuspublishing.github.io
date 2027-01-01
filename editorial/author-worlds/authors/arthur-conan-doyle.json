@@ -19,7 +19,7 @@
     },
     {
       "id": "ESTATE",
-      "title": "Arthur Conan Doyle · Official literary estate",
+      "title": "Arthur Conan Doyle · Official literary estate", "title_de": "Arthur Conan Doyle · Offizielle Seite der Nachlassverwaltung",
       "url": "https://www.arthurconandoyle.com/",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -109,21 +109,21 @@
       ]
     },
     "de": {
-      "tagline": "Jenseits der Baker Street: der historische Romancier.",
-      "intro": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der Bewegung, Bindungen und Lebensverhältnisse einer früheren Welt wieder sichtbar machen wollte.",
-      "orientation": "The White Company gehört zu diesem Vorhaben. Sein Mittelalter ist die gelehrte und erzählerische Rekonstruktion eines Schriftstellers des 19. Jahrhunderts.",
+      "tagline": "Jenseits der Baker Street: der Verfasser historischer Romane.",
+      "intro": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der eine vergangene Welt mit ihrem Leben und ihren Bindungen wieder sichtbar machen wollte.",
+      "orientation": "Auch The White Company verfolgt diese Absicht. Sein Mittelalter ist das Bild, das sich ein Schriftsteller des 19. Jahrhunderts als Gelehrter und als Erzähler von dieser Zeit machte.",
       "origin": [
         "In Edinburgh geboren und zum Arzt ausgebildet, begann Conan Doyle während seiner medizinischen Laufbahn zu schreiben. Der literarische Erfolg verdrängte schließlich die Praxis."
       ],
       "career": [
-        "Sherlock Holmes machte ihn international bekannt. Die historische Erzählung blieb dennoch ein wesentlicher Teil seines Selbstverständnisses. Der Ritterschlag von 1902 gehört zu seiner späteren öffentlichen Laufbahn."
+        "Sherlock Holmes machte ihn international bekannt. Die historische Erzählung blieb dennoch ein wesentlicher Teil seines Selbstverständnisses. 1902 wurde er zum Ritter geschlagen."
       ],
       "literature": [
-        "The White Company erschien 1891 und folgt einer englischen Kompanie durch die Kriege des 14. Jahrhunderts. Gespräch, Bewegung und gegensätzliche Charaktere beleben das historische Gerüst."
+        "The White Company erschien 1891 und folgt einer englischen Kompanie durch die Kriege des 14. Jahrhunderts. Lebhafte Gespräche und gegensätzliche Charaktere beleben das historische Gerüst."
       ],
-      "legacy": "Seine historischen Romane zeigen, wie weit Conan Doyles Erzählerkunst über die Detektivgeschichte hinausreicht. Dem Leser des Sherlock Holmes erschließen sie einen anderen Maßstab des Abenteuers.",
-      "bridge": "Die drei Bände von The White Company bilden einen zusammenhängenden Roman. Die englischen Ausgaben sind auf der englischen Verlagsseite einzeln erschlossen.",
-      "description": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der Bewegung, Bindungen und Lebensverhältnisse einer früheren Welt wieder sichtbar machen wollte.",
+      "legacy": "Seine historischen Romane zeigen, wie weit Conan Doyles Erzählerkunst über die Detektivgeschichte hinausreicht. Dem Leser des Sherlock Holmes eröffnen sie eine ganz andere Art von Abenteuer.",
+      "bridge": "Die drei Bände von The White Company bilden einen zusammenhängenden Roman. Die englischen Ausgaben werden auf der englischen Verlagsseite einzeln vorgestellt.",
+      "description": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der eine vergangene Welt mit ihrem Leben und ihren Bindungen wieder sichtbar machen wollte.",
       "claimRefs": [
         "F01",
         "F02",

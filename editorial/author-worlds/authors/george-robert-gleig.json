@@ -251,7 +251,8 @@
     {
       "name": "War Medal with three clasps",
       "year": "attested 1868",
-      "localYear": { "en": "by 1868" },
+      "localYear": { "de": "spätestens 1868", "en": "by 1868" },
+      
       "category": "decoration",
       "sources": [
         "ARMYLIST",
