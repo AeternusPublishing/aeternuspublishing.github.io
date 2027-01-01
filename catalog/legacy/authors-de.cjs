@@ -1455,7 +1455,7 @@ module.exports.push({
   "facts": [
     ["Reihe", "Bernsteinlinie · Säule V"],
     ["Textgrundlage", "Erstausgaben Gotha 1880 und 1881"],
-    ["Ausgabe", "296 Seiten · Frontispiz und 17 Tafeln · Hardcover, Taschenbuch und E-Book"],
+    ["Ausgabe", "308 Seiten · Frontispiz und 17 Tafeln · Hardcover, Taschenbuch und E-Book"],
     ["Stand", "Jetzt erhältlich · Hardcover, Taschenbuch und E-Book"]
   ],
   "worksKicker": "Im Programm",
@@ -1465,13 +1465,13 @@ module.exports.push({
   "books": [
     {
       "cover": { "img": "cover-heidi-spyri" },
-      "meta": "Gesamtausgabe · 1880/1881 · 296 Seiten",
+      "meta": "Gesamtausgabe · 1880/1881 · 308 Seiten",
       "title": "Heidi",
       "subtitle": "Heidis Lehr- und Wanderjahre · Heidi kann brauchen, was es gelernt hat",
       "modal": {
-        "metadata": "AETERNUS Verlag · 296 Seiten · Hardcover, Taschenbuch und E-Book",
+        "metadata": "AETERNUS Verlag · 308 Seiten · Hardcover, Taschenbuch und E-Book",
         "summary": "Von der rauen Ankunft auf der Alm über das Frankfurter Heimweh bis zu Klaras Weg zurück ins Leben: Johanna Spyris zweibändiges Werk vollständig in einem Band.",
-        "sample": "Nach den Erstausgaben von 1880 und 1881, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn eigens geschaffenen Bildtafeln und editorischem Apparat. E-Book 9,99 € · Taschenbuch 16,99 € · Hardcover 24,99 €.",
+        "sample": "Nach den Erstausgaben von 1880 und 1881, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn eigens geschaffenen Bildtafeln und editorischem Apparat. E-Book 9,99 € · Taschenbuch 16,99 € · Hardcover 27,99 €.",
         "status": "Jetzt erhältlich",
         "amazon": "https://www.amazon.de/dp/3676050363"
       }
