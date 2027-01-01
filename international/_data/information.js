@@ -197,7 +197,7 @@ module.exports = [
       },
       {
         "heading": "The original meaning. A clearer way in.",
-        "text": "A book can remain vivid long after its language has become difficult to enter. In selected editions, particularly of works written before 1900, we update dated language and open up densely constructed sentences. Our aim is to remove avoidable obstacles to reading while preserving the content, meaning, and character of the work. This is careful linguistic renewal, not a license to rewrite an author’s ideas."
+        "text": "A book can remain vivid long after its language has become difficult to follow. In selected editions, particularly of works written before 1900, we update dated language and open up densely constructed sentences. Our aim is to remove avoidable obstacles to reading while preserving the content, meaning, and character of the work. This is careful linguistic renewal, not a license to rewrite an author’s ideas."
       },
       {
         "heading": "Context, not censorship.",
