@@ -1,0 +1,390 @@
+{
+  "schema": "AETERNUS_AUTHOR_WORLD_V1",
+  "slug": "george-macdonald",
+  "name": "George MacDonald",
+  "dates": "1824–1905",
+  "depth": "expanded",
+  "scope": {
+    "de": true,
+    "en": true,
+    "legacyEn": false
+  },
+  "sources": [
+    {
+      "id": "Q01",
+      "title": "Wheaton College, George MacDonald Timeline",
+      "url": "https://www.wheaton.edu/__data/assets/file/0021/30594/George-MacDonald-Timeline20210204.pdf",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_001"
+    },
+    {
+      "id": "Q02",
+      "title": "Yale University Library, Finding aid (Biographical Note)",
+      "url": "https://ead-pdfs.library.yale.edu/525.pdf",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_001"
+    },
+    {
+      "id": "Q03",
+      "title": "George MacDonald, His Life",
+      "url": "https://georgemacdonald.org/life.html",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_001"
+    },
+    {
+      "id": "Q04",
+      "title": "Stuart Dodgson Collingwood, The Life and Letters of Lewis Carroll",
+      "url": "https://www.gutenberg.org/files/11483/11483-h/11483-h.htm",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_001"
+    },
+    {
+      "id": "Q05",
+      "title": "British Library, Add. MS. 54344",
+      "url": "https://searcharchives.bl.uk/catalog/032-002102746",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_001"
+    },
+    {
+      "id": "Q06",
+      "title": "Tolkien, letter to The Observer, 20 February 1938",
+      "url": "https://www.leavesofgoldpress.com/tolkiens-books/the-princess-and-the-goblin/",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_001"
+    },
+    {
+      "id": "Q07",
+      "title": "The Princess and Curdie, J. B. Lippincott & Co., Philadelphia, 1883",
+      "url": "https://archive.org/details/princesscurdie00macdiala",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_002"
+    },
+    {
+      "id": "Q08",
+      "title": "Yale University Library, Finding aid (Biographical Note)",
+      "url": "https://ead-pdfs.library.yale.edu/525.pdf#page=4",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_002"
+    },
+    {
+      "id": "Q09",
+      "title": "North Carolina State University, dissertation",
+      "url": "https://repository.lib.ncsu.edu/bitstreams/6052c835-bb79-492c-bda9-f58be77d50e0/download#page=12",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_002"
+    },
+    {
+      "id": "Q10",
+      "title": "The Encyclopedia of Science Fiction, MacDonald, George",
+      "url": "https://sf-encyclopedia.com/entry/macdonald_george",
+      "checked": "2026-12-27",
+      "note": "Faktenbasis GMD_002"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "George MacDonald wurde am 10. Dezember 1824 in Huntly, Aberdeenshire, Schottland, geboren.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Er starb am 18. September 1905 in Ashtead, Surrey; seine Asche wurde neben der seiner Frau in Bordighera beigesetzt.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Seine Eltern hießen George und Helen Mackay MacDonald.",
+      "sources": [
+        "Q02"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "George MacDonald heiratete Louisa Powell am 8. März 1851.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "George MacDonald wirkte als kongregationalistischer Geistlicher in Arundel und legte sein Amt 1853 nieder.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F06",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "George MacDonald nahm 1869 die Herausgeberschaft von Good Words for the Young an.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F07",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "1872 reiste George MacDonald mit Louisa und Greville zu Vorträgen nach Amerika.",
+      "sources": [
+        "Q01"
+      ]
+    },
+    {
+      "id": "F08",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Eine biografische Darstellung datiert die Reise in die Vereinigten Staaten und nach Kanada auf 1872 und 1873.",
+      "sources": [
+        "Q03"
+      ]
+    },
+    {
+      "id": "F09",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Stuart Dodgson Collingwood berichtet, George MacDonald habe seinen Freund Charles Lutwidge Dodgson, bekannt als Lewis Carroll, zur Vorlage der Alice-Geschichte bei einem Verleger bewegt.",
+      "sources": [
+        "Q04"
+      ]
+    },
+    {
+      "id": "F10",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Das Tagebuch Charles Lutwidge Dodgsons verzeichnet am 9. Mai 1863, dass Louisa MacDonald ihm den Veröffentlichungswunsch der Familie übermittelte.",
+      "sources": [
+        "Q05"
+      ]
+    },
+    {
+      "id": "F11",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "John Ronald Reuel Tolkien nannte George MacDonald 1938 eine Ausnahme unter viktorianischen Autoren bei Quellen für The Hobbit; das Zitat bezeichnet nicht ausdrücklich diesen Roman allein.",
+      "sources": [
+        "Q06"
+      ]
+    },
+    {
+      "id": "F12",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Das Titelblatt des zugänglichen amerikanischen Drucks nennt J. B. Lippincott & Co., Philadelphia, 1883 und elf Illustrationen von James Allen.",
+      "sources": [
+        "Q07"
+      ]
+    },
+    {
+      "id": "F13",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "George MacDonald erhielt 1877 eine staatliche Zivillistenpension.",
+      "sources": [
+        "Q08"
+      ]
+    },
+    {
+      "id": "F14",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "George MacDonalds Tochter Mary Josephine starb 1878, sein Sohn Maurice 1879.",
+      "sources": [
+        "Q09"
+      ]
+    },
+    {
+      "id": "F15",
+      "status": "BELEGT",
+      "kind": "historical-fact",
+      "statement": "Eine Enzyklopädie nennt Phantastes (1858) und Lilith (1895) als MacDonalds allegorische Fantasiewerke.",
+      "sources": [
+        "Q10"
+      ]
+    }
+  ],
+  "uncertainties": [],
+  "interpretation": {
+    "kind": "historical-interpretation",
+    "fields": [
+      "orientation",
+      "literature"
+    ],
+    "note": "Interpretation of the documented life and work."
+  },
+  "appraisal": {
+    "kind": "editorial-appraisal",
+    "fields": [
+      "tagline",
+      "legacy",
+      "bridge"
+    ],
+    "note": "AETERNUS editorial judgement; not presented as a historical quotation."
+  },
+  "locales": {
+    "de": {
+      "tagline": "Was der Prediger den Steinen ablauschte",
+      "intro": "Am 9. Mai 1863 vermerkte ein Mann in seinem Tagebuch den Bescheid, den ihm eine Familie über eine Geschichte gegeben hatte. Er hatte ihr das Manuskript zu lesen geliehen. Nun ließ ihm Louisa MacDonald ausrichten, die Familie wünsche, dass die Geschichte veröffentlicht werde. Der Mann hieß Charles Lutwidge Dodgson. Die Leser kennen ihn als Lewis Carroll, das kleine Mädchen seiner Geschichte als Alice.",
+      "orientation": "Er blieb ein Prediger, auch wo er seine Kanzel so weit aus dem Gesichtsfeld der Zuhörer rückte, dass man sie erst nach Jahren hinter einem Märchen entdeckte.",
+      "origin": [
+        "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt. Seine Eltern waren George und Helen Mackay MacDonald. Am 8. März 1851 heiratete er Louisa Powell. In Arundel wirkte er als Geistlicher einer kongregationalistischen Gemeinde. 1853 legte er sein Pfarramt nieder."
+      ],
+      "career": [
+        "1869 übernahm MacDonald die Herausgabe der Zeitschrift Good Words for the Young. Im Jahr 1872, das die Londoner Buchausgabe von The Princess and the Goblin auf dem Titelblatt trägt, brach er mit Louisa und ihrem Sohn Greville zu einer Vortragsreise nach Amerika auf. Die Reise durch die Vereinigten Staaten und Kanada erstreckte sich bis ins folgende Jahr.",
+        "1877 sprach man ihm eine Staatspension von hundert Pfund im Jahr zu. Die Familie ging an die italienische Riviera, und Freunde halfen, in Bordighera die Casa Coraggio zu bauen, die noch vor Weihnachten 1880 bezogen wurde. In diese Jahre fiel der Tod der Tochter Mary (1878) und des Sohnes Maurice (1879). Seit 1877 führte die Familie Bunyans Pilgerreise auf, der Vater selbst als Greatheart. Als er 1883 Mark Twain ein gemeinsames Buch vorschlug, lehnte dieser es höflich ab, beide Namen auf das Titelblatt zu setzen.",
+        "George MacDonald starb am 18. September 1905 in Ashtead in der englischen Grafschaft Surrey. Seine Asche wurde in Bordighera neben der seiner Frau Louisa beigesetzt."
+      ],
+      "literature": [
+        "Mit Phantastes öffnete er 1858 einem erwachsenen Leser die Tür ins Feenland. Es folgten Romane aus dem schottischen Leben, Gedichte, Predigten und Geschichten für Kinder.",
+        "Zu den Kindern vom Berge kehrte er noch einmal zurück. The Princess and Curdie erschien von Januar bis Juni 1877 in Good Things. Die erste Buchausgabe trägt die Jahreszahl 1883.",
+        "Unter den Männern, die später von ihrer Schuld gegenüber dem Schotten sprachen, war Clive Staples Lewis. Für ihn begann die Begegnung mit MacDonald bei der Lektüre von Phantastes.",
+        "Auch John Ronald Reuel Tolkien hat MacDonald einen besonderen Platz eingeräumt. Als er sich am 20. Februar 1938 in einem Brief an den Observer zu den Quellen seines Hobbit äußerte, bezeichnete er unter den viktorianischen Schriftstellern gerade George MacDonald als die große Ausnahme."
+      ],
+      "legacy": "Bis zu Lilith, dem dunklen Roman des Jahres 1895, beschäftigte MacDonald die Frage, was aus einem Geschöpf werden könne, wenn es sich der Liebe, die ihm gilt, mit allen Kräften widersetzt.",
+      "bridge": "In Vorbereitung bei AETERNUS: „Die Prinzessin und die Kobolde“, „Die Prinzessin und Curdie“ und „Hinter dem Nordwind“.",
+      "description": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15"
+      ]
+    },
+    "en": {
+      "tagline": "The Minister’s Second Congregation",
+      "intro": "There is a small entry in a friend’s diary which tells us something of the place the MacDonalds already held in the history of books for children. The friend had lent them a story in manuscript. On 9 May 1863 he recorded that Mrs MacDonald had conveyed the family’s wish to see it published. The diarist was Charles Lutwidge Dodgson, better known as Lewis Carroll. The story was Alice.",
+      "orientation": "The many volumes of fiction, preaching, poetry and fairy tale that followed have a family likeness in their concern with what may still be made of a human being when the best judges of the neighbourhood have given up hope.",
+      "origin": [
+        "MacDonald was born on 10 December 1824 at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald. On 8 March 1851 he married Louisa Powell. He served as a Congregational minister at Arundel, resigning his pastorate in 1853."
+      ],
+      "career": [
+        "In 1869 he undertook the editorship of Good Words for the Young.",
+        "In 1872 a Scottish writer set out for America with his wife Louisa and their son Greville. George MacDonald’s lecture tour would take him through the United States and Canada and into the following year.",
+        "In 1877 he was granted a Civil List pension of a hundred pounds a year. The family went to the Italian Riviera, where friends helped to build Casa Coraggio at Bordighera, ready before Christmas 1880. Those years took his daughter Mary (1878) and his son Maurice (1879). From 1877 the family performed Bunyan's Pilgrim's Progress, the father himself playing Greatheart. In 1883 he proposed a joint book to Mark Twain, who politely declined to set both names on the title page.",
+        "He died at Ashtead in Surrey on 18 September 1905. His ashes were laid beside Louisa’s at Bordighera."
+      ],
+      "literature": [
+        "In 1858 Phantastes sent a young man into Fairy Land by way of his own bedroom. A century of readers would find a road of their own into that country. One of them, Clive Staples Lewis, was afterwards to describe in his autobiography the extraordinary effect of the book on his imagination.",
+        "MacDonald returned to the mountain in The Princess and Curdie, which ran in Good Things from January to June 1877. Its first book edition bears the date 1883.",
+        "In 1938, writing to The Observer about the sources of The Hobbit, John Ronald Reuel Tolkien singled out George MacDonald as the chief exception among the Victorian authors he discussed. How much Tolkien owed to any one of MacDonald’s tales is a question the passage leaves open."
+      ],
+      "legacy": "In Lilith (1895) he returned, in a country of much stranger lights and shadows, to the mystery of a creature’s resistance to its own good.",
+      "bridge": "In preparation at AETERNUS: The Princess and the Goblin, The Princess and Curdie and At the Back of the North Wind.",
+      "description": "MacDonald was born on 10 December 1824 at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald.",
+      "claimRefs": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15"
+      ]
+    }
+  },
+  "image": {
+    "status": "verified",
+    "file": "/assets/images/portrait-george-macdonald.jpg",
+    "personName": "George MacDonald",
+    "sourceUrl": "https://archive.org/details/lifelettersofcar00colluoft",
+    "rights": "Public domain: photograph by Lewis Carroll (1832–1898), 1863.",
+    "provenance": "Stuart Dodgson Collingwood, The Life and Letters of Lewis Carroll, 1898, p. 98.",
+    "processing": "Web derivative of the GMD_002 print portrait (restored with the GPT image tool, compared with the scan, greyscale), resized to 900 px width, JPEG.",
+    "caption": {
+      "de": "George MacDonald. Aufnahme von Lewis Carroll, 1863.",
+      "en": "George MacDonald. Photograph by Lewis Carroll, 1863."
+    }
+  },
+  "timeline": [
+    [
+      "1824",
+      "Born at Huntly in Aberdeenshire on 10 December.",
+      "Am 10. Dezember in Huntly, Schottland, geboren."
+    ],
+    [
+      "1851",
+      "Marries Louisa Powell on 8 March.",
+      "Heirat mit Louisa Powell am 8. März."
+    ],
+    [
+      "1853",
+      "Leaves the ministry at Arundel, Sussex.",
+      "Ausscheiden aus dem Pfarramt in Arundel."
+    ],
+    [
+      "1858",
+      "Phantastes.",
+      "Phantastes."
+    ],
+    [
+      "1869",
+      "Takes up the editorship of Good Words for the Young.",
+      "Herausgeber von Good Words for the Young."
+    ],
+    [
+      "1870–1871",
+      "The first adventure of Irene and Curdie appears in instalments.",
+      "Die erste Geschichte von Irene und Curdie erscheint in Fortsetzungen."
+    ],
+    [
+      "1872",
+      "London book publication of The Princess and the Goblin. The North American lecture tour begins.",
+      "The Princess and the Goblin erscheint in London als Buch. Beginn der nordamerikanischen Vortragsreise."
+    ],
+    [
+      "1877",
+      "The Princess and Curdie runs in Good Things from January to June.",
+      "Januar bis Juni, The Princess and Curdie in Good Things."
+    ],
+    [
+      "1883",
+      "Date borne by early British and American book editions of the second adventure.",
+      "Jahreszahl der frühen britischen und amerikanischen Buchausgaben des zweiten Bandes."
+    ],
+    [
+      "1895",
+      "Lilith.",
+      "Lilith."
+    ],
+    [
+      "1905",
+      "Dies at Ashtead, Surrey, on 18 September.",
+      "Tod in Ashtead am 18. September."
+    ]
+  ],
+  "places": []
+}

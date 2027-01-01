@@ -376,16 +376,22 @@ for (const slug of ['watkin-tench', 'john-james-snodgrass', 'lawrence-shadwell',
     brandOnly: true, books: [], portrait: {modern: false}, editionStatus: world.editionStatus,
     editorialDraft: false, preparationNote: en.bridge});
 }
-// AWB_001: author page named by the printed QR code. Title and cover, no status, no buy links.
-for (const [slug, announcedTitle, announcedLine, announcedCover] of [
+// AWB_001, JV_001: author page named by the printed QR code. Title and cover, no status, no buy links.
+for (const [slug, announcedTitle, announcedLine, announcedCover, more = []] of [
   ['arthur-whitten-brown', 'Flying the Atlantic in Sixteen Hours', 'Sir Arthur Whitten Brown · first published in New York, 1920', '/assets/images/cover-awb001-en-20261227.webp'],
+  ['jules-verne', 'Five Weeks in a Balloon', 'Jules Verne · first published in Paris, 1863 · in preparation', '/assets/images/cover-jv001-en-20261230.webp', [
+    ['Journey to the Centre of the Earth', 'Jules Verne · first published in Paris, 1864 · in preparation', '/assets/images/cover-jv002-en-20261230.webp'],
+    ['Around the World in Eighty Days', 'Jules Verne · first published in Paris, 1873 · in preparation', '/assets/images/cover-jv003-en-20261230.webp'],
+    ['Twenty Thousand Leagues Under the Sea', 'Jules Verne · first published in Paris, 1869–1870 · in preparation', '/assets/images/cover-jv004-en-20261230.webp'],
+  ]],
 ]) {
   const world = require(`../editorial/author-worlds/authors/${slug}.json`);
   const en = world.locales.en;
   authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
     intro: en.intro, metaDescription: en.description, eyebrow: 'AETERNUS',
     brandOnly: true, books: [], portrait: {modern: false}, editorialDraft: false,
-    announcedTitle, announcedLine, announcedCover});
+    announcedTitle, announcedLine, announcedCover,
+    announcedMore: more.map(([title, line, cover]) => ({title, line, cover}))});
 }
 // EEF_001: the colour plates as a free download on the Allenby author page (QR target of the greyscale print edition).
 authorsEn.find(author => author.slug === 'edmund-allenby').supplement = require('./eef001-maps-in-colour-20261210.json').supplement;
@@ -423,6 +429,10 @@ englishBooks.push(require('./was001-en-20261221.json'));
 const pdi001 = require('./pdi001-en-20261227.json');
 authorsEn.push(pdi001.author);
 englishBooks.push(pdi001.book);
+// GMD_001 to GMD_003: author page (QR target) and three editions in preparation; no ISBN, cover or retailer link shown.
+const gmd = require('./gmd-en-20261228.json');
+authorsEn.push(gmd.author);
+englishBooks.push(...gmd.books.map(book => ({ ...book, seriesName: amberRef.seriesName, seriesColor: amberRef.seriesColor })));
 require('./retail-state.cjs').apply(englishBooks);
 // Every cover-sync-<date>.json applies in date order; later syncs replace earlier covers.
 for (const file of require('fs').readdirSync(__dirname).filter(f => /^cover-sync-\d{8}\.json$/.test(f)).sort()) {

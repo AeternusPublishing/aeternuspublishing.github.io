@@ -150,14 +150,14 @@
       "title": "Wikimedia Commons: Herman Melville, engraving after Joseph Oriel Eaton (Library of Congress, cph.3c35949)",
       "url": "https://commons.wikimedia.org/wiki/File:Herman_Melville.jpg",
       "checked": "2026-12-28",
-      "note": "Portrait source and licence"
+      "note": "Engraving after the painting (used in the print edition)"
     },
     {
       "id": "Q24",
       "title": "Wikimedia Commons: Joseph Oriel Eaton, portrait of Herman Melville, 1870 (Houghton Library)",
       "url": "https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg",
-      "checked": "2026-12-28",
-      "note": "Date of the painting"
+      "checked": "2027-01-02",
+      "note": "Portrait source, licence and date of the painting"
     }
   ],
   "facts": [
@@ -630,15 +630,15 @@
   },
   "image": {
     "status": "verified",
-    "file": "/assets/images/portrait-melville-eaton.webp",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herman_Melville.jpg",
+    "file": "/assets/images/portrait-melville-eaton-1870.webp",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg",
     "caption": {
-      "de": "Herman Melville. Stich nach dem Gemälde von Joseph Oriel Eaton, 1870. Library of Congress, gemeinfrei.",
-      "en": "Herman Melville. Engraving after the painting by Joseph Oriel Eaton, 1870. Library of Congress, public domain."
+      "de": "Herman Melville. Gemälde von Joseph Oriel Eaton, 1870. Houghton Library, Harvard University, gemeinfrei.",
+      "en": "Herman Melville. Painting by Joseph Oriel Eaton, 1870. Houghton Library, Harvard University, public domain."
     },
-    "rights": "Public domain (Wikimedia Commons, PD-Art; Library of Congress: no known restrictions on publication). Painting by Joseph Oriel Eaton (died 1875); engraver unknown.",
-    "provenance": "https://commons.wikimedia.org/wiki/File:Herman_Melville.jpg (Library of Congress, cph.3c35949), retrieved 2026-12-26, licence checked 2026-12-28; original 3520 x 4618 px, SHA-256 28a9a527e7e41d26a8dc43b2b9421c665991745c8d340f69b1f007eaf4873c0f.",
-    "processing": "Scaled to 900 x 1181 px and encoded as WebP; no crop, no restoration. SHA-256 3e719c3e3b59ec8c4eba64c67ec00647e84e5d6922275c5cf3e69405f9b49594."
+    "rights": "Public domain (Wikimedia Commons, PD-Art). Painting by Joseph Oriel Eaton (1829–1875).",
+    "provenance": "https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg (Houghton Library, Harvard University, Modern Books and Manuscripts), retrieved 2027-01-02; original 1461 x 1801 px, SHA-256 c5399ba520cde1fa3e647d74a33cb62907a436d9cb9733df31aae1e15fc193c8.",
+    "processing": "Scan margin trimmed by 6 to 15 px, scaled to 900 x 1119 px and encoded as WebP; no retouching, no recolouring. SHA-256 9809f3e6db3c12d3587e0cd09e3b2270677593e7cc5bdfcc4dcfef73707f15aa."
   },
   "timeline": [
     [

@@ -93,7 +93,7 @@ module.exports = [
         "title": "Leben der Gejagten",
         "subtitle": "Wahrhaftige Berichte über das Tun fünf vierfüßiger und dreier gefiederter Geschöpfe",
         "modal": {
-          "metadata": "238 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 24,98 €",
+          "metadata": "238 Seiten · eBook 9,99 € · Taschenbuch · Hardcover 24,98 €",
           "summary": "In acht ungeschönten Chroniken folgt Seton den Gejagten der Wildnis – dem Widder, der Kojotin, dem Bären, dem treuen Hund – durch ein Leben, in dem jeder Tag ein Entkommen und jeder Atemzug ein Aufschub ist. Seton schreibt nicht von Opfern, sondern von Gejagten, die kämpfen – listig, ausdauernd, stolz und wachsam. So wird das Leben der Gejagten zur Chronik von Mut und List in einer Welt, die keine Gnade kennt und doch von herber Schönheit durchdrungen ist.",
           "sample": "Vollständige Neuübersetzung der acht Erzählungen von 1901 mit Lebensbild Ernest Thompson Setons, Verlagsvorwort, Setons Vorwort an den Leser und Nachwort, Glossar mit 53 Einträgen, acht Erzähltafeln und Editorischer Notiz.",
           "amazon": "https://www.amazon.de/dp/3912883165"
@@ -121,7 +121,7 @@ module.exports = [
         "title": "Zwei kleine Wilde",
         "subtitle": "Die Abenteuer zweier Knaben, die als Indianer lebten und das Waldläuferhandwerk lernten",
         "modal": {
-          "metadata": "521 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "548 Seiten · eBook 9,99 € · Taschenbuch 22,99 € · Hardcover 32,99 €",
           "summary": "Yan und Sam machen aus Spiel und Streifzügen eine Schule der Beobachtung, Selbstständigkeit und Freundschaft — in einer umfangreich illustrierten Neuausgabe.",
           "sample": "Was als Spiel beginnt, wird zur Schule der Aufmerksamkeit: Spuren, Wetter und Gelände geben die Aufgaben vor.",
           "amazon": "https://www.amazon.de/dp/3912883289"
@@ -135,7 +135,7 @@ module.exports = [
         "title": "Rolf in der Wildnis",
         "subtitle": "Ein epischer Wildnisroman über Freundschaft, Spurenlesen und Selbstständigkeit",
         "modal": {
-          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "509 Seiten · eBook 11,99 € · Taschenbuch 19,00 € · Hardcover 29,00 €",
           "summary": "Rolf flieht vor seinem trunksüchtigen Onkel in die Wälder von Vermont. An der Seite Quonabs und des Hundes Skookum lernt er Spurenlesen, Kanubau und das Überleben in der Wildnis.",
           "sample": "Was als Flucht beginnt, wird zu einer Schule der Aufmerksamkeit, Selbstständigkeit und Freundschaft — bis Rolf als Kundschafter in den Krieg von 1812 zieht.",
           "amazon": "https://www.amazon.de/dp/3912883300"
@@ -149,7 +149,7 @@ module.exports = [
         "title": "Die arktischen Prärien",
         "subtitle": "Zweitausend Meilen im Kanu auf der Suche nach dem Karibu",
         "modal": {
-          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,99 € · Hardcover 29,99 €",
+          "metadata": "498 Seiten · eBook 11,99 € · Taschenbuch 19,00 € · Hardcover 29,00 €",
           "summary": "Setons sechsmonatige Reise in den kanadischen Norden verbindet Feldtagebuch, Tierbeobachtung, Kartierung und Begegnungen entlang der Handelsrouten.",
           "sample": "Hinter den letzten Handelsposten öffnet sich ein Land, in dem Entfernung wieder in Wochen, Wetterwechseln und Flussbiegungen gemessen wird.",
           "amazon": "https://www.amazon.de/s?k=9783912883336"
@@ -191,7 +191,7 @@ module.exports = [
         "title": "Das Buch des Waldhandwerks und der Indianerweisheit",
         "subtitle": "Zweiter Band: Das Handwerk des Waldläufers",
         "modal": {
-          "metadata": "406 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover 27,99 €",
+          "metadata": "406 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover",
           "summary": "Band II führt von Feuer ohne Streichholz über Fährtenlesen, Botanik und Sternkunde bis zum Bau von Zufluchten und Holzkanus.",
           "sample": "Jede Kunst beginnt mit genauer Beobachtung und wird durch Übung zu verlässlichem Können.",
           "amazon": "https://www.amazon.de/dp/3676050126"
@@ -261,7 +261,7 @@ module.exports = [
         "title": "Der Waldteufel",
         "subtitle": "Eine Erzählung aus Kentucky",
         "modal": {
-          "metadata": "AETERNUS Verlag · Deutsch · Illustriert · Überarbeitetes Hardcover: 478 Seiten, in KDP-Prüfung · E-Book-Aktualisierung folgt",
+          "metadata": "AETERNUS Verlag · Deutsch · Illustriert · Hardcover mit 478 Seiten",
           "summary": "Kentucky, 1782. Eine Reisegesellschaft gerät in einen Wald, in dem der Name Jibbenainosay Angst verbreitet. Ihr Führer Nathan Slaughter scheint als Quäker jeder Gewalt abzuschwören. Doch je größer die Gefahr wird, desto rätselhafter erscheint er. Bird verbindet das Grenzabenteuer mit einer Geschichte um verborgene Identität und Vergeltung.",
           "sample": "Vollständige deutsche Übersetzung mit Illustrationen und editorischem Begleitmaterial. Birds Darstellung der Grenzkriege und seine feindseligen Bilder indigener Menschen werden als Teil der historischen Perspektive des Romans lesbar gemacht.",
           "amazon": "#edition-nick"
@@ -283,7 +283,7 @@ module.exports = [
           {
             "name": "Hardcover",
             "isbn": "978-3-912883-10-7",
-            "price": "27,99 €",
+            "price": "",
             "links": [
               {
                 "label": "Amazon.de",
@@ -434,7 +434,7 @@ module.exports = [
         "title": "Mein Leben und Werk",
         "subtitle": "Die Autobiographie",
         "modal": {
-          "metadata": "Aeternus Verlag · BLAUE REIHE · Paperback 15,99 € · Kindle 11,99 € · Hardcover",
+          "metadata": "Aeternus Verlag · BLAUE REIHE · Paperback · Hardcover · Kindle 11,99 €",
           "summary": "Ford erzählt seinen Weg von der Werkstatt zum Weltkonzern und legt dabei ein vollständiges System offen: wie ein Produkt entsteht, was Arbeit kosten darf und warum ein niedriger Preis für ihn kein Zugeständnis, sondern eine Rechnung ist.",
           "sample": "Die deutsche Ausgabe folgt dem Wortlaut der Erstausgabe von 1922. Zahlen, Preise, Löhne und Maße bleiben unverändert stehen; Umrechnungen und historische Einordnung gehören in den verlegerischen Apparat, nicht in den Werktext.",
           "amazon": "https://www.amazon.de/dp/3912883394"
@@ -894,7 +894,7 @@ module.exports = [
           {
             "name": "E-Book",
             "isbn": "978-3-67605-026-5",
-            "price": "10,99 €",
+            "price": "9,99 €",
             "links": []
           }
         ]
@@ -1025,7 +1025,7 @@ module.exports = [
       ],
       [
         "Stand",
-        "Bei KDP eingereicht · Bestelllinks folgen nach Freischaltung"
+        "Demnächst erhältlich"
       ]
     ],
     "worksKicker": "Im Programm",
@@ -1224,7 +1224,7 @@ module.exports.push({
   },
   "modal": {
     "metadata": "248 Seiten · eBook 9,99 € · Taschenbuch 14,99 € · Hardcover 25,00 €",
-    "summary": "Das düstere Vermächtnis des großen Wald-Epos Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
+    "summary": "Das düstere Vermächtnis des großen Wald-Epos. Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
     "sample": "Deutscher Originaltext mit sechs Bildtafeln, Verlagsvorwort und Nachwort. E-Book 9,99 € (ISBN 978-3-67605-003-6) · Paperback 14,99 € (ISBN 978-3-67605-004-3) · Hardcover 25,00 € (ISBN 978-3-67605-005-0). Druckausgaben: 248 Seiten. Deutsche Endpreise.",
     "amazon": "https://www.amazon.de/dp/3676050045"
   }
@@ -1232,7 +1232,7 @@ module.exports.push({
     {
       "title": "Bambi",
       "subtitle": "Eine Lebensgeschichte aus dem Walde",
-      "meta": "AETERNUS-Ausgabe in Vorbereitung",
+      "meta": "Tierroman · Deutscher Originaltext",
       "cover": {
         "img": "cover-bambi-salten"
       },
@@ -1369,7 +1369,7 @@ module.exports.push({
   "dates": "1754–1833",
   "seriesClass": "",
   "preview": true,
-  "previewStatus": "Vollständige Neuübersetzung · Veröffentlichung in Vorbereitung",
+  "previewStatus": "Vollständige Neuübersetzung",
   "sampleLabel": "Zur Ausgabe",
   "portrait": {
     "file": "portrait-tarleton",
@@ -1427,14 +1427,14 @@ module.exports.push({
     {
       "title": "Geschichte der Feldzüge von 1780 und 1781",
       "subtitle": "in den südlichen Provinzen Nordamerikas",
-      "meta": "Grüne Reihe · 524 Seiten · In Vorbereitung",
+      "meta": "Grüne Reihe · 548 Seiten",
       "cover": {
         "img": "cover-tarleton"
       },
       "modal": {
-        "metadata": "Vollständige Neuübersetzung · Veröffentlichung in Vorbereitung",
+        "metadata": "Vollständige Neuübersetzung",
         "summary": "Im Pulverdampf der Karolinas: das Protokoll eines unerbittlichen Feldzugs. Tarletons Bericht dokumentiert Gefechte, Eilmärsche und Befehle – ohne Schonung des Gegners und ohne Schonung des eigenen Oberbefehlshabers Lord Cornwallis.",
-        "sample": "E-Book ISBN 978-3-912883-72-5 · Paperback ISBN 978-3-912883-70-1 · Hardcover ISBN 978-3-912883-71-8. Die Freischaltung bei Amazon steht noch aus."
+        "sample": "E-Book ISBN 978-3-912883-72-5 · Paperback ISBN 978-3-912883-70-1 · Hardcover ISBN 978-3-912883-71-8."
       }
     }
   ]
@@ -1494,7 +1494,7 @@ module.exports.push({
   "facts": [
     ["Reihe", "Bernsteinlinie · Säule V"],
     ["Textgrundlage", "Erstausgaben Gotha 1880 und 1881"],
-    ["Ausgabe", "296 Seiten · Frontispiz und 17 Tafeln · Hardcover, Taschenbuch und E-Book"],
+    ["Ausgabe", "308 Seiten · Frontispiz und 17 Tafeln · Hardcover, Taschenbuch und E-Book"],
     ["Stand", "Jetzt erhältlich · Hardcover, Taschenbuch und E-Book"]
   ],
   "worksKicker": "Im Programm",
@@ -1504,13 +1504,13 @@ module.exports.push({
   "books": [
     {
       "cover": { "img": "cover-heidi-spyri" },
-      "meta": "Gesamtausgabe · 1880/1881 · 296 Seiten",
+      "meta": "Gesamtausgabe · 1880/1881 · 308 Seiten",
       "title": "Heidi",
       "subtitle": "Heidis Lehr- und Wanderjahre · Heidi kann brauchen, was es gelernt hat",
       "modal": {
-        "metadata": "AETERNUS Verlag · 296 Seiten · Hardcover, Taschenbuch und E-Book",
+        "metadata": "AETERNUS Verlag · 308 Seiten · Hardcover, Taschenbuch und E-Book",
         "summary": "Von der rauen Ankunft auf der Alm über das Frankfurter Heimweh bis zu Klaras Weg zurück ins Leben: Johanna Spyris zweibändiges Werk vollständig in einem Band.",
-        "sample": "Nach den Erstausgaben von 1880 und 1881, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn eigens geschaffenen Bildtafeln und editorischem Apparat. E-Book 9,99 € · Taschenbuch 16,99 € · Hardcover 24,99 €.",
+        "sample": "Nach den Erstausgaben von 1880 und 1881, mit behutsam modernisierter Rechtschreibung, Frontispiz, siebzehn eigens geschaffenen Bildtafeln und editorischem Apparat. E-Book 9,99 € · Taschenbuch 16,99 € · Hardcover 27,99 €.",
         "status": "Jetzt erhältlich",
         "amazon": "https://www.amazon.de/dp/3676050363"
       }
@@ -1622,7 +1622,7 @@ module.exports.push({
   "dates": "1793–1868",
   "seriesClass": "series-anthracite",
   "preview": true,
-  "previewBanner": "Verlagsfreigegeben · KDP-Einreichung wird vorbereitet",
+  "previewBanner": "Demnächst erhältlich",
   "sampleLabel": "Zur Ausgabe",
   "portrait": {
     "file": "portrait-hall",
@@ -1692,7 +1692,7 @@ module.exports.push({
         "metadata": "AETERNUS Verlag · 298 Seiten · E-Book, Taschenbuch und Hardcover",
         "summary": "Wo die Zivilisation endet, herrscht das Gesetz des Urwalds. Die Gebrüder Harpe ziehen eine Spur aus Feuer und Mord durch die Ansiedlungen der Pioniere – und die Jagd durch die Wildnis am Ohio wird zum unerbittlichen Kampf um Leben und Vernichtung.",
         "sample": "Ungekürzte Neuausgabe mit Frontispiz und neun Tafeln, Verlagsvorwort, Autorenporträt, historischem Nachwort, Anhang zur Textgrundlage und Übersetzung sowie einem Glossar mit 34 Stichworten.",
-        "status": "Verlagsfreigegeben · Bestelllinks folgen nach Freischaltung"
+        "status": "Demnächst erhältlich"
       }
     }
   ]
@@ -1871,6 +1871,84 @@ haggard.sisterLabel = 'Zu den englischsprachigen Ausgaben';
 module.exports.push(require('../../catalog/cd001-author-r9-20261026.cjs').de);
 module.exports.push(require('../../catalog/acy001-author-de.cjs'));
 
+const cooperDe = [
+  {
+    "cover": {
+      "img": "cover-coo001-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 1",
+    "status": "In Vorbereitung",
+    "title": "Der Wildtöter",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Am Glimmerglas, einem See tief in den Wäldern der Kolonie New York, beginnt um das Jahr 1740 die Geschichte des Mannes, den die Welt als Lederstrumpf kennt. Nathaniel Bumppo ist jung.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo002-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 2",
+    "status": "In Vorbereitung",
+    "title": "Der letzte Mohikaner",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Nordamerika im Sommer 1757. Großbritannien und Frankreich ringen um die Herrschaft über einen Erdteil, und der Weg nach Kanada führt durch endlose Wälder.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo003-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 3",
+    "status": "In Vorbereitung",
+    "title": "Der Pfadfinder",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Mitten im Krieg zwischen England und Frankreich reist Mabel Dunham durch die Wildnis an den Ontariosee. Dort dient ihr Vater als Sergeant in einem Fort am Rande der bekannten Welt.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo004-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 4",
+    "status": "In Vorbereitung",
+    "title": "Die Ansiedler",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Im Winter des Jahres 1793 kehrt Elizabeth Temple zu ihrem Vater an den Otsegosee zurück. Richter Marmaduke Temple hat dort in wenigen Jahren ein ganzes Dorf aus dem Wald wachsen lassen.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-coo005-de"
+    },
+    "meta": "Bernstein-Reihe · Lederstrumpf, Band 5",
+    "status": "In Vorbereitung",
+    "title": "Die Prärie",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Der Wald seiner Jugend ist gefallen. Fast neunzig Jahre alt, lebt Nathaniel Bumppo als Fallensteller auf den baumlosen Ebenen jenseits des Mississippi, allein mit seinem alten Hund.",
+      "sample": "",
+      "amazon": ""
+    }
+  }
+];
+
 // German author worlds for the existing English catalogue entries.
 for (const [slug, eyebrow, birthDate, deathDate] of [
   ['william-robertson', 'GRÜNE REIHE · AETERNUS', '1860-01-29', '1933-02-12'],
@@ -1883,10 +1961,11 @@ for (const [slug, eyebrow, birthDate, deathDate] of [
     slug, name, dates, eyebrow,
     tagline: de.tagline, intro: de.intro, metaDescription: de.description,
     portrait: { modern: false }, preview: false,
-    editionLanguage: 'en',
+    // Cooper: fuenf deutsche Lederstrumpf-Baende, Ziel des gedruckten Kurzwegs /qr/cooper/. Ohne Kaufweg bis LIVE.
+    editionLanguage: slug === 'james-fenimore-cooper' ? undefined : 'en',
     sisterUrl: 'https://aeternuspublishing.com/authors/' + slug + '/',
     sisterLabel: 'Zur englischen Autorenseite',
-    books: [],
+    books: slug === 'james-fenimore-cooper' ? cooperDe : [],
     schema: { birthDate, deathDate, description: de.description },
   });
 }
@@ -2267,6 +2346,164 @@ module.exports.push({
         "metadata": "Aeternus Verlag · Anthrazit · Taschenbuch ISBN 978-3-67605-685-4 · Hardcover ISBN 978-3-67605-686-1 · E-Book ISBN 978-3-67605-687-8",
         "summary": "Ein Testament stellt den Pariser Journalisten Armand Lavarède vor eine sonderbare Aufgabe: Um vier Millionen Francs zu erben, muss er binnen eines Jahres die Erde umrunden und darf dabei nur über fünf Sous verfügen. Sir Edward Murlyton begleitet ihn als wachsamer Zeuge, mit ihm seine Tochter Aurett.",
         "sample": "Ungekürzte Neuübersetzung nach der ersten Buchausgabe von 1894, mit vierzehn neuen Bildtafeln, zwölf Stichen nach Lucien Métivet, neu gezeichneter Reisekarte, Vorwort, Nachwort und Glossar.",
+        "amazon": "/",
+        "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
+      }
+    }
+  ]
+});
+
+// GMD_001 bis GMD_003: Ziel des gedruckten Kurzwegs /qr/macdonald/. Buchkarten erst mit fertigen Umschlaegen (Kosmos verlangt Cover und Ort).
+module.exports.push({
+  "slug": "george-macdonald",
+  "name": "George MacDonald",
+  "monogram": "GM",
+  "dates": "1824–1905",
+  "seriesClass": "",
+  "preview": false,
+  "schema": {
+    "birthDate": "1824-12-10",
+    "deathDate": "1905-09-18",
+    "description": "Schottischer Dichter."
+  },
+  "eyebrow": "Bernstein · Märchen",
+  "tagline": "Was der Prediger den Steinen ablauschte",
+  "intro": "Am 9. Mai 1863 vermerkte ein Mann in seinem Tagebuch den Bescheid, den ihm eine Familie über eine Geschichte gegeben hatte. Er hatte ihr das Manuskript zu lesen geliehen. Nun ließ ihm Louisa MacDonald ausrichten, die Familie wünsche, dass die Geschichte veröffentlicht werde. Der Mann hieß Charles Lutwidge Dodgson. Die Leser kennen ihn als Lewis Carroll, das kleine Mädchen seiner Geschichte als Alice.",
+  "metaDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+  "ogDescription": "George MacDonald kam am 10. Dezember 1824 in Huntly in der schottischen Grafschaft Aberdeenshire zur Welt.",
+  "worksIntro": "In Vorbereitung bei AETERNUS: „Die Prinzessin und die Kobolde“, „Die Prinzessin und Curdie“ und „Hinter dem Nordwind“.",
+  "books": [
+  {
+    "cover": {
+      "img": "cover-gmd001-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Die Prinzessin und die Kobolde",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Die achtjährige Prinzessin Irene wächst fern vom Hof in einem alten Haus am Berghang auf. Unter dem Berg aber schmieden die Kobolde ihre Pläne gegen das Königshaus.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-gmd002-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Die Prinzessin und Curdie",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Ein junger Bergmann wird ausgesandt, einem kranken König beizustehen. Curdie ist älter geworden, seit er mit Prinzessin Irene den Kobolden entkam, und hat beinahe verlernt, an das zu glauben, was er nicht sehen kann.",
+      "sample": "",
+      "amazon": ""
+    }
+  },
+  {
+    "cover": {
+      "img": "cover-gmd003-de"
+    },
+    "meta": "Bernstein-Reihe",
+    "status": "In Vorbereitung",
+    "title": "Hinter dem Nordwind",
+    "subtitle": "",
+    "modal": {
+      "metadata": "In Vorbereitung",
+      "summary": "Ein Kind fragt, was hinter dem Sturm liegt, und wagt sich hin. Diamond ist der Sohn eines Londoner Kutschers, ein Junge ohne Arg und ohne Furcht, der über dem Pferdestall im Heu schläft.",
+      "sample": "",
+      "amazon": ""
+    }
+  }
+]
+});
+
+// ETAH_001. Der gedruckte Kurzweg /qr/hoffmann/ fuehrt laut Verlegerwort 29.12. zu Heinrich Hoffmann. Kein Kaufweg, solange nicht LIVE beobachtet.
+module.exports.push({
+  "slug": "ernst-theodor-amadeus-hoffmann",
+  "name": "Ernst Theodor Amadeus Hoffmann",
+  "monogram": "ETAH",
+  "dates": "1776–1822",
+  "seriesClass": "",
+  "preview": false,
+  "portrait": {
+    "file": "portrait-hoffmann",
+    "alt": "Ernst Theodor Amadeus Hoffmann, Bildnis, Zeichner nicht gesichert"
+  },
+  "schema": {
+    "birthDate": "1776-01-24",
+    "deathDate": "1822-06-25",
+    "description": "Deutscher Jurist, Komponist, Zeichner und Schriftsteller, Verfasser von „Nussknacker und Mausekönig“ (1816)."
+  },
+  "eyebrow": "Bernstein · Jugend & Abenteuer",
+  "tagline": "Am Tage saß er über den Akten, in der Nacht öffnete er den Glasschrank.",
+  "intro": "Ernst Theodor Amadeus Hoffmann war Jurist am Berliner Kammergericht, Kapellmeister, Komponist, Zeichner und Dichter. Im Herbst 1816 schrieb er „Nussknacker und Mausekönig“: eine Weihnachtsnacht, in der die Wanduhr nicht schlagen kann, die Dielen sich öffnen und ein hölzerner Mann um sein Leben kämpft.",
+  "metaDescription": "Ernst Theodor Amadeus Hoffmann (1776–1822): Leben zwischen Königsberg, Warschau, Bamberg und Berlin, und „Nussknacker und Mausekönig“ von 1816 ungekürzt bei AETERNUS.",
+  "ogDescription": "Leben und Werk von Ernst Theodor Amadeus Hoffmann.",
+  "bioKicker": "Biografie",
+  "bioTitle": "Von Königsberg<br>nach Berlin",
+  "bioLede": "Hoffmanns Weg führt von Königsberg über Posen, Płock und Warschau nach Bamberg, Dresden und Berlin. Krieg und Amtsgewalt warfen ihn mehr als einmal aus der Bahn. Aus Akten, Partituren und Zeichenblättern stieg eine Dichtung, die bis heute in jedem Advent wach wird.",
+  "blocks": [
+    {
+      "h": "Herkunft",
+      "p": [
+        "Ernst Theodor Wilhelm Hoffmann wurde am 24. Januar 1776 in Königsberg geboren, als Sohn des Hofgerichtsadvokaten Christoph Ludwig Hoffmann und der Luise Albertine Doerffer. Den dritten Vornamen legte er später fort und wählte Amadeus, aus Verehrung für Wolfgang Amadeus Mozart. Die Eltern trennten sich früh; der Knabe wuchs im Haus der Großmutter auf. An der reformierten Burgschule fand er in Theodor Gottlieb von Hippel den Freund fürs Leben.",
+        "Er studierte die Rechte, zeichnete, komponierte und schrieb. 1800 bestand er in Berlin sein drittes juristisches Examen mit der Note „vorzüglich“ und wurde als Assessor nach Posen versetzt."
+      ]
+    },
+    {
+      "h": "Lebensweg",
+      "p": [
+        "Die Feder wurde ihm in Posen zum Verhängnis. Seine Karikaturen trafen die Spitzen der preußischen Verwaltung so scharf, dass man ihn 1802 nach Płock an der Weichsel strafversetzte. 1804 kam er als Regierungsrat nach Warschau, wo er komponierte und dirigierte und in Julius Eduard Itzig, später Hitzig, einen Freund gewann, der ihn in die Dichtung seiner Zeit einführte. Am 28. November 1806 rückten die Franzosen ein, die preußischen Behörden wurden aufgelöst, und Hoffmann verweigerte den Eid auf die neue Regierung.",
+        "Es folgten bittere Jahre. In Berlin hungerte er, 1808 trat er in Bamberg eine Stelle als Kapellmeister an, 1813 ging er als Theaterkapellmeister zu Joseph Secondas Truppe nach Dresden und Leipzig, mitten in die napoleonischen Kriegswirren. 1814 kehrte er in den Staatsdienst zurück, an das Kammergericht in Berlin. Am 22. April 1816 wurde er zum Kammergerichtsrat ernannt, und am 3. August desselben Jahres erklang im Königlichen Schauspielhaus zum ersten Mal seine Oper „Undine“, mit Bühnenbildern von Karl Friedrich Schinkel.",
+        "1819 berief man ihn in die königliche Immediat-Untersuchungskommission. Dort geriet er mit Karl Albert von Kamptz, Direktor im preußischen Polizeiministerium, in Konflikt. Das Manuskript des „Meister Floh“ wurde beschlagnahmt, 1822 erschien das Buch zensiert. Gelähmt diktierte Hoffmann seine letzten Erzählungen. Am 25. Juni 1822 ist er in Berlin gestorben, sechsundvierzig Jahre alt."
+      ]
+    },
+    {
+      "h": "Das Werk",
+      "p": [
+        "Die „Fantasiestücke in Callots Manier“ (1814 und 1815) machten den Musiker als Erzähler bekannt. Es folgten „Die Elixiere des Teufels“ (1815 und 1816), die „Nachtstücke“ (1816 und 1817) und „Die Serapions-Brüder“ (1819 bis 1821).",
+        "„Nussknacker und Mausekönig“ schrieb Hoffmann zwischen dem 29. Oktober und dem 16. November 1816, nach einer Überlieferung für die Kinder seines Freundes Hitzig. Noch vor Weihnachten erschien das Märchen im ersten Bändchen der „Kinder-Mährchen“, gemeinsam mit Erzählungen von Carl Wilhelm Salice-Contessa und Friedrich Baron de la Motte Fouqué; die Vignetten entwarf Hoffmann selbst. 1819 nahm er es in „Die Serapions-Brüder“ auf. Über die Nacherzählung von Alexandre Dumas dem Älteren fand der Stoff seinen Weg auf die Ballettbühne, wo Peter Iljitsch Tschaikowskis „Nussknacker“ 1892 uraufgeführt wurde."
+      ]
+    }
+  ],
+  "facts": [
+    [
+      "Reihe",
+      "Bernstein"
+    ],
+    [
+      "Erstes Erscheinen",
+      "Berlin, 1816"
+    ],
+    [
+      "Ausgaben",
+      "Taschenbuch · Hardcover · E-Book"
+    ],
+    [
+      "Status",
+      "In Vorbereitung"
+    ]
+  ],
+  "worksKicker": "Neu bei Aeternus",
+  "worksTitle": "Nussknacker und Mausekönig",
+  "worksIntro": "Ungekürzter Text nach dem Erstdruck von 1816, mit Frontispiz, vierzehn Bildtafeln, Verlagsvorwort, Nachwort, Glossar und Personenverzeichnis.",
+  "gridClass": "single-item",
+  "books": [
+    {
+      "cover": {
+        "img": "cover-hoffmann-nussknacker"
+      },
+      "meta": "Nussknacker und Mausekönig · 1816 · 104 Seiten",
+      "title": "Nussknacker und Mausekönig",
+      "subtitle": "Ein Weihnachtsmärchen",
+      "modal": {
+        "metadata": "Aeternus Verlag · Bernstein · Taschenbuch ISBN 978-3-67605-588-8 · Hardcover ISBN 978-3-67605-589-5 · E-Book ISBN 978-3-67605-590-1",
+        "summary": "Es geht auf Mitternacht am Heiligen Abend. Die kleine Marie Stahlbaum wickelt einen verwundeten Nussknacker in ihr Taschentuch, da schnurrt die Wanduhr, hinter dem Ofen wispert es, und aus den Dielen steigt ein Mausekönig mit sieben gekrönten Köpfen.",
+        "sample": "Ungekürzter Text nach dem Erstdruck von 1816 in behutsam modernisierter Rechtschreibung, mit Frontispiz, vierzehn Bildtafeln, Verlagsvorwort, Autorenkapitel, Nachwort, Glossar und Personenverzeichnis.",
         "amazon": "/",
         "status": "In Vorbereitung · Taschenbuch, Hardcover und E-Book"
       }

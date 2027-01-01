@@ -9,6 +9,10 @@ module.exports = function(eleventyConfig){
     eleventyConfig.addFilter('firstItems', (items, count) => items.slice(0, count));
     eleventyConfig.addFilter('seriesWorks', (books, series) =>
         seriesWorks(books.filter(book => book.series === series), 'de'));
+    // A price never breaks before its euro sign (phone cards showed "17,99 / €").
+    eleventyConfig.addTransform("price-nbsp", function (content) {
+      return (this.page.outputPath || "").endsWith(".html") ? content.replace(/(\d,\d\d) €/g, "$1\u00a0€") : content;
+    });
     eleventyConfig.addTransform('legacy-english-routes', function(html) {
         if (!this.page.outputPath?.endsWith('.html')) return html;
         const target = moved[this.page.url];
@@ -21,6 +25,16 @@ module.exports = function(eleventyConfig){
             '<link rel="canonical" href="' + canonical + '">' +
             '<meta http-equiv="refresh" content="0; url=' + target + '"></head>' +
             '<body><p><a href="' + target + '">' + label + '</a></p></body></html>';
+    });
+    // Cookie-free visitor count (Cloudflare Web Analytics). The site id is public by design.
+    // Printed QR addresses are counted before they forward; other redirect stubs are skipped,
+    // their visit is counted on the target page.
+    eleventyConfig.addTransform('visitor-count', function(html) {
+        if (!this.page.outputPath?.endsWith('.html')) return html;
+        const { countScan, isQrForward } = require('./catalog/qr-count.cjs');
+        const { inject } = require('./catalog/visitor-count.cjs');
+        if (isQrForward(html, this.page.url)) return inject(countScan(html, this.page.url));
+        return /http-equiv=["']?refresh/i.test(html) ? html : inject(html);
     });
     eleventyConfig.addPlugin(require('./catalog/author-worlds.cjs').plugin);
     eleventyConfig.addPlugin(require('./catalog/thumbs.cjs'));

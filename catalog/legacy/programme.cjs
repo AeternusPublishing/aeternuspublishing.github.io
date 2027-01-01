@@ -878,8 +878,8 @@ module.exports = {
                 paperback: "978-3-912883-27-5",
                 hardcover: "978-3-912883-28-2"
               },
-              pages: 521,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pages: 548,
+              pricesEur: { ebook: "9,99", paperback: "22,99", hardcover: "32,99" },
               asin: { ebook: "B0HHZ3YXK4", paperback: "3912883270", hardcover: "3912883289" },
               amazonUrl: "https://www.amazon.de/dp/3912883289",
               originalTitle: "Two Little Savages, 1903",
@@ -1076,8 +1076,8 @@ module.exports = {
                 paperback: "978-3-67605-036-4",
                 hardcover: "978-3-67605-037-1"
               },
-              pages: 296,
-              pricesEur: { ebook: "9,99", paperback: "16,99", hardcover: "24,99" },
+              pages: 308,
+              pricesEur: { ebook: "9,99", paperback: "16,99", hardcover: "27,99" },
               originalTitle: "Heidis Lehr- und Wanderjahre, 1880 · Heidi kann brauchen, was es gelernt hat, 1881",
               title: { de: "Heidi", en: "Heidi" },
               desc: {

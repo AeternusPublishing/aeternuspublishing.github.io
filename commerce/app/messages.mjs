@@ -30,7 +30,13 @@ export function renderMessage(order,kind,details,env={}) {
     lines.push(`${english?'Total':'Gesamt'}: ${amounts.format(order.data.total/100)}`);
     if(live&&details.invoice_number)lines.push(`${english?'Invoice':'Rechnung'}: ${details.invoice_number}`);
   }
-  if(kind==='FULFILLMENT_UPDATE')lines.push(`${english?'Status':'Stand'}: ${details.status}`);
+  if(kind==='FULFILLMENT_UPDATE') {
+    const stages=english?{IN_PRODUCTION:'Your order is being printed.',SHIPPED:'Your order has been shipped.',DELIVERED:'The carrier reports that your order has been delivered.'}
+      :{IN_PRODUCTION:'Ihre Bestellung wird gedruckt.',SHIPPED:'Ihre Bestellung ist unterwegs.',DELIVERED:'Der Versanddienst meldet die Zustellung.'};
+    lines.push(stages[details.status]||`${english?'Status':'Stand'}: ${details.status}`);
+    const urls=details.status==='SHIPPED'?[...new Set((details.tracking||[]).flatMap(item=>[item?.tracking_urls,item?.status?.messages?.tracking_urls]).flat().filter(url=>/^https:\/\/\S+$/.test(url||'')))]:[];
+    for(const url of urls)lines.push(`${english?'Track your parcel':'Sendung verfolgen'}: ${url}`);
+  }
   if(kind==='WITHDRAWAL_RECEIPT')lines.push(`${english?'Received':'Eingang'}: ${details.received}`,`${english?'Reference':'Vorgang'}: ${details.request_id}`);
   if(kind==='REFUND_RECEIPT')lines.push(`${english?'Amount':'Betrag'}: ${amounts.format(details.amount/100)}`,`${english?'Provider status':'Anbieterstand'}: ${details.provider_status}`);
   if(live) {

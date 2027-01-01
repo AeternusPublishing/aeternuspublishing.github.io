@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {checkoutNotice,CANCEL_WINDOW_MINUTES} from '../public/checkout-notice.js';
+
+test('US checkout states returns rule, remedy and delivery time in both shop languages',()=>{
+  const en=checkoutNotice('US','en');const text=[en.title,...en.lines].join(' ');
+  assert.match(text,/no change-of-mind returns/i);assert.match(text,/full refund/);
+  assert.match(text,/replaced or refunded in full/);assert.match(text,/two to three weeks/);
+  const de=checkoutNotice('US','de');assert.equal(de.lines.length,en.lines.length);
+  assert.match(de.lines.join(' '),/zwei bis drei Wochen/);
+});
+test('the US rule is never shown to customers with a statutory right of withdrawal',()=>{
+  for(const country of ['DE','GB','CA','AU'])assert.equal(checkoutNotice(country,'en'),null);
+});
+test('the notice sits before the pay button and matches the production delay',()=>{
+  const shop=readFileSync(new URL('../public/shop.js',import.meta.url),'utf8');
+  assert.ok(shop.indexOf('checkoutNotice($(')>0&&shop.indexOf('checkoutNotice($(')<shop.indexOf('area.append(label,pay)'));
+  const providers=readFileSync(new URL('../providers.mjs',import.meta.url),'utf8');
+  assert.ok(providers.includes(`production_delay:${CANCEL_WINDOW_MINUTES}`));
+});

@@ -18,7 +18,8 @@ eleventyComputed:
 {% set world = author.slug | authorWorld("en") %}
 {% set worldEnglishBooks = author.slug | worldEnglishBooks %}
 {% set furtherEditions = world.slug | wildernessFurtherEditions %}
-{% set booksHeading = "English-language editions" if world.wilderness or author.announcedTitle else ("English editions in preparation" if author.editionStatus == "IN_PREPARATION" else ("English-language editions" if worldEnglishBooks.length else "German-language editions")) %}
+{% set anyAvailable = false %}{% for item in worldEnglishBooks %}{% if item.availability == "AVAILABLE" %}{% set anyAvailable = true %}{% endif %}{% endfor %}
+{% set booksHeading = "English editions in preparation" if author.slug == "jules-verne" and not worldEnglishBooks.length else ("English-language editions" if world.wilderness or author.announcedTitle else ("English editions in preparation" if author.editionStatus == "IN_PREPARATION" and not anyAvailable else ("English-language editions" if worldEnglishBooks.length else "German-language editions"))) %}
 {% set seriesName = (worldEnglishBooks[0].seriesName if worldEnglishBooks.length else "") | lower | replace(" series", "") %}
 <div class="author-page aw-page">
 <section class="shell aw-hero{% if not world.portrait %} aw-no-portrait{% endif %}" data-author-world="{{ world.slug }}" data-depth="{{ world.depth }}">
@@ -32,9 +33,9 @@ eleventyComputed:
     <p class="aw-dates">{{ world.dates }}</p>
     {% if world.rankLine %}<p class="aw-rank">{{ world.rankLine }}</p>{% endif %}
     <p class="aw-lede">{{ world.tagline }}</p>
-    <p class="aw-intro">{{ world.intro }}</p>
+    <p class="aw-intro">{{ world.intro | escape | inlineEmphasis | safe }}</p>
     <dl class="aw-facts">
-      <div><dt>Editions</dt><dd>{% if worldEnglishBooks.length %}<a href="#works">{{ worldEnglishBooks.length }} in English</a>{% elif author.announcedTitle %}<a href="#works"><i>{{ author.announcedTitle }}</i></a>{% elif author.editionStatus == "IN_PREPARATION" %}In preparation{% else %}<a href="#works">German editions</a>{% endif %}</dd></div>
+      <div><dt>Editions</dt><dd>{% if worldEnglishBooks.length %}<a href="#works">{{ worldEnglishBooks.length }} in English</a>{% elif author.announcedMore.length %}<a href="#works">{{ author.announcedMore.length + 1 }} in preparation</a>{% elif author.announcedTitle %}<a href="#works"><i>{{ author.announcedTitle }}</i></a>{% elif author.editionStatus == "IN_PREPARATION" or author.editionStatus == "AWAITING_LIVE" %}In preparation{% else %}<a href="#works">German editions</a>{% endif %}</dd></div>
       {% if seriesName %}<div><dt>Series</dt><dd><span class="series-dot" style="--series-color:{{ worldEnglishBooks[0].seriesColor }}"></span>{{ seriesName | capitalize }}</dd></div>{% endif %}
       {% if world.honours.length %}<div><dt>Honours</dt><dd><a href="#honours">{{ world.honours.length }}</a></dd></div>{% endif %}
     </dl>
@@ -56,8 +57,8 @@ eleventyComputed:
 <div class="aw-panels">
 <section class="shell aw-panel" id="works" aria-labelledby="works-title">
   <h2 id="works-title">{{ booksHeading }}</h2>
-  {% if world.bridge %}<p class="world-book-bridge">{{ world.bridge }}</p>{% endif %}
-  {% if author.announcedTitle and not worldEnglishBooks.length %}<div class="author-books single-book"><article class="author-announcement"><img src="{{ author.announcedCover }}" alt="{{ author.announcedTitle }}" width="300" height="450" loading="lazy" style="width:min(300px,100%);height:auto"><div class="author-book-copy"><h3><i>{{ author.announcedTitle }}</i></h3><p>{{ author.announcedLine }}</p></div></article></div>{% elif author.editionStatus == "IN_PREPARATION" and not worldEnglishBooks.length %}<div class="author-books author-books-preparation"><p>The English edition is in preparation. Formats and publication date will be announced here.</p></div>{% else %}{% include "editorial/author-worlds/components/books-en.njk" %}{% endif %}
+  {% if world.bridge %}<p class="world-book-bridge">{{ world.bridge | escape | inlineEmphasis | safe }}</p>{% endif %}
+  {% if author.announcedTitle and not worldEnglishBooks.length %}<div class="author-books{% if not author.announcedMore.length %} single-book{% endif %}"><article class="author-announcement"><img src="{{ author.announcedCover }}" alt="{{ author.announcedTitle }}" width="300" height="450" loading="lazy" style="width:min(300px,100%);height:auto"><div class="author-book-copy"><h3><i>{{ author.announcedTitle }}</i></h3><p>{{ author.announcedLine }}</p></div></article>{% for item in author.announcedMore %}<article class="author-announcement"><img src="{{ item.cover }}" alt="{{ item.title }}" width="300" height="450" loading="lazy" style="width:min(300px,100%);height:auto"><div class="author-book-copy"><h3><i>{{ item.title }}</i></h3><p>{{ item.line }}</p></div></article>{% endfor %}</div>{% elif author.editionStatus == "IN_PREPARATION" and not worldEnglishBooks.length %}<div class="author-books author-books-preparation"><p>The English edition is in preparation. Formats and publication date will be announced here.</p></div>{% else %}{% include "editorial/author-worlds/components/books-en.njk" %}{% endif %}
   {% set supplement = author.supplement %}{% include "book-supplement.njk" %}
   {% if author.extras %}<section class="detail-section author-extras" id="original-illustrations"><div><p class="kicker">{{ author.extras.kicker | plain }}</p><h3>{{ author.extras.title | plain }}</h3><p>{{ author.extras.text | plain }}</p></div><div class="format-list">{% for item in author.extras.items %}<article><h4>{{ item[0] | plain }}</h4><p>{{ item[1] | plain }}</p>{% if item[2] %}<a class="text-link" href="{{ item[2] }}" download>{{ (item[3] or "Download PDF") | plain }} ↓</a>{% else %}<p>{{ author.extras.status | plain }}</p>{% endif %}</article>{% endfor %}</div></section>{% endif %}
   {% if furtherEditions.length %}
@@ -77,8 +78,8 @@ eleventyComputed:
     {% for paragraph in world.overview %}<p>{{ paragraph }}</p>{% endfor %}
     {% if world.origin.length %}<h3>{{ world.originHeading or world.labels.origin }}</h3>{% for paragraph in world.origin %}<p>{{ paragraph }}</p>{% endfor %}{% endif %}
     {% if world.career.length %}<h3>{{ world.careerHeading or world.labels.career }}</h3>{% for paragraph in world.career %}<p>{{ paragraph }}</p>{% endfor %}{% endif %}
-    {% if world.literature.length %}<h3>{{ world.labels.literature }}</h3>{% for paragraph in world.literature %}<p>{{ paragraph }}</p>{% endfor %}{% endif %}
-    {% if world.legacy %}<h3>{{ world.labels.legacy }}</h3><p>{{ world.legacy }}</p>{% endif %}
+    {% if world.literature.length %}<h3>{{ world.labels.literature }}</h3>{% for paragraph in world.literature %}<p>{{ paragraph | escape | inlineEmphasis | safe }}</p>{% endfor %}{% endif %}
+    {% if world.legacy %}<h3>{{ world.labels.legacy }}</h3><p>{{ world.legacy | escape | inlineEmphasis | safe }}</p>{% endif %}
   </div>
   {% if world.gallery.length %}<h3>{{ world.labels.gallery }}</h3><div class="world-gallery aw-gallery">{% for item in world.gallery %}<figure><img src="{{ item.file }}" alt="{{ item.caption }}" width="{{ item.width }}" height="{{ item.height }}" loading="lazy"><figcaption>{{ item.caption }} <a href="{{ item.source }}">{{ world.labels.sources }} ↗</a></figcaption></figure>{% endfor %}</div>{% endif %}
   {% if world.connections.length %}<div class="aw-connected"><h3>{{ world.labels.connections }}</h3><ul class="aw-chips">{% for c in world.connections %}{% set cp = c.slug | authorPortrait("en") %}<li><a class="aw-chip" href="{{ c.url }}">{% if cp %}<img src="{{ cp.file | thumb(480) }}" alt="" width="44" height="55" loading="lazy" decoding="async">{% endif %}<span><b>{{ c.name }}</b>{{ c.text }}{% if c.languageNote %} <span class="edition-note">({{ c.languageNote }})</span>{% endif %}</span></a></li>{% endfor %}</ul></div>{% endif %}

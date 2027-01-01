@@ -995,6 +995,34 @@
       }
     },
     {
+      "id": "book:de:nussknacker-und-mausekoenig",
+      "type": "book",
+      "label": {
+        "de": "Nussknacker und Mausekönig",
+        "en": "Nussknacker und Mausekönig"
+      },
+      "author": "Ernst Theodor Amadeus Hoffmann",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-hoffmann-nussknacker.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/buecher/nussknacker-und-mausekoenig/",
+        "en": "https://aeternus-verlag.de/buecher/nussknacker-und-mausekoenig/"
+      },
+      "summary": {
+        "de": "Es geht auf Mitternacht am Heiligen Abend. Die kleine Marie Stahlbaum wickelt einen verwundeten Nussknacker in ihr Taschentuch, da schnurrt die Wanduhr, hinter dem Ofen wispert es, und aus den Dielen steigt ein Mausekönig mit sieben gekrönten Köpfen.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          13.4,
+          52.52
+        ],
+        "region": "europe",
+        "place": "Berlin (1816)",
+        "source": "kosmosSelection:hoffmann"
+      }
+    },
+    {
       "id": "book:de:die-schreckensmaerchen-der-brueder-grimm-band-i",
       "type": "book",
       "label": {
@@ -1103,7 +1131,7 @@
         "en": "https://aeternus-verlag.de/buecher/bambis-kinder/"
       },
       "summary": {
-        "de": "Das düstere Vermächtnis des großen Wald-Epos Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
+        "de": "Das düstere Vermächtnis des großen Wald-Epos. Die Fortsetzung des Weltbestsellers — 1940 in deutscher Sprache erschienen.\n\nMit Bambis Kinder schuf Felix Salten im Schatten des heraufziehenden Zweiten Weltkriegs die unerbittliche Fortsetzung seines legendären Meisterwerks. Der Wald ist nicht friedlicher geworden: Bambis und Falines Zwillinge, der ängstliche Geno und die stolze Gurri, müssen sich in einer Schöpfung behaupten, die von Gefahren, Hunger und der ewigen Lauer des namenlosen Jägers durchsetzt ist.\n\nAls Gurri in die Hände des Menschen gerät und Rettung in Gefangenschaft umschlägt, tritt Bambi – nun der unnahbare Fürst des Forstes – aus den Schatten. Seine Lehre kennt keine Kompromisse: Wer in der Wildnis überleben will, darf sich niemals der Macht unterwerfen.\n\nEine bibliophile Prachtausgabe des deutschen Originaltexts — veredelt durch meisterhafte, bildgewaltige Neuinterpretationen von atemberaubender räumlicher Tiefe.\n\nUngeschminkt. Die Vollendung eines Mythos.",
         "en": ""
       },
       "geography": {
@@ -1159,7 +1187,7 @@
         "en": "https://aeternus-verlag.de/buecher/the-white-company-band-i/"
       },
       "summary": {
-        "de": "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort. Bei Ingram eingereicht; eProof ausstehend.",
+        "de": "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort.",
         "en": ""
       },
       "geography": {
@@ -1187,7 +1215,7 @@
         "en": "https://aeternus-verlag.de/buecher/the-white-company-band-ii/"
       },
       "summary": {
-        "de": "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat. Bei Ingram eingereicht; eProof ausstehend.",
+        "de": "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat.",
         "en": ""
       },
       "geography": {
@@ -1215,7 +1243,7 @@
         "en": "https://aeternus-verlag.de/buecher/the-white-company-band-iii/"
       },
       "summary": {
-        "de": "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays. Bei Ingram eingereicht; eProof ausstehend.",
+        "de": "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays.",
         "en": ""
       },
       "geography": {
@@ -1492,7 +1520,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-edition-rolf-trade-20261230.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-edition-rolf/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-edition-rolf/"
@@ -1520,7 +1548,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-edition-two-little-savages/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-edition-two-little-savages/"
@@ -1548,7 +1576,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-edition-arctic-prairies-trade-20261230.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-edition-arctic-prairies/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-edition-arctic-prairies/"
@@ -1632,7 +1660,7 @@
       },
       "author": "George Washington Sears",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-woodcraft-en-fallback.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-george-washington-sears-woodcraft-illustrated-trade-20261230.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-george-washington-sears-woodcraft-illustrated/",
         "en": "https://aeternuspublishing.com/books/en-george-washington-sears-woodcraft-illustrated/"
@@ -1744,7 +1772,7 @@
       },
       "author": "Richard Jefferies",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-richard-jefferies-edition-bevis-trade-20261230.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-richard-jefferies-edition-bevis/",
         "en": "https://aeternuspublishing.com/books/en-richard-jefferies-edition-bevis/"
@@ -1914,7 +1942,7 @@
       },
       "author": "Sir Charles William Wilson",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cww001-en-r3g-20261111.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-william-wilson-from-korti-to-khartum-illustrated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-william-wilson-from-korti-to-khartum-illustrated/",
         "en": "https://aeternuspublishing.com/books/en-charles-william-wilson-from-korti-to-khartum-illustrated/"
@@ -1952,7 +1980,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets001-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-wild-animals-i-have-known-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-wild-animals-i-have-known-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-wild-animals-i-have-known-annotated/"
@@ -1980,7 +2008,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets002-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated/"
@@ -2008,7 +2036,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets003-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-lives-of-the-hunted-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-lives-of-the-hunted-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-lives-of-the-hunted-annotated/"
@@ -2064,7 +2092,7 @@
       },
       "author": "Ernest Thompson Seton",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ets007-en-20260923.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated/",
         "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated/"
@@ -2130,7 +2158,7 @@
       },
       "author": "Arthur Conan Doyle",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-i/"
@@ -2149,7 +2177,7 @@
       },
       "author": "Arthur Conan Doyle",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-ii/"
@@ -2168,7 +2196,7 @@
       },
       "author": "Arthur Conan Doyle",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-conan-doyle-the-white-company-volume-iii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-iii/",
         "en": "https://aeternuspublishing.com/books/en-arthur-conan-doyle-the-white-company-volume-iii/"
@@ -2358,7 +2386,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh001-en-ingram-v5-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-king-solomons-mines-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-king-solomons-mines/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-king-solomons-mines/"
@@ -2386,7 +2414,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh002-en-ingram-v2-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-allan-quatermain-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-allan-quatermain/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-allan-quatermain/"
@@ -2414,7 +2442,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh003-en-ingram-v10-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-nada-the-lily-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-nada-the-lily/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-nada-the-lily/"
@@ -2442,7 +2470,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-she-trade-20261118.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-she-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-she/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-she/"
@@ -2470,7 +2498,7 @@
       },
       "author": "H. Rider Haggard",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-hrh006-en-ingram-v5-20261012.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-h-rider-haggard-ayesha-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-h-rider-haggard-ayesha/",
         "en": "https://aeternuspublishing.com/books/en-h-rider-haggard-ayesha/"
@@ -2555,7 +2583,7 @@
       },
       "author": "Major-General Sir Charles Edward Callwell, K.C.B.",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-edward-callwell-the-life-of-sir-stanley-maude-trade-20261230.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-edward-callwell-the-life-of-sir-stanley-maude/",
         "en": "https://aeternuspublishing.com/books/en-charles-edward-callwell-the-life-of-sir-stanley-maude/"
@@ -2574,7 +2602,7 @@
       },
       "author": "Charles John Melliss",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cjm001-en-v5-20261018.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-melliss-lion-hunting-in-somali-land-annotated-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-melliss-lion-hunting-in-somali-land-annotated/",
         "en": "https://aeternuspublishing.com/books/en-melliss-lion-hunting-in-somali-land-annotated/"
@@ -2593,7 +2621,7 @@
       },
       "author": "Robert Baden-Powell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-the-matabele-campaign-1896-trade-20261230.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-baden-powell-the-matabele-campaign-1896/",
         "en": "https://aeternuspublishing.com/books/en-robert-baden-powell-the-matabele-campaign-1896/"
@@ -2612,7 +2640,7 @@
       },
       "author": "Robert Baden-Powell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-aids-to-scouting-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-baden-powell-aids-to-scouting/",
         "en": "https://aeternuspublishing.com/books/en-robert-baden-powell-aids-to-scouting/"
@@ -2726,7 +2754,7 @@
       },
       "author": "Frederick Sleigh Roberts",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-forty-one-years-in-india-volume-1-v5.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-i/"
@@ -2745,7 +2773,7 @@
       },
       "author": "Frederick Sleigh Roberts",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-forty-one-years-in-india-volume-2-v5.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-ii/"
@@ -2802,7 +2830,7 @@
       },
       "author": "Charles Metcalfe MacGregor",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cmm003-en-b1-v4-20261112.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-i/"
@@ -2821,7 +2849,7 @@
       },
       "author": "Charles Metcalfe MacGregor",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-cmm003-en-b2-v7-20261107.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-charles-metcalfe-macgregor-life-and-opinions-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-charles-metcalfe-macgregor-life-and-opinions-volume-ii/"
@@ -2916,7 +2944,7 @@
       },
       "author": "Robert Baden-Powell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-baden-powell-the-downfall-of-prempeh-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-baden-powell-the-downfall-of-prempeh/",
         "en": "https://aeternuspublishing.com/books/en-robert-baden-powell-the-downfall-of-prempeh/"
@@ -3030,7 +3058,7 @@
       },
       "author": "Samuel Benfield Steele",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-sbs001-en-v19c-20261122.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-samuel-benfield-steele-forty-years-in-canada-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-samuel-benfield-steele-forty-years-in-canada/",
         "en": "https://aeternuspublishing.com/books/en-samuel-benfield-steele-forty-years-in-canada/"
@@ -3106,7 +3134,7 @@
       },
       "author": "William Riddell Birdwood",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-wrb001-ebook-v9c-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-william-birdwood-khaki-and-gown-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-william-birdwood-khaki-and-gown/",
         "en": "https://aeternuspublishing.com/books/en-william-birdwood-khaki-and-gown/"
@@ -3125,7 +3153,7 @@
       },
       "author": "Leonard Julius Shadwell",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ljs001-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-leonard-julius-shadwell-lockharts-advance-through-tirah-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/",
         "en": "https://aeternuspublishing.com/books/en-leonard-julius-shadwell-lockharts-advance-through-tirah/"
@@ -3144,7 +3172,7 @@
       },
       "author": "Lionel James Trotter",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ljt001-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-lionel-james-trotter-the-life-of-john-nicholson-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-lionel-james-trotter-the-life-of-john-nicholson/",
         "en": "https://aeternuspublishing.com/books/en-lionel-james-trotter-the-life-of-john-nicholson/"
@@ -3163,7 +3191,7 @@
       },
       "author": "Henry Evelyn Wood",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-ew001-i-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-evelyn-wood-from-midshipman-to-field-marshal-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-evelyn-wood-from-midshipman-to-field-marshal-volume-i/"
@@ -3201,7 +3229,7 @@
       },
       "author": "Philip Henry Sheridan",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-phs001-i-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-i/"
@@ -3220,7 +3248,7 @@
       },
       "author": "Philip Henry Sheridan",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-phs001-ii-20261205.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
         "en": "https://aeternuspublishing.com/books/en-philip-h-sheridan-personal-memoirs-volume-ii/"
@@ -3258,7 +3286,7 @@
       },
       "author": "George John Younghusband",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-gjy002-en-20261210.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-george-john-younghusband-indian-frontier-warfare-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-george-john-younghusband-indian-frontier-warfare/",
         "en": "https://aeternuspublishing.com/books/en-george-john-younghusband-indian-frontier-warfare/"
@@ -3315,7 +3343,7 @@
       },
       "author": "Owen Tudor Burne",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-otb001-en-20261210.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-owen-tudor-burne-clyde-and-strathnairn-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-owen-tudor-burne-clyde-and-strathnairn/",
         "en": "https://aeternuspublishing.com/books/en-owen-tudor-burne-clyde-and-strathnairn/"
@@ -3353,7 +3381,7 @@
       },
       "author": "Robert Falcon Scott",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-rfs001-en-20261210.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-robert-falcon-scott-scotts-last-expedition-volume-i-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/",
         "en": "https://aeternuspublishing.com/books/en-robert-falcon-scott-scotts-last-expedition-volume-i/"
@@ -3429,7 +3457,7 @@
       },
       "author": "Arthur Campbell Yate",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-acy001-en-20261205-v2.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-arthur-campbell-yate-lieutenant-colonel-john-haughton-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/",
         "en": "https://aeternuspublishing.com/books/en-arthur-campbell-yate-lieutenant-colonel-john-haughton/"
@@ -3505,7 +3533,7 @@
       },
       "author": "Theodore Roosevelt",
       "language": "en",
-      "cover": "https://aeternuspublishing.com/assets/images/cover-tr004-en-20261221.jpg",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-en-theodore-roosevelt-through-the-brazilian-wilderness-trade-20261222.jpg",
       "url": {
         "de": "https://aeternuspublishing.com/books/en-theodore-roosevelt-through-the-brazilian-wilderness/",
         "en": "https://aeternuspublishing.com/books/en-theodore-roosevelt-through-the-brazilian-wilderness/"
@@ -3592,6 +3620,63 @@
       }
     },
     {
+      "id": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "type": "book",
+      "label": {
+        "de": "The Princess and the Goblin",
+        "en": "The Princess and the Goblin"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gmd001-en.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-the-goblin/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-the-goblin/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A princess who must be home by sunset. A miner’s boy who knows what goes to work when the sun goes down. And a very old lady who keeps a moon of her own."
+      }
+    },
+    {
+      "id": "book:en-george-macdonald-the-princess-and-curdie",
+      "type": "book",
+      "label": {
+        "de": "The Princess and Curdie",
+        "en": "The Princess and Curdie"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gmd002-en.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-curdie/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-the-princess-and-curdie/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A young miner is sent to the rescue of an ailing king. In this sequel to The Princess and the Goblin, Curdie has grown older and has very nearly forgotten how to believe in what he cannot see."
+      }
+    },
+    {
+      "id": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "type": "book",
+      "label": {
+        "de": "At the Back of the North Wind",
+        "en": "At the Back of the North Wind"
+      },
+      "author": "George MacDonald",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-gmd003-en.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-george-macdonald-at-the-back-of-the-north-wind/",
+        "en": "https://aeternuspublishing.com/books/en-george-macdonald-at-the-back-of-the-north-wind/"
+      },
+      "summary": {
+        "de": "",
+        "en": "A child asks what lies behind the storm, and dares to go there. Diamond is a London coachman’s son, a boy without guile or fear who sleeps in the hay above the stable."
+      }
+    },
+    {
       "id": "book:atlas:hawks",
       "type": "book",
       "label": {
@@ -3673,6 +3758,230 @@
         "region": "north-america",
         "place": "Zentral- und Westtexas, Rio Grande",
         "source": "kosmosSelection:texas-rangers"
+      }
+    },
+    {
+      "id": "book:atlas:gmd-kobolde",
+      "type": "book",
+      "label": {
+        "de": "Die Prinzessin und die Kobolde",
+        "en": "Die Prinzessin und die Kobolde"
+      },
+      "author": "George MacDonald",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-gmd001-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/george-macdonald/",
+        "en": "https://aeternus-verlag.de/autoren/george-macdonald/"
+      },
+      "summary": {
+        "de": "Die achtjährige Prinzessin Irene wächst fern vom Hof in einem alten Haus am Berghang auf. Unter dem Berg aber schmieden die Kobolde ihre Pläne gegen das Königshaus.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -2.79,
+          57.45
+        ],
+        "region": "europe",
+        "place": "Huntly, Schottland",
+        "source": "kosmosSelection:gmd-kobolde"
+      }
+    },
+    {
+      "id": "book:atlas:gmd-curdie",
+      "type": "book",
+      "label": {
+        "de": "Die Prinzessin und Curdie",
+        "en": "Die Prinzessin und Curdie"
+      },
+      "author": "George MacDonald",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-gmd002-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/george-macdonald/",
+        "en": "https://aeternus-verlag.de/autoren/george-macdonald/"
+      },
+      "summary": {
+        "de": "Ein junger Bergmann wird ausgesandt, einem kranken König beizustehen. Curdie ist älter geworden, seit er mit Prinzessin Irene den Kobolden entkam, und hat beinahe verlernt, an das zu glauben, was er nicht sehen kann.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -2.79,
+          57.45
+        ],
+        "region": "europe",
+        "place": "Huntly, Schottland",
+        "source": "kosmosSelection:gmd-curdie"
+      }
+    },
+    {
+      "id": "book:atlas:gmd-nordwind",
+      "type": "book",
+      "label": {
+        "de": "Hinter dem Nordwind",
+        "en": "Hinter dem Nordwind"
+      },
+      "author": "George MacDonald",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-gmd003-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/george-macdonald/",
+        "en": "https://aeternus-verlag.de/autoren/george-macdonald/"
+      },
+      "summary": {
+        "de": "Ein Kind fragt, was hinter dem Sturm liegt, und wagt sich hin. Diamond ist der Sohn eines Londoner Kutschers, ein Junge ohne Arg und ohne Furcht, der über dem Pferdestall im Heu schläft.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -2.79,
+          57.45
+        ],
+        "region": "europe",
+        "place": "Huntly, Schottland",
+        "source": "kosmosSelection:gmd-nordwind"
+      }
+    },
+    {
+      "id": "book:atlas:coo-wildtoeter",
+      "type": "book",
+      "label": {
+        "de": "Der Wildtöter",
+        "en": "Der Wildtöter"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo001-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Am Glimmerglas, einem See tief in den Wäldern der Kolonie New York, beginnt um das Jahr 1740 die Geschichte des Mannes, den die Welt als Lederstrumpf kennt. Nathaniel Bumppo ist jung.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -74.92,
+          42.73
+        ],
+        "region": "north-america",
+        "place": "Otsegosee, New York",
+        "source": "kosmosSelection:coo-wildtoeter"
+      }
+    },
+    {
+      "id": "book:atlas:coo-mohikaner",
+      "type": "book",
+      "label": {
+        "de": "Der letzte Mohikaner",
+        "en": "Der letzte Mohikaner"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo002-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Nordamerika im Sommer 1757. Großbritannien und Frankreich ringen um die Herrschaft über einen Erdteil, und der Weg nach Kanada führt durch endlose Wälder.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -73.71,
+          43.42
+        ],
+        "region": "north-america",
+        "place": "Fort William Henry, New York",
+        "source": "kosmosSelection:coo-mohikaner"
+      }
+    },
+    {
+      "id": "book:atlas:coo-pfadfinder",
+      "type": "book",
+      "label": {
+        "de": "Der Pfadfinder",
+        "en": "Der Pfadfinder"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo003-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Mitten im Krieg zwischen England und Frankreich reist Mabel Dunham durch die Wildnis an den Ontariosee. Dort dient ihr Vater als Sergeant in einem Fort am Rande der bekannten Welt.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -76.2,
+          44.2
+        ],
+        "region": "north-america",
+        "place": "Ontariosee, Tausend Inseln",
+        "source": "kosmosSelection:coo-pfadfinder"
+      }
+    },
+    {
+      "id": "book:atlas:coo-ansiedler",
+      "type": "book",
+      "label": {
+        "de": "Die Ansiedler",
+        "en": "Die Ansiedler"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo004-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Im Winter des Jahres 1793 kehrt Elizabeth Temple zu ihrem Vater an den Otsegosee zurück. Richter Marmaduke Temple hat dort in wenigen Jahren ein ganzes Dorf aus dem Wald wachsen lassen.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -74.92,
+          42.7
+        ],
+        "region": "north-america",
+        "place": "Otsegosee, New York",
+        "source": "kosmosSelection:coo-ansiedler"
+      }
+    },
+    {
+      "id": "book:atlas:coo-praerie",
+      "type": "book",
+      "label": {
+        "de": "Die Prärie",
+        "en": "Die Prärie"
+      },
+      "author": "James Fenimore Cooper",
+      "language": "de",
+      "cover": "https://aeternus-verlag.de/assets/images/cover-coo005-de.webp",
+      "url": {
+        "de": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/",
+        "en": "https://aeternus-verlag.de/autoren/james-fenimore-cooper/"
+      },
+      "summary": {
+        "de": "Der Wald seiner Jugend ist gefallen. Fast neunzig Jahre alt, lebt Nathaniel Bumppo als Fallensteller auf den baumlosen Ebenen jenseits des Mississippi, allein mit seinem alten Hund.",
+        "en": ""
+      },
+      "geography": {
+        "location": [
+          -99,
+          41
+        ],
+        "region": "north-america",
+        "place": "Prärien westlich des Mississippi",
+        "source": "kosmosSelection:coo-praerie"
       }
     },
     {
@@ -3913,6 +4222,14 @@
       "label": {
         "de": "Waldemar Bonsels",
         "en": "Waldemar Bonsels"
+      }
+    },
+    {
+      "id": "author:Ernst Theodor Amadeus Hoffmann",
+      "type": "author",
+      "label": {
+        "de": "Ernst Theodor Amadeus Hoffmann",
+        "en": "Ernst Theodor Amadeus Hoffmann"
       }
     },
     {
@@ -4410,6 +4727,14 @@
         "de": "Paul d’Ivoi and Henri Chabrillat",
         "en": "Paul d’Ivoi and Henri Chabrillat"
       }
+    },
+    {
+      "id": "author:George MacDonald",
+      "type": "author",
+      "label": {
+        "de": "George MacDonald",
+        "en": "George MacDonald"
+      }
     }
   ],
   "links": [
@@ -4575,6 +4900,11 @@
     },
     {
       "source": "book:de:die-biene-maja-und-ihre-abenteuer",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:de:nussknacker-und-mausekoenig",
       "target": "series:bernstein",
       "type": "series"
     },
@@ -5189,6 +5519,21 @@
       "type": "series"
     },
     {
+      "source": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-curdie",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
+      "source": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
       "source": "book:de:scouting-for-boys-uebersetzt",
       "target": "book:de:waldhandwerk",
       "type": "curated",
@@ -5702,6 +6047,11 @@
     {
       "source": "book:de:die-biene-maja-und-ihre-abenteuer",
       "target": "author:Waldemar Bonsels",
+      "type": "author"
+    },
+    {
+      "source": "book:de:nussknacker-und-mausekoenig",
+      "target": "author:Ernst Theodor Amadeus Hoffmann",
       "type": "author"
     },
     {
@@ -6315,6 +6665,21 @@
       "type": "author"
     },
     {
+      "source": "book:en-george-macdonald-the-princess-and-the-goblin",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-the-princess-and-curdie",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:en-george-macdonald-at-the-back-of-the-north-wind",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
       "source": "book:atlas:hawks",
       "target": "author:Robert Montgomery Bird",
       "type": "author"
@@ -6327,6 +6692,46 @@
     {
       "source": "book:atlas:texas-rangers",
       "target": "author:James B. Gillett",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:gmd-kobolde",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:gmd-curdie",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:gmd-nordwind",
+      "target": "author:George MacDonald",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-wildtoeter",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-mohikaner",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-pfadfinder",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-ansiedler",
+      "target": "author:James Fenimore Cooper",
+      "type": "author"
+    },
+    {
+      "source": "book:atlas:coo-praerie",
+      "target": "author:James Fenimore Cooper",
       "type": "author"
     },
     {
@@ -6469,6 +6874,7 @@
     "book:atlas:tarleton": "book:de:geschichte-der-feldzuege-von-1780-und-1781",
     "book:atlas:heidi": "book:de:heidi",
     "book:atlas:verne": "book:de:fuenf-wochen-im-ballon",
+    "book:atlas:hoffmann": "book:de:nussknacker-und-mausekoenig",
     "book:atlas:lavarede": "book:de:mit-fuenf-pfennig-um-die-welt",
     "book:atlas:bonsels": "book:de:die-biene-maja-und-ihre-abenteuer",
     "book:atlas:kim": "book:de:kim",

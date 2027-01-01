@@ -1,0 +1,8 @@
+{% set r = world.jubilee.related %}<section class="shell jubilee-related" id="verwandte-buecher" aria-labelledby="related-title">
+  <p class="kicker">{{ r.kicker }}</p>
+  <h2 id="related-title">{{ r.title }}</h2>
+  {% for absatz in r.intro %}<p class="jubilee-related-intro">{{ absatz }}</p>{% endfor %}
+  <ul>{% for b in r.books %}
+    <li><p class="jubilee-related-author">{{ b.author }}{% if b.year %} · {{ b.year }}{% endif %}</p><h3>{{ b.title }}</h3><p>{{ b.text }}</p><span class="jubilee-related-status">{{ b.status }}</span></li>{% endfor %}
+  </ul>
+</section>

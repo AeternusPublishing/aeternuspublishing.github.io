@@ -2,8 +2,8 @@
   "schema": "AETERNUS_WILDERNESS_REGISTER_EXPORT_V1",
   "source": "aeternus.py buchregister abfrage / ARCHIVTAFEL.sqlite zeilen",
   "query": "SELECT werk_kanon,sprache,produktform,isbn13,status,plattform,stand_utc FROM zeilen WHERE werk_kanon LIKE 'ETS_%' OR werk_kanon LIKE 'BP_%' OR werk_kanon LIKE 'RJE_%' OR werk_kanon LIKE 'DCB_%' OR werk_kanon LIKE 'KEP_%' OR werk_kanon LIKE 'WHM%' OR werk_kanon LIKE 'ESW_%' ORDER BY werk_kanon,sprache,produktform,plattform",
-  "captured_utc": "2026-11-22T17:04:18.899Z",
-  "records_sha256": "9886d42d6efcdd6a25eb8bf8114a4f4906465cbcddfe24c84e3208f77ffdf72a",
+  "captured_utc": "2026-12-30T10:30:28.252Z",
+  "records_sha256": "4bd2a7532334db65596beb2c6be165d32e3ebe5b94a13348c5c85f1ab5d30aca",
   "records": [
     {
       "werk_kanon": "BP_001",
@@ -18,46 +18,46 @@
       "werk_kanon": "BP_001",
       "sprache": "de",
       "produktform": "ebook",
-      "isbn13": "978-3-67605-006-7",
-      "status": "VERGEBEN",
-      "plattform": null,
-      "stand_utc": null
+      "isbn13": "9783676050067",
+      "status": "FREIGEGEBEN",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-25T20:13:04Z"
     },
     {
       "werk_kanon": "BP_001",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "9783676050081",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-19T19:54:59Z"
+      "stand_utc": "2026-12-23T17:27:14Z"
     },
     {
       "werk_kanon": "BP_001",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "9783676050081",
-      "status": "GEBAUT",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T19:52:49Z"
+      "stand_utc": "2026-12-23T18:45:03Z"
     },
     {
       "werk_kanon": "BP_001",
       "sprache": "de",
       "produktform": "taschenbuch",
       "isbn13": "9783676050074",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-19T19:53:53Z"
+      "stand_utc": "2026-12-23T18:04:40Z"
     },
     {
       "werk_kanon": "BP_001",
       "sprache": "de",
       "produktform": "taschenbuch",
       "isbn13": "9783676050074",
-      "status": "GEBAUT",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T19:51:48Z"
+      "stand_utc": "2026-12-23T18:45:03Z"
     },
     {
       "werk_kanon": "BP_001",
@@ -66,25 +66,52 @@
       "isbn13": null,
       "status": "ENTWURF",
       "plattform": "KEINE",
-      "stand_utc": "2026-11-20T11:25:05.136610+00:00"
+      "stand_utc": "2026-11-25T17:40:00+00:00"
+    },
+    {
+      "werk_kanon": "BP_001",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "9783676053495",
+      "status": "LIVE",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-26T14:39:49Z"
     },
     {
       "werk_kanon": "BP_001",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-67605-307-5",
-      "status": "VERGEBEN",
-      "plattform": null,
-      "stand_utc": null
+      "isbn13": "9783676053075",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-24T04:07:50Z"
+    },
+    {
+      "werk_kanon": "BP_001",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "9783676053075",
+      "status": "LIVE",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "BP_001",
       "sprache": "en",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-67605-306-8",
-      "status": "ENTWURF",
+      "isbn13": "9783676053068",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-24T04:03:04Z"
+    },
+    {
+      "werk_kanon": "BP_001",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "9783676053068",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-24T13:10:28Z"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "BP_002",
@@ -100,27 +127,27 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "978-3-67605-206-1",
-      "status": "LIVE",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-11-03T16:19:11Z"
+      "stand_utc": "2026-11-23T14:09:30Z"
     },
     {
       "werk_kanon": "BP_002",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-205-4",
-      "status": "LIVE",
+      "status": "EINGEREICHT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-22T20:41:49Z"
+      "stand_utc": "2026-11-26T11:55:00Z"
     },
     {
       "werk_kanon": "BP_002",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-205-4",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-10-20T18:23:29Z"
+      "stand_utc": "2026-12-05T11:53:00Z"
     },
     {
       "werk_kanon": "BP_005",
@@ -181,9 +208,9 @@
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "978-3-67605-108-8",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-18T10:24:44Z"
+      "stand_utc": "2026-11-23T13:55:00Z"
     },
     {
       "werk_kanon": "BP_005",
@@ -199,9 +226,9 @@
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-107-1",
-      "status": "FREIGEGEBEN",
+      "status": "EINGEREICHT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-18T10:24:44Z"
+      "stand_utc": "2026-11-23T13:50:00Z"
     },
     {
       "werk_kanon": "BP_005",
@@ -330,6 +357,33 @@
       "stand_utc": "2026-11-20T11:50:00Z"
     },
     {
+      "werk_kanon": "BP_010",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "978-3-67605-604-5",
+      "status": "VERGEBEN",
+      "plattform": null,
+      "stand_utc": null
+    },
+    {
+      "werk_kanon": "BP_010",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-603-8",
+      "status": "VERGEBEN",
+      "plattform": null,
+      "stand_utc": null
+    },
+    {
+      "werk_kanon": "BP_010",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "978-3-67605-602-1",
+      "status": "VERGEBEN",
+      "plattform": null,
+      "stand_utc": null
+    },
+    {
       "werk_kanon": "DCB_001",
       "sprache": "en",
       "produktform": "druck_unbestimmt",
@@ -343,27 +397,27 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "978-3-67605-071-5",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
       "plattform": "KDP",
-      "stand_utc": "2026-11-12T11:30:53Z"
+      "stand_utc": "2026-12-22T14:18:31Z"
     },
     {
       "werk_kanon": "DCB_001",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-072-2",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-12T11:31:22Z"
+      "stand_utc": "2026-12-22T14:18:31Z"
     },
     {
       "werk_kanon": "DCB_001",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-072-2",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
       "plattform": "KDP",
-      "stand_utc": "2026-11-12T11:30:53Z"
+      "stand_utc": "2026-12-22T14:18:31Z"
     },
     {
       "werk_kanon": "DCB_002",
@@ -453,7 +507,7 @@
       "isbn13": "978-3-912883-08-4",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-25T15:30:00Z"
+      "stand_utc": "2026-12-23T18:45:51Z"
     },
     {
       "werk_kanon": "ETS_001",
@@ -462,7 +516,7 @@
       "isbn13": "978-3-912883-00-8",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-25T15:30:00Z"
+      "stand_utc": "2026-12-23T18:45:51Z"
     },
     {
       "werk_kanon": "ETS_001",
@@ -471,16 +525,16 @@
       "isbn13": "978-3-912883-20-6",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-25T15:30:00Z"
+      "stand_utc": "2026-12-23T18:45:51Z"
     },
     {
       "werk_kanon": "ETS_001",
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "9783912883787",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T15:41:08Z"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_001",
@@ -489,16 +543,16 @@
       "isbn13": "9783912883770",
       "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-19T18:59:17Z"
+      "stand_utc": "2026-12-24T06:16:50Z"
     },
     {
       "werk_kanon": "ETS_001",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "9783912883770",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T15:41:08Z"
+      "stand_utc": "2026-12-24T08:02:45Z"
     },
     {
       "werk_kanon": "ETS_001",
@@ -507,16 +561,16 @@
       "isbn13": "9783912883763",
       "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-19T18:59:17Z"
+      "stand_utc": "2026-12-24T06:16:50Z"
     },
     {
       "werk_kanon": "ETS_001",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "9783912883763",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T15:41:08Z"
+      "stand_utc": "2026-12-24T08:02:45Z"
     },
     {
       "werk_kanon": "ETS_002",
@@ -534,25 +588,43 @@
       "isbn13": "978-3-912883-09-1",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-25T15:30:00Z"
+      "stand_utc": "2026-12-25T11:15:48Z"
     },
     {
       "werk_kanon": "ETS_002",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "978-3-912883-01-5",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T18:49:43Z"
+    },
+    {
+      "werk_kanon": "ETS_002",
+      "sprache": "de",
+      "produktform": "hardcover",
+      "isbn13": "978-3-912883-01-5",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-20T09:05:51Z"
+      "stand_utc": "2026-12-24T06:45:53Z"
     },
     {
       "werk_kanon": "ETS_002",
       "sprache": "de",
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-26-8",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T18:49:43Z"
+    },
+    {
+      "werk_kanon": "ETS_002",
+      "sprache": "de",
+      "produktform": "taschenbuch",
+      "isbn13": "978-3-912883-26-8",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-20T09:05:51Z"
+      "stand_utc": "2026-12-24T06:45:53Z"
     },
     {
       "werk_kanon": "ETS_002",
@@ -568,45 +640,45 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "978-3-912883-81-7",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T20:26:25Z"
+      "stand_utc": "2026-12-25T14:37:27Z"
     },
     {
       "werk_kanon": "ETS_002",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "978-3-912883-80-0",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-19T20:26:25Z"
+      "stand_utc": "2026-12-25T12:15:00Z"
     },
     {
       "werk_kanon": "ETS_002",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "978-3-912883-80-0",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T20:26:25Z"
+      "stand_utc": "2026-12-25T14:37:27Z"
     },
     {
       "werk_kanon": "ETS_002",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-79-4",
-      "status": "FREIGEGEBEN",
+      "status": "GEBAUT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-19T20:26:25Z"
+      "stand_utc": "2026-12-25T12:15:00Z"
     },
     {
       "werk_kanon": "ETS_002",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-79-4",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T20:26:25Z"
+      "stand_utc": "2026-12-25T14:37:27Z"
     },
     {
       "werk_kanon": "ETS_003",
@@ -622,18 +694,18 @@
       "sprache": "de",
       "produktform": "ebook",
       "isbn13": "9783912883183",
-      "status": "EINGEREICHT",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T15:12:39Z"
+      "stand_utc": "2026-12-25T16:20:03Z"
     },
     {
       "werk_kanon": "ETS_003",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "9783912883169",
-      "status": "EINGEREICHT",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-19T15:12:39Z"
+      "stand_utc": "2026-12-25T10:48:19Z"
     },
     {
       "werk_kanon": "ETS_003",
@@ -642,7 +714,7 @@
       "isbn13": "9783912883176",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-20T09:25:00Z"
+      "stand_utc": "2026-12-25T10:48:19Z"
     },
     {
       "werk_kanon": "ETS_003",
@@ -657,46 +729,46 @@
       "werk_kanon": "ETS_003",
       "sprache": "en",
       "produktform": "ebook",
-      "isbn13": "9783912883848",
-      "status": "GEBAUT",
+      "isbn13": "978-3-912883-84-8",
+      "status": "FREIGEGEBEN",
       "plattform": "KDP",
-      "stand_utc": "2026-10-16T09:51:59Z"
+      "stand_utc": "2026-12-25T07:10:14Z"
     },
     {
       "werk_kanon": "ETS_003",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "9783912883831",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-16T09:51:59Z"
+      "stand_utc": "2026-12-25T07:10:14Z"
     },
     {
       "werk_kanon": "ETS_003",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "9783912883831",
-      "status": "GEBAUT",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-10-16T09:51:59Z"
+      "stand_utc": "2026-12-25T08:39:11Z"
     },
     {
       "werk_kanon": "ETS_003",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "9783912883824",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-16T09:51:59Z"
+      "stand_utc": "2026-12-25T07:10:14Z"
     },
     {
       "werk_kanon": "ETS_003",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "9783912883824",
-      "status": "GEBAUT",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-10-16T09:51:59Z"
+      "stand_utc": "2026-12-25T08:39:11Z"
     },
     {
       "werk_kanon": "ETS_004",
@@ -711,28 +783,28 @@
       "werk_kanon": "ETS_004",
       "sprache": "de",
       "produktform": "ebook",
-      "isbn13": "978-3-912883-23-7",
-      "status": "GEBAUT",
+      "isbn13": "9783912883237",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-04T07:42:53.898528+00:00"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_004",
       "sprache": "de",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-22-0",
-      "status": "GEBAUT",
+      "isbn13": "9783912883220",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-04T07:42:53.868376+00:00"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_004",
       "sprache": "de",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-21-3",
-      "status": "GEBAUT",
+      "isbn13": "9783912883213",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-04T07:42:53.836472+00:00"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_004",
@@ -747,37 +819,37 @@
       "werk_kanon": "ETS_004",
       "sprache": "en",
       "produktform": "ebook",
-      "isbn13": "978-3-912883-87-9",
-      "status": "FREIGEGEBEN",
+      "isbn13": "9783912883879",
+      "status": "GEBAUT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-01T07:23:16Z"
+      "stand_utc": "2026-12-25T15:03:44Z"
     },
     {
       "werk_kanon": "ETS_004",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-86-2",
-      "status": "FREIGEGEBEN",
+      "isbn13": "9783912883862",
+      "status": "GEBAUT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-01T07:23:16Z"
+      "stand_utc": "2026-12-25T15:05:15Z"
     },
     {
       "werk_kanon": "ETS_004",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-86-2",
-      "status": "FREIGEGEBEN",
+      "isbn13": "9783912883862",
+      "status": "GEBAUT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-01T07:23:16Z"
+      "stand_utc": "2026-12-25T15:03:44Z"
     },
     {
       "werk_kanon": "ETS_004",
       "sprache": "en",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-85-5",
-      "status": "FREIGEGEBEN",
+      "isbn13": "9783912883855",
+      "status": "GEBAUT",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-01T07:23:16Z"
+      "stand_utc": "2026-12-25T15:05:15Z"
     },
     {
       "werk_kanon": "ETS_004",
@@ -786,7 +858,7 @@
       "isbn13": "9783912883855",
       "status": "GEBAUT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-23T16:58:55.070355+00:00"
+      "stand_utc": "2026-12-25T15:03:44Z"
     },
     {
       "werk_kanon": "ETS_005",
@@ -795,7 +867,7 @@
       "isbn13": "978-3-912883-32-9",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-25T16:20:10Z"
     },
     {
       "werk_kanon": "ETS_005",
@@ -804,7 +876,7 @@
       "isbn13": "978-3-912883-31-2",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-25T11:11:33Z"
     },
     {
       "werk_kanon": "ETS_005",
@@ -813,7 +885,7 @@
       "isbn13": "978-3-912883-30-5",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-25T16:20:10Z"
     },
     {
       "werk_kanon": "ETS_005",
@@ -828,163 +900,181 @@
       "werk_kanon": "ETS_005",
       "sprache": "en",
       "produktform": "ebook",
-      "isbn13": "978-3-912883-64-0",
-      "status": "FREIGEGEBEN",
-      "plattform": "KDP",
-      "stand_utc": "2026-10-01T07:23:16Z"
-    },
-    {
-      "werk_kanon": "ETS_005",
-      "sprache": "en",
-      "produktform": "hardcover",
-      "isbn13": "978-3-912883-68-8",
-      "status": "FREIGEGEBEN",
-      "plattform": "INGRAM",
-      "stand_utc": "2026-10-01T07:23:16Z"
-    },
-    {
-      "werk_kanon": "ETS_005",
-      "sprache": "en",
-      "produktform": "hardcover",
-      "isbn13": "978-3-912883-68-8",
-      "status": "FREIGEGEBEN",
-      "plattform": "KDP",
-      "stand_utc": "2026-10-01T07:23:16Z"
-    },
-    {
-      "werk_kanon": "ETS_005",
-      "sprache": "en",
-      "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-63-3",
-      "status": "FREIGEGEBEN",
-      "plattform": "INGRAM",
-      "stand_utc": "2026-10-01T07:23:16Z"
-    },
-    {
-      "werk_kanon": "ETS_005",
-      "sprache": "en",
-      "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-63-3",
-      "status": "FREIGEGEBEN",
-      "plattform": "KDP",
-      "stand_utc": "2026-10-01T07:23:16Z"
-    },
-    {
-      "werk_kanon": "ETS_005",
-      "sprache": "pl",
-      "produktform": "hardcover",
-      "isbn13": "978-3-67605-042-5",
-      "status": "ENTWURF",
-      "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
-    },
-    {
-      "werk_kanon": "ETS_005",
-      "sprache": "pl",
-      "produktform": "taschenbuch",
-      "isbn13": "978-3-67605-041-8",
+      "isbn13": "9783912883640",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-25T14:37:27Z"
+    },
+    {
+      "werk_kanon": "ETS_005",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "9783912883688",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-25T10:54:34Z"
+    },
+    {
+      "werk_kanon": "ETS_005",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "9783912883688",
+      "status": "LIVE",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-26T07:44:02Z"
+    },
+    {
+      "werk_kanon": "ETS_005",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "9783912883633",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-25T10:54:34Z"
+    },
+    {
+      "werk_kanon": "ETS_005",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "9783912883633",
+      "status": "LIVE",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-25T14:37:27Z"
+    },
+    {
+      "werk_kanon": "ETS_005",
+      "sprache": "pl",
+      "produktform": "hardcover",
+      "isbn13": "9783676050425",
+      "status": "HOCHGELADEN",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-28T19:40:05Z"
+    },
+    {
+      "werk_kanon": "ETS_005",
+      "sprache": "pl",
+      "produktform": "taschenbuch",
+      "isbn13": "9783676050418",
+      "status": "EINGEREICHT",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-28T19:39:16Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "de",
       "produktform": "ebook",
       "isbn13": "978-3-912883-35-0",
-      "status": "LIVE",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-27T14:53:45Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "978-3-912883-34-3",
-      "status": "LIVE",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-27T14:53:11Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "de",
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-33-6",
-      "status": "LIVE",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-27T14:52:37Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "en",
       "produktform": "ebook",
-      "isbn13": "978-3-912883-66-4",
-      "status": "LIVE",
+      "isbn13": "9783912883664",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-15T20:31:53.396622+00:00"
+      "stand_utc": "2026-12-27T14:55:25Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-69-5",
+      "isbn13": "9783912883695",
       "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-01T11:59:46Z"
+      "stand_utc": "2026-12-27T17:42:38Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-69-5",
-      "status": "LIVE",
+      "isbn13": "9783912883695",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-15T20:31:53.396686+00:00"
+      "stand_utc": "2026-12-27T14:54:53Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "en",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-65-7",
+      "isbn13": "9783912883657",
       "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-01T11:59:46Z"
+      "stand_utc": "2026-12-27T17:42:38Z"
     },
     {
       "werk_kanon": "ETS_006",
       "sprache": "en",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-65-7",
-      "status": "LIVE",
+      "isbn13": "9783912883657",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-15T20:31:53.396666+00:00"
+      "stand_utc": "2026-12-27T14:54:19Z"
     },
     {
       "werk_kanon": "ETS_007",
       "sprache": "de",
       "produktform": "ebook",
-      "isbn13": "978-3-912883-38-1",
+      "isbn13": "9783912883381",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-25T11:15:48Z"
     },
     {
       "werk_kanon": "ETS_007",
       "sprache": "de",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-37-4",
+      "isbn13": "9783912883374",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T19:48:54Z"
+    },
+    {
+      "werk_kanon": "ETS_007",
+      "sprache": "de",
+      "produktform": "hardcover",
+      "isbn13": "9783912883374",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_007",
       "sprache": "de",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-36-7",
+      "isbn13": "9783912883367",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T19:48:54Z"
+    },
+    {
+      "werk_kanon": "ETS_007",
+      "sprache": "de",
+      "produktform": "taschenbuch",
+      "isbn13": "9783912883367",
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_007",
@@ -1000,9 +1090,9 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "9783912883756",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-21T08:34:02Z"
+      "stand_utc": "2026-12-25T11:15:48Z"
     },
     {
       "werk_kanon": "ETS_007",
@@ -1011,16 +1101,16 @@
       "isbn13": "9783912883749",
       "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-21T08:34:02Z"
+      "stand_utc": "2026-12-24T09:33:15Z"
     },
     {
       "werk_kanon": "ETS_007",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "9783912883749",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-21T08:34:02Z"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_007",
@@ -1029,43 +1119,43 @@
       "isbn13": "9783912883732",
       "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-21T08:34:02Z"
+      "stand_utc": "2026-12-24T09:33:15Z"
     },
     {
       "werk_kanon": "ETS_007",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "9783912883732",
-      "status": "FREIGEGEBEN",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-21T08:34:02Z"
+      "stand_utc": "2026-12-24T10:44:40Z"
     },
     {
       "werk_kanon": "ETS_008",
       "sprache": "de",
       "produktform": "ebook",
-      "isbn13": "978-3-912883-29-9",
-      "status": "LIVE",
+      "isbn13": "9783912883299",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-28T18:00:25Z"
     },
     {
       "werk_kanon": "ETS_008",
       "sprache": "de",
       "produktform": "hardcover",
-      "isbn13": "978-3-912883-28-2",
-      "status": "LIVE",
+      "isbn13": "9783912883282",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-28T18:11:45Z"
     },
     {
       "werk_kanon": "ETS_008",
       "sprache": "de",
       "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-27-5",
-      "status": "LIVE",
+      "isbn13": "9783912883275",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-28T18:00:25Z"
     },
     {
       "werk_kanon": "ETS_008",
@@ -1081,45 +1171,54 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "978-3-912883-62-6",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-23T19:36:02.192186+00:00"
+    },
+    {
+      "werk_kanon": "ETS_008",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "978-3-912883-62-6",
+      "status": "EINGEREICHT",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-28T18:09:39Z"
+    },
+    {
+      "werk_kanon": "ETS_008",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "978-3-912883-67-1",
       "status": "FREIGEGEBEN",
-      "plattform": "KDP",
-      "stand_utc": "2026-10-01T07:23:16Z"
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T19:00:52Z"
     },
     {
       "werk_kanon": "ETS_008",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "978-3-912883-67-1",
-      "status": "GEBAUT",
-      "plattform": "INGRAM",
-      "stand_utc": "2026-10-03T17:26:05Z"
-    },
-    {
-      "werk_kanon": "ETS_008",
-      "sprache": "en",
-      "produktform": "hardcover",
-      "isbn13": "978-3-912883-67-1",
-      "status": "GEBAUT",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-03T17:26:05Z"
+      "stand_utc": "2026-12-28T18:19:52Z"
     },
     {
       "werk_kanon": "ETS_008",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-61-9",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-10-03T17:26:05Z"
+      "stand_utc": "2026-12-26T19:00:52Z"
     },
     {
       "werk_kanon": "ETS_008",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-61-9",
-      "status": "GEBAUT",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-10-03T17:26:05Z"
+      "stand_utc": "2026-12-28T18:19:35Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_I",
@@ -1137,25 +1236,52 @@
       "isbn13": null,
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-29T22:04:20Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_I",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "978-3-67605-010-4",
-      "status": "GEBAUT",
+      "status": "BLOCKIERT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-24T00:46:57Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_I",
+      "sprache": "de",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-010-4",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-03T19:02:38Z"
+      "stand_utc": "2026-12-29T20:15:51Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_I",
       "sprache": "de",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-009-8",
-      "status": "GEBAUT",
+      "status": "BLOCKIERT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-24T00:46:57Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_I",
+      "sprache": "de",
+      "produktform": "taschenbuch",
+      "isbn13": "978-3-67605-009-8",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-03T19:02:38Z"
+      "stand_utc": "2026-12-29T20:15:50Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_I",
+      "sprache": "en",
+      "produktform": "druck_unbestimmt",
+      "isbn13": null,
+      "status": "ENTWURF",
+      "plattform": "KEINE",
+      "stand_utc": "2026-12-02T09:04:21Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_I",
@@ -1170,19 +1296,37 @@
       "werk_kanon": "ETS_011_BAND_I",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-67605-303-7",
+      "isbn13": "9783676053037",
       "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-14T09:54:38Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_I",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-303-7",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-22T00:22:41Z"
+      "stand_utc": "2026-12-22T23:02:46Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_I",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "9783676053020",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-14T09:54:38Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_I",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-302-0",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "KDP",
-      "stand_utc": "2026-09-22T00:22:41Z"
+      "stand_utc": "2026-12-14T10:15:52Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_II",
@@ -1200,25 +1344,52 @@
       "isbn13": null,
       "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-20T13:45:00Z"
+      "stand_utc": "2026-12-29T22:05:19Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_II",
       "sprache": "de",
       "produktform": "hardcover",
       "isbn13": "978-3-67605-013-5",
-      "status": "GEBAUT",
+      "status": "BLOCKIERT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-24T00:46:57Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_II",
+      "sprache": "de",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-013-5",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-03T19:02:38Z"
+      "stand_utc": "2026-12-29T22:04:21Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_II",
       "sprache": "de",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-012-8",
-      "status": "GEBAUT",
+      "status": "BLOCKIERT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-24T00:46:57Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_II",
+      "sprache": "de",
+      "produktform": "taschenbuch",
+      "isbn13": "978-3-67605-012-8",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-11-03T19:02:38Z"
+      "stand_utc": "2026-12-29T20:15:52Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_II",
+      "sprache": "en",
+      "produktform": "druck_unbestimmt",
+      "isbn13": null,
+      "status": "ENTWURF",
+      "plattform": "KEINE",
+      "stand_utc": "2026-12-02T09:04:21Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_II",
@@ -1233,19 +1404,37 @@
       "werk_kanon": "ETS_011_BAND_II",
       "sprache": "en",
       "produktform": "hardcover",
-      "isbn13": "978-3-67605-305-1",
+      "isbn13": "9783676053051",
       "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-14T10:03:19Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_II",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-305-1",
+      "status": "LIVE",
       "plattform": "KDP",
-      "stand_utc": "2026-09-22T00:22:41Z"
+      "stand_utc": "2026-12-22T22:54:08Z"
+    },
+    {
+      "werk_kanon": "ETS_011_BAND_II",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "9783676053044",
+      "status": "GEBAUT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-14T10:03:19Z"
     },
     {
       "werk_kanon": "ETS_011_BAND_II",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-304-4",
-      "status": "GEBAUT",
+      "status": "FREIGEGEBEN",
       "plattform": "KDP",
-      "stand_utc": "2026-09-22T00:22:41Z"
+      "stand_utc": "2026-12-14T10:16:55Z"
     },
     {
       "werk_kanon": "ETS_012",
@@ -1275,22 +1464,58 @@
       "stand_utc": "2026-11-01T22:10:01.356471+00:00"
     },
     {
-      "werk_kanon": "KEP_001",
+      "werk_kanon": "KEP_001_BAND_I",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "978-3-67605-578-9",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T09:31:30Z"
+    },
+    {
+      "werk_kanon": "KEP_001_BAND_I",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-577-2",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T09:31:30Z"
+    },
+    {
+      "werk_kanon": "KEP_001_BAND_I",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-266-5",
-      "status": "VERGEBEN",
-      "plattform": null,
-      "stand_utc": null
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T09:31:30Z"
     },
     {
-      "werk_kanon": "KEP_001",
+      "werk_kanon": "KEP_001_BAND_II",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "978-3-67605-580-2",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T09:34:35Z"
+    },
+    {
+      "werk_kanon": "KEP_001_BAND_II",
+      "sprache": "en",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-579-6",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T09:34:35Z"
+    },
+    {
+      "werk_kanon": "KEP_001_BAND_II",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-267-2",
-      "status": "VERGEBEN",
-      "plattform": null,
-      "stand_utc": null
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-26T09:34:35Z"
     },
     {
       "werk_kanon": "KEP_001_I",
@@ -1312,6 +1537,33 @@
     },
     {
       "werk_kanon": "RJE_001",
+      "sprache": "de",
+      "produktform": "ebook",
+      "isbn13": "978-3-67605-736-3",
+      "status": "FREIGEGEBEN",
+      "plattform": "KDP",
+      "stand_utc": "2026-12-28T19:00:54Z"
+    },
+    {
+      "werk_kanon": "RJE_001",
+      "sprache": "de",
+      "produktform": "hardcover",
+      "isbn13": "978-3-67605-735-6",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-28T18:22:52Z"
+    },
+    {
+      "werk_kanon": "RJE_001",
+      "sprache": "de",
+      "produktform": "taschenbuch",
+      "isbn13": "978-3-67605-734-9",
+      "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-28T18:21:48Z"
+    },
+    {
+      "werk_kanon": "RJE_001",
       "sprache": "en",
       "produktform": "druck_unbestimmt",
       "isbn13": null,
@@ -1324,27 +1576,27 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "978-3-912883-97-8",
-      "status": "FREIGEGEBEN",
+      "status": "EINGEREICHT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-26T09:39:00Z"
+    },
+    {
+      "werk_kanon": "RJE_001",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "978-3-912883-97-8",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-11-12T18:02:29Z"
+      "stand_utc": "2026-12-28T03:00:51Z"
     },
     {
       "werk_kanon": "RJE_001",
       "sprache": "en",
       "produktform": "hardcover",
       "isbn13": "978-3-912883-96-1",
-      "status": "EINGEREICHT",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-20T22:11:18Z"
-    },
-    {
-      "werk_kanon": "RJE_001",
-      "sprache": "en",
-      "produktform": "taschenbuch",
-      "isbn13": "978-3-912883-95-4",
-      "status": "EINGEREICHT",
-      "plattform": "INGRAM",
-      "stand_utc": "2026-11-20T21:48:38Z"
+      "stand_utc": "2026-12-28T02:42:52Z"
     },
     {
       "werk_kanon": "RJE_001",
@@ -1352,8 +1604,17 @@
       "produktform": "taschenbuch",
       "isbn13": "978-3-912883-95-4",
       "status": "FREIGEGEBEN",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-12-28T02:41:26Z"
+    },
+    {
+      "werk_kanon": "RJE_001",
+      "sprache": "en",
+      "produktform": "taschenbuch",
+      "isbn13": "978-3-912883-95-4",
+      "status": "EINGEREICHT",
       "plattform": "KDP",
-      "stand_utc": "2026-11-12T18:02:29Z"
+      "stand_utc": "2026-12-28T03:00:24Z"
     },
     {
       "werk_kanon": "RJE_002",
@@ -1405,18 +1666,27 @@
       "sprache": "en",
       "produktform": "ebook",
       "isbn13": "978-3-67605-252-8",
+      "status": "EINGEREICHT",
+      "plattform": "INGRAM",
+      "stand_utc": "2026-11-26T09:46:00Z"
+    },
+    {
+      "werk_kanon": "RJE_003",
+      "sprache": "en",
+      "produktform": "ebook",
+      "isbn13": "978-3-67605-252-8",
       "status": "FREIGEGEBEN",
       "plattform": "KDP",
-      "stand_utc": "2026-11-12T18:01:57Z"
+      "stand_utc": "2026-12-28T02:45:16Z"
     },
     {
       "werk_kanon": "RJE_003",
       "sprache": "en",
       "produktform": "taschenbuch",
       "isbn13": "978-3-67605-251-1",
-      "status": "LIVE",
+      "status": "FREIGEGEBEN",
       "plattform": "INGRAM",
-      "stand_utc": "2026-11-14T09:18:30.1675215Z"
+      "stand_utc": "2026-12-28T02:44:16Z"
     },
     {
       "werk_kanon": "RJE_003",

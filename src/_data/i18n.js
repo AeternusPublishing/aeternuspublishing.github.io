@@ -364,7 +364,7 @@ module.exports = {
               originalTitle: "Nick of the Woods, 1837",
               title: { de: "Der Waldteufel", en: "Nick of the Woods" },
               desc: {
-                de: "Vollständige deutsche Übersetzung, am Text der Erstausgabe von 1837 ergänzt, mit Frontispiz und zwölf Tafeln. Der Hardcover-Relaunch mit 478 Seiten ist in KDP-Prüfung; Taschenbuch und E-Book-Aktualisierung folgen.",
+                de: "Vollständige deutsche Übersetzung, am Text der Erstausgabe von 1837 ergänzt, mit Frontispiz und zwölf Tafeln.",
                 en: "A forgotten classic of American literature — presented complete, unabridged, and historically contextualized."
               }
             }
@@ -452,8 +452,8 @@ module.exports = {
           slug: "francis-parkman",
           landingUrl: { de: "/autoren/francis-parkman/", en: "/en/authors/francis-parkman/" },
           bio: {
-            de: "Francis Parkman ritt 1846 mit zweiundzwanzig Jahren den Oregon Trail hinauf und schrieb später die Geschichte des Ringens um Nordamerika. Die deutsche Ausgabe seines Prärieberichts ist vom Verlag abgenommen und geht in die Auslieferung.",
-            en: "In 1846, aged twenty-two, Francis Parkman rode up the Oregon Trail and later wrote the history of the struggle for North America. The German edition of his prairie narrative has been approved by the publisher and is going into distribution."
+            de: "Francis Parkman ritt 1846 mit zweiundzwanzig Jahren den Oregon Trail hinauf und schrieb später die Geschichte des Ringens um Nordamerika. Die deutsche Ausgabe seines Prärieberichts ist erschienen.",
+            en: "In 1846, aged twenty-two, Francis Parkman rode up the Oregon Trail and later wrote the history of the struggle for North America. The German edition of his prairie narrative is available."
           },
           books: [
             {
@@ -465,7 +465,7 @@ module.exports = {
                 hardcover: "978-3-67605-025-8"
               },
               pages: 528,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "27,99" },
+              pricesEur: { ebook: "11,99" },
               asin: { ebook: "B0HJRF4X59", paperback: "367605024X", hardcover: "3676050258" },
               amazonUrl: "https://www.amazon.de/dp/367605024X",
               originalTitle: "The California and Oregon Trail, New York 1849",
@@ -887,7 +887,7 @@ module.exports = {
                 hardcover: "978-3-912883-40-4"
               },
               asin: { ebook: "B0HGMCF8NC", paperback: "3912883394", hardcover: "3912883408" },
-              pricesEur: { ebook: "11,99", paperback: "15,99" },
+              pricesEur: { ebook: "11,99" },
               amazonUrl: "https://www.amazon.de/dp/3912883394",
               originalTitle: "My Life and Work, 1922",
               title: { de: "Mein Leben und Werk", en: "Mein Leben und Werk (German edition)" },
@@ -1021,7 +1021,7 @@ module.exports = {
                 hardcover: "978-3-912883-16-9"
               },
               pages: 238,
-              pricesEur: { ebook: "9,99", paperback: "14,99", hardcover: "24,98" },
+              pricesEur: { ebook: "9,99", hardcover: "24,98" },
               asin: { ebook: "B0HFD2K7L2", paperback: "3912883173", hardcover: "3912883165" },
               amazonUrl: "https://www.amazon.de/dp/3912883165",
               originalTitle: "Lives of the Hunted, 1901",
@@ -1060,8 +1060,8 @@ module.exports = {
                 paperback: "978-3-912883-27-5",
                 hardcover: "978-3-912883-28-2"
               },
-              pages: 521,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pages: 548,
+              pricesEur: { ebook: "9,99", paperback: "22,99", hardcover: "32,99" },
               asin: { ebook: "B0HHZ3YXK4", paperback: "3912883270", hardcover: "3912883289" },
               amazonUrl: "https://www.amazon.de/dp/3912883289",
               originalTitle: "Two Little Savages, 1903",
@@ -1081,7 +1081,7 @@ module.exports = {
                 hardcover: "978-3-912883-31-2"
               },
               pages: 509,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "11,99", paperback: "19,00", hardcover: "29,00" },
               asin: { ebook: "B0HGB7B1XX", paperback: "3912883300", hardcover: "3912883319" },
               amazonUrl: "https://www.amazon.de/dp/3912883300",
               originalTitle: "Rolf in the Woods, 1911",
@@ -1101,7 +1101,7 @@ module.exports = {
                 hardcover: "978-3-912883-34-3"
               },
               pages: 498,
-              pricesEur: { ebook: "11,99", paperback: "19,99", hardcover: "29,99" },
+              pricesEur: { ebook: "11,99", paperback: "19,00", hardcover: "29,00" },
               asin: { ebook: "B0HGBBG94N", paperback: "3912883335", hardcover: "3912883343" },
               amazonUrl: "https://www.amazon.de/dp/3912883335",
               originalTitle: "The Arctic Prairies, 1911",
@@ -1164,7 +1164,7 @@ module.exports = {
                 hardcover: "978-3-67605-013-5"
               },
               pages: 406,
-              pricesEur: { ebook: "10,99", paperback: "19,00", hardcover: "27,99" },
+              pricesEur: { ebook: "10,99", paperback: "19,00" },
               asin: { ebook: "B0HJQNKYB1", paperback: "3676050126", hardcover: "3676050134" },
               amazonUrl: "https://www.amazon.de/dp/3676050126",
               originalTitle: "The Book of Woodcraft and Indian Lore, 1912",
@@ -1259,8 +1259,8 @@ module.exports = {
                 paperback: "978-3-67605-036-4",
                 hardcover: "978-3-67605-037-1"
               },
-              pages: 296,
-              pricesEur: { ebook: "9,99", paperback: "16,99", hardcover: "24,99" },
+              pages: 308,
+              pricesEur: { ebook: "9,99", paperback: "16,99", hardcover: "27,99" },
               originalTitle: "Heidis Lehr- und Wanderjahre, 1880 · Heidi kann brauchen, was es gelernt hat, 1881",
               title: { de: "Heidi", en: "Heidi" },
               desc: {
@@ -1304,6 +1304,43 @@ module.exports = {
                 "paperback": "978-3-67605-591-8",
                 "hardcover": "978-3-67605-592-5",
                 "ebook": "978-3-67605-593-2"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Ernst Theodor Amadeus Hoffmann",
+          "slug": "ernst-theodor-amadeus-hoffmann",
+          "landingUrl": {
+            "de": "/autoren/ernst-theodor-amadeus-hoffmann/",
+            "en": "/autoren/ernst-theodor-amadeus-hoffmann/"
+          },
+          "bio": {
+            "de": "Ernst Theodor Amadeus Hoffmann schrieb im Herbst 1816 in Berlin „Nussknacker und Mausekönig“. Die AETERNUS-Ausgabe bringt den ungekürzten Text nach dem Erstdruck.",
+            "en": "Ernst Theodor Amadeus Hoffmann wrote Nussknacker und Mausekönig in Berlin in 1816. German edition in preparation."
+          },
+          "books": [
+            {
+              "cover": "cover-hoffmann-nussknacker",
+              "title": {
+                "de": "Nussknacker und Mausekönig",
+                "en": "Nussknacker und Mausekönig (German edition)"
+              },
+              "originalTitle": "Nussknacker und Mausekönig, Berlin 1816",
+              "desc": {
+                "de": "Ungekürzter Text nach dem Erstdruck von 1816, mit Frontispiz, vierzehn Bildtafeln und editorischem Apparat. In Vorbereitung.",
+                "en": "Complete German text after the first printing of 1816. German edition in preparation."
+              },
+              "status": {
+                "de": "In Vorbereitung",
+                "en": "Forthcoming German edition"
+              },
+              "pages": 104,
+              "isbn": "978-3-67605-588-8",
+              "isbns": {
+                "paperback": "978-3-67605-588-8",
+                "hardcover": "978-3-67605-589-5",
+                "ebook": "978-3-67605-590-1"
               }
             }
           ]
@@ -1813,10 +1850,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band I", en: "The White Company · Volume I" },
       desc: {
-        de: "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort. Bei Ingram eingereicht; eProof ausstehend.",
-        en: "Out of the Cloister: Alleyne Edricson leaves Beaulieu and meets the men who will become his companions. Original English text, frontispiece, four plates, foreword and afterword. Submitted to IngramSpark; eProof pending."
+        de: "Out of the Cloister: Alleyne Edricson verlässt Beaulieu und begegnet seinen künftigen Gefährten. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Vor- und Nachwort.",
+        en: "Out of the Cloister: Alleyne Edricson leaves Beaulieu and meets the men who will become his companions. Original English text, frontispiece, four plates, foreword and afterword."
       },
-      status: { de: "Bei Ingram eingereicht · eProof ausstehend", en: "Submitted to IngramSpark · eProof pending" }
+      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
     },
     {
       cover: "cover-white-company-vol-ii",
@@ -1827,10 +1864,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band II", en: "The White Company · Volume II" },
       desc: {
-        de: "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat. Bei Ingram eingereicht; eProof ausstehend.",
-        en: "Under the Banner: the company crosses the sea to Bordeaux and enters the world of the Black Prince. Original English text, frontispiece, four plates and editorial material. Submitted to IngramSpark; eProof pending."
+        de: "Under the Banner: Die Kompanie zieht über See nach Bordeaux und tritt in die Welt des Schwarzen Prinzen. Englischer Originaltext, Frontispiz, vier Bildtafeln sowie Verlagsapparat.",
+        en: "Under the Banner: the company crosses the sea to Bordeaux and enters the world of the Black Prince. Original English text, frontispiece, four plates and editorial material."
       },
-      status: { de: "Bei Ingram eingereicht · eProof ausstehend", en: "Submitted to IngramSpark · eProof pending" }
+      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
     },
     {
       cover: "cover-white-company-vol-iii",
@@ -1841,10 +1878,10 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band III", en: "The White Company · Volume III" },
       desc: {
-        de: "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays. Bei Ingram eingereicht; eProof ausstehend.",
-        en: "Beyond the Pyrenees: the road leads to the Castilian campaign and the company's final trial. Original English text, frontispiece, four plates and historical essays. Submitted to IngramSpark; eProof pending."
+        de: "Beyond the Pyrenees: Der Weg führt in den kastilischen Feldzug und zur letzten Bewährung der Kompanie. Englischer Originaltext, Frontispiz, vier Bildtafeln und historische Essays.",
+        en: "Beyond the Pyrenees: the road leads to the Castilian campaign and the company's final trial. Original English text, frontispiece, four plates and historical essays."
       },
-      status: { de: "Bei Ingram eingereicht · eProof ausstehend", en: "Submitted to IngramSpark · eProof pending" }
+      status: { de: "Auslieferung in Vorbereitung", en: "Forthcoming" }
     }
   ]
 });

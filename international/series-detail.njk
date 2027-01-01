@@ -27,7 +27,7 @@ eleventyComputed:
   <h2>Lines and collections</h2>
   <div class="compact-grid">
   {% for line in collections.lines %}{% if line.collections.length %}<article class="compact-card"><h3><a href="{{ line.url }}">{{ line.title }}</a></h3><p>{{ line.tagline }}</p><ul>{% for collection in line.collections %}<li><a href="{{ collection.url }}">{{ collection.nr }} · {{ collection.title }}</a> ({{ collection.books.length + collection.publishedGerman.length }} titles)</li>{% endfor %}</ul></article>{% endif %}{% endfor %}
-  {% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p>{{ item.books.length }} titles</p></article>{% endfor %}
+  {% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p>{{ item.books.length }} title{% if item.books.length != 1 %}s{% endif %}</p></article>{% endfor %}
   </div>
   {% endif %}
 {% endif %}

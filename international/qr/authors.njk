@@ -1,0 +1,38 @@
+---js
+{
+  pagination: {
+    data: 'qrCodes',
+    size: 1,
+    alias: 'code',
+    before: (codes, data) => codes.map(short => {
+      const author = data.site.authors.find(a => a.slug === data.qrCodes[short]);
+      if (!author) throw new Error(`qrCodes.json: ${short} points to unknown author ${data.qrCodes[short]}`);
+      return { short, author };
+    }),
+  },
+  permalink: data => `/qr/${data.code.short}/index.html`,
+  eleventyExcludeFromCollections: true,
+}
+---
+{% set target = code.author.slug | authorRoute -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ code.author.name | safe }} · AETERNUS</title>
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+  <link rel="canonical" href="https://aeternuspublishing.com{{ target }}">
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    if (!params.has("utm_source")) params.set("utm_source", "book_qr");
+    if (!params.has("utm_medium")) params.set("utm_medium", "print");
+    if (!params.has("utm_campaign")) params.set("utm_campaign", "{{ code.short }}-en");
+    window.location.replace("{{ target }}?" + params.toString());
+  </script>
+</head>
+<body>
+  <p><a href="{{ target }}">To the {{ code.author.name | safe }} page</a></p>
+</body>
+</html>

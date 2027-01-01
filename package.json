@@ -18,7 +18,7 @@
     "shop:verify-lulu": "node commerce/app/verify-lulu.mjs",
     "shop:verify-stripe": "node commerce/app/verify-stripe.mjs",
     "shop:test": "node --test commerce/app/test/*.test.mjs",
-    "shop:check": "node --check commerce/app/service.mjs && node --check commerce/app/providers.mjs && node --check commerce/app/local.mjs && node --check commerce/app/public/shop.js && node --check commerce/app/public/admin.js",
+    "shop:check": "node --check commerce/app/service.mjs && node --check commerce/app/providers.mjs && node --check commerce/app/local.mjs && node --check commerce/app/public/shop.js && node --check commerce/app/public/checkout-notice.js && node --check commerce/app/public/admin.js",
     "start": "eleventy --serve",
     "prebuild": "node scripts/clean-output.cjs public && node scripts/export-wilderness-register.cjs && node scripts/build-library-graph.cjs",
     "build": "node ./node_modules/@11ty/eleventy/cmd.cjs && node scripts/editorial-images.cjs --write",

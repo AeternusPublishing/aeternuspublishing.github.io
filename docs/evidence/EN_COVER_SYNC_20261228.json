@@ -1,0 +1,38 @@
+{
+  "schema": "AETERNUS_WEB_COVER_SYNC_V1",
+  "date": "20261228",
+  "books": [
+    {
+      "id": "en-ernest-thompson-seton-edition-two-little-savages",
+      "source": "E:/AETERNUS/Arbeitsdaten/AMAZON_GLATT_ETS_008_20261222/PAKET_V33/EBOOK/ETS008_EN_EBOOK_DECKEL.jpg",
+      "source_sha256": "525d169cb540521c05ff5d72753bb9fa9fddf04703c1ec5f2f758394407599bf",
+      "release_decision": "decision_ets008_en_e3_v4_umschlagtausch_83bacd18_20261228",
+      "output_assets": [
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.jpg",
+          "sha256": "fd1e44cf695840a053d37c6156f322a3c60313da9a103339da35baf89b203e70",
+          "dimensions": [
+            900,
+            1350
+          ],
+          "side": "front"
+        },
+        {
+          "path": "src/assets/images/cover-en-ernest-thompson-seton-edition-two-little-savages-trade-20261228.webp",
+          "sha256": "39e9e0545372d98fe380c66090327e6c2cb34370fc3171ef70c866e3a66e75e7",
+          "dimensions": [
+            900,
+            1350
+          ],
+          "side": "front"
+        }
+      ],
+      "operation": "Scale the hash-verified released e-book cover; no retouching. New artwork (campfire)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "en-ernest-thompson-seton-edition-two-little-savages"
+    }
+  ]
+}

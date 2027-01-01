@@ -20,6 +20,7 @@ const BUILDS = [
 const BLOCKING = [
   ['clean output', node, ['--test', 'tests/clean-output.test.cjs']],
   ['text', node, ['scripts/check-text.cjs']],
+  ['public wording', node, ['scripts/check-public-wording.cjs']],
   ['author order', node, ['scripts/check-author-order.cjs']],
   ['author worlds (DE+EN)', node, ['scripts/check-author-worlds.cjs']],
   ['edition languages', node, ['scripts/check-edition-languages.cjs']],
@@ -33,6 +34,7 @@ const BLOCKING = [
   ['history DE+EN', node, ['scripts/check-history.cjs']],
   ['editorial DE', node, ['scripts/check-editorial.cjs']],
   ['QR targets (printed in books)', node, ['scripts/check-qr-targets.js']],
+  ['QR scans counted, short addresses stable', node, ['scripts/check-qr-count.cjs'], prod],
   ['Heidi live (price confirmed 23.11.)', node, ['scripts/check-heidi-live.cjs']],
   ['quality ratchet', node, ['scripts/check-quality-ratchet.cjs']],
 ];
