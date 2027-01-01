@@ -3,15 +3,15 @@ module.exports = [
     "slug": "about",
     "title": "An independent publishing house.",
     "kicker": "About AETERNUS",
-    "description": "Historical voices, carefully prepared editions, and six lines of enquiry.",
+    "description": "Historical voices and carefully prepared editions in six series.",
     "sections": [
       {
         "heading": "Literary heritage, chosen for the future.",
-        "text": "AETERNUS PUBLISHING is an independent German publishing house curating landmarks, enduring ideas and remarkable voices from world literature and historical writing. We select works for their lasting value and bring them to new readers with the highest standards of editorial care, typography and visual presentation."
+        "text": "AETERNUS PUBLISHING is an independent German publishing house curating landmarks, enduring ideas, and remarkable voices from world literature and historical writing. We select works for their lasting value and bring them to new readers with the highest standards of editorial care, typography, and visual presentation."
       },
       {
-        "heading": "A growing catalogue. Readers worldwide.",
-        "text": "Rooted in Germany’s rich literary tradition, AETERNUS brings a continually growing programme to an international readership. Our six colour-coded series offer different ways into literature, history, exploration and the natural world. International retailers and book-trade distribution carry our editions beyond national borders. Our German and international websites belong to the same publishing house."
+        "heading": "A growing catalog. Readers worldwide.",
+        "text": "Rooted in Germany’s rich literary tradition, AETERNUS brings a steadily growing list to an international readership. Our six color-coded series offer different ways into literature, history, exploration, and the natural world. International retailers and book-trade distribution carry our editions beyond national borders. Our German and international websites belong to the same publishing house."
       }
     ]
   },
@@ -19,26 +19,26 @@ module.exports = [
     "slug": "editorial-method",
     "title": "The source comes first.",
     "kicker": "Editorial method",
-    "description": "How AETERNUS approaches historical works and new editions: first editions, page-by-page reading, recorded corrections and a publisher’s apparatus written for each book.",
+    "description": "How AETERNUS approaches historical works and new editions: first editions, page-by-page reading, recorded corrections, and an editorial apparatus written for each book.",
     "sections": [
       {
         "heading": "Begin with the original.",
-        "text": "The content, meaning and historical character of a work guide the edition. We state whether an edition preserves the original language, presents a translation or renews older language and syntax for today’s readers."
+        "text": "The content, meaning, and historical character of a work guide the edition. We state whether an edition preserves the original language, presents a translation, or renews older language and syntax for today’s readers."
       },
       {
         "heading": "Start from the first edition.",
-        "text": "Each edition is built on a named source, as a rule the first edition. We obtain page images of the printed original from libraries and archives and keep them beside the text throughout the work. Where a copy is damaged or incomplete, we compare it with a second copy before deciding a reading."
+        "text": "Each edition is built on a named source, as a rule the first edition. We obtain page images of the printed original from libraries and archives and keep them beside the text throughout the work. Where a copy is damaged or incomplete, we compare it with a second copy before settling on a reading."
       },
       {
         "heading": "Read every page, more than once.",
-        "text": "Old type, faded ink and worn pages make errors easy. Every text is therefore read several times, independently, and the readings are compared word by word. Wherever they disagree, the decision is made at the image of the printed page. Numbers, names, dates, punctuation, footnote marks and index entries are checked against the original in the same way. A book goes to print only when the text and the page images agree."
+        "text": "Old type, faded ink, and worn pages make errors easy. Every text is therefore read several times, independently, and the readings are compared word by word. Wherever they disagree, the image of the printed page decides. Numbers, names, dates, punctuation, footnote marks, and index entries are checked against the original in the same way. Only then does a book go to print."
       },
       {
         "heading": "Corrections on record.",
-        "text": "Obvious misprints of the source are corrected. Every departure from the original, every correction and every restored passage is listed in the Editorial Note at the back of the book, so that readers can see exactly what the edition changes and what it keeps."
+        "text": "Obvious misprints in the source are corrected. The Editorial Note in the book explains how the text was established, what has been corrected, and what has been left as it was, so that readers can see what the edition changes and what it keeps."
       },
       {
-        "heading": "Plates, maps and the printed page.",
+        "heading": "Plates, maps, and the printed page.",
         "text": "Illustrations are restored from the best surviving copies for sharp reproduction in print. Maps that can no longer be read are redrawn on the geometry of the original and named as such. Each edition is newly typeset in the house design of its series and checked page by page in proof before release. Picture sources are listed in the picture credits."
       },
       {
@@ -47,11 +47,11 @@ module.exports = [
       },
       {
         "heading": "Keep the voices distinct.",
-        "text": "Introductions, notes and contextual material accompany the author’s work. Prefaces, author profiles, glossaries, plate captions and notes are written for each edition by the publisher, and their facts are checked against archives and reference works. The publisher’s contribution remains distinct from the original text."
+        "text": "Introductions, notes, and contextual material accompany the author’s work. Prefaces, author profiles, glossaries, plate captions, and notes are written for each edition by the publisher, and their facts are checked against archives and reference works. The publisher’s contribution remains distinct from the original text."
       },
       {
         "heading": "Look inside each edition.",
-        "text": "The book pages describe the source, illustrations and supplementary material where that information is already available. Details vary from one edition to another."
+        "text": "The book pages describe the source, illustrations, and supplementary material where that information is already available. Details vary from one edition to another."
       }
     ]
   },
@@ -75,11 +75,11 @@ module.exports = [
     "slug": "press",
     "title": "For the book trade.",
     "kicker": "Press & booksellers",
-    "description": "Contact AETERNUS for press and bookseller enquiries.",
+    "description": "Contact AETERNUS for press and bookseller inquiries.",
     "sections": [
       {
-        "heading": "Press, libraries and booksellers.",
-        "text": "For enquiries about the programme, edition information or future trade arrangements, please contact the publishing house. Quote the author and title so that we can identify the edition."
+        "heading": "Press, libraries, and booksellers.",
+        "text": "For inquiries about our list, individual editions, or future trade arrangements, please contact the publishing house. Quote the author and title so that we can identify the edition."
       },
       {
         "heading": "Trade materials forthcoming.",
@@ -95,11 +95,11 @@ module.exports = [
     "slug": "contact",
     "title": "Contact the publishing house.",
     "kicker": "Get in touch",
-    "description": "Contact AETERNUS PUBLISHING for programme and publishing enquiries.",
+    "description": "Contact AETERNUS PUBLISHING about our books and publishing plans.",
     "sections": [
       {
         "heading": "Correspondence",
-        "text": "For enquiries about the programme, a particular edition, press or bookselling, write to the publishing house."
+        "text": "For inquiries about our list, a particular edition, press, or bookselling, write to the publishing house."
       }
     ],
     "link": {
@@ -123,7 +123,7 @@ module.exports = [
       },
       {
         "heading": "Contact",
-        "text": "Email: kontakt@aeternus-verlag.de. Business registered with Amt Zarrentin on 9 June 2026. Activity: publication of written works."
+        "text": "Email: kontakt@aeternus-verlag.de. Business registered with Amt Zarrentin on June 9, 2026. Activity: publication of written works."
       },
       {
         "heading": "Editorial responsibility",
@@ -147,23 +147,23 @@ module.exports = [
       },
       {
         "heading": "Website delivery and security",
-        "text": "Cloudflare Pages hosts this website. Cloudflare processes technical request data such as IP addresses, requested URLs, timestamps and browser information to deliver and protect the site. Our basis for necessary hosting and security processing is our legitimate interest in operating a reliable website under Article 6(1)(f) GDPR. Cloudflare operates an international network, so processing may take place outside the European Economic Area. Its privacy policy and customer data processing addendum describe its processing and transfer safeguards."
+        "text": "Cloudflare Pages hosts this website. Cloudflare processes technical request data such as IP addresses, requested URLs, timestamps, and browser information to deliver and protect the site. Our basis for necessary hosting and security processing is our legitimate interest in operating a reliable website under Article 6(1)(f) GDPR. Cloudflare operates an international network, so processing may take place outside the European Economic Area. Its privacy policy and customer data processing addendum describe its processing and transfer safeguards."
       },
       {
         "heading": "Local assets and optional Instagram posts",
         "text": "Fonts and website images are served from this website. We do not add advertising pixels or tracking cookies. To count page views we use Cloudflare Web Analytics, a cookie-free statistics service that does not store IP addresses or build visitor profiles; our basis is our legitimate interest in understanding how the website is used under Article 6(1)(f) GDPR. Instagram posts are not loaded automatically. Clicking “Load Instagram post” gives consent to connect to Meta for that post under Article 6(1)(a) GDPR. Meta receives technical data including your IP address and may use cookies or associate the request with your Instagram account. Refreshing or leaving the page stops the embedded connection; loading another post requires another click. Ordinary Instagram links take you to Instagram only when followed."
       },
       {
-        "heading": "Email enquiries",
-        "text": "When you email us, we use the information you send to answer your enquiry. Depending on its purpose, processing is necessary for pre-contractual communication under Article 6(1)(b) GDPR or our legitimate interest in handling correspondence under Article 6(1)(f). We retain correspondence as needed for its purpose and any applicable statutory retention requirements."
+        "heading": "Email inquiries",
+        "text": "When you email us, we use the information you send to answer your inquiry. Depending on its purpose, processing is necessary for pre-contractual communication under Article 6(1)(b) GDPR or our legitimate interest in handling correspondence under Article 6(1)(f). We retain correspondence as needed for its purpose and any applicable statutory retention requirements."
       },
       {
         "heading": "Retailer links and the future direct shop",
-        "text": "Amazon and other external links lead to services with their own privacy notices. This website has no checkout, customer account or payment form. Our direct shop is still in preparation; its privacy and checkout information will be provided separately when available."
+        "text": "Amazon and other external links lead to services with their own privacy notices. This website has no checkout, customer account, or payment form. Our direct shop is still in preparation; its privacy and checkout information will be provided separately when available."
       },
       {
         "heading": "Your rights",
-        "text": "Subject to the applicable conditions, you may request access, rectification, erasure, restriction or portability of your personal data and object to processing based on legitimate interests. You may withdraw consent for future processing and lodge a complaint with a data protection supervisory authority. Contact us using the email above. Last updated: 29 September 2026."
+        "text": "Subject to the applicable conditions, you may request access, rectification, erasure, restriction, or portability of your personal data and object to processing based on legitimate interests. You may withdraw consent for future processing and lodge a complaint with a data protection supervisory authority. Contact us using the email above. Last updated: September 29, 2026."
       }
     ],
     "link": {
@@ -185,23 +185,23 @@ module.exports = [
     "slug": "why-aeternus",
     "title": "Old books deserve more than a reprint.",
     "kicker": "Why AETERNUS?",
-    "description": "Handpicked classics, carefully renewed language in selected editions, distinctive imagery and thoughtful context — without censorship or distortion.",
+    "description": "Handpicked classics, carefully renewed language in selected editions, distinctive imagery, and thoughtful context—without censorship or distortion.",
     "sections": [
       {
         "heading": "Literary landmarks. Chosen to endure.",
-        "text": "AETERNUS curates highlights from humanity’s literary history: remarkable works, enduring ideas and voices that continue to speak across generations. We handpick each title and pursue the highest editorial, typographic and visual standards in bringing it back to readers. A book earns its place in our catalogue through what it still has to offer."
+        "text": "AETERNUS curates landmarks of humanity’s literary history: remarkable works, enduring ideas, and voices that continue to speak across generations. We handpick each title and pursue the highest editorial, typographic, and visual standards in bringing it back to readers. A book earns its place in our catalog through what it still has to offer."
       },
       {
         "heading": "Rooted in Germany. Reaching readers worldwide.",
-        "text": "We are an independent publishing house based in Germany, drawing inspiration from its rich literary and publishing tradition. Our catalogue continues to grow through careful selection. International retail and book-trade distribution connect our editions with readers around the world; available formats and territories vary by title."
+        "text": "We are an independent publishing house based in Germany, drawing inspiration from its rich literary and publishing tradition. Our catalog continues to grow through careful selection. International retail and book-trade distribution connect our editions with readers around the world; available formats and territories vary by title."
       },
       {
         "heading": "The original meaning. A clearer way in.",
-        "text": "A book can remain vivid long after its language has become difficult to enter. In selected editions, particularly of works written before 1900, we update dated language and open up densely constructed sentences. Our aim is to remove avoidable obstacles to reading while preserving the content, meaning and character of the work. This is careful linguistic renewal, not a licence to rewrite an author’s ideas."
+        "text": "A book can remain vivid long after its language has become difficult to enter. In selected editions, particularly of works written before 1900, we update dated language and open up densely constructed sentences. Our aim is to remove avoidable obstacles to reading while preserving the content, meaning, and character of the work. This is careful linguistic renewal, not a license to rewrite an author’s ideas."
       },
       {
         "heading": "Context, not censorship.",
-        "text": "Historical books can be challenging, uncomfortable or unfamiliar. We do not remove an idea merely because it conflicts with contemporary expectations. Editorial introductions, notes and afterwords provide context; they remain distinct from the author’s work. Language renewal does not mean sanitising content or changing its meaning."
+        "text": "Historical books can be challenging, uncomfortable, or unfamiliar. We do not remove an idea merely because it conflicts with contemporary expectations. Editorial introductions, notes, and afterwords provide context; they remain distinct from the author’s work. Language renewal does not mean sanitizing content or changing its meaning."
       },
       {
         "heading": "Images that belong to the reading experience.",
@@ -210,7 +210,7 @@ module.exports = [
       },
       {
         "heading": "Care you can see on the page.",
-        "text": "Typography, layout and the rhythm of a page matter. So do the materials around the text: substantial introductions, afterwords and other editorial features, where included, help readers understand the work and its setting. The book page tells you what you will find in that particular edition."
+        "text": "Typography, layout, and the rhythm of a page matter. So do the materials around the text: substantial introductions, afterwords, and other editorial features, where included, help readers understand the work and its setting. The book page tells you what you will find in that particular edition."
       },
       {
         "heading": "Know the edition you are choosing.",
@@ -218,15 +218,15 @@ module.exports = [
       },
       {
         "heading": "Old sources, honestly handled.",
-        "text": "Our editions begin with originals that are often more than a century old: worn type, faded ink, pages that have passed through many hands. Every text is read several times, independently, and checked against the printed original before it goes to press. Even so, with sources of this age an error can occasionally slip through — a misread word, a lost punctuation mark, a reference that no longer fits. We would rather hear about it than have it go unnoticed. If you find one, please tell us the title, the format and the page. We check every report against the original and correct confirmed errors when the edition is next revised.",
+        "text": "Our editions begin with originals that are often more than a century old: worn type, faded ink, pages that have passed through many hands. Every text is read several times, independently, and checked against the printed original before it goes to press. Even so, with sources of this age an error can occasionally slip through—a misread word, a lost punctuation mark, a reference that no longer fits. We would rather hear about it than have it go unnoticed. If you find one, please tell us the title, the format, and the page. We check every report against the original and correct confirmed errors when the edition is next revised.",
         "link": {
           "label": "Report an error",
           "url": "mailto:kontakt@aeternus-verlag.de?subject=AETERNUS%20error%20report&body=Title%3A%0AFormat%20(paperback%2C%20hardcover%2C%20ebook)%3A%0APage%3A%0AThe%20passage%20and%20what%20seems%20wrong%3A%0A"
         }
       },
       {
-        "heading": "Your voice shapes the programme.",
-        "text": "Books live through their readers. If an edition has stayed with you, an honest review where you bought it helps other readers find it and shows us what works. We are just as glad to hear from you directly: what you valued, what you missed, what we could do better. And if you know a forgotten work of world history that deserves a new edition — a memoir, a campaign account, a travel narrative, a novel that has fallen out of print — write to us. Tell us the author and title and why the book matters to you. We read every message, and every suggestion is considered for the programme."
+        "heading": "Your voice shapes our list.",
+        "text": "Books live through their readers. If an edition has stayed with you, an honest review where you bought it helps other readers find it and shows us what works. We are just as glad to hear from you directly: what you valued, what you missed, what we could do better. And if you know a forgotten work of world history that deserves a new edition—a memoir, a campaign account, a travel narrative, a novel that has fallen out of print—write to us. Tell us the author and title and why the book matters to you. We read every message, and every suggestion is considered for the list."
       }
     ],
     "link": {

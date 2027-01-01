@@ -28,6 +28,7 @@
     {
       "id": "EXAM",
       "title": "The Examiner, 28 April 1866, p. 261",
+      "title_en": "The Examiner, April 28, 1866, p. 261",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Examiner_1866-04-28-_Iss_3039_%28IA_sim_examiner-a-weekly-paper-on-politics-literature-music_1866-04-28_3039%29.pdf#page=5",
       "note": "Review of the Broke memoir. Names Brighton as rector of Kentstown and describes Wallis’s contribution.",
       "checked": "2026-12-05"
@@ -136,7 +137,7 @@
       "intro": "John George Brighton wrote about British naval officers Philip Broke and Provo Wallis, whose careers converged in the action between Shannon and Chesapeake.",
       "orientation": "In the Broke memoir, Brighton assembled material from Broke’s circle. It includes a report from Provo Wallis, to whom Brighton later devoted a volume of his own.",
       "origin": [
-        "Brighton’s dates of birth and death remain unestablished. In 1866 he was identified as a clergyman, a doctor of medicine and the rector of Kentstown."
+        "Brighton’s dates of birth and death remain unestablished. In 1866 he was identified as a clergyman, a doctor of medicine, and the rector of Kentstown."
       ],
       "career": [
         "His life of Sir Philip Broke appeared in 1866 and drew on letters and journals. Hutchinson published Brighton’s life of Admiral Provo Wallis in London in 1892."

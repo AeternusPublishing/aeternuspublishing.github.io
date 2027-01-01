@@ -160,16 +160,16 @@
   },
   "locales": {
     "en": {
-      "tagline": "Explorer, Correspondent and Commander of the Anglo-American Expedition.",
-      "intro": "In 1874 the heart of Africa was a white space upon the map. Henry Morton Stanley marched into it from the shore of the Indian Ocean with a boat carried in sections on the shoulders of his men, sailed round the two great lakes, and gave himself to a river of which no one could tell him where it ended. Nine hundred and ninety-nine days after leaving Zanzibar he stood upon the coast of the Atlantic, and the white space had a river in it.",
-      "orientation": "He was a boy from a Welsh workhouse, a soldier of the American Civil War, a newspaper man who had found David Livingstone when the world had given him up. What he took up in 1874 was the dead man’s unfinished question: whether the mighty Lualaba, flowing north through the forests of Manyema, was the Nile, the Niger or the Congo.",
+      "tagline": "Explorer, Correspondent, and Commander of the Anglo-American Expedition.",
+      "intro": "In 1874 the heart of Africa was a white space upon the map. Henry Morton Stanley marched into it from the shore of the Indian Ocean with a boat carried in sections on the shoulders of his men, sailed round the two great lakes, and gave himself to a river whose end no one could tell him. Nine hundred and ninety-nine days after leaving Zanzibar he came down to Boma, near the mouth of the Congo, and the white space had a river in it.",
+      "orientation": "He was a boy from a Welsh workhouse, a soldier of the American Civil War, a newspaper man who had found David Livingstone when the world had given him up. What he took up in 1874 was the dead man’s unfinished question: whether the mighty Lualaba, flowing north through the forests of Manyema, was the Nile, the Niger, or the Congo.",
       "origin": [
         "He was born at Denbigh in North Wales in 1841, and the name he was given was John Rowlands. Part of his childhood was spent in the workhouse at St Asaph. He sailed from Liverpool to America, was befriended there by a merchant named Henry Stanley, and called himself after him.",
-        "America gave him war before it gave him a profession. He joined the Confederate Army, served later in the American navy, and came out of both a newspaper man, who carried his notebook to Asia Minor, to Abyssinia and to Spain."
+        "America gave him war before it gave him a profession. He joined the Confederate Army, served later in the American navy, and came out of both a newspaper man, who carried his notebook to Asia Minor, to Abyssinia, and to Spain."
       ],
       "career": [
         "In 1871 the errand of The New York Herald carried him from Zanzibar to the eastern shore of Lake Tanganika, and at Ujiji he met David Livingstone. Three years later he helped to carry Livingstone’s coffin in Westminster Abbey, and resolved to complete what the dead man had begun.",
-        "The Anglo-American Expedition marched from Bagamoyo on 17 November 1874. It circled the Victoria Nyanza and Lake Tanganika, crossed Manyema to Nyangwé, and there took to the canoes. Through the great forest, past cataract after cataract, the river bore them north across the Equator, westward, and down through its last gorges to the sea. In August 1877 the survivors came in at Boma. Of the four Europeans who had set out, Stanley alone returned.",
+        "The Anglo-American Expedition marched from Bagamoyo on November 17, 1874. It circled the Victoria Nyanza and Lake Tanganika, crossed Manyema to Nyangwé, and there took to the canoes. Through the great forest, past cataract after cataract, the river bore them north across the Equator, westward, and down through its last gorges to the sea. In August 1877 the survivors came in at Boma. Of the four Europeans who had set out, Stanley alone returned.",
         "The river did not let him go. From 1879 to 1884 he worked on the Congo in the service of Leopold II, King of the Belgians; from 1887 to 1889 he led the Emin Pasha Expedition across the continent once more. In 1895 he was elected to Parliament for North Lambeth, and in 1899 the boy from the workhouse of St Asaph became a Knight Grand Cross of the Most Honourable Order of the Bath. He died in London in May 1904 and lies in the churchyard of Pirbright in Surrey."
       ],
       "literature": [
@@ -177,7 +177,7 @@
         "Before it stands How I Found Livingstone, the book of the meeting at Ujiji; after it In Darkest Africa, the book of the great forest and the relief of Emin Pasha."
       ],
       "legacy": "Upon the great sheet of 1878 a single river runs from Nyangwé to the ocean, and every name upon its banks was carried out by the men and women of his canoes. Few books of travel hold so large a piece of the earth, and few were bought at such a price.",
-      "bridge": "The AETERNUS edition of Through the Dark Continent is in preparation: the complete text of the first edition of 1878 in two volumes, with all its illustrations and maps, the full appendix and index, an account of the author, a glossary, dramatis personae and itinerary.",
+      "bridge": "The AETERNUS edition of Through the Dark Continent is in preparation: the complete text of the first edition of 1878 in two volumes, with all its illustrations and maps, the full appendix and index, an account of the author, a glossary, dramatis personae, and itinerary.",
       "description": "Sir Henry Morton Stanley (1841–1904), explorer and correspondent, who found David Livingstone at Ujiji and followed the Congo to the Atlantic; author of Through the Dark Continent.",
       "claimRefs": [
         "F1",
@@ -223,7 +223,7 @@
     ],
     [
       "1874",
-      "Marches from Bagamoyo with the Anglo-American Expedition, 17 November",
+      "Marches from Bagamoyo with the Anglo-American Expedition, November 17",
       null
     ],
     [

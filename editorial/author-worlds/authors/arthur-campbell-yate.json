@@ -20,6 +20,7 @@
     {
       "id": "YATE1887",
       "title": "A. C. Yate, England and Russia Face to Face in Asia: Travels with the Afghan Boundary Commission, Edinburgh and London: William Blackwood and Sons, 1887 (digitised copy)",
+      "title_en": "A. C. Yate, England and Russia Face to Face in Asia: Travels with the Afghan Boundary Commission, Edinburgh and London: William Blackwood and Sons, 1887 (digitized copy)",
       "url": "https://archive.org/details/englandrussiafac00yate",
       "checked": "2026-12-05",
       "note": "Imprint and year from the digitised copy and four concordant catalogue records."
@@ -34,6 +35,7 @@
     {
       "id": "GYRANK",
       "title": "London Gazette, issue 27498, 25 November 1902, p. 7941",
+      "title_en": "London Gazette, issue 27498, November 25, 1902, p. 7941",
       "url": "https://www.thegazette.co.uk/London/issue/27498/page/7941/data.pdf",
       "checked": "2026-12-03",
       "note": "Rank of lieutenant-colonel with effect from 22 September 1902."
@@ -48,6 +50,7 @@
     {
       "id": "GSTJOHN",
       "title": "London Gazette, issue 33284, 14 June 1927, p. 3836",
+      "title_en": "London Gazette, issue 33284, June 14, 1927, p. 3836",
       "url": "https://www.thegazette.co.uk/London/issue/33284/page/3836/data.pdf",
       "checked": "2026-12-03",
       "note": "Order of St John of Jerusalem in England: Bailiff Grand Cross with effect from 12 June 1926."
@@ -155,7 +158,7 @@
     "note": "Prose follows the checked ACY_001 publisher's paratext (About the Author, The Author’s Record) in substance. AETERNUS editorial judgement; no invented quotation."
   },
   "timeline": [
-    ["1853", "Born on 28 February, son of the Reverend Charles Yate", "Am 28. Februar als Sohn des Geistlichen Charles Yate geboren"],
+    ["1853", "Born on February 28, son of the Reverend Charles Yate", "Am 28. Februar als Sohn des Geistlichen Charles Yate geboren"],
     ["1875", "Enters the Army; 1st West India Regiment", "Eintritt in die Armee; 1st West India Regiment"],
     ["1879", "Transfers to the Bombay Staff Corps", "Wechsel zum Bombay Staff Corps"],
     ["1884", "Joins the Afghan Boundary Commission", "Mitglied der Afghan Boundary Commission"],
@@ -166,7 +169,7 @@
     ["1903", "Commands the 129th (Duke of Connaught’s Own) Baluchis until 1905", "Kommandeur der 129th (Duke of Connaught’s Own) Baluchis bis 1905"],
     ["1918", "Honorary Secretary of the Central Asian Society until 1923", "Ehrensekretär der Central Asian Society bis 1923"],
     ["1926", "Bailiff Grand Cross of the Order of St John", "Bailiff Grand Cross des Order of St John"],
-    ["1929", "Dies at Beckbury Hall, Shifnal, on 11 June", "Tod am 11. Juni in Beckbury Hall bei Shifnal"]
+    ["1929", "Dies at Beckbury Hall, Shifnal, on June 11", "Tod am 11. Juni in Beckbury Hall bei Shifnal"]
   ],
   "honours": [
     {
@@ -178,7 +181,7 @@
       ],
       "note": {
         "de": "Mit Wirkung vom 12. Juni 1926. Die Bekanntmachung erschien 1927.",
-        "en": "Effective 12 June 1926. The notice appeared in 1927."
+        "en": "Effective June 12, 1926. The notice appeared in 1927."
       }
     },
     {
@@ -243,22 +246,22 @@
       "tagline": "A soldier of the Indian frontier who kept the record of a regimental commander.",
       "intro": "Arthur Campbell Yate served the Indian Army from the Afghan Boundary Commission to the command of a Baluchi regiment, and wrote as he served. In 1900 he published the life of Lieutenant-Colonel John Haughton, who commanded the 36th Sikhs on the Samana and fell at the Shinkamar Pass in January 1898.",
       "orientation": "Yate measured a commander by what he owed to the men beneath him. His memoir sets Haughton’s letters beside official records and the accounts of brother officers, from the posts of the Samana Range to the last fight of the Tirah expedition.",
-      "originHeading": "Shrewsbury, Cambridge and the Bombay Staff Corps",
-      "careerHeading": "The frontier, Burma and the Order of St John",
+      "originHeading": "Shrewsbury, Cambridge, and the Bombay Staff Corps",
+      "careerHeading": "The frontier, Burma, and the Order of St John",
       "origin": [
-        "Born on 28 February 1853, the son of the Reverend Charles Yate, he was educated at Shrewsbury School and St John’s College, Cambridge. He entered the Army in 1875, served first with the 1st West India Regiment and then transferred to the Bombay Staff Corps."
+        "Born on February 28, 1853, the son of the Reverend Charles Yate, he was educated at Shrewsbury School and St John’s College, Cambridge. He entered the Army in 1875, served first with the 1st West India Regiment, and then transferred to the Bombay Staff Corps."
       ],
       "career": [
-        "He served in the Second Afghan War and afterwards with the Afghan Boundary Commission, whose task was to fix a more definite line between Afghanistan and the advancing Russian Empire. He wrote for The Pioneer and The Daily Telegraph while he marched with it. In the winter of 1887–1888 he was intelligence officer with the Northern Shan Column in Burma.",
-        "In 1900 he became Honorary Organising Commissioner in India for the St John Ambulance Association. He was gazetted lieutenant-colonel with effect from 22 September 1902 and commanded the 129th (Duke of Connaught’s Own) Baluchis from 1903 until 1905. From 1918 to 1923 he was Honorary Secretary of the Central Asian Society. He became a Knight of Justice of the Order of St John and, with effect from 12 June 1926, a Bailiff Grand Cross. He died at Beckbury Hall, Shifnal, on 11 June 1929."
+        "He served in the Second Afghan War and afterward with the Afghan Boundary Commission, whose task was to fix a more definite line between Afghanistan and the advancing Russian Empire. He wrote for The Pioneer and The Daily Telegraph while he marched with it. In the winter of 1887–1888 he was intelligence officer with the Northern Shan Column in Burma.",
+        "In 1900 he became Honorary Organising Commissioner in India for the St John Ambulance Association. He was gazetted lieutenant-colonel with effect from September 22, 1902, and commanded the 129th (Duke of Connaught’s Own) Baluchis from 1903 until 1905. From 1918 to 1923 he was Honorary Secretary of the Central Asian Society. He became a Knight of Justice of the Order of St John and, with effect from June 12, 1926, a Bailiff Grand Cross. He died at Beckbury Hall, Shifnal, on June 11, 1929."
       ],
       "literature": [
         "England and Russia Face to Face in Asia (1887) grew from his travels with the Boundary Commission and belongs to the British literature on the southern frontier of Russia. In the same year his essay on a railway service corps won the gold medal of the United Service Institution of India.",
-        "His memoir of John Haughton rests on the papers Haughton’s widow placed at his disposal and on the accounts of the officers who served with him. Yate had known Haughton since 1890 in London, when Haughton worked in the Intelligence Division of the War Office."
+        "His memoir of John Haughton rests on the papers Haughton’s widow placed at his disposal and on the accounts of the officers who served with him. Yate had known Haughton since 1890, when Haughton was working in the Intelligence Division of the War Office in London."
       ],
       "legacy": "Yate preserved the career of a regimental commander, in the belief that such an example taught officers no less than the campaigns of generals.",
-      "bridge": "Lieutenant-Colonel John Haughton follows the 36th Sikhs through Saragarhi, Gulistan and the Tirah expedition to the Shinkamar Pass.",
-      "description": "Arthur Campbell Yate (1853–1929), Indian Army officer, writer on Central Asia and author of the memoir of Lieutenant-Colonel John Haughton of the 36th Sikhs.",
+      "bridge": "Lieutenant-Colonel John Haughton follows the 36th Sikhs through Saragarhi, Gulistan, and the Tirah expedition to the Shinkamar Pass.",
+      "description": "Arthur Campbell Yate (1853–1929), Indian Army officer, writer on Central Asia, and author of the memoir of Lieutenant-Colonel John Haughton of the 36th Sikhs.",
       "claimRefs": ["F01", "F02", "F03", "F04", "F05", "F06", "F07", "F08", "F09", "F10", "F11"]
     }
   }

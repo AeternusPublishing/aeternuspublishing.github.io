@@ -99,8 +99,8 @@
   },
   "locales": {
     "en": {
-      "tagline": "The forest, the settlement and the making of an American romance.",
-      "intro": "Cooper made the changing border between settlement and forest a great subject of the novel. The landscape holds competing laws, loyalties and ways of life; the adventure carries a history of their collision.",
+      "tagline": "The forest, the settlement, and the making of an American romance.",
+      "intro": "Cooper made the changing border between settlement and forest a great subject of the novel. The landscape holds competing laws, loyalties, and ways of life; the adventure carries a history of their collision.",
       "orientation": "The Leatherstocking books arrange different moments of that changing world around the figure of Natty Bumppo. They are historical romances, not transparent records of Indian life.",
       "origin": [
         "Naval service preceded his literary career. Life in and around Cooperstown gave the novelist one of the landscapes from which his imagined America grew."
@@ -109,11 +109,11 @@
         "Success came with novels of land and sea. Years in Europe widened his comparative view of the United States; his return brought public controversy as well as further fiction."
       ],
       "literature": [
-        "The Last of the Mohicans sets its action during the war between Britain and France in North America. Forest travel, alliance and broken protection create its narrative pressure."
+        "The Last of the Mohicans sets its action during the war between Britain and France in North America. Forest travel, alliance, and broken protection create its narrative pressure."
       ],
       "legacy": "Cooper gave American fiction a geography of memory. His influence rests in the lasting structures of adventure he made from a contested national past.",
       "bridge": "The editions invite a return to the novels’ full historical and narrative design.",
-      "description": "Cooper made the changing border between settlement and forest a great subject of the novel. The landscape holds competing laws, loyalties and ways of life; the adventure carries a history of their collision.",
+      "description": "Cooper made the changing border between settlement and forest a great subject of the novel. The landscape holds competing laws, loyalties, and ways of life; the adventure carries a history of their collision.",
       "claimRefs": [
         "F01",
         "F02",
@@ -148,7 +148,7 @@
     "file": "/assets/images/portrait-james-fenimore-cooper-coloured-20261122.webp",
     "caption": {
       "de": "James Fenimore Cooper, Gemälde von John Wesley Jarvis, um 1820 bis 1830, Yale University Art Gallery; digital koloriert",
-      "en": "James Fenimore Cooper, portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery; digitally colourised"
+      "en": "James Fenimore Cooper, portrait by John Wesley Jarvis, circa 1820 to 1830, Yale University Art Gallery; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",

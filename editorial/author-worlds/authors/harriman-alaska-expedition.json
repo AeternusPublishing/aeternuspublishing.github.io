@@ -12,14 +12,14 @@
   "sources": [
     {
       "id": "ALASKA1",
-      "title": "Alaska, Volume I: Narrative, Glaciers, Natives, New York: Doubleday, Page & Company, 1901 (digitised copy)",
+      "title": "Alaska, Volume I: Narrative, Glaciers, Natives, New York: Doubleday, Page & Company, 1901 (digitized copy)",
       "url": "https://archive.org/details/alaska01harr",
       "note": "Harriman’s preface; Clinton Hart Merriam’s introduction (pp. xxv–xxxi); list of members and classified summary (pp. xxxiii–xxxv); John Burroughs, Narrative of the Expedition (pp. 1–118), including the entry into Harriman Fiord (pp. 72–73); John Muir, The Pacific Coast Glaciers (pp. 119–135); George Bird Grinnell, Natives of the Alaska Coast Region (pp. 137–183).",
       "checked": "2026-12-14"
     },
     {
       "id": "ALASKA2",
-      "title": "Alaska, Volume II: History, Geography, Resources, New York: Doubleday, Page & Company (digitised copy)",
+      "title": "Alaska, Volume II: History, Geography, Resources, New York: Doubleday, Page & Company (digitized copy)",
       "url": "https://archive.org/details/harrimanalaskase02harr",
       "note": "Chapters by William Healey Dall, Charles Augustus Keeler, Bernhard Eduard Fernow, Henry Gannett, William Henry Brewer, Clinton Hart Merriam and George Bird Grinnell (pp. 185–370); the Smithsonian notice of July 1910 bound into this copy.",
       "checked": "2026-12-14"
@@ -325,25 +325,25 @@
   },
   "locales": {
     "en": {
-      "tagline": "In the summer of 1899 a railroad man filled a steamship with naturalists, painters and a poet, and sent them north to take the measure of Alaska.",
-      "intro": "Edward Henry Harriman paid for the voyage; Clinton Hart Merriam chose the company; John Burroughs, John Muir and George Bird Grinnell wrote it down.",
-      "orientation": "In the spring of 1899 Edward Henry Harriman, chairman of the Union Pacific Railroad, planned a summer cruise for his family as far as Kodiak Island, where he hoped to hunt the great bear. The steamship George W. Elder was larger than the party, and he decided to fill the empty cabins with guests who would gather knowledge and publish it. In March he went to Washington to see Clinton Hart Merriam, Chief of the Biological Survey of the United States Department of Agriculture, and the cruise became an expedition. When the ship left Seattle on 31 May she carried a scientific party of twenty-five and three artists among the hundred and twenty-six persons aboard. Two months later she was home again, having run up the Inside Passage, beneath the ice of Glacier Bay, out along the Aleutian chain and across Bering Sea to the coast of Siberia.",
+      "tagline": "In the summer of 1899 a railroad man filled a steamship with naturalists, painters, and a poet, and sent them north to take the measure of Alaska.",
+      "intro": "Edward Henry Harriman paid for the voyage; Clinton Hart Merriam chose the company; John Burroughs, John Muir, and George Bird Grinnell wrote it down.",
+      "orientation": "In the spring of 1899 Edward Henry Harriman, chairman of the Union Pacific Railroad, planned a summer cruise for his family as far as Kodiak Island, where he hoped to hunt the great bear. The steamship George W. Elder was larger than the party, and he decided to fill the empty cabins with guests who would gather knowledge and publish it. In March he went to Washington to see Clinton Hart Merriam, Chief of the Biological Survey of the United States Department of Agriculture, and the cruise became an expedition. When the ship left Seattle on May 31 she carried a scientific party of twenty-five and three artists among the hundred and twenty-six persons aboard. Two months later she was home again, having run up the Inside Passage, beneath the ice of Glacier Bay, out along the Aleutian chain, and across Bering Sea to the coast of Siberia.",
       "originHeading": "The patron",
       "origin": [
         "Edward Henry Harriman was born in 1848 at Hempstead, New York, the son of an Episcopal clergyman. At fourteen he went to work for a small firm on Wall Street, and in August 1870, at twenty-two, he became a member of the New York Stock Exchange. Through his marriage to Mary Williamson Averell he came to railroads. In December 1897 he joined the board of the Union Pacific Railroad, then in bankruptcy; a year later he was its chairman.",
-        "He ran the expedition by letting go of it. The day after the special train left New York he told the members that he did not wish to dictate the route or control the work, and committees took charge of route, sciences, lectures and music. On 26 June, in Prince William Sound, the chart of the Coast and Geodetic Survey ended at the face of the Barry Glacier, and a passage seemed to open beside it. Captain Peter Doran held back in unsounded water. Harriman told him to go ahead and that he would take the risk; the ship steamed into an inlet no map had shown, and it was named Harriman Fiord. When the ship struck rock leaving the Pribilof Islands on 9 July, Burroughs found that their host was not easily turned back, and two days later the boats came ashore at Plover Bay in Siberia."
+        "He ran the expedition by letting go of it. The day after the special train left New York he told the members that he did not wish to dictate the route or control the work, and committees took charge of route, sciences, lectures, and music. On June 26, in Prince William Sound, the chart of the Coast and Geodetic Survey ended at the face of the Barry Glacier, and a passage seemed to open beside it. Captain Peter Doran held back in unsounded water. Harriman told him to go ahead and that he would take the risk; the ship steamed into an inlet no map had shown, and it was named Harriman Fiord. When the ship struck rock leaving the Pribilof Islands on July 9, Burroughs found that their host was not easily turned back, and two days later the boats came ashore at Plover Bay in Siberia."
       ],
       "careerHeading": "The authors",
       "career": [
-        "John Burroughs, born on 3 April 1837 at Roxbury in the Catskill country of New York, was sixty-two when he was set down as the expedition’s historian. His Narrative of the Expedition is the work of a farmer at sea: he counts the livestock in the hold, notices the crops before the mountains, and remarks that in Alaska it was much easier to bag a glacier than a bear. John Muir, born in Scotland in 1838 and president of the Sierra Club from its founding in 1892, stood again before the glacier that bore his name, and his observations of twenty years before gave the expedition a measure of how far the ice had withdrawn; with Henry Gannett he was put ashore to survey the new fiord.",
+        "John Burroughs, born on April 3, 1837, at Roxbury in the Catskill country of New York, was sixty-two when he was set down as the expedition’s historian. His Narrative of the Expedition is the work of a farmer at sea: he counts the livestock in the hold, notices the crops before the mountains, and remarks that in Alaska it was much easier to bag a glacier than a bear. John Muir, born in Scotland in 1838 and president of the Sierra Club from its founding in 1892, stood again before the glacier that bore his name, and his observations of twenty years before gave the expedition a measure of how far the ice had withdrawn; with Henry Gannett he was put ashore to survey the new fiord.",
         "George Bird Grinnell, editor-in-chief of Forest and Stream since 1880 and co-founder with Theodore Roosevelt of the Boone and Crockett Club, described the Tlingit and the Eskimo of the coast as he saw them, and wrote on the salmon canneries in a businessman’s terms, counting the cases and naming the cause of the decline. William Healey Dall had known the North since 1865, when he went up with the Western Union Telegraph Expedition, and wrote the history of Russian America from Bering to the purchase. Henry Gannett, geographer of three censuses, gave the geography of the territory. Bernhard Eduard Fernow wrote on the forests, William Henry Brewer on the skies, the poet Charles Augustus Keeler on the birds, and Merriam himself on Bogoslof, the newest volcano of Bering Sea."
       ],
       "literature": [
-        "The two narrative volumes appeared in New York from Doubleday, Page & Company in 1901, with Harriman holding the copyright. The first carries the narrative, the glaciers and the natives; the second the history, geography and resources of the territory. Merriam, who edited them, wrote in his introduction that the work had taken practically all his time outside his official duties for nearly two years. A series of scientific volumes followed, and in July 1910 Mary Averell Harriman transferred its publication to the Smithsonian Institution."
+        "The two narrative volumes appeared in New York from Doubleday, Page & Company in 1901, with Harriman holding the copyright. The first carries the narrative, the glaciers, and the natives; the second the history, geography, and resources of the territory. Merriam, who edited them, wrote in his introduction that the work had taken practically all his time outside his official duties for nearly two years. A series of scientific volumes followed, and in July 1910 Mary Averell Harriman transferred its publication to the Smithsonian Institution."
       ],
-      "legacy": "The voyage left its founder’s name on the map of Prince William Sound and left two volumes in which a nature writer, a student of glaciers and the editor of Forest and Stream took the measure of a territory the United States had held for thirty-two years and scarcely knew.",
-      "bridge": "The AETERNUS edition presents both narrative volumes of 1901 complete, with their plates, and adds accounts of the authors and of the patron, an itinerary of the voyage, an afterword, a glossary and a closing essay on Bering Strait.",
-      "description": "The Harriman Alaska Expedition of 1899: Edward Henry Harriman’s voyage to Alaska and Siberia with John Burroughs, John Muir, George Bird Grinnell and the scientists of the George W. Elder.",
+      "legacy": "The voyage left its founder’s name on the map of Prince William Sound and left two volumes in which a nature writer, a student of glaciers, and the editor of Forest and Stream took the measure of a territory the United States had held for thirty-two years and scarcely knew.",
+      "bridge": "The AETERNUS edition presents both narrative volumes of 1901 complete, with their plates, and adds accounts of the authors and of the patron, an itinerary of the voyage, an afterword, a glossary, and a closing essay on Bering Strait.",
+      "description": "The Harriman Alaska Expedition of 1899: Edward Henry Harriman’s voyage to Alaska and Siberia with John Burroughs, John Muir, George Bird Grinnell, and the scientists of the George W. Elder.",
       "claimRefs": [
         "F01",
         "F02",
@@ -373,42 +373,42 @@
   },
   "timeline": [
     [
-      "23 May 1899",
+      "May 23, 1899",
       "The party leaves New York by special train",
       null
     ],
     [
-      "31 May 1899",
+      "May 31, 1899",
       "The George W. Elder sails from Seattle",
       null
     ],
     [
-      "9–14 June 1899",
+      "June 9–14, 1899",
       "Glacier Bay and the Muir Glacier",
       null
     ],
     [
-      "26 June 1899",
+      "June 26, 1899",
       "Harriman Fiord entered in Prince William Sound",
       null
     ],
     [
-      "1–4 July 1899",
+      "July 1–4, 1899",
       "Kodiak Island",
       null
     ],
     [
-      "9 July 1899",
+      "July 9, 1899",
       "The ship strikes rock leaving St. Paul, Pribilof Islands",
       null
     ],
     [
-      "11 July 1899",
+      "July 11, 1899",
       "Ashore at Plover Bay, Siberia",
       null
     ],
     [
-      "30 July 1899",
+      "July 30, 1899",
       "Return to Seattle",
       null
     ],
@@ -433,7 +433,7 @@
     {
       "en": [
         "Harriman Fiord, Prince William Sound",
-        "Entered on 26 June 1899 beyond the Barry Glacier, where the government chart ended; Muir and Gannett surveyed it for the map."
+        "Entered on June 26, 1899, beyond the Barry Glacier, where the government chart ended; Muir and Gannett surveyed it for the map."
       ]
     },
     {
@@ -445,7 +445,7 @@
     {
       "en": [
         "Plover Bay, Siberia",
-        "On 11 July 1899 the boats came ashore on the Asian side of Bering Sea, the farthest reach of the outward voyage before Port Clarence and St. Matthew Island."
+        "On July 11, 1899, the boats came ashore on the Asian side of Bering Sea, before the ship went on to Port Clarence and St. Matthew Island."
       ]
     }
   ],

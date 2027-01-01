@@ -25,12 +25,12 @@ const lines = [
   {
     series: green, id: empire, title: 'To Command and to Conquer', kicker: 'The British Empire',
     tagline: 'The British Empire in the words of those who held it.',
-    intro: 'Six subseries follow the Empire from the Great Game and the Indian frontier to the campaigns in Africa and the Near East, the polar seas, the Dominions and the great expeditions.',
+    intro: 'Six subseries follow the Empire from the Great Game and the Indian frontier to the campaigns in Africa and the Near East, the polar seas, the Dominions, and the great expeditions.',
     url: `${base(green)}${empire}/`
   },
   {
     series: green, id: northAmerica, title: 'The North American Theatre', kicker: 'North America',
-    tagline: 'North America in its own right, centred on the Civil War.',
+    tagline: 'North America in its own right, centered on the Civil War.',
     intro: 'Command and campaign on the North American continent, from the wars that shaped it to the frontier and the Rangers. The Civil War is the heart of this line.',
     url: `${base(green)}${northAmerica}/`
   }
@@ -39,8 +39,8 @@ const lines = [
 const definitions = [
   // Green Series · To Command and to Conquer
   { series: green, line: empire, nr: 'I', id: 'geostrategic-works', title: 'Geostrategic Works', public: true,
-    region: 'The Great Game · Persia · Central Asia · the defence of India',
-    intro: 'The strategic mind of the Empire: the defence of India, the routes through Persia and Central Asia, and the men who mapped them.',
+    region: 'The Great Game · Persia · Central Asia · the defense of India',
+    intro: 'The strategic mind of the Empire: the defense of India, the routes through Persia and Central Asia, and the men who mapped them.',
     bookIds: ['en-charles-metcalfe-macgregor-the-defence-of-india', 'en-charles-metcalfe-macgregor-wanderings-in-balochistan',
       'en-edward-frederick-knight-where-three-empires-meet',
       'en-george-nathaniel-curzon-persia-and-the-persian-question-volume-i',
@@ -124,7 +124,7 @@ const definitions = [
     bookIds: ['en-napoleon-augustus-jennings-a-texas-ranger-annotated', 'en-james-b-gillett-six-years-with-the-texas-rangers-illustrated'] },
   { series: green, line: northAmerica, nr: 'IV', id: 'the-far-north', title: 'The Far North', public: true,
     region: 'Alaska · the Arctic · American polar voyages',
-    intro: 'Alaska, the Arctic and the American voyages to the polar seas, in the records of those who went north.',
+    intro: 'Alaska, the Arctic, and the American voyages to the polar seas, in the records of those who went north.',
     bookIds: ['en-harriman-alaska-expedition-alaska-1899'] },
   { series: green, id: 'european-military-history', title: 'European Military History', public: false, bookIds: [] },
 
@@ -139,7 +139,7 @@ const definitions = [
       'en-ernest-thompson-seton-monarch-the-big-bear-of-tallac-annotated'
     ] },
   { series: 'bernstein', id: 'woodcraft-and-wilderness', title: 'Woodcraft & Wilderness', public: true,
-    intro: 'Camp, canoe and trail: the classic handbooks of woodcraft and the literature of the North American wilderness.',
+    intro: 'Camp, canoe, and trail: the classic handbooks of woodcraft and the literature of the North American wilderness.',
     bookIds: [
       'en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i',
       'en-ernest-thompson-seton-edition-two-little-savages',
@@ -162,7 +162,7 @@ const definitions = [
       'en-james-fenimore-cooper-the-prairie'
     ] },
   { series: 'bernstein', id: 'lost-worlds-and-treasure', title: 'Lost Worlds & Treasure', public: true,
-    intro: 'Hidden kingdoms, lost plateaus and buried gold: the great adventure novels of Haggard, Conan Doyle and Stevenson.',
+    intro: 'Hidden kingdoms, lost plateaus, and buried gold: the great adventure novels of Haggard, Conan Doyle, and Stevenson.',
     bookIds: [
       'en-h-rider-haggard-king-solomons-mines',
       'en-h-rider-haggard-allan-quatermain',
@@ -181,13 +181,13 @@ const definitions = [
       'en-arthur-conan-doyle-sir-nigel'
     ] },
   { series: 'bernstein', id: 'english-country-boyhood', title: 'English Country Boyhood', public: true,
-    intro: 'Richard Jefferies on field, wood and water: boyhood and the English countryside.',
+    intro: 'Richard Jefferies on field, wood, and water: boyhood and the English countryside.',
     bookIds: ['en-richard-jefferies-edition-bevis', 'en-richard-jefferies-wood-magic', 'en-richard-jefferies-the-gamekeeper-at-home'] },
   { series: 'bernstein', id: 'fairy-tales-and-fables', title: 'Fairy Tales & Fables', public: false, bookIds: [] },
 
   // Anthracite Series
   { series: 'anthrazit', id: 'american-frontier-gothic', title: 'American Frontier Gothic', public: true,
-    intro: 'The dark early novel of the American frontier: wilderness, terror and the borderlands of the young republic.',
+    intro: 'The dark early novel of the American frontier: wilderness, terror, and the borderlands of the young republic.',
     bookIds: [
       'en-charles-brockden-brown-edgar-huntly-illustrated',
       'en-charles-brockden-brown-wieland-illustrated',
@@ -217,7 +217,7 @@ const definitions = [
     intro: 'The builders of railways and industry, in their own words.',
     bookIds: ['en-james-j-hill-highways-of-progress-illustrated', 'en-william-a-starrett-skyscrapers-and-the-men-who-build-them'] },
   { series: 'blau', id: 'money-and-markets', title: 'Money & Markets', public: true,
-    intro: 'How the great exchanges of London, Paris and New York worked.',
+    intro: 'How the great exchanges of London, Paris, and New York worked.',
     bookIds: ['en-george-rutledge-gibson-stock-exchanges'] }
 ];
 for (const definition of definitions) {
@@ -234,7 +234,7 @@ for (const id of seriesIds) {
 const themes = [
   {
     id: 'westward', title: 'Westward', subtitle: 'The Settlement and Conquest of North America',
-    intro: 'The opening of a continent, seen from the barracks, the forest and the novel. These collections belong to different AETERNUS series; together they tell how North America was crossed, settled and won.',
+    intro: 'The opening of a continent, seen from the barracks, the forest, and the novel. These collections belong to different AETERNUS series; together they tell how North America was crossed, settled, and won.',
     url: '/collections/westward/',
     refs: [
       { kind: 'line', series: green, id: northAmerica },

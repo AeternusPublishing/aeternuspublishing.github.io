@@ -96,8 +96,8 @@
   "locales": {
     "en": {
       "tagline": "A Wall Street broker reads the markets of three capitals.",
-      "intro": "A share could travel farther than the railway it financed. Gibson followed the trade itself, from the brokers who struck a bargain to the rules that governed its settlement. London, Paris and New York gave him three ways of organizing the same business.",
-      "orientation": "The exchange appears in his book as a place where custom, law and the daily work of brokers meet. The differences between the three cities become clearest when Gibson explains how a bargain actually closes.",
+      "intro": "A share could travel farther than the railway it financed. Gibson followed the trade itself, from the brokers who struck a bargain to the rules that governed its settlement. London, Paris, and New York gave him three ways of organizing the same business.",
+      "orientation": "The exchange appears in his book as a place where custom, law, and the daily work of brokers meet. The differences between the three cities become clearest when Gibson explains how a bargain actually closes.",
       "origin": [
         "Gibson was born in Illinois in 1853. A New York directory records that he was educated at the University of Michigan."
       ],
@@ -105,11 +105,11 @@
         "By 1900 the directory listed him as a broker and financial writer at 55 Broadway, a member of Watson & Gibson and of the Consolidated Stock and Petroleum Exchange. It also recorded his fellowship of the Royal Statistical Society."
       ],
       "literature": [
-        "Published by G. P. Putnam’s Sons in 1889, his comparison takes readers into London’s market, the Paris Bourse and the New York exchanges. It follows the machinery of a deal through quotations, settlement and clearing, and gives the bucket shop a chapter of its own."
+        "Published by G. P. Putnam’s Sons in 1889, his comparison takes readers into London’s market, the Paris Bourse, and the New York exchanges. It follows the machinery of a deal through quotations, settlement, and clearing, and gives the bucket shop a chapter of its own."
       ],
-      "legacy": "Gibson’s comparison preserves the practical vocabulary of a market still organized around particular rooms, clerks and brokers. That vocabulary gives the book its value as a record of financial institutions at work.",
+      "legacy": "Gibson’s comparison preserves the practical vocabulary of a market still organized around particular rooms, clerks, and brokers. That vocabulary gives the book its value as a record of financial institutions at work.",
       "bridge": "The AETERNUS edition returns to the 1889 text and provides a glossary for the vocabulary of the exchanges.",
-      "description": "In his 1889 comparison, the New York broker George Rutledge Gibson follows a securities trade through three markets, each with its own brokers, rules and customs.",
+      "description": "In his 1889 comparison, the New York broker George Rutledge Gibson follows a securities trade through three markets, each with its own brokers, rules, and customs.",
       "claimRefs": [
         "F01",
         "F02",

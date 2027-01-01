@@ -13,6 +13,7 @@
     {
       "id": "Q01",
       "title": "Bibliothèque nationale de France · Normsatz Paul d’Ivoi",
+      "title_en": "Bibliothèque nationale de France · Authority record, Paul d’Ivoi",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb119083358",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -20,6 +21,7 @@
     {
       "id": "Q02",
       "title": "Bibliothèque nationale de France · Normsatz Charles Deleutre",
+      "title_en": "Bibliothèque nationale de France · Authority record, Charles Deleutre",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb10476262v",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -27,6 +29,7 @@
     {
       "id": "Q03",
       "title": "Roger Musnik, „Paul d’Ivoi (1856-1915)“, Gallica, 2022",
+      "title_en": "Roger Musnik, “Paul d’Ivoi (1856–1915),” Gallica, 2022",
       "url": "https://gallica.bnf.fr/accueil/fr/html/paul-divoi-1856-1915",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -69,6 +72,7 @@
     {
       "id": "Q09",
       "title": "Bibliothèque nationale de France · Werksatz „Voyages excentriques“",
+      "title_en": "Bibliothèque nationale de France · Work record, Voyages excentriques",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb17931324c",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -76,6 +80,7 @@
     {
       "id": "Q10",
       "title": "Bibliothèque nationale de France · Theaterdruck, Combet, 1902",
+      "title_en": "Bibliothèque nationale de France · Printed play, Combet, 1902",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb30317162m",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -90,6 +95,7 @@
     {
       "id": "Q12",
       "title": "Bibliothèque nationale de France · Verfilmung 1939",
+      "title_en": "Bibliothèque nationale de France · Film version, 1939",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb146606688",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -97,6 +103,7 @@
     {
       "id": "Q13",
       "title": "Bibliothèque nationale de France · Hörspiel, France Culture, 1981",
+      "title_en": "Bibliothèque nationale de France · Radio play, France Culture, 1981",
       "url": "https://catalogue.bnf.fr/ark:/12148/cb40898208z",
       "checked": "2026-12-26",
       "note": "Faktenbasis PDI_001"
@@ -368,18 +375,18 @@
         "He was educated at the Lycée de Versailles and took a law degree, the licence en droit. His living, however, he made with his pen."
       ],
       "career": [
-        "In the 1870s he began to write for two Paris newspapers, the Paris-Journal and Le Figaro, and he served Le Globe as its literary critic. Later, with Louis Boussenard, he was among the leading contributors to the Journal des voyages. For the theatre he wrote the vaudeville Jeu de dame (1881) and Le Mari de ma femme (1887).",
-        "He married in 1883 and had a daughter. In 1913 he was admitted to the Legion of Honour. He died in Paris on 6 September 1915.",
-        "His co-author, Henri Chabrillat, born at Marseilles on 28 December 1841, was a journalist, librettist, playwright and theatre director, in charge of the Théâtre de l’Ambigu-Comique in Paris from 1878 to 1882. He died at Courbevoie on 15 January 1893 and did not live to see the novel succeed."
+        "In the 1870s he began to write for two Paris newspapers, the Paris-Journal and Le Figaro, and he served Le Globe as its literary critic. Later, with Louis Boussenard, he was among the leading contributors to the Journal des voyages. For the theater he wrote the vaudeville Jeu de dame (1881) and Le Mari de ma femme (1887).",
+        "He married in 1883 and had a daughter. In 1913 he was admitted to the Legion of Honour. He died in Paris on September 6, 1915.",
+        "His co-author, Henri Chabrillat, born at Marseilles on December 28, 1841, was a journalist, librettist, playwright, and theater director, in charge of the Théâtre de l’Ambigu-Comique in Paris from 1878 to 1882. He died at Courbevoie on January 15, 1893, and did not live to see the novel succeed."
       ],
       "literature": [
         "Les Cinq Sous de Lavarède ran as a serial in 1893 and was published as a book by Jouvet of Paris in 1894, with drawings by Lucien Marie François Métivet. Armand Lavarède stands to inherit four million francs if he goes round the globe within a year on five sous. Sir Edward Murlyton accompanies him as witness, and so does Sir Edward’s daughter Aurett.",
-        "Both names appear on the title page, and Chabrillat, a friend of d’Ivoi, had signed the serial with him. How large a share he had in the writing is not documented. In the judgement of the Bibliothèque nationale de France the text appears to be wholly d’Ivoi’s.",
+        "Both names appear on the title page, and Chabrillat, a friend of d’Ivoi, had signed the serial with him. How large a share he had in the writing is not documented. In the judgment of the Bibliothèque nationale de France the text appears to be wholly d’Ivoi’s.",
         "The success led to the Voyages excentriques, a series of twenty-one adventure novels. In 1902 the story reached the stage of the Théâtre du Châtelet as a spectacle in four acts and twenty-one tableaux; it was filmed in 1927 and again in 1939, the second time with Fernandel."
       ],
-      "legacy": "A hero without money must invent what others pay for. From that single condition the novel draws its pace, its comedy and its unending ways out.",
+      "legacy": "A hero without money must invent what others pay for. From that single condition the novel draws its pace, its comedy, and its unending ways out.",
       "bridge": "The AETERNUS edition, Round the World on Fivepence, is translated afresh and unabridged from the first book edition of 1894. It is in preparation.",
-      "description": "Paul d’Ivoi (1856–1915) and Round the World on Fivepence, the novel published under his name and Henri Chabrillat’s: life, work and the AETERNUS edition.",
+      "description": "Paul d’Ivoi (1856–1915) and Round the World on Fivepence, the novel published under his name and Henri Chabrillat’s: life, work, and the AETERNUS edition.",
       "claimRefs": [
         "F01",
         "F02",
@@ -424,7 +431,7 @@
     ],
     [
       "1893",
-      "Les Cinq Sous de Lavarède serialised in the Petit Journal",
+      "Les Cinq Sous de Lavarède serialized in the Petit Journal",
       "„Les Cinq Sous de Lavarède“ als Feuilleton im „Petit Journal“"
     ],
     [
@@ -456,7 +463,7 @@
       ],
       "en": [
         "Paris",
-        "His birthplace, the city of the newspapers and theatres he wrote for, and the place of his death."
+        "His birthplace, the city of the newspapers and theaters he wrote for, and the place of his death."
       ]
     },
     {

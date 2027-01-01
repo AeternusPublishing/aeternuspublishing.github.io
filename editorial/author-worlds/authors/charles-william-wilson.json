@@ -77,20 +77,20 @@
   },
   "locales": {
     "en": {
-      "tagline": "Surveying a city; navigating towards a besieged capital.",
+      "tagline": "Surveying a city; navigating toward a besieged capital.",
       "intro": "Wilson’s career joined the measured work of the Royal Engineer to the uncertainty of an expedition. Jerusalem’s survey and the attempt to reach Gordon at Khartoum belong to very different kinds of historical terrain.",
-      "orientation": "His books carry an officer-surveyor’s concern with routes, distances and evidence. In the Nile narrative those habits encounter decisions made under pressure.",
+      "orientation": "His books carry an officer-surveyor’s concern with routes, distances, and evidence. In the Nile narrative those habits encounter decisions made under pressure.",
       "origin": [
         "Training and service in the Royal Engineers led to surveying and geographical work. The Jerusalem survey became an important part of his association with the exploration of Palestine."
       ],
       "career": [
-        "In the Nile expedition of 1884–85 he went forward by river towards Khartoum. The city had fallen before the relief could reach Gordon. His account became part of the dispute over the expedition’s timing and failure."
+        "In the Nile expedition of 1884–85 he went forward by river toward Khartoum. The city had fallen before the relief could reach Gordon. His account became part of the dispute over the expedition’s timing and failure."
       ],
       "literature": [
         "From Korti to Khartum records a journey whose destination gave it tragic urgency. It is both operational testimony and an explanation by a participant."
       ],
-      "legacy": "Wilson’s writing reveals the limit of exact information in events governed by time, supply and incomplete knowledge. His maps and his narrative represent complementary efforts to understand a difficult country.",
-      "bridge": "The expedition account returns the reader to the distances and decisions concealed within the phrase “relief of Gordon”.",
+      "legacy": "Wilson’s writing reveals the limit of exact information in events governed by time, supply, and incomplete knowledge. His maps and his narrative represent complementary efforts to understand a difficult country.",
+      "bridge": "The expedition account returns the reader to the distances and decisions concealed within the phrase “relief of Gordon.”",
       "description": "Wilson’s career joined the measured work of the Royal Engineer to the uncertainty of an expedition. Jerusalem’s survey and the attempt to reach Gordon at Khartoum belong to very different kinds of historical terrain.",
       "claimRefs": [
         "F01",
@@ -104,7 +104,7 @@
     "file": "/assets/images/portrait-charles-william-wilson-cover-20261122.webp",
     "caption": {
       "de": "Charles William Wilson. Porträt vom Umschlag der AETERNUS-Ausgabe „From Korti to Khartum“; digital koloriert.",
-      "en": "Charles William Wilson. Portrait from the cover of the AETERNUS edition of From Korti to Khartum; digitally colourised."
+      "en": "Charles William Wilson. Portrait from the cover of the AETERNUS edition of From Korti to Khartum; digitally colorized."
     },
     "approval": {
       "date": "2026-11-22",

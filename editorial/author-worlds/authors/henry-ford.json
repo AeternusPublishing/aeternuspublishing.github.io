@@ -94,21 +94,21 @@
   "locales": {
     "en": {
       "tagline": "Industry remade as a system.",
-      "intro": "Ford’s historical importance lies in the joining of product, factory and market. A motor car became the centre of a system in which standard parts, moving work and falling costs reinforced one another.",
+      "intro": "Ford’s historical importance lies in the joining of product, factory, and market. A motor car became the center of a system in which standard parts, moving work, and falling costs reinforced one another.",
       "orientation": "The memoir is an industrialist’s statement of purpose. It explains how Ford wished his enterprise to be understood; the workers’ experience and the company’s later history extend beyond that account.",
       "origin": [
         "Ford came from rural Michigan into the machine shops and motor industry of Detroit. The distance between farm and factory remained an important part of the story he told about useful work."
       ],
       "career": [
-        "The Model T and the moving assembly line transformed the scale of manufacture. The system depended on the organisation of many people’s labour as well as on engineering. Its economy came with exacting control of pace and process.",
+        "The Model T and the moving assembly line transformed the scale of manufacture. The system depended on the organization of many people’s labor as well as on engineering. Its economy came with exacting control of pace and process.",
         "The public record also includes the antisemitic campaign published through Ford’s Dearborn Independent. His repudiation in 1927 did not undo the circulation and influence of that material. The industrial achievement and this political conduct belong to the same biography."
       ],
       "literature": [
-        "My Life and Work, written with Samuel Crowther, turns business experience into an argument about production, wages and service. Its assertions invite examination against the industrial arrangements they describe."
+        "My Life and Work, written with Samuel Crowther, turns business experience into an argument about production, wages, and service. Its assertions invite examination against the industrial arrangements they describe."
       ],
       "legacy": "Ford remains a powerful witness to the ambitions of mass production. His account is most revealing when its practical observations and its claims of social purpose are read together.",
-      "bridge": "These writings take the reader inside the reasoning of a manufacturer seeking to organise an entire productive world.",
-      "description": "Ford’s historical importance lies in the joining of product, factory and market. A motor car became the centre of a system in which standard parts, moving work and falling costs reinforced one another.",
+      "bridge": "These writings take the reader inside the reasoning of a manufacturer seeking to organize an entire productive world.",
+      "description": "Ford’s historical importance lies in the joining of product, factory, and market. A motor car became the center of a system in which standard parts, moving work, and falling costs reinforced one another.",
       "claimRefs": [
         "F01",
         "F02",
@@ -146,7 +146,7 @@
     "file": "/assets/images/portrait-henry-ford-coloured-20261122.webp",
     "caption": {
       "de": "Henry Ford am Schreibtisch, fotografische Aufnahme; digital koloriert",
-      "en": "Henry Ford at his desk, photographic portrait; digitally colourised"
+      "en": "Henry Ford at his desk, photographic portrait; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",

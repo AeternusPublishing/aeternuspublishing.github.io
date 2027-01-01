@@ -2,7 +2,7 @@
   "schema": "AETERNUS_AUTHOR_WORLD_V1",
   "slug": "ian-hamilton",
   "name": "General Sir Ian Hamilton",
-  "dates": "16 January 1853 – 12 October 1947",
+  "dates": "1853–1947",
   "depth": "compact",
   "scope": {
     "de": false,
@@ -25,7 +25,7 @@
       "id": "F01",
       "kind": "historical-fact",
       "status": "PUBLISHER_APPROVED_TEXT",
-      "statement": "Sir Ian Standish Monteith Hamilton belonged to the generation of British soldiers whose professional lives extended across the final decades of Victorian expansion and into the industrial warfare of the twentieth century. His career was formed in the British Army of India and the imperial expeditionary service, tested upon widely separated fields and distinguished by a familiarity with war which few officers of his seniority in 1914 could rival.",
+      "statement": "Sir Ian Standish Monteith Hamilton belonged to the generation of British soldiers whose professional lives extended across the final decades of Victorian expansion and into the industrial warfare of the twentieth century. His career was formed in the British Army of India and the imperial expeditionary service, tested upon widely separated fields, and distinguished by a familiarity with war which few officers of his seniority in 1914 could rival.",
       "sources": [
         "APPROVED_PARATEXT"
       ]
@@ -34,7 +34,7 @@
       "id": "F02",
       "kind": "historical-fact",
       "status": "PUBLISHER_APPROVED_TEXT",
-      "statement": "He had served in the Afghan War, encountered the reverses and dangers of the early South African fighting, taken part in campaigns upon the Indian frontier and returned to South Africa during the great war against the Boer republics. He knew the responsibilities of command in action and the intricate relations between field officers, staffs and the higher military administration. During the Russo-Japanese War of 1904–1905 he observed the Japanese Army in Manchuria, gaining direct acquaintance with the enormous demands of warfare between modern armies.",
+      "statement": "He had served in the Afghan War, encountered the reverses and dangers of the early South African fighting, taken part in campaigns upon the Indian frontier, and returned to South Africa during the great war against the Boer republics. He knew the responsibilities of command in action and the intricate relations between field officers, staffs and the higher military administration. During the Russo-Japanese War of 1904–1905 he observed the Japanese Army in Manchuria, gaining direct acquaintance with the enormous demands of warfare between modern armies.",
       "sources": [
         "APPROVED_PARATEXT"
       ]
@@ -156,15 +156,15 @@
   "locales": {
     "en": {
       "tagline": "The commander and the witness",
-      "intro": "Sir Ian Standish Monteith Hamilton belonged to the generation of British soldiers whose professional lives extended across the final decades of Victorian expansion and into the industrial warfare of the twentieth century. His career was formed in the British Army of India and the imperial expeditionary service, tested upon widely separated fields and distinguished by a familiarity with war which few officers of his seniority in 1914 could rival.",
-      "orientation": "In March 1915 Hamilton was appointed to command the Mediterranean Expeditionary Force. The assignment placed him at the centre of an enterprise in which the British Government sought to turn the course of the Great War by striking at the Ottoman Empire.",
+      "intro": "Sir Ian Standish Monteith Hamilton belonged to the generation of British soldiers whose professional lives extended across the final decades of Victorian expansion and into the industrial warfare of the twentieth century. His career was formed in the British Army in India and the imperial expeditionary service, tested upon widely separated fields, and distinguished by a familiarity with war which few officers of his seniority in 1914 could rival.",
+      "orientation": "In March 1915 Hamilton was appointed to command the Mediterranean Expeditionary Force. The assignment placed him at the center of an enterprise in which the British Government sought to turn the course of the Great War by striking at the Ottoman Empire.",
       "origin": [
-        "He had served in the Afghan War, encountered the reverses and dangers of the early South African fighting, taken part in campaigns upon the Indian frontier and returned to South Africa during the great war against the Boer republics. He knew the responsibilities of command in action and the intricate relations between field officers, staffs and the higher military administration. During the Russo-Japanese War of 1904–1905 he observed the Japanese Army in Manchuria, gaining direct acquaintance with the enormous demands of warfare between modern armies.",
+        "He had served in the Afghan War, encountered the reverses and dangers of the early South African fighting, taken part in campaigns upon the Indian frontier, and returned to South Africa during the great war against the Boer republics. He knew the responsibilities of command in action and the intricate relations between field officers, staffs, and the higher military administration. During the Russo-Japanese War of 1904–1905 he observed the Japanese Army in Manchuria, gaining direct acquaintance with the enormous demands of warfare between modern armies.",
         "His published account of that experience, A Staff Officer's Scrap-Book, had already established him as a soldier capable of literary observation as well as professional analysis."
       ],
       "career": [
         "The forces under his authority represented several nations and military traditions. Their operations depended upon cooperation with an Allied fleet, upon difficult lines of communication through Mediterranean bases and upon decisions made in London while events moved with greater urgency upon the peninsula.",
-        "Hamilton maintained his belief in the possibility of success long after the difficulties had become formidable. When the August offensive failed to secure the desired decision, the conflict between his expectations and the judgement forming in London deepened. He was recalled in October 1915 and received no subsequent field command.",
+        "Hamilton maintained his belief in the possibility of success long after the difficulties had become formidable. When the August offensive failed to secure the desired decision, the conflict between his expectations and the judgment forming in London deepened. He was recalled in October 1915 and received no subsequent field command.",
         "His military career was thus brought to its public conclusion under the shadow of an expedition whose courage and losses were unquestioned, but whose command and conception remained matters of controversy.",
         "The Gallipoli Diary was his answer to that controversy."
       ],
@@ -198,7 +198,7 @@
     "file": "/assets/images/portrait-ian-hamilton-cover-20261122.webp",
     "caption": {
       "de": "General Sir Ian Hamilton. Porträt vom Umschlag der AETERNUS-Ausgabe „Gallipoli Diary“; digital koloriert.",
-      "en": "General Sir Ian Hamilton. Portrait from the cover of the AETERNUS edition of Gallipoli Diary; digitally colourised."
+      "en": "General Sir Ian Hamilton. Portrait from the cover of the AETERNUS edition of Gallipoli Diary; digitally colorized."
     },
     "approval": {
       "date": "2026-11-22",

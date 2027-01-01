@@ -41,6 +41,7 @@
     {
       "id": "GAZ_DSO1908",
       "title": "The London Gazette, issue 28168, supplement, p. 6066 (1908): Distinguished Service Order for the operations against the Zakka Khel and Mohmands, dated 18 July 1908",
+      "title_en": "The London Gazette, issue 28168, supplement, p. 6066 (1908): Distinguished Service Order for the operations against the Zakka Khel and Mohmands, dated July 18, 1908",
       "url": "https://www.thegazette.co.uk/London/issue/28168/supplement/6066",
       "checked": "2026-11-22"
     },
@@ -59,6 +60,7 @@
     {
       "id": "GAZ_GCMG1919",
       "title": "The London Gazette, issue 31092, supplement, p. 3 (1919): Knight Grand Cross of the Order of St Michael and St George, dated 1 January 1919",
+      "title_en": "The London Gazette, issue 31092, supplement, p. 3 (1919): Knight Grand Cross of the Order of St Michael and St George, dated January 1, 1919",
       "url": "https://www.thegazette.co.uk/London/issue/31092/supplement/3",
       "checked": "2026-11-22"
     },
@@ -301,7 +303,7 @@
   "timeline": [
     [
       "1865",
-      "Born at Kirkee, near Poona, 13 September",
+      "Born at Kirkee, near Poona, September 13",
       "Geburt in Kirkee bei Poona am 13. September"
     ],
     [
@@ -336,7 +338,7 @@
     ],
     [
       "1915",
-      "Landing at Anzac, 25 April",
+      "Landing at Anzac, April 25",
       "Landung bei Anzac am 25. April"
     ],
     [
@@ -346,7 +348,7 @@
     ],
     [
       "1918",
-      "Hands the Australian Corps to Monash, 31 May; Fifth Army",
+      "Hands the Australian Corps to Monash, May 31; Fifth Army",
       "Übergabe des Australian Corps an John Monash am 31. Mai. Kommando über die Fifth Army"
     ],
     [
@@ -508,7 +510,7 @@
         "ADB"
       ],
       "note": {
-        "en": "Hereditary title; not an order of chivalry."
+        "en": "Hereditary title."
       }
     },
     {
@@ -563,7 +565,7 @@
         "ADB"
       ],
       "note": {
-        "en": "Peerage of the United Kingdom; not an order of chivalry."
+        "en": "Peerage of the United Kingdom."
       }
     }
   ],
@@ -572,23 +574,23 @@
       "tagline": "The general the Anzacs called Birdie, and the old soldier who remembered them as comrades.",
       "intro": "William Riddell Birdwood came out of the cavalry of British India to lead the Australian and New Zealand troops ashore at Anzac in 1915. He stayed with them through Gallipoli and France, and ended his service as a field marshal and Commander-in-Chief in India.",
       "orientation": "Birdwood's career runs from the frontier regiments of the 1880s to the last years of the Raj. In between lies the command for which he is remembered: the Australian and New Zealand Army Corps, from its gathering in Egypt to the Western Front.",
-      "originHeading": "Kirkee, Clifton and the Bengal Lancers",
-      "careerHeading": "Anzac, France and India",
+      "originHeading": "Kirkee, Clifton, and the Bengal Lancers",
+      "careerHeading": "Anzac, France, and India",
       "origin": [
         "He was born at Kirkee, near Poona, in 1865, the second son of Herbert Mills Birdwood. After Clifton College and Sandhurst he joined the 12th Lancers in India in 1885 and moved two years later to the 11th Bengal Lancers.",
         "In 1894 he married Janetta Hope Gonville Bromhead. In 1908 he was appointed C.I.E., and the operations against the Zakka Khel and Mohmands brought him the D.S.O."
       ],
       "career": [
-        "In November 1914 Kitchener gave him the Australian and New Zealand troops gathering in Egypt. His corps landed at Anzac on 25 April 1915, in the campaign commanded by Sir Ian Hamilton.",
-        "In France he commanded I ANZAC Corps and the Australian Corps, which he handed to Sir John Monash on 31 May 1918 before taking the Fifth Army. He was promoted field marshal in 1925 and was Commander-in-Chief in India until 1930. He then became Master of Peterhouse, Cambridge, and in 1938 a peer as Baron Birdwood, of Anzac and of Totnes. He died at Hampton Court Palace in 1951."
+        "In November 1914 Kitchener gave him the Australian and New Zealand troops gathering in Egypt. His corps landed at Anzac on April 25, 1915, in the campaign commanded by Sir Ian Hamilton.",
+        "In France he commanded I ANZAC Corps and the Australian Corps, which he handed to Sir John Monash on May 31, 1918, before taking the Fifth Army. He was promoted field marshal in 1925 and was Commander-in-Chief in India until 1930. He then became Master of Peterhouse, Cambridge, and in 1938 a peer as Baron Birdwood, of Anzac and of Totnes. He died at Hampton Court Palace in 1951."
       ],
       "literature": [
         "He wrote two books of recollections, Khaki and Gown and In My Time: Recollections and Anecdotes, the second published by Skeffington & Son in London.",
-        "In My Time is not the record of his commands. It is a book of the men he served with: regimental characters, Indian officers, viceroys, Anzacs and Cambridge dons, remembered in anecdote."
+        "In My Time is not the record of his commands. It is a book of the men he served with: regimental characters, Indian officers, viceroys, Anzacs, and Cambridge dons, remembered in anecdote."
       ],
       "legacy": "The Anzacs called him Birdie. Thirty years after Gallipoli he still wrote of them as comrades, and that loyalty gives his last book its warmth.",
       "bridge": "In My Time: Recollections and Anecdotes, first published in London in 1945. An English AETERNUS edition in the Green Series is in preparation.",
-      "description": "William Riddell Birdwood (1865–1951): Bengal Lancer, commander of the Anzacs at Gallipoli and in France, field marshal and Commander-in-Chief in India, with In My Time in preparation at AETERNUS.",
+      "description": "William Riddell Birdwood (1865–1951): Bengal Lancer, commander of the Anzacs at Gallipoli and in France, field marshal, and Commander-in-Chief in India, with In My Time in preparation at AETERNUS.",
       "claimRefs": [
         "F01",
         "F02",
@@ -657,7 +659,7 @@
       ],
       "en": [
         "Gallipoli",
-        "Birdwood’s corps landed at Anzac on 25 April 1915."
+        "Birdwood’s corps landed at Anzac on April 25, 1915."
       ]
     }
   ]

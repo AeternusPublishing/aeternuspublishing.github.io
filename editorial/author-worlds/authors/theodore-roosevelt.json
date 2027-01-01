@@ -27,6 +27,7 @@
     {
       "id": "ACCEPT",
       "title": "Nobel Foundation · Acceptance by Herbert H. D. Peirce, American envoy, 10 December 1906",
+      "title_en": "Nobel Foundation · Acceptance by Herbert H. D. Peirce, American envoy, December 10, 1906",
       "url": "https://www.nobelprize.org/prizes/peace/1906/roosevelt/acceptance-speech/",
       "checked": "2026-11-19",
       "note": "Records that Roosevelt was not present at the ceremony on 10 December 1906 and that Peirce accepted the prize on his behalf."
@@ -34,6 +35,7 @@
     {
       "id": "LAW",
       "title": "Public Law 105-371 (12 November 1998), H.R. 2263 · govinfo.gov",
+      "title_en": "Public Law 105-371 (November 12, 1998), H.R. 2263 · govinfo.gov",
       "url": "https://www.govinfo.gov/content/pkg/PLAW-105publ371/pdf/PLAW-105publ371.pdf",
       "checked": "2026-11-19",
       "note": "Statute authorizing and requesting the President to award the Medal of Honor posthumously for the attack on San Juan Heights on 1 July 1898. Read in full."
@@ -211,13 +213,13 @@
     "en": {
       "tagline": "From the Navy Department to Kettle Hill and the White House.",
       "intro": "In May 1898 Theodore Roosevelt left the Navy Department, where he was Assistant Secretary, and took a commission in a volunteer cavalry regiment bound for Cuba. In 1899, as Governor of New York, he wrote the regiment’s history.",
-      "orientation": "Born in New York City on October 27, 1858, Roosevelt entered Harvard at eighteen and went from college into politics. He sat in the New York State Assembly, ranched in the Dakota Badlands after 1884, and came back to office as a member of the Civil Service Commission, head of the New York police board and Assistant Secretary of the Navy. In 1898 he went to Cuba with the First United States Volunteer Cavalry, the regiment the public called the Rough Riders.",
+      "orientation": "Born in New York City on October 27, 1858, Roosevelt entered Harvard at seventeen and went from college into politics. He sat in the New York State Assembly, ranched in the Dakota Badlands after 1884, and came back to office as a member of the Civil Service Commission, head of the New York police board, and Assistant Secretary of the Navy. In 1898 he went to Cuba with the First United States Volunteer Cavalry, the regiment the public called the Rough Riders.",
       "overview": [
         "Governor of New York from 1899 and Vice President in 1901, he became the twenty-sixth President on September 14, 1901, after McKinley’s assassination, and held the office until March 4, 1909. The Nobel Peace Prize for 1906 recognized his part in ending the Russo-Japanese War. The Medal of Honor for San Juan Heights followed only after his death, under an act of Congress of 1998 and conferred in 2001. The Rough Riders, published in 1899, is his own account of the regiment’s four months."
       ],
       "origin": [
-        "Roosevelt was the son of Theodore Roosevelt Sr. and Martha Bulloch, of a prosperous New York family of Dutch descent; his mother had grown up in Georgia. He entered Harvard in 1876, graduated in 1880 and began to read law at Columbia that autumn. In the Assembly he made his name as a reformer.",
-        "In 1884 illness and the death of his wife sent him west. His mother died on the same day, February 14. He bought into a cattle ranch in the Badlands of Dakota Territory, hunted big game and stayed until 1886, when he returned to New York, married Edith Kermit Carow and went back to politics."
+        "Roosevelt was the son of Theodore Roosevelt Sr. and Martha Bulloch, of a prosperous New York family of Dutch descent; his mother had grown up in Georgia. He entered Harvard in 1876, graduated in 1880, and began to read law at Columbia that autumn. In the Assembly he made his name as a reformer.",
+        "In 1884 illness and the death of his wife sent him west. His mother died on the same day, February 14. He bought into a cattle ranch in the Badlands of Dakota Territory, hunted big game, and stayed until 1886, when he returned to New York, married Edith Kermit Carow, and went back to politics."
       ],
       "careerHeading": "Offices and the war of 1898",
       "career": [
@@ -226,12 +228,12 @@
         "Elected governor in 1898, he took office on January 1, 1899. As President he took the initiative in 1902 that brought the first case before the Hague Court of Arbitration, and in June 1905 offered his good offices to Russia and Japan; the delegates met at Portsmouth, New Hampshire, in August and signed a treaty in September. In 1912 he accepted the Progressive Party’s nomination, and in 1917 President Wilson declined his offer to raise a division. His son Quentin, a fighter pilot, was killed in France on July 14, 1918. Roosevelt died at Sagamore Hill, Oyster Bay, on January 6, 1919."
       ],
       "literature": [
-        "The Nobel biography counts twenty-six books and over a thousand magazine articles. Among them are The Winning of the West, in four volumes (1889–1896), Oliver Cromwell (1900), African Game Trails (1910) and An Autobiography (1913).",
-        "The Rough Riders appeared in six parts in Scribner’s Magazine from January to June 1899 and then as a book from Charles Scribner’s Sons. It is the commander’s own testimony: it names troopers and Regulars, counts the dead and wounded, criticizes the supply of the army and credits the Spanish defenders with bravery. Its appendices carry the muster-out roll of the regiment, his report to the Secretary of War and the “Round Robin” letter of August 1898. It was answered in print, and a reader should set it beside the Spanish account of José Müller y Tejeiro."
+        "The Nobel biography counts twenty-six books and over a thousand magazine articles. Among them are The Winning of the West, in four volumes (1889–1896), Oliver Cromwell (1900), African Game Trails (1910), and An Autobiography (1913).",
+        "The Rough Riders appeared in six parts in Scribner’s Magazine from January to June 1899 and then as a book from Charles Scribner’s Sons. It is the commander’s own testimony: it names troopers and Regulars, counts the dead and wounded, criticizes the supply of the army, and credits the Spanish defenders with bravery. Its appendices carry the muster-out roll of the regiment, his report to the Secretary of War, and the “Round Robin” letter of August 1898. It was answered in print, and a reader should set it beside the Spanish account of José Müller y Tejeiro."
       ],
       "legacy": "The Medal of Honor came by a long road. Roosevelt was recommended in 1898, and the Brevet Board reported in June 1899 without his name. Public Law 105-371 of November 12, 1998, authorized and requested the award for his part in the attack on San Juan Heights on July 1, 1898, and President Clinton presented it posthumously at the White House on January 16, 2001. The Nobel Peace Prize of 1906, presented in his absence, stands beside it as the other distinction.",
       "bridge": "The Rough Riders gives Roosevelt’s own account of the four months in which an Assistant Secretary of the Navy became a colonel of volunteers.",
-      "description": "Theodore Roosevelt’s life from the Assembly and the Dakota Badlands to Kettle Hill, the presidency, the Nobel Peace Prize of 1906 and the Medal of Honor conferred in 2001.",
+      "description": "Theodore Roosevelt’s life from the Assembly and the Dakota Badlands to Kettle Hill, the presidency, the Nobel Peace Prize of 1906, and the Medal of Honor conferred in 2001.",
       "claimRefs": [
         "F01",
         "F02",
@@ -292,7 +294,7 @@
     "file": "/assets/images/portrait-theodore-roosevelt-coloured-20261122.webp",
     "caption": {
       "de": "Theodore Roosevelt nach dem Gemälde von Philip Alexius de László, 1908; digital koloriert",
-      "en": "Theodore Roosevelt, after the portrait by Philip Alexius de László, 1908; digitally colourised"
+      "en": "Theodore Roosevelt, after the portrait by Philip Alexius de László, 1908; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",
@@ -481,7 +483,7 @@
     {
       "en": [
         "Dakota Badlands",
-        "From 1884 to 1886 Roosevelt ranched here, hunted and recovered; the years sit between the Assembly and his return to office."
+        "From 1884 to 1886 Roosevelt ranched here, hunted, and recovered; the years sit between the Assembly and his return to office."
       ],
       "de": [
         "Badlands von Dakota",

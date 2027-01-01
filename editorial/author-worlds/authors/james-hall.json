@@ -78,20 +78,20 @@
   "locales": {
     "en": {
       "tagline": "The Ohio Valley finds a literary spokesman.",
-      "intro": "Soldier, judge and editor, Hall wrote from a West that was becoming a country of towns, courts, river traffic and print. The frontier in his books is a remembered world already being gathered into history.",
+      "intro": "Soldier, judge, and editor, Hall wrote from a West that was becoming a country of towns, courts, river traffic, and print. The frontier in his books is a remembered world already being gathered into history.",
       "orientation": "His career connects public institutions with literary culture. He helped give western experience a place on the page while taking part in the civic and commercial life around him.",
       "origin": [
-        "Military service in the War of 1812 preceded his legal and public career in Illinois. Cincinnati later became the centre of his work."
+        "Military service in the War of 1812 preceded his legal and public career in Illinois. Cincinnati later became the center of his work."
       ],
       "career": [
-        "Editing and historical writing accompanied the work of a lawyer, judge and banker. Such a life placed Hall among the institutions through which the region understood and promoted itself."
+        "Editing and historical writing accompanied the work of a lawyer, judge, and banker. Such a life placed Hall among the institutions through which the region understood and promoted itself."
       ],
       "literature": [
-        "Romance of Western History brings anecdote, memory and historical narration together. The title names a method as well as a subject: a past made vivid by the selection and shaping of a storyteller."
+        "The Romance of Western History brings anecdote, memory, and historical narration together. The title names a method as well as a subject: a past made vivid by the selection and shaping of a storyteller."
       ],
       "legacy": "Hall preserves the voice of an expanding regional culture. His books show how a frontier became a remembered historical landscape.",
       "bridge": "The edition opens the Ohio Valley through the stories by which one of its early literary advocates sought to explain it.",
-      "description": "Soldier, judge and editor, Hall wrote from a West that was becoming a country of towns, courts, river traffic and print. The frontier in his books is a remembered world already being gathered into history.",
+      "description": "Soldier, judge, and editor, Hall wrote from a West that was becoming a country of towns, courts, river traffic, and print. The frontier in his books is a remembered world already being gathered into history.",
       "claimRefs": [
         "F01",
         "F02",
@@ -126,7 +126,7 @@
     "file": "/assets/images/portrait-james-hall-coloured-20261122.webp",
     "caption": {
       "de": "James Hall. J. C. Buttre nach J. O. Eaton, Frontispiz, 1857; digital koloriert.",
-      "en": "James Hall. J. C. Buttre after J. O. Eaton, frontispiece, 1857; digitally colourised."
+      "en": "James Hall. J. C. Buttre after J. O. Eaton, frontispiece, 1857; digitally colorized."
     },
     "approval": {
       "date": "2026-11-22",
@@ -187,7 +187,7 @@
     ],
     [
       "1857",
-      "Romance of Western History",
+      "The Romance of Western History",
       "Romance of Western History"
     ]
   ]

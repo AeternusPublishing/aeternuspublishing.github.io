@@ -33,7 +33,7 @@
     },
     {
       "id": "GAZETTE",
-      "title": "London Gazette · Chitral honours, 16 July 1895, p. 4021",
+      "title": "London Gazette · Chitral honors, July 16, 1895, p. 4021",
       "url": "https://www.thegazette.co.uk/London/issue/26644/page/4021/data.pdf",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -57,7 +57,7 @@
       "title": "British Library / Qatar Digital Library · Defence of Kut, IOR/L/MIL/17/15/105",
       "url": "https://www.qdl.qa/en/archive/81055/vdc_100000000239.0x0001ad",
       "checked": "2026-11-16",
-      "note": "India Office printed file, 1916. Includes Townshend’s 10 March despatch, ff. 2v–8r, and its appendices, ff. 8v–21."
+      "note": "India Office printed file, 1916. Includes Townshend’s March 10 dispatch, ff. 2v–8r, and its appendices, ff. 8v–21."
     },
     {
       "id": "CAMPAIGN",
@@ -68,7 +68,7 @@
     },
     {
       "id": "WARNEWS",
-      "title": "The Illustrated War News · Townshend at Kut and Chitral, 1 March 1916",
+      "title": "The Illustrated War News · Townshend at Kut and Chitral, March 1, 1916",
       "url": "https://wartimecanada.ca/sites/default/files/2023-06/The%20Illustrated%20War%20News%20March%201%2C%201916.pdf",
       "checked": "2026-11-16",
       "note": "Contemporary profile before the surrender. Records a Chitral medal with two clasps and the brevet, and styles Townshend CB and DSO."
@@ -172,24 +172,24 @@
     "en": {
       "tagline": "From the frontier fort at Chitral to the surrender on the Tigris.",
       "intro": "After Ctesiphon, Charles Townshend brought his depleted division back down the Tigris and stood at Kut. Twenty years earlier, a relief column had reached the fort he held at Chitral. At Kut, month after month, the force sent to relieve him failed to reach the town. By April 1916, surrender was all that remained to the commander.",
-      "orientation": "Townshend, the son of a Southwark railway clerk, began in the Royal Marine Light Infantry and made his reputation in Indian service. Chitral brought the CB in 1895. He commanded Sudanese troops in the Egyptian Army, received the DSO in 1898 and rose to major-general in 1911. The 6th (Poona) Division put him at the head of the advance up the Tigris in 1915.",
+      "orientation": "Townshend, the son of a Southwark railway clerk, began in the Royal Marine Light Infantry and made his reputation in Indian service. Chitral brought the CB in 1895. He commanded Sudanese troops in the Egyptian Army, received the DSO in 1898, and rose to major-general in 1911. The 6th (Poona) Division put him at the head of the advance up the Tigris in 1915.",
       "overview": [
-        "The Mesopotamian expedition had begun around the Persian Gulf, where Britain sought to protect its oil supplies. From Amara and Kut the advance was carried towards Baghdad. After the fighting at Ctesiphon, it ended in retreat and a siege. On 29 April 1916 the British and Indian garrison surrendered. Townshend later published his account of the campaign."
+        "The Mesopotamian expedition had begun around the Persian Gulf, where Britain sought to protect its oil supplies. From Amara and Kut the advance was carried toward Baghdad. After the fighting at Ctesiphon, it ended in retreat and a siege. On April 29, 1916, the British and Indian garrison surrendered. Townshend later published his account of the campaign."
       ],
       "origin": [
-        "From Cranleigh and Sandhurst he went into the Royal Marine Light Infantry in 1881. He transferred to Indian service in 1886. At Gilgit he commanded the Raga Pertab battalion of the Kashmir contingent. His experience on the frontier preceded the six-week defence of Chitral in 1895."
+        "From Cranleigh and Sandhurst he went into the Royal Marine Light Infantry in 1881. He transferred to Indian service in 1886. At Gilgit he commanded the Raga Pertab battalion of the Kashmir contingent. His experience on the frontier preceded the six-week defense of Chitral in 1895."
       ],
       "career": [
         "In the Egyptian Army he commanded the 12th Sudanese Battalion and served in the fighting at the Atbara and Khartoum. Those were years in which British officers could make their careers across several armies of the Empire. Townshend’s wartime command of the 6th (Poona) Division, itself a formation of the Indian Army, belonged to that system.",
         "The Tigris was the route of the advance and the line on which troops and supplies had to reach it. After Ctesiphon, the division went back to Kut. Hunger wore down the garrison while relief attempts failed. Townshend spent his captivity in conditions far removed from the forced marches and privations that killed many of the men he had commanded."
       ],
       "literature": [
-        "My Campaign in Mesopotamia appeared in 1920. Townshend reconstructs what he knew, what he ordered and what he expected his superiors to do. His account stands beside the despatches he wrote during the siege and the letters of fellow prisoners. Read together, they give the decisions at headquarters and the price paid for them their different weight."
+        "My Campaign in Mesopotamia appeared in 1920. Townshend reconstructs what he knew, what he ordered, and what he expected his superiors to do. His account stands beside the dispatches he wrote during the siege and the letters of fellow prisoners. Read together, they set the decisions at headquarters against the price paid for them."
       ],
-      "legacy": "After the war he sat in Parliament for the Wrekin from 1920 to 1922. His account of the expedition remains a source for the predicament of a divisional commander. Its sharpest questions concern the further advance towards Baghdad, the means allotted to it and the decision to stand at Kut.",
-      "bridge": "My Campaign in Mesopotamia follows the advance and siege through Townshend’s dispatches, recollections and judgments as the commanding officer.",
-      "description": "Charles Townshend’s career from Chitral and the Sudan to the advance on Baghdad, surrender at Kut and My Campaign in Mesopotamia.",
-      "careerHeading": "Commands in India, Sudan and Mesopotamia",
+      "legacy": "After the war he sat in Parliament for the Wrekin from 1920 to 1922. His account of the expedition remains a source for the predicament of a divisional commander. Its sharpest questions concern the further advance toward Baghdad, the means allotted to it, and the decision to stand at Kut.",
+      "bridge": "My Campaign in Mesopotamia follows the advance and siege through Townshend’s dispatches, recollections, and judgments as the commanding officer.",
+      "description": "Charles Townshend’s career from Chitral and the Sudan to the advance on Baghdad, surrender at Kut, and My Campaign in Mesopotamia.",
+      "careerHeading": "Commands in India, Sudan, and Mesopotamia",
       "claimRefs": [
         "F01",
         "F02",
@@ -205,7 +205,7 @@
     "file": "/assets/images/portrait-charles-vere-ferrers-townshend-cover-20261122.webp",
     "caption": {
       "de": "Charles Vere Ferrers Townshend. Porträt vom Umschlag der AETERNUS-Ausgabe „My Campaign in Mesopotamia“; digital koloriert.",
-      "en": "Charles Vere Ferrers Townshend. Portrait from the cover of the AETERNUS edition of My Campaign in Mesopotamia; digitally colourised."
+      "en": "Charles Vere Ferrers Townshend. Portrait from the cover of the AETERNUS edition of My Campaign in Mesopotamia; digitally colorized."
     },
     "approval": {
       "date": "2026-11-22",
@@ -261,7 +261,7 @@
     ],
     [
       "1895",
-      "Defence of Chitral, appointment as CB and promotion to brevet major"
+      "Defence of Chitral, appointment as CB, and promotion to brevet major"
     ],
     [
       "1898",
@@ -276,7 +276,7 @@
       "6th (Poona) Division advances to Kut and Ctesiphon"
     ],
     [
-      "29 April 1916",
+      "April 29, 1916",
       "Surrender at Kut"
     ],
     [
@@ -301,7 +301,7 @@
         "GAZETTE"
       ],
       "note": {
-        "en": "Military Division. Announced on 16 July for Chitral. The same notice records his separate promotion to brevet major, dated 10 July."
+        "en": "Military Division. Announced on July 16 for Chitral. The same notice records his separate promotion to brevet major, dated July 10."
       }
     },
     {
@@ -313,7 +313,7 @@
         "WARNEWS"
       ],
       "note": {
-        "en": "Awarded after the Sudan campaign. Contemporary notices still styled him CB and DSO at the time of the siege of Kut."
+        "en": "Awarded after the Sudan campaign."
       }
     },
     {
@@ -325,7 +325,7 @@
         "KUT"
       ],
       "note": {
-        "en": "The King’s College archive catalogue gives 1917 for this higher grade of the Bath."
+        "en": "The higher grade of the Bath, conferred in 1917."
       }
     },
     {

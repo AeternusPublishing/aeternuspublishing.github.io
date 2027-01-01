@@ -138,19 +138,19 @@
     "en": {
       "tagline": "Northern rivers seen from the deck of a steamer.",
       "intro": "A river journey reveals a country in succession: a landing, a settlement, a reach of water, another departure. Stewart follows that changing view through northern Canada, with a forester’s attention to land and resources.",
-      "orientation": "Stewart belongs beside the camping writers through his subject rather than a documented membership of their circle. His northern journey adds transport, forestry and settlement to the world of camp and trail.",
+      "orientation": "Stewart belongs beside the camping writers by his subject rather than by any known connection with their circle. His northern journey adds transport, forestry, and settlement to the world of camp and trail.",
       "origin": [
         "Elihu Stewart lived from 1844 to 1935. He held Canada’s federal forestry office in the years 1899–1907; his book identifies him as formerly Superintendent of Forestry for Canada."
       ],
       "career": [
-        "In the preface to Down the Mackenzie and Up the Yukon in 1906, Stewart explains that the narrative grew from a report submitted to the Canadian government on 16 November 1906. The book allowed room for experiences beyond an official report."
+        "In the preface to Down the Mackenzie and Up the Yukon in 1906, Stewart explains that the narrative grew from a report submitted to the Canadian government on November 16, 1906. The book allowed room for experiences beyond an official report."
       ],
       "literature": [
-        "The accessible 1913 second edition joins the river narrative to photographs and a map. Stewart notes that many photographs were taken from steamers. The moving viewpoint is part of the book’s character: places emerge along a route rather than as isolated scenes.",
-        "Read beside Seton’s The Arctic Prairies, it offers a different northern journey: an account shaped by waterways and a forestry official’s interests. This is a thematic comparison, not evidence of an encounter."
+        "The second edition of 1913 joins the river narrative to photographs and a map. Stewart notes that many photographs were taken from steamers. The moving viewpoint is part of the book’s character: places emerge along a route rather than as isolated scenes.",
+        "Read beside Seton’s The Arctic Prairies, it offers a different northern journey: an account shaped by waterways and a forestry official’s interests."
       ],
-      "legacy": "The book preserves a way of travelling in which rivers joined distant communities. Reading the route today brings attention back to connections between transport, land and the practical knowledge of a journey.",
-      "bridge": "Down the Mackenzie and Up the Yukon in 1906 follows a northern route by its rivers, landings and settlements.",
+      "legacy": "The book preserves a way of traveling in which rivers joined distant communities.",
+      "bridge": "Down the Mackenzie and Up the Yukon in 1906 follows a northern route by its rivers, landings, and settlements.",
       "claimRefs": [
         "F01",
         "F02",
@@ -186,7 +186,7 @@
     {
       "slug": "horace-kephart",
       "kind": "thematic-comparison",
-      "en": "Camping and Woodcraft develops the practical skills of living and travelling outdoors.",
+      "en": "Camping and Woodcraft develops the practical skills of living and traveling outdoors.",
       "sources": [
         "BOOK",
         "WORLD_HORACE_KEPHART"

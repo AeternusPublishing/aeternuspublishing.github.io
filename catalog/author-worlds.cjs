@@ -5,8 +5,11 @@ const profiles = fs.readdirSync(root).filter(f => f.endsWith('.json')).map(f => 
 const index = new Map(profiles.map(p => [p.slug, p]));
 const labels = {
   de: {context:'Leben und Werk',about:'Historischer Überblick',origin:'Herkunft und frühe Jahre',career:'Lebensweg',literature:'Das literarische Werk',legacy:'Das Vermächtnis',timeline:'Stationen des Lebens',honours:'Auszeichnungen und Würden',moreHonours:'Weitere Ehrungen',places:'Historische Schauplätze',connections:'Verbundene Autoren',sources:'Historische Quellen und weiterführende Literatur',gallery:'Historische Bilder und Dokumente',read:'Leben und Werk vertiefen',works:'Zu den Ausgaben',order:'Orden',decoration:'Auszeichnung',prize:'Preis',title:'Würde',academic:'Akademische Ehrung',otherLanguage:'englische Autorenseite'},
-  en: {context:'Life and work',about:'A life in context',origin:'Origins and early years',career:'The course of a life',literature:'The literary work',legacy:'The legacy',timeline:'A life in dates',honours:'Honours and distinctions',moreHonours:'Further distinctions',places:'Historical places',connections:'Connected authors',sources:'Historical sources and further reading',gallery:'Historical images and documents',read:'Explore the life and work',works:'Return to the editions',order:'Order',decoration:'Decoration',prize:'Prize',title:'Title',academic:'Academic honour',otherLanguage:'English author page'}
+  en: {context:'Life and work',about:'A life in context',origin:'Origins and early years',career:'The course of a life',literature:'The literary work',legacy:'The legacy',timeline:'A life in dates',honours:'Honors and distinctions',moreHonours:'Further distinctions',places:'Historical places',connections:'Connected authors',sources:'Historical sources and further reading',gallery:'Historical images and documents',read:'Explore the life and work',works:'Return to the editions',order:'Order',decoration:'Decoration',prize:'Prize',title:'Title',academic:'Academic honor',otherLanguage:'English author page'}
 };
+// Timeline dates are shared by both sites; the English site prints them in American order.
+const MONTH = 'January|February|March|April|May|June|July|August|September|October|November|December';
+const usDate = text => text.replace(new RegExp(`\\b(\\d{1,2}(?:[–-]\\d{1,2})?) (${MONTH})(?: (\\d{4}))?\\b`, 'g'), (_, day, month, year) => `${month} ${day}${year ? `, ${year}` : ''}`);
 function portraitFor(slugOrRoute, lang) {
   const slug = slugOrRoute?.match(/^\/autoren\/([^/]+)\/$/)?.[1] ?? slugOrRoute;
   const profile = index.get(slug);
@@ -29,13 +32,14 @@ function get(slug,lang) {
     const targetLang=target.scope[lang]?lang:'en';
     return {...c,name:target.name,text:c[lang]||c.en,url:targetLang==='de'?`https://aeternus-verlag.de/autoren/${c.slug}/`:`https://aeternuspublishing.com/authors/${c.slug}/`,languageNote:targetLang!==lang?labels[lang].otherLanguage:null};
   });
-  const sources = new Map(p.sources.map(source => [source.id, source]));
-  return {...p,...p.locales[lang],lang,labels:labels[lang],rankLine:p.rank?.[lang],portrait:portraitFor(slug,lang),
+  const localSource = source => source[`title_${lang}`] ? {...source, title: source[`title_${lang}`]} : source;
+  const sources = new Map(p.sources.map(source => [source.id, localSource(source)]));
+  return {...p,...p.locales[lang],dates:p.localDates?.[lang]||p.dates,lang,labels:labels[lang],rankLine:p.rank?.[lang],portrait:portraitFor(slug,lang),
     // A source may be limited to one site ("languages"); claim checks always see the full list.
-    sources:p.sources.filter(source => !source.languages || source.languages.includes(lang)),
-    timeline:(p.timeline||[]).filter(row=>row[lang==='de'?2:1]).map(row=>({date:row[0],text:row[lang==='de'?2:1]})),
+    sources:p.sources.filter(source => !source.languages || source.languages.includes(lang)).map(localSource),
+    timeline:(p.timeline||[]).filter(row=>row[lang==='de'?2:1]).map(row=>({date:lang==='en'?usDate(row[0]):row[0],text:row[lang==='de'?2:1]})),
     places:(p.places||[]).filter(item=>item[lang]).map(item=>({title:item[lang][0],text:item[lang][1]})),connections,
-    honours:(p.honours||[]).map(h=>({...h,name:h.localName?.[lang]||h.name,categoryLabel:labels[lang][h.category],note:h.note?.[lang],references:h.sources.map(id=>sources.get(id)).filter(Boolean)})),
+    honours:(p.honours||[]).map(h=>({...h,name:h.localName?.[lang]||h.name,year:h.localYear?.[lang]||h.year,categoryLabel:labels[lang][h.category],note:h.note?.[lang],references:h.sources.map(id=>sources.get(id)).filter(Boolean)})),
     gallery:(p.gallery||[]).filter(g=>g.caption[lang]).map(g=>({...g,caption:g.caption[lang]}))};
 }
 function englishBooks(slug,absolute=false){const wilderness=require('./wilderness.cjs');return require('./index.cjs').englishBooks.filter(b=>b.author===slug&&(!wilderness.commissioned.includes(slug)||wilderness.live(b))).map(b=>({...b,url:absolute?'https://aeternuspublishing.com'+b.url:b.url}));}

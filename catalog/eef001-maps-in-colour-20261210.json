@@ -8,15 +8,15 @@
   "supplement": {
     "id": "maps-in-colour",
     "kicker": "Free download",
-    "title": "The maps in colour.",
-    "description": "The printed edition reproduces the plates of the Survey of Egypt in greyscale. This free PDF restores their original colours, so British and Turkish positions and the stages of the advance can be told apart at a glance. Fifty-six plates, from the reference sheet of conventional signs to the advance through northern Syria and the Turkish Empire at the armistice of October 1918.",
+    "title": "The maps in color.",
+    "description": "The printed edition reproduces the plates of the Survey of Egypt in grayscale. This free PDF restores their original colors, so British and Turkish positions and the stages of the advance can be told apart at a glance. Fifty-six plates, from the reference sheet of conventional signs to the advance through northern Syria and the Turkish Empire at the armistice of October 1918.",
     "download": "/assets/downloads/allenby-egyptian-expeditionary-force-maps-in-colour.pdf",
-    "downloadLabel": "The maps in colour (PDF · 15 MB)",
-    "ariaLabel": "Open the maps in colour (PDF)",
+    "downloadLabel": "The maps in color (PDF · 15 MB)",
+    "ariaLabel": "Open the maps in color (PDF)",
     "preview": "/assets/images/eef001-maps-in-colour-preview-plate5.jpg",
     "width": 900,
     "height": 1180,
-    "alt": "Plate 5, Advance through Philistia: situation at 6 p.m. on 31 October 1917, British formations in red and Turkish formations in green",
+    "alt": "Plate 5, Advance through Philistia: situation at 6 p.m. on October 31, 1917, British formations in red and Turkish formations in green",
     "credit": "Plates printed by the Survey of Egypt, Cairo, 1918–1919, for A Brief Record of the Advance of the Egyptian Expeditionary Force.",
     "licenceUrl": false
   }

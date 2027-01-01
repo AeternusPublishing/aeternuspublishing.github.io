@@ -48,6 +48,7 @@
     {
       "id": "Q06",
       "title": "Tolkien, letter to The Observer, 20 February 1938",
+      "title_en": "Tolkien, letter to The Observer, February 20, 1938",
       "url": "https://www.leavesofgoldpress.com/tolkiens-books/the-princess-and-the-goblin/",
       "checked": "2026-12-27",
       "note": "Faktenbasis GMD_001"
@@ -278,25 +279,25 @@
     },
     "en": {
       "tagline": "The Minister’s Second Congregation",
-      "intro": "There is a small entry in a friend’s diary which tells us something of the place the MacDonalds already held in the history of books for children. The friend had lent them a story in manuscript. On 9 May 1863 he recorded that Mrs MacDonald had conveyed the family’s wish to see it published. The diarist was Charles Lutwidge Dodgson, better known as Lewis Carroll. The story was Alice.",
-      "orientation": "The many volumes of fiction, preaching, poetry and fairy tale that followed have a family likeness in their concern with what may still be made of a human being when the best judges of the neighbourhood have given up hope.",
+      "intro": "There is a small entry in a friend’s diary which tells us something of the place the MacDonalds already held in the history of books for children. The friend had lent them a story in manuscript. On May 9, 1863, he recorded that Mrs. MacDonald had conveyed the family’s wish to see it published. The diarist was Charles Lutwidge Dodgson, better known as Lewis Carroll. The story was Alice.",
+      "orientation": "MacDonald’s many volumes of fiction, preaching, poetry, and fairy tale have a family likeness in their concern with what may still be made of a human being when the best judges of the neighborhood have given up hope.",
       "origin": [
-        "MacDonald was born on 10 December 1824 at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald. On 8 March 1851 he married Louisa Powell. He served as a Congregational minister at Arundel, resigning his pastorate in 1853."
+        "MacDonald was born on December 10, 1824, at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald. On March 8, 1851, he married Louisa Powell. He served as a Congregational minister at Arundel, resigning his pastorate in 1853."
       ],
       "career": [
         "In 1869 he undertook the editorship of Good Words for the Young.",
-        "In 1872 a Scottish writer set out for America with his wife Louisa and their son Greville. George MacDonald’s lecture tour would take him through the United States and Canada and into the following year.",
+        "In 1872 MacDonald set out for America with Louisa and their son Greville. The lecture tour would take him through the United States and Canada and into the following year.",
         "In 1877 he was granted a Civil List pension of a hundred pounds a year. The family went to the Italian Riviera, where friends helped to build Casa Coraggio at Bordighera, ready before Christmas 1880. Those years took his daughter Mary (1878) and his son Maurice (1879). From 1877 the family performed Bunyan's Pilgrim's Progress, the father himself playing Greatheart. In 1883 he proposed a joint book to Mark Twain, who politely declined to set both names on the title page.",
-        "He died at Ashtead in Surrey on 18 September 1905. His ashes were laid beside Louisa’s at Bordighera."
+        "He died at Ashtead in Surrey on September 18, 1905. His ashes were laid beside Louisa’s at Bordighera."
       ],
       "literature": [
-        "In 1858 Phantastes sent a young man into Fairy Land by way of his own bedroom. A century of readers would find a road of their own into that country. One of them, Clive Staples Lewis, was afterwards to describe in his autobiography the extraordinary effect of the book on his imagination.",
+        "In 1858 Phantastes sent a young man into Fairy Land by way of his own bedroom. A century of readers would find a road of their own into that country. One of them, Clive Staples Lewis, was afterward to describe in his autobiography the extraordinary effect of the book on his imagination.",
         "MacDonald returned to the mountain in The Princess and Curdie, which ran in Good Things from January to June 1877. Its first book edition bears the date 1883.",
-        "In 1938, writing to The Observer about the sources of The Hobbit, John Ronald Reuel Tolkien singled out George MacDonald as the chief exception among the Victorian authors he discussed. How much Tolkien owed to any one of MacDonald’s tales is a question the passage leaves open."
+        "In 1938, writing to The Observer about the sources of The Hobbit, John Ronald Reuel Tolkien said that the tales behind it were not, as a rule, Victorian in authorship, and named George MacDonald as the chief exception. How much Tolkien owed to any one of MacDonald’s tales is a question the passage leaves open."
       ],
       "legacy": "In Lilith (1895) he returned, in a country of much stranger lights and shadows, to the mystery of a creature’s resistance to its own good.",
       "bridge": "In preparation at AETERNUS: The Princess and the Goblin, The Princess and Curdie and At the Back of the North Wind.",
-      "description": "MacDonald was born on 10 December 1824 at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald.",
+      "description": "MacDonald was born on December 10, 1824, at Huntly in Aberdeenshire, the son of George and Helen Mackay MacDonald.",
       "claimRefs": [
         "F01",
         "F02",
@@ -332,12 +333,12 @@
   "timeline": [
     [
       "1824",
-      "Born at Huntly in Aberdeenshire on 10 December.",
+      "Born at Huntly in Aberdeenshire on December 10.",
       "Am 10. Dezember in Huntly, Schottland, geboren."
     ],
     [
       "1851",
-      "Marries Louisa Powell on 8 March.",
+      "Marries Louisa Powell on March 8.",
       "Heirat mit Louisa Powell am 8. März."
     ],
     [
@@ -357,7 +358,7 @@
     ],
     [
       "1870–1871",
-      "The first adventure of Irene and Curdie appears in instalments.",
+      "The first adventure of Irene and Curdie appears in installments.",
       "Die erste Geschichte von Irene und Curdie erscheint in Fortsetzungen."
     ],
     [
@@ -382,7 +383,7 @@
     ],
     [
       "1905",
-      "Dies at Ashtead, Surrey, on 18 September.",
+      "Dies at Ashtead, Surrey, on September 18.",
       "Tod in Ashtead am 18. September."
     ]
   ],

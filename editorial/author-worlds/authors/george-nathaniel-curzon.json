@@ -152,18 +152,18 @@
       ]
     },
     "en": {
-      "tagline": "A traveller reads the routes of imperial power.",
+      "tagline": "A traveler reads the routes of imperial power.",
       "intro": "George Nathaniel Curzon wrote on Central Asia and Persia before he became Viceroy of India and British Foreign Secretary. His journeys gave him a detailed view of the routes and institutions on which imperial policy depended.",
-      "orientation": "For Curzon the rivalry between Britain and Russia ran through frontiers, commercial routes and independent states. His books record the features he thought a British government had to reckon with.",
+      "orientation": "For Curzon the rivalry between Britain and Russia ran through frontiers, commercial routes, and independent states. His books record the features he thought a British government had to reckon with.",
       "origin": [
-        "Born at Kedleston Hall in Derbyshire in 1859, Curzon travelled through Central Asia, Persia and the Far East while a young Member of Parliament."
+        "Born at Kedleston Hall in Derbyshire in 1859, Curzon traveled through Central Asia, Persia, and the Far East while a young Member of Parliament."
       ],
       "career": [
         "Curzon served as Viceroy of India from 1899 to 1905. He left after a dispute with Lord Kitchener over the command of the Indian Army.",
-        "He became Foreign Secretary in 1919. The Treaty of Lausanne, negotiated in 1923, was a major undertaking of his tenure."
+        "He became Foreign Secretary in 1919. The Treaty of Lausanne, negotiated in 1922–23 and signed in July 1923, was a major undertaking of his tenure."
       ],
       "literature": [
-        "Russia in Central Asia appeared in 1889 and Persia and the Persian Question in 1892. Both put observations about trade, communications and government into the context of Britain’s position in India."
+        "Russia in Central Asia appeared in 1889 and Persia and the Persian Question in 1892. Both put observations about trade, communications, and government into the context of Britain’s position in India."
       ],
       "legacy": "Read together, the books show the geographical habits of thought Curzon brought to government.",
       "bridge": "The two works follow Curzon through Central Asia and Persia before his years in office.",
@@ -240,6 +240,7 @@
     {
       "name": "Order of the Star of India · Knight Grand Commander",
       "year": "attested 1911",
+      "localYear": { "en": "by 1911" },
       "category": "order",
       "sources": [
         "GAZ"
@@ -248,6 +249,7 @@
     {
       "name": "Order of the Indian Empire · Knight Grand Commander",
       "year": "attested 1911",
+      "localYear": { "en": "by 1911" },
       "category": "order",
       "sources": [
         "GAZ"

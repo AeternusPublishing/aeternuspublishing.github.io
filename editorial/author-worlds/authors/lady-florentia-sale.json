@@ -20,6 +20,7 @@
     {
       "id": "DIARY",
       "title": "National Army Museum · Lady Sale, 9 January 1842",
+      "title_en": "National Army Museum · Lady Sale, January 9, 1842",
       "url": "https://collection.nam.ac.uk/detail.php?acc=1998-06-71-1",
       "checked": "2026-11-18",
       "note": "Source address verified during full English-site audit on 18 November 2026; previous URL returned HTTP 404."
@@ -216,21 +217,21 @@
   "locales": {
     "en": {
       "tagline": "The Kabul retreat, recorded from within.",
-      "intro": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumours and captivity give the campaign the scale of lived days.",
-      "orientation": "Florentia Sale was born, as Florentia Wynch, at Madras in 1790 and married the army officer Robert Henry Sale in 1809. She was the wife of the later Major-General Sir Robert Sale, not a commanding officer; her authority rests on presence, close observation and the determination to keep a record.",
+      "intro": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumors, and captivity give the campaign the scale of lived days.",
+      "orientation": "Florentia Sale was born, as Florentia Wynch, at Madras in 1790 and married the army officer Robert Henry Sale in 1809. She was the wife of Robert Sale, later Major-General Sir Robert Sale, and held no command herself; her authority rests on presence, close observation, and the determination to keep a record.",
       "origin": [
         "Born at Madras, she married into the army in 1809 and followed it. The marriage brought her into the mobile households of British service in India; in Afghanistan that world of officers and families was drawn into the First Anglo-Afghan War."
       ],
       "career": [
-        "She began her diary at Kabul in September 1841. In the retreat of January 1842 she tried to ease the suffering of women, children and the wounded; she was wounded herself and was with her dying son-in-law, Lieutenant Sturt, on 9 January. The captives were taken from Khurd Kabul on 11 January and reached Badiabad on 17 January. A British force under Sir George Pollock released her in September 1842.",
-        "Her husband, Sir Robert Sale, had defended Jellalabad. He was wounded at Mudki on 18 December 1845 and died three days later. She lived afterwards on a pension of £500 a year granted by the queen, and died in 1853, at Cape Town according to a secondary source."
+        "She began her diary at Kabul in September 1841. In the retreat of January 1842 she tried to ease the suffering of women, children, and the wounded; she was wounded herself and was with her dying son-in-law, Lieutenant Sturt, on January 9. The captives were taken from Khurd Kabul on January 11 and reached Badiabad on January 17. In September 1842 the captives bought their own escape and met the horsemen sent ahead by Sir George Pollock’s advancing army.",
+        "Her husband, Sir Robert Sale, had defended Jellalabad. He was wounded at Mudki on December 18, 1845, and died three days later. She lived afterward on a pension of £500 a year granted by the queen, and died at Cape Town on July 6, 1853."
       ],
       "literature": [
-        "Her diary, begun at Kabul and kept through captivity, was published in 1843 and was received with critical acclaim. Its power lies in the changing horizon of knowledge: what could be seen, what was reported and what could only be feared. It should be read as testimony from a particular position within the expedition."
+        "Her diary, begun at Kabul and kept through captivity, was published in 1843 and was received with critical acclaim. Its power lies in the changing horizon of knowledge: what could be seen, what was reported, and what could only be feared. It should be read as testimony from a particular position within the expedition."
       ],
       "legacy": "Sale preserved a civilian witness to a military catastrophe. Her attention to daily necessity gives the grand narrative of imperial policy a human chronology.",
       "bridge": "The diary restores the uncertain succession of days behind the familiar outline of the Kabul retreat.",
-      "description": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumours and captivity give the campaign the scale of lived days.",
+      "description": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumors, and captivity give the campaign the scale of lived days.",
       "claimRefs": [
         "F01",
         "F02",
@@ -246,7 +247,7 @@
         "F12"
       ],
       "overview": [
-        "In January 1842 she took part in the retreat from Kabul, tried to relieve the wounded and was wounded herself. Held captive from the Khurd Kabul pass, she was released in September 1842, and her journal appeared in 1843. Her husband, who had held Jellalabad, died of a wound received at Mudki in December 1845; she afterwards received a pension from the queen and died in 1853."
+        "In January 1842 she took part in the retreat from Kabul, tried to relieve the wounded, and was wounded herself. Held captive from the Khurd Kabul pass, she was released in September 1842, and her journal appeared in 1843. Her husband, who had held Jellalabad, died of a wound received at Mudki in December 1845; she afterward received a pension from the queen and died in 1853."
       ],
       "careerHeading": "From Madras to the Kabul captivity"
     },
@@ -334,7 +335,7 @@
   "timeline": [
     [
       "1790",
-      "Born at Madras as Florentia Wynch (date and place from a secondary source)",
+      "Born at Madras as Florentia Wynch",
       "In Madras als Florentia Wynch geboren (Datum und Ort aus einer Nebenquelle)"
     ],
     [
@@ -349,7 +350,7 @@
     ],
     [
       "January 1842",
-      "Retreat from Kabul; wounded; Lieutenant Sturt dies on 9 January",
+      "Retreat from Kabul; wounded; Lieutenant Sturt dies on January 9",
       "Rückzug aus Kabul; verwundet; Leutnant Sturt stirbt am 9. Januar"
     ],
     [
@@ -359,7 +360,7 @@
     ],
     [
       "September 1842",
-      "Released by Pollock's force",
+      "Freed as Pollock's army reaches Kabul",
       "Befreiung durch Pollocks Truppe"
     ],
     [
@@ -374,12 +375,12 @@
     ],
     [
       "after 1845",
-      "Pension of £500 a year granted by the queen (year not stated)",
+      "Pension of £500 a year granted by the queen",
       "Pension von 500 Pfund im Jahr von der Königin (Jahr nicht genannt)"
     ],
     [
       "1853",
-      "Dies (at Cape Town according to a secondary source)",
+      "Dies at Cape Town on July 6",
       "Gestorben (nach einer Nebenquelle in Kapstadt)"
     ]
   ],
@@ -395,7 +396,7 @@
         "de": "Pension der Königin, 500 Pfund im Jahr"
       },
       "note": {
-        "en": "The Dictionary of National Biography records it as recognition of her conduct and her husband's services. It names neither the monarch nor the year, and it is not an order or decoration. Her nickname, the Grenadier in Petticoats, came from her husband's fellow officers (National Army Museum); The Times called her the soldier's wife par excellence.",
+        "en": "The Dictionary of National Biography records it as recognition of her conduct and her husband's services. Her nickname, the Grenadier in Petticoats, came from her husband's fellow officers (National Army Museum); The Times called her the soldier's wife par excellence.",
         "de": "Das Dictionary of National Biography verzeichnet sie als Anerkennung ihres Verhaltens und der Verdienste ihres Mannes. Es nennt weder die Herrscherin noch das Jahr, und es ist kein Orden. Ihren Beinamen „Grenadier in Petticoats“ gaben ihr die Offiziere ihres Mannes (National Army Museum); die Times nannte sie „soldier's wife par excellence“."
       }
     }

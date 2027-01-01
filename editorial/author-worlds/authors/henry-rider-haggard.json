@@ -111,8 +111,8 @@
   },
   "locales": {
     "en": {
-      "tagline": "Beyond the map: adventure, memory and vanished kingdoms.",
-      "intro": "Haggard’s romances send their travellers towards places where history has become legend. The expedition promises treasure, but its deeper encounters are with power, survival and the disturbing persistence of the past.",
+      "tagline": "Beyond the map: adventure, memory, and vanished kingdoms.",
+      "intro": "Haggard’s romances send their travelers toward places where history has become legend. The expedition promises treasure, but its deeper encounters are with power, survival, and the disturbing persistence of the past.",
       "orientation": "His African experience and the imaginative Africa of his novels must be distinguished. The first gave him places and political memories; the second reshaped them into romance.",
       "origin": [
         "Born in Norfolk, he worked in southern Africa as a young man. Returning to England, he made both fiction and the condition of rural life substantial parts of his work."
@@ -124,8 +124,8 @@
         "The lost kingdom and the dangerous journey provide his novels with structure. Their imagined antiquities and imperial viewpoints belong to the fiction’s historical moment, even where the storytelling reaches far beyond it."
       ],
       "legacy": "Haggard’s power lies in giving an invented world the weight of an old memory. Reading him again restores the full scale of the romance behind its familiar plots.",
-      "bridge": "The editions follow distinct paths through his work, from the expedition narrative to the imagined worlds beyond the traveller’s knowledge.",
-      "description": "Haggard’s romances send their travellers towards places where history has become legend. The expedition promises treasure, but its deeper encounters are with power, survival and the disturbing persistence of the past.",
+      "bridge": "The editions follow distinct paths through his work, from the expedition narrative to the imagined worlds beyond the traveler’s knowledge.",
+      "description": "Haggard’s romances send their travelers toward places where history has become legend. The expedition promises treasure, but its deeper encounters are with power, survival, and the disturbing persistence of the past.",
       "claimRefs": [
         "F01",
         "F02",
@@ -162,7 +162,7 @@
     "file": "/assets/images/portrait-henry-rider-haggard-coloured-20261122.webp",
     "caption": {
       "de": "Historisches Porträt von Henry Rider Haggard; digital koloriert",
-      "en": "Historical portrait of Henry Rider Haggard; digitally colourised"
+      "en": "Historical portrait of Henry Rider Haggard; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",
@@ -236,7 +236,7 @@
       "source": "https://exhibits.lib.lehigh.edu/exhibits/show/imaginary-places/item/4297",
       "caption": {
         "de": "Die Karte zu King Solomon’s Mines: das ausklappbare Faksimile in der Ausgabe von Henry Rider Haggards Roman bei Cassell & Company, London 1885. Im Roman hat der Portugiese Dom José da Silvestra sie 1590 mit seinem eigenen Blut auf ein Stück Leinen gezeichnet; heute, so versichert die gedruckte Bildzeile, gehört sie Allan Quatermain, Esquire. Londoner Werbeplakate versprachen den Lesern „the most amazing story ever written“, die erstaunlichste Geschichte, die je geschrieben wurde.",
-        "en": "The map to King Solomon’s Mines: the folding facsimile in Cassell & Company’s edition of Henry Rider Haggard’s novel, London, 1885. In the story, the Portuguese Dom José da Silvestra drew it in 1590, in his own blood, upon a fragment of linen; it is now, the printed caption assures us, in the possession of Allan Quatermain, Esquire. London advertising posters promised readers “the most amazing story ever written”."
+        "en": "The map to King Solomon’s Mines: the folding facsimile in Cassell & Company’s edition of Henry Rider Haggard’s novel, London, 1885. In the story, the Portuguese Dom José da Silvestra drew it in 1590, in his own blood, upon a fragment of linen; it is now, the printed caption assures us, in the possession of Allan Quatermain, Esquire. London advertising posters promised readers “the most amazing story ever written.”"
       }
     }
   ]

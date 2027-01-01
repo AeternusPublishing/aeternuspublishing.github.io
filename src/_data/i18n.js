@@ -13,7 +13,7 @@ module.exports = {
  "nav.mission": { "de": "Leitbild", "en": "Mission" },
   "nav.translation": { "de": "Übersetzung", "en": "Translation" }, // Fixed trailing space after Translation
   "nav.seton": { "de": "Die Seton-Edition", "en": "The Seton Edition" },
-  "nav.catalog": { "de": "Katalog", "en": "Catalogue" },
+  "nav.catalog": { "de": "Katalog", "en": "Catalog" },
   "nav.series": { "de": "Reihen", "en": "Series" },                 // Fixed trailing space after Reihen
   "nav.readingroom": { "de": "Leseraum", "en": "Reading Room" },
   "nav.anspruch": { "de": "Anspruch", "en": "Standards" },
@@ -844,7 +844,7 @@ module.exports = {
       label: { de: "Wirtschaft, Industrie und Titanen", en: "Economy, Industry, and Titans" },
       desc: {
         de: "Aufstieg und Wirken der großen Industriellen und Unternehmer — Kapitalbildung, Wettbewerb und die Formung der modernen Wirtschaft.",
-        en: "The rise and work of the great industrialists and entrepreneurs — capital formation, competition, and the shaping of the modern economy."
+        en: "The rise and work of the great industrialists and entrepreneurs—capital formation, competition, and the shaping of the modern economy."
       },
       mood: {
         file: "mood-blau",
@@ -941,7 +941,7 @@ module.exports = {
       label: { de: "Jugend, Abenteuer und Charakterbildung", en: "Youth, Adventure, and Character Formation" },
       desc: {
         de: "Erzählungen über Mut, Verantwortung, Naturerfahrung und Selbstständigkeit.",
-        en: "Classic adventure literature, education through nature, courage, responsibility, and the early encounter with the seriousness of life."
+        en: "Classic adventure literature, education through nature, courage, responsibility, and youth’s first encounter with the graver side of life."
       },
       mood: {
   "file": "mood-bernstein-selected-20260924",
@@ -1486,7 +1486,7 @@ module.exports = {
       },
       desc: {
         de: "Klassische Belletristik, großangelegte Romane, Gesellschaftsdramen und Liebesgeschichten — Literatur über Gefühl, Stand, Schicksal und die Ordnungen, in denen Menschen einander suchen und verfehlen.",
-        en: "Classic fiction, sweeping novels, social dramas, and love stories — literature of feeling, rank, fate, and the orders within which people find and lose one another."
+        en: "Classic fiction, sweeping novels, social dramas, and love stories—literature of feeling, rank, fate, and the orders within which people find and lose one another."
       },
       mood: {
   "file": "mood-purpur-selected-20260924",

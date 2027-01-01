@@ -53,12 +53,17 @@ const volumes = [
   ['II', '978-3-67605-176-7'],
   ['III', '978-3-67605-177-4']
 ];
+const spans = {
+  I: 'follows its subject from his birth in 1850 to South Africa in 1900',
+  II: 'follows its subject through South Africa, India, and Egypt, from 1900 to 1914',
+  III: 'follows its subject to the War Office and through the Great War to his death in June 1916'
+};
 const books = volumes.map(([volume, isbn]) => {
   const released = releasedVolumes[volume];
   if (released.isbn !== isbn) throw new Error(`GA_001 Volume ${volume}: released ISBN mismatch`);
   const slug = volume.toLowerCase();
   const id = `en-george-arthur-life-of-lord-kitchener-volume-${slug}`;
-  const description = `Life of Lord Kitchener, Volume ${volume}. Complete text of the first London edition of 1920, unabridged. AETERNUS Green Series hardcover.`;
+  const description = `Volume ${volume} of Sir George Arthur’s Life of Lord Kitchener ${spans[volume]}, in the complete text of the first London edition of 1920.`;
   return {
     id, work_id: 'GA_001', workGroupId: 'GA_001', language: 'en',
     title: `Life of Lord Kitchener · Volume ${volume}`, subtitle: '',

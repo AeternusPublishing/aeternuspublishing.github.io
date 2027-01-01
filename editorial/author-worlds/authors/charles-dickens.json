@@ -3,6 +3,7 @@
   "slug": "charles-dickens",
   "name": "Charles John Huffam Dickens",
   "dates": "7.2.1812 – 9.6.1870",
+  "localDates": { "en": "1812–1870" },
   "depth": "expanded",
   "scope": {
     "de": true,
@@ -140,7 +141,7 @@
   "locales": {
     "en": {
       "tagline": "The crowded city and the solitary room.",
-      "intro": "A debtor’s prison, a newspaper office, a winter room lit by the fire: Dickens gives a place its own voices and movements. His fiction brings comedy, apprehension and human need into close company. In The Haunted Man, the most private wish sets a whole small world in motion.",
+      "intro": "A debtor’s prison, a newspaper office, a winter room lit by the fire: Dickens gives a place its own voices and movements. His fiction brings comedy, apprehension, and human need into close company. In The Haunted Man, the most private wish sets a whole small world in motion.",
       "orientation": "Dickens’s London contains people who scarcely seem to inhabit the same city: the secure and the precarious, the learned man alone with his books and the family making room for another child. His stories find the points at which those lives touch.",
       "origin": [
         "Charles John Huffam Dickens was born in Portsmouth in 1812. In 1824 his father was imprisoned for debt and Charles worked in a blacking factory. These are documented circumstances of his childhood; they do not explain every character he later created."
@@ -151,11 +152,11 @@
       ],
       "literature": [
         "The Christmas books bring a supernatural disturbance into everyday rooms and streets. A Christmas Carol appeared in 1843. The Haunted Man, published in 1848, closes that sequence with the chemist Redlaw and a gift whose consequences spread beyond its recipient.",
-        "The three chapters move between Redlaw’s isolation, the crowded Tetterby household and Milly Swidger’s visits to the sick and lonely. Their contrasting voices give the story its scale. The question of memory becomes a question about the attention one person can give another."
+        "The three chapters move between Redlaw’s isolation, the crowded Tetterby household, and Milly Swidger’s visits to the sick and lonely. Their contrasting voices give the story its scale. The question of memory becomes a question about the attention one person can give another."
       ],
       "legacy": "The force of these scenes lies in their particularity: a repeated phrase, a baby too heavy for the child carrying it, a seat beside the fire. Dickens makes an argument through the people who must live with its consequences.",
       "bridge": "The Haunted Man and the Ghost’s Bargain, the last of the Christmas books, is in preparation at AETERNUS. Publication details will follow.",
-      "description": "Charles Dickens: his life, journalism and Christmas books, with The Haunted Man and the Ghost’s Bargain in preparation at AETERNUS.",
+      "description": "Charles Dickens: his life, journalism, and Christmas books, with The Haunted Man and the Ghost’s Bargain in preparation at AETERNUS.",
       "claimRefs": [
         "F01",
         "F02",

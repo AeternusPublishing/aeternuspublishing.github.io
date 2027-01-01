@@ -18,6 +18,7 @@ module.exports = function(config) {
   config.addFilter('plain', catalog.clean);
   config.addFilter('inlineEmphasis', value => String(value).replace(/\*([^*]+)\*/g, '<em>$1</em>'));
   config.addFilter('jsonld', value => JSON.stringify(value).replace(/</g, '\\u003c'));
+  config.addFilter('formatName', require('./catalog/retail-state.cjs').formatName);
   config.addFilter('shopUrl', catalog.directShopUrl);
   config.addFilter('authorBooks', author => catalog.englishBooks.filter(b => b.author === author));
   config.addFilter('seriesBooks', series => catalog.englishBooks.filter(b => b.series === series));
@@ -51,7 +52,9 @@ module.exports = function(config) {
   config.addTransform('typographic-apostrophes', function(content) {
     if (typeof this.page.outputPath !== 'string' || !this.page.outputPath.endsWith('.html')) return content;
     return content.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>)/)
-      .map(part => part.startsWith('<') ? part : part.replace(/(?<=[A-Za-z])'(?=[A-Za-z])/g, '’'))
+      .map(part => /^<(?:script|style)/.test(part) ? part
+        : part.startsWith('<') ? part.replace(/(?<=\s(?:alt|title|aria-label|placeholder|content)=")[^"]*(?=")/g, value => value.replace(/(?<=[A-Za-z])(?:'|&#39;|&#x27;)(?=[A-Za-z])/g, '’'))
+        : part.replace(/(?<=[A-Za-z])(?:'|&#39;|&#x27;)(?=[A-Za-z])/g, '’'))
       .join('');
   });
   return { dir: { input: 'international', output: 'dist/international', includes: '_includes' }, templateFormats: ['njk'], htmlTemplateEngine: 'njk' };

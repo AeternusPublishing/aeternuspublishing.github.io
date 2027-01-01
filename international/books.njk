@@ -1,7 +1,7 @@
 ---
 layout: layout.njk
 title: Books
-description: Explore AETERNUS editions by author, series and format.
+description: Explore AETERNUS editions by author, series, and format.
 ---
 <link rel="stylesheet" href="/assets/css/shelf.css">
 <script src="/assets/js/shelf.js" defer></script>
@@ -12,9 +12,9 @@ description: Explore AETERNUS editions by author, series and format.
     <label>Search <input type="search" name="q"></label>
     <label>Series <select name="reihe"><option value="">All</option>{% for s in site.series %}<option value="{{ s.id }}">{{ s.name.en }}</option>{% endfor %}</select></label>
     <label>Author <select name="autor"><option value="">All</option>{% for author in site.books | shelfAuthors %}<option value="{{ author.url }}">{{ author.name | escape }}</option>{% endfor %}</select></label>
-    <label>Format <select name="format"><option value="">All</option><option value="paperback">Paperback</option><option value="hardcover">Hardcover</option><option value="ebook">E-Book</option></select></label>
+    <label>Format <select name="format"><option value="">All</option><option value="paperback">Paperback</option><option value="hardcover">Hardcover</option><option value="ebook">E-book</option></select></label>
     <label>Availability <select name="verfuegbar"><option value="">All</option><option value="1">Available only</option></select></label>
-    <label>Sort <select name="sort"><option value="">Catalogue</option><option value="title">Title, A–Z</option><option value="recent">Newest first</option></select></label>
+    <label>Sort <select name="sort"><option value="">Catalog</option><option value="title">Title, A–Z</option><option value="recent">Newest first</option></select></label>
     <button type="reset">Reset</button>
   </form>
   <p data-shelf-status role="status">{{ site.books.length }} editions</p>

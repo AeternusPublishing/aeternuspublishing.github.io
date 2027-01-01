@@ -138,7 +138,7 @@ function applyOne(book) {
       if (price) format.price_display = price;
       format.buy = buyRoutes(format, kdp, ingram);
       if (format.buy || format.links.length) delete format.availability_note;
-      else format.availability_note = 'Published edition · retailer link under verification.';
+      else format.availability_note = 'Published · retailer link to follow';
       const key = { Paperback: 'paperback', Hardcover: 'hardcover', Kindle: 'ebook', 'Kindle eBook': 'ebook', 'E-Book': 'ebook' }[format.label];
       if (key) book.formats[key] = { ...book.formats[key], ...format };
     }
@@ -147,7 +147,7 @@ function applyOne(book) {
     if (future) {
       // Distribution enabled before the publisher's release date is not "available now".
       const date = new Date(book.publication_date + 'T00:00:00Z');
-      book.availabilityNote = `Publication scheduled for ${new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date)}.`;
+      book.availabilityNote = `Publication scheduled for ${new Intl.DateTimeFormat('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(date)}.`;
       for (const format of book.retailer_formats) if (format.status === 'LIVE') { format.availability_note = book.availabilityNote; delete format.buy; }
       return;
     }
@@ -155,7 +155,7 @@ function applyOne(book) {
     book.distribution_status = { ...book.distribution_status, ...(amazonLive ? { amazon: 'LIVE' } : {}), ...(ingramLive ? { ingram: 'LIVE' } : {}) };
     const visible = available.filter(label => {
       const f = book.retailer_formats.find(format => format.label === label);
-      return !f.availability_note?.includes('under verification');
+      return !f.availability_note?.includes('link to follow');
     });
     const labels = formatList(visible.length ? visible : available);
     book.cardStatus = `Available now · ${labels}`;
@@ -167,6 +167,7 @@ function applyOne(book) {
       .replace(/Submitted to IngramSpark; eProof pending\./g, 'Available through booksellers.')
       .replace(/Submitted to IngramSpark\. The eProof and retail release are pending\./g, 'Available through booksellers.')
       .replace(/Paperback and hardcover submitted to IngramSpark; eProof pending\./g, 'Paperback and hardcover available through booksellers.')
+      .replace(/^(AETERNUS · English · Illustrated · \d+ print pages) · Paperback and hardcover available through booksellers\.$/, '$1')
       .replace(/Paperback and hardcover forthcoming/g, 'Paperback and hardcover available through booksellers') : text;
     book.description = { short: clearAnnouncement(book.description.short), long: clearAnnouncement(book.description.long) };
     if (book.publisherDescriptionHTML) book.publisherDescriptionHTML = clearAnnouncement(book.publisherDescriptionHTML);
@@ -177,4 +178,4 @@ function applyOne(book) {
     book.links.amazon = primary || null;
   }
 }
-module.exports = { apply, snapshotFile };
+module.exports = { apply, snapshotFile, formatName };

@@ -36,7 +36,7 @@
       "id": "RECORD",
       "title": "A Brief Record of the Advance of the Egyptian Expeditionary Force, Cairo, 1919",
       "url": "https://archive.org/details/briefrecordofadv00cair",
-      "note": "Original record, compiled from official sources, with Allenby’s despatches.",
+      "note": "Original record, compiled from official sources, with Allenby’s dispatches.",
       "checked": "2026-12-05"
     }
   ],
@@ -86,7 +86,7 @@
       "id": "F05",
       "kind": "historical-fact",
       "status": "BELEGT",
-      "statement": "The 1919 Brief Record is an official compilation from General Headquarters with Allenby’s despatches and a military editor, H. Pirie-Gordon.",
+      "statement": "The 1919 Brief Record is an official compilation from General Headquarters with Allenby’s dispatches and a military editor, H. Pirie-Gordon.",
       "sources": [
         "RECORD"
       ]
@@ -138,8 +138,8 @@
     },
     "en": {
       "tagline": "From a cavalry command in France to the Egyptian Expeditionary Force.",
-      "intro": "Edmund Henry Hynman Allenby commanded the Egyptian Expeditionary Force in 1917 and 1918. His despatches form part of the official record published in Cairo in 1919.",
-      "orientation": "The record places Allenby’s despatches beside maps, formations and the work of the services that sustained the advance.",
+      "intro": "Edmund Henry Hynman Allenby commanded the Egyptian Expeditionary Force in 1917 and 1918. His dispatches form part of the official record published in Cairo in 1919.",
+      "orientation": "The record places Allenby’s dispatches beside maps, formations, and the work of the services that sustained the advance.",
       "origin": [
         "Allenby was born in 1861 and began his commissioned career in the Inniskilling Dragoons. He served in South Africa and commanded cavalry on the Western Front."
       ],
@@ -148,11 +148,11 @@
         "Made field marshal in 1919, he served as High Commissioner in Egypt until 1925."
       ],
       "literature": [
-        "The Brief Record was an official compilation of the Egyptian Expeditionary Force. It contains Allenby’s despatches, with Lieutenant-Colonel H. Pirie-Gordon credited as military editor."
+        "The Brief Record was an official compilation of the Egyptian Expeditionary Force. It contains Allenby’s dispatches, with Lieutenant-Colonel H. Pirie-Gordon credited as military editor."
       ],
       "legacy": "The record preserves both the commander’s account and the documentation of the services on which his operations depended.",
       "bridge": "A Brief Record of the Advance of the Egyptian Expeditionary Force appeared at Cairo in 1919.",
-      "description": "Edmund Henry Hynman Allenby commanded the Egyptian Expeditionary Force in 1917 and 1918. His despatches form part of the official record published in Cairo in 1919.",
+      "description": "Edmund Henry Hynman Allenby commanded the Egyptian Expeditionary Force in 1917 and 1918. His dispatches form part of the official record published in Cairo in 1919.",
       "claimRefs": [
         "F01",
         "F02",
@@ -213,7 +213,7 @@
         "RECORD"
       ],
       "de": "Militärischer Redakteur des amtlichen Berichts, der Allenbys Depeschen enthält.",
-      "en": "Military editor of the official record that includes Allenby’s despatches."
+      "en": "Military editor of the official record that includes Allenby’s dispatches."
     }
   ]
 }

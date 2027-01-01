@@ -132,20 +132,20 @@
   "locales": {
     "en": {
       "tagline": "A track in the snow. An animal’s life. A school of the outdoors.",
-      "intro": "Seton gave wild animals the sustained attention once reserved for human protagonists. The artist’s eye, the field naturalist’s notebook and the storyteller’s dramatic instinct meet in books that helped generations of readers imagine the North American wilderness.",
+      "intro": "Seton gave wild animals the sustained attention once reserved for human protagonists. The artist’s eye, the field naturalist’s notebook, and the storyteller’s dramatic instinct meet in books that helped generations of readers imagine the North American wilderness.",
       "orientation": "His work runs along three connected paths: the study and drawing of animals, the literary animal story, and Woodcraft as an education through outdoor practice. None alone explains the scale of his influence.",
       "origin": [
         "Born in England and raised in Canada, Seton learned to observe the countryside around Toronto and the landscapes of Manitoba. Artistic training enlarged his means of recording what he saw. His illustrations belong to the argument of his books as much as to their appearance."
       ],
       "career": [
-        "A wolf hunt in New Mexico supplied the experience behind Lobo, later included in Wild Animals I Have Known in 1898. Hunting and attention to individual animals stand uneasily together in this story. In 1907 he travelled into northern Canada with the naturalist Edward Preble; The Arctic Prairies grew from the journey. The range of his work extends from practical tracking to substantial studies of mammal life."
+        "A wolf hunt in New Mexico supplied the experience behind Lobo, later included in Wild Animals I Have Known in 1898. Hunting and attention to individual animals stand uneasily together in this story. In 1907 he traveled into northern Canada with the naturalist Edward Preble; The Arctic Prairies grew from the journey. The range of his work extends from practical tracking to substantial studies of mammal life."
       ],
       "literature": [
-        "Two Little Savages turns outdoor instruction into the adventures of boys learning to see and act for themselves. The Birch Bark Roll gave Woodcraft its organised form. Seton drew on his understanding of American Indian traditions, selecting and reshaping them for his own educational project. That distinction matters: Woodcraft expresses Seton’s design, rather than a single undifferentiated indigenous tradition."
+        "Two Little Savages turns outdoor instruction into the adventures of boys learning to see and act for themselves. The Birch Bark Roll gave Woodcraft its organized form. Seton drew on his understanding of American Indian traditions, selecting and reshaping them for his own educational project. That distinction matters: Woodcraft expresses Seton’s design, rather than a single undifferentiated indigenous tradition."
       ],
-      "legacy": "His meeting with Baden-Powell in 1906 forms a documented link in the origins of Scouting. Seton became Chief Scout of the Boy Scouts of America in 1910; after the position ended in 1915 he continued Woodcraft on his own terms. His lasting gift to readers is a habit of attention: the woodland becomes legible through tracks, patient observation and the recognition of lives other than one’s own.",
-      "bridge": "Animal stories, journey books and outdoor handbooks reveal different sides of the same enterprise. The editions invite readers to follow an individual animal, a trail through the landscape or the making of a young observer.",
-      "description": "Seton gave wild animals the sustained attention once reserved for human protagonists. The artist’s eye, the field naturalist’s notebook and the storyteller’s dramatic instinct meet in books that helped generations of readers imagine the North American wilderness.",
+      "legacy": "His meeting with Baden-Powell in 1906 forms a documented link in the origins of Scouting. Seton became Chief Scout of the Boy Scouts of America in 1910; after the position ended in 1915 he continued Woodcraft on his own terms. His lasting gift to readers is a habit of attention: the woodland becomes legible through tracks, patient observation, and the recognition of lives other than one’s own.",
+      "bridge": "Animal stories, journey books, and outdoor handbooks reveal different sides of the same enterprise. The editions invite readers to follow an individual animal, a trail through the landscape, or the making of a young observer.",
+      "description": "Seton gave wild animals the sustained attention once reserved for human protagonists. The artist’s eye, the field naturalist’s notebook, and the storyteller’s dramatic instinct meet in books that helped generations of readers imagine the North American wilderness.",
       "claimRefs": [
         "F01",
         "F02",
@@ -186,7 +186,7 @@
     "file": "/assets/images/portrait-ernest-thompson-seton-coloured-20261122.webp",
     "caption": {
       "de": "Historisches Porträt von Ernest Thompson Seton; digital koloriert",
-      "en": "Historical portrait of Ernest Thompson Seton; digitally colourised"
+      "en": "Historical portrait of Ernest Thompson Seton; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",
@@ -286,7 +286,7 @@
     {
       "slug": "daniel-carter-beard",
       "kind": "institutional-context",
-      "en": "A fellow pioneer of American Scouting with a different outdoor programme.",
+      "en": "A fellow pioneer of American Scouting with a different outdoor program.",
       "de": "Ein weiterer Wegbereiter der amerikanischen Pfadfinder mit eigenem Freiluftprogramm.",
       "sources": [
         "SCOUTING"
@@ -297,7 +297,7 @@
     {
       "en": [
         "Northern Canada, 1907",
-        "The journey with Edward Preble joined travel, animal observation and the mapping of a northern landscape; it became The Arctic Prairies."
+        "The journey with Edward Preble joined travel, animal observation, and the mapping of a northern landscape; it became The Arctic Prairies."
       ],
       "de": [
         "Nordkanada, 1907",
@@ -323,7 +323,7 @@
         "AWARDS"
       ],
       "note": {
-        "en": "National Academy of Sciences; award year.",
+        "en": "National Academy of Sciences.",
         "de": "National Academy of Sciences; Auszeichnungsjahr."
       }
     },

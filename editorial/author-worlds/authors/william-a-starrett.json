@@ -41,7 +41,7 @@
   },
   {
    "id": "WIKI",
-   "title": "William A. Starrett (encyclopaedia entry, citing The New York Times obituary of 27 March 1932)",
+   "title": "William A. Starrett (encyclopedia entry, citing The New York Times obituary of March 27, 1932)",
    "url": "https://en.wikipedia.org/wiki/William_A._Starrett",
    "note": "Day and place of birth and death.",
    "checked": "2026-12-21"
@@ -125,9 +125,9 @@
  "locales": {
   "en": {
    "description": "William Aiken Starrett (1877–1932), builder of skyscrapers and author of Skyscrapers and the Men Who Build Them (1928): AETERNUS edition in the Blue Series.",
-   "tagline": "Builder, Engineer and Officer of Construction",
+   "tagline": "Builder, Engineer, and Officer of Construction",
    "intro": "William Aiken Starrett was born at Lawrence, Kansas, in 1877 and grew up in Chicago as the first skyscrapers rose. He spent his working life raising them, from Union Station in Washington to the towers of New York.",
-   "orientation": "Starrett wrote as a builder, not as an architect or a critic. His book follows the work from the excavation and the steel frame to the men who carried it out, and explains how a tall building was organised, financed and put up.",
+   "orientation": "Starrett wrote as a builder, not as an architect or a critic. His book follows the work from the excavation and the steel frame to the men who carried it out, and explains how a tall building was organized, financed, and put up.",
    "origin": [
     "He entered the George A. Fuller Company in Chicago as an office boy and learned the trade on its building sites."
    ],

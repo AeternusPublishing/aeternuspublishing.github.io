@@ -13,6 +13,7 @@
     {
       "id": "Q01",
       "title": "Raymond Ducrest de Villeneuve, Lebensbild Jules Vernes, herausgegeben von William Butcher (mit Geburtsakte)",
+      "title_en": "Raymond Ducrest de Villeneuve, life of Jules Verne, edited by William Butcher (with the birth certificate)",
       "url": "https://www.ibiblio.org/julesverne/books/DucrestChap2.pdf",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
@@ -20,6 +21,7 @@
     {
       "id": "Q02",
       "title": "William Butcher, Chronologie zu „Cinq semaines en ballon“",
+      "title_en": "William Butcher, chronology of Cinq semaines en ballon",
       "url": "https://www.ibiblio.org/julesverne/books/5sextraits.pdf",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
@@ -27,6 +29,7 @@
     {
       "id": "Q03",
       "title": "Stammbaum der Familie Verne",
+      "title_en": "Family tree of the Vernes",
       "url": "https://www.julesverne.ca/jvfamilytree.html",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
@@ -34,6 +37,7 @@
     {
       "id": "Q04",
       "title": "Stadt Amiens · Der Tod Jules Vernes",
+      "title_en": "City of Amiens · The death of Jules Verne",
       "url": "https://www.amiens.fr/Vivre-a-Amiens/Culture-Patrimoine/Les-Archives-municipales-et-communautaires/Tresors-d-Archives/Tresors-d-archives/Le-deces-de-Jules-Verne",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
@@ -48,6 +52,7 @@
     {
       "id": "Q06",
       "title": "Académie française · Bericht über die Preise der Jahre 1871 und 1872",
+      "title_en": "Académie française · Report on the prizes for 1871 and 1872",
       "url": "https://www.academie-francaise.fr/rapport-sur-les-concours-des-annees-1871-et-1872",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
@@ -55,6 +60,7 @@
     {
       "id": "Q07",
       "title": "Stadt Amiens · Cimetière de la Madeleine",
+      "title_en": "City of Amiens · Cimetière de la Madeleine",
       "url": "https://www.amiens.fr/Grands-projets/Aronnax/Etapes/etape-16/Cimetiere-de-la-Madeleine-anglais",
       "checked": "2026-12-25",
       "note": "Faktenbasis JV_001"
@@ -532,23 +538,23 @@
       ]
     },
     "en": {
-      "tagline": "From a desk at the Paris Bourse he set out to take the earth, the sea and the sky.",
-      "intro": "In January 1863 a man of thirty-four who earned his living at the Bourse sent a balloon across Africa, and the age went after it. With *Five Weeks in a Balloon* began the *Voyages extraordinaires*, the great chain of more than fifty books in which Jules Gabriel Verne carried his readers to the centre of the earth, round the moon, twenty thousand leagues under the sea and round the world in eighty days. Nor did the journeys stay on the page. In Paris the race round the globe took the stage with a living elephant; in 1889 a young reporter from New York set out to beat Phileas Fogg, and stopped at Amiens to meet the man who had invented him.",
-      "orientation": "Verne’s road leads from the Île Feydeau at Nantes by way of the theatres and the Bourse of Paris to Amiens. He travelled, he sailed his own boats, and he wrote about the earth, the sea and the air. Until 1905 his novels went on arriving in one great series, and its first book travels by balloon.",
+      "tagline": "From a desk at the Paris Bourse he set out to take the earth, the sea, and the sky.",
+      "intro": "In January 1863 a man of thirty-four who earned his living at the Bourse sent a balloon across Africa, and the age went after it. With *Five Weeks in a Balloon* began the *Voyages extraordinaires*, the great chain of more than fifty books in which Jules Gabriel Verne carried his readers to the center of the earth, round the moon, twenty thousand leagues under the sea, and round the world in eighty days. Nor did the journeys stay on the page. In Paris the race round the globe took the stage with a living elephant; in 1889 a young reporter from New York set out to beat Phileas Fogg, and stopped at Amiens to meet the man who had invented him.",
+      "orientation": "Verne’s road leads from the Île Feydeau at Nantes by way of the theaters and the Bourse of Paris to Amiens. He traveled, he sailed his own boats, and he wrote about the earth, the sea, and the air. Until 1905 his novels went on arriving in one great series, and its first book travels by balloon.",
       "origin": [
-        "Jules Gabriel Verne was born on 8 February 1828 at Nantes, on the Île Feydeau, the son of the lawyer Pierre Verne and his wife, Sophie Henriette Allotte. A brother, Paul, followed the next year, and to him Verne remained attached all his life. In 1848 Verne moved to Paris, and there in 1849 he completed his legal studies."
+        "Jules Gabriel Verne was born on February 8, 1828, at Nantes, on the Île Feydeau, the son of the lawyer Pierre Verne and his wife, Sophie Henriette Allotte. A brother, Paul, followed the next year, and to him Verne remained attached all his life. In 1848 Verne moved to Paris, and there in 1849 he completed his legal studies."
       ],
       "career": [
-        "His first working years belonged to the theatre. In June 1850 the Théâtre historique performed his comedy Les Pailles rompues, and from 1852 to 1855 he was secretary of the Théâtre lyrique. The magazine Musée des familles printed two pieces of his in 1851, one concerned with ships and the other with a balloon journey. On 10 January 1857 he married in Paris Honorine du Fraysne de Viane, the widow of Auguste Morel and mother of two daughters. About the same time he went to the Bourse. His son Michel was born in 1861, while the father was travelling in Scandinavia.",
-        "Verne wrote about travel and travelled himself. In 1867 he went with his brother Paul by way of Liverpool to New York, to Albany and to Niagara Falls. In 1868 he had a small yacht built, the Saint-Michel; two later boats bore the same name, and the last of them he sold in 1885. Between 1869 and 1871 he removed his home to Amiens. He was made a Knight of the National Order of the Legion of Honour in 1870 and an Officer of the Order in 1892. In 1872 the Académie française awarded him its Prix Montyon for several of his novels.",
-        "The spring of 1886 dealt him two blows within eight days. On 9 March his nephew Gaston Verne fired a pistol at him, and Verne was left lame. On 17 March Pierre-Jules Hetzel died, and his son Louis-Jules Hetzel took over the business of publishing. The following year Verne lost his mother. In 1888 he entered the town council of Amiens, on which he sat for some fifteen years. Jules Verne died at Amiens on 24 March 1905, at the age of seventy-seven, and four days later was buried in the Cimetière de la Madeleine."
+        "His first working years belonged to the theater. In June 1850 the Théâtre historique performed his comedy Les Pailles rompues, and from 1852 to 1855 he was secretary of the Théâtre lyrique. The magazine Musée des familles printed two pieces of his in 1851, one concerned with ships and the other with a balloon journey. On January 10, 1857, he married in Paris Honorine du Fraysne de Viane, the widow of Auguste Morel and mother of two daughters. About the same time he went to the Bourse. His son Michel was born in 1861, while the father was traveling in Scandinavia.",
+        "Verne wrote about travel and traveled himself. In 1867 he went with his brother Paul by way of Liverpool to New York, to Albany, and to Niagara Falls. In 1868 he had a small yacht built, the Saint-Michel; two later boats bore the same name, and the last of them he sold in 1885. Between 1869 and 1871 he moved his home to Amiens. He was made a Knight of the National Order of the Legion of Honour in 1870 and an Officer of the Order in 1892. In 1872 the Académie française awarded him its Prix Montyon for several of his novels.",
+        "The spring of 1886 dealt him two blows within eight days. On March 9 his nephew Gaston Verne fired a pistol at him, and Verne was left lame. On March 17 Pierre-Jules Hetzel died, and his son Louis-Jules Hetzel took over the publishing house. The following year Verne lost his mother. In 1888 he entered the town council of Amiens, on which he sat for some fifteen years. Jules Verne died at Amiens on March 24, 1905, at the age of seventy-seven, and four days later was buried in the Cimetière de la Madeleine."
       ],
       "literature": [
-        "*Five Weeks in a Balloon* came out directly as a book, without first appearing in instalments. Doctor Samuel Fergusson, the Scottish sportsman Dick Kennedy and the servant Joe set out from Zanzibar to cross Africa from east to west. The balloon cannot be steered; Fergusson rises and sinks in search of the wind he needs.",
-        "Then the horizon opened on every side: *Journey to the Centre of the Earth* in 1864, *From the Earth to the Moon* in 1865, *Twenty Thousand Leagues under the Sea* from 1869, *Around the World in Eighty Days* in 1873, *The Mysterious Island* in 1874 and *Michael Strogoff* in 1876. Since 1866 the whole has borne one title: *Voyages extraordinaires*, Extraordinary Journeys."
+        "*Five Weeks in a Balloon* came out directly as a book, without first appearing in installments. Doctor Samuel Fergusson, the Scottish sportsman Dick Kennedy, and the servant Joe set out from Zanzibar to cross Africa from east to west. The balloon cannot be steered; Fergusson rises and sinks in search of the wind he needs.",
+        "Then the horizon opened on every side: *Journey to the Centre of the Earth* in 1864, *From the Earth to the Moon* in 1865, *Twenty Thousand Leagues Under the Sea* from 1869, *Around the World in Eighty Days* in 1873, *The Mysterious Island* in 1874, and *Michael Strogoff* in 1876. Since 1866 the whole has borne one title: *Voyages extraordinaires*, Extraordinary Journeys."
       ],
-      "legacy": "The journeys outlived their century. *Around the World in Eighty Days* reached the Théâtre de la Porte-Saint-Martin on 7 November 1874 in a version by Adolphe d’Ennery and Verne, and performances down to 1940 are reckoned at some 3,600. Nellie Bly girdled the earth in 72 days and reached home in January 1890. Jean Cocteau followed Fogg’s track and wrote of it in 1936. In 1956 Michael Todd’s film took the Academy Award for Best Picture, and in 1993 Bruno Peyron and his crew sailed round the world in 79 days and opened the Trophée Jules Verne. A wager in a London club had become a measure that men and women still race against.",
-      "bridge": "AETERNUS begins its English Verne where the series began. *Five Weeks in a Balloon* follows the Paris first edition of Pierre-Jules Hetzel, 1863, through all forty-four chapters, newly translated from the French, with Verne’s own notes at the foot of the page. *Journey to the Centre of the Earth*, *Around the World in Eighty Days* and *Twenty Thousand Leagues under the Sea* are in preparation.",
+      "legacy": "The journeys outlived their century. *Around the World in Eighty Days* reached the Théâtre de la Porte-Saint-Martin on November 7, 1874, in a version by Adolphe d’Ennery and Verne, and performances down to 1940 are reckoned at some 3,600. Nellie Bly girdled the earth in 72 days and reached home in January 1890. Jean Cocteau followed Fogg’s track and wrote of it in 1936. In 1956 Michael Todd’s film took the Academy Award for Best Picture, and in 1993 Bruno Peyron and his crew sailed round the world in 79 days and opened the Trophée Jules Verne. A wager in a London club had become a measure that men and women still race against.",
+      "bridge": "AETERNUS begins its English Verne where the series began. *Five Weeks in a Balloon* follows the Paris first edition of Pierre-Jules Hetzel, 1863, through all forty-four chapters, newly translated from the French, with Verne’s own notes at the foot of the page. *Journey to the Centre of the Earth*, *Around the World in Eighty Days*, and *Twenty Thousand Leagues Under the Sea* are in preparation.",
       "description": "Jules Verne (1828–1905): from the Paris Bourse to the Voyages extraordinaires, which began in 1863 with Five Weeks in a Balloon.",
       "claimRefs": [
         "F01",
@@ -671,7 +677,7 @@
       ],
       "en": [
         "Nantes",
-        "Verne was born here on the Île Feydeau on 8 February 1828."
+        "Verne was born here on the Île Feydeau on February 8, 1828."
       ]
     },
     {

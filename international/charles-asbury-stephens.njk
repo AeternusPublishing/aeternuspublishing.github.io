@@ -31,7 +31,7 @@ author: {"slug": "charles-asbury-stephens", "name": "Charles Asbury Stephens", "
     <dl class="aw-facts">
       <div><dt>Editions</dt><dd>{% if worldEnglishBooks.length %}<a href="#works">{{ worldEnglishBooks.length }} in English</a>{% elif author.announcedTitle %}<a href="#works"><i>{{ author.announcedTitle }}</i></a>{% elif author.editionStatus == "IN_PREPARATION" %}In preparation{% else %}<a href="#works">German editions</a>{% endif %}</dd></div>
       {% if seriesName %}<div><dt>Series</dt><dd><span class="series-dot" style="--series-color:{{ worldEnglishBooks[0].seriesColor }}"></span>{{ seriesName | capitalize }}</dd></div>{% endif %}
-      {% if world.honours.length %}<div><dt>Honours</dt><dd><a href="#honours">{{ world.honours.length }}</a></dd></div>{% endif %}
+      {% if world.honours.length %}<div><dt>Honors</dt><dd><a href="#honours">{{ world.honours.length }}</a></dd></div>{% endif %}
     </dl>
   </div>
 </section>
@@ -42,7 +42,7 @@ author: {"slug": "charles-asbury-stephens", "name": "Charles Asbury Stephens", "
     <a class="aw-tab" id="tab-works" href="#works">Books{% if worldEnglishBooks.length %} <small>{{ worldEnglishBooks.length }}</small>{% endif %}</a>
     <a class="aw-tab" id="tab-biography" href="#biography">Life</a>
     {% if world.timeline.length %}<a class="aw-tab" id="tab-timeline" href="#timeline">Timeline <small>{{ world.timeline.length }}</small></a>{% endif %}
-    {% if world.honours.length %}<a class="aw-tab" id="tab-honours" href="#honours">Honours <small>{{ world.honours.length }}</small></a>{% endif %}
+    {% if world.honours.length %}<a class="aw-tab" id="tab-honours" href="#honours">Honors <small>{{ world.honours.length }}</small></a>{% endif %}
     {% if world.places.length %}<a class="aw-tab" id="tab-places" href="#places">Places <small>{{ world.places.length }}</small></a>{% endif %}
     <a class="aw-tab" id="tab-sources" href="#sources">Sources{% if world.sources.length %} <small>{{ world.sources.length }}</small>{% endif %}</a>
   </div>
