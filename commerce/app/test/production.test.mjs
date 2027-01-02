@@ -140,7 +140,7 @@ test('US pilot exposes only its chosen editions and cannot open before a release
   const response = await call(svc,'/api/catalog');
   const productList = await response.json();
   assert.deepEqual(productList.items.map(item => [item.sku,item.prices.USD]).sort(),
-    [['CBB_001_EN_HC',2749],['CBB_001_EN_PB',1899],['ETS_001_EN_HC',2374],['ETS_001_EN_PB',1899]]);
+    [['CBB_001_EN_HC',2749],['CBB_001_EN_PB',1899],['ETS_001_EN_HC',2374],['ETS_001_EN_PB',1899],['PHS_001_II_EN_HC',3039],['PHS_001_II_EN_PB',2089],['PHS_001_I_EN_HC',3039],['PHS_001_I_EN_PB',2089],['TR_002_EN_HC',2849],['TR_002_EN_PB',1899]]);
   assert.equal(productList.live_enabled,false);
   assert.deepEqual(productList.countries,{});
   await assert.rejects(() => svc.quote(order()), /Direct sales are not open/);

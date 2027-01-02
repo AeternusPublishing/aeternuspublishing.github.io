@@ -1441,6 +1441,204 @@
       }
     },
     {
+      "sku": "TR_002_EN_HC",
+      "work": "TR_002",
+      "title": "The Rough Riders (Annotated)",
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "format": "Hardcover",
+      "isbn": "9783676051569",
+      "pages": 334,
+      "package": "0600X0900.BW.STD.CW.060UC444.MXX",
+      "prices": {
+        "USD": 2849
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/66e43e53f62282e0b1cc30ac874dadab502356c7db5aedb3ff87ac89fd9b28a6/cover.pdf",
+          "sha256": "66e43e53f62282e0b1cc30ac874dadab502356c7db5aedb3ff87ac89fd9b28a6"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/da52f8ed2238024b9751ba8e200244da4d9397f8db48e2bd9370ba619e3dc4f5/interior.pdf",
+          "sha256": "da52f8ed2238024b9751ba8e200244da4d9397f8db48e2bd9370ba619e3dc4f5"
+        }
+      },
+      "approved": true,
+      "demo_cents": 3490,
+      "website_url": "/books/en-theodore-roosevelt-the-rough-riders-annotated/",
+      "bibliographic_source": "catalog/tr002-en-20261008.json",
+      "cover": "/assets/images/cover-tr002-en-ingram-v3-20261119.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_rough_riders_sheridan_i_ii_lulu_pakete_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "sku": "TR_002_EN_PB",
+      "work": "TR_002",
+      "title": "The Rough Riders (Annotated)",
+      "author": "Theodore Roosevelt",
+      "language": "en",
+      "format": "Paperback",
+      "isbn": "9783676051552",
+      "pages": 334,
+      "package": "0600X0900.BW.STD.PB.060UC444.MXX",
+      "prices": {
+        "USD": 1899
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/a736ecc5133445ee378e109bf51cc8824e9de7b373c41e4f545a6a2407b6f611/cover.pdf",
+          "sha256": "a736ecc5133445ee378e109bf51cc8824e9de7b373c41e4f545a6a2407b6f611"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/5ae9c2ea718904fa9cee1a24298773076e6c6a98e400e153a91eeca581c63c69/interior.pdf",
+          "sha256": "5ae9c2ea718904fa9cee1a24298773076e6c6a98e400e153a91eeca581c63c69"
+        }
+      },
+      "approved": true,
+      "demo_cents": 2490,
+      "website_url": "/books/en-theodore-roosevelt-the-rough-riders-annotated/",
+      "bibliographic_source": "catalog/tr002-en-20261008.json",
+      "cover": "/assets/images/cover-tr002-en-ingram-v3-20261119.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_rough_riders_sheridan_i_ii_lulu_pakete_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "sku": "PHS_001_I_EN_HC",
+      "work": "PHS_001",
+      "title": "Personal Memoirs of P. H. Sheridan, Volume I",
+      "author": "Philip Henry Sheridan",
+      "language": "en",
+      "format": "Hardcover",
+      "isbn": "9783676053549",
+      "pages": 396,
+      "package": "0600X0900.BW.STD.CW.060UC444.MXX",
+      "prices": {
+        "USD": 3039
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/0025da7813f29bb92aea0616882d36447f966e3b67497a417376c4002a650284/cover.pdf",
+          "sha256": "0025da7813f29bb92aea0616882d36447f966e3b67497a417376c4002a650284"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/c7a9c2d8b2137bd0f79ad248dbef86447855a692ccc1f82dd906a2b99aa1d806/interior.pdf",
+          "sha256": "c7a9c2d8b2137bd0f79ad248dbef86447855a692ccc1f82dd906a2b99aa1d806"
+        }
+      },
+      "approved": true,
+      "demo_cents": 3490,
+      "website_url": "/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
+      "bibliographic_source": "catalog/author-wave-books-20261205.json#en-philip-h-sheridan-personal-memoirs-volume-i",
+      "cover": "/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_rough_riders_sheridan_i_ii_lulu_pakete_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "sku": "PHS_001_I_EN_PB",
+      "work": "PHS_001",
+      "title": "Personal Memoirs of P. H. Sheridan, Volume I",
+      "author": "Philip Henry Sheridan",
+      "language": "en",
+      "format": "Paperback",
+      "isbn": "9783676053532",
+      "pages": 396,
+      "package": "0600X0900.BW.STD.PB.060UC444.MXX",
+      "prices": {
+        "USD": 2089
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/f68fc7a1c5779909d74e449530540cadafdc6d970676d76c709e26162b7d0c96/cover.pdf",
+          "sha256": "f68fc7a1c5779909d74e449530540cadafdc6d970676d76c709e26162b7d0c96"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/c7a9c2d8b2137bd0f79ad248dbef86447855a692ccc1f82dd906a2b99aa1d806/interior.pdf",
+          "sha256": "c7a9c2d8b2137bd0f79ad248dbef86447855a692ccc1f82dd906a2b99aa1d806"
+        }
+      },
+      "approved": true,
+      "demo_cents": 2490,
+      "website_url": "/books/en-philip-h-sheridan-personal-memoirs-volume-i/",
+      "bibliographic_source": "catalog/author-wave-books-20261205.json#en-philip-h-sheridan-personal-memoirs-volume-i",
+      "cover": "/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-i-trade-20261222.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_rough_riders_sheridan_i_ii_lulu_pakete_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "sku": "PHS_001_II_EN_HC",
+      "work": "PHS_001",
+      "title": "Personal Memoirs of P. H. Sheridan, Volume II",
+      "author": "Philip Henry Sheridan",
+      "language": "en",
+      "format": "Hardcover",
+      "isbn": "9783676053570",
+      "pages": 404,
+      "package": "0600X0900.BW.STD.CW.060UC444.MXX",
+      "prices": {
+        "USD": 3039
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/dbc63121a8b674f11c7198f2c212f297866f7443fe7bfb70e641bab27817d4ca/cover.pdf",
+          "sha256": "dbc63121a8b674f11c7198f2c212f297866f7443fe7bfb70e641bab27817d4ca"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/0743738f604dc98d40731608042f9fb8c3cf8b82a6b5b46ccafb3ba7b28b7182/interior.pdf",
+          "sha256": "0743738f604dc98d40731608042f9fb8c3cf8b82a6b5b46ccafb3ba7b28b7182"
+        }
+      },
+      "approved": true,
+      "demo_cents": 3490,
+      "website_url": "/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
+      "bibliographic_source": "catalog/author-wave-books-20261205.json#en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "cover": "/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_rough_riders_sheridan_i_ii_lulu_pakete_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "sku": "PHS_001_II_EN_PB",
+      "work": "PHS_001",
+      "title": "Personal Memoirs of P. H. Sheridan, Volume II",
+      "author": "Philip Henry Sheridan",
+      "language": "en",
+      "format": "Paperback",
+      "isbn": "9783676053563",
+      "pages": 404,
+      "package": "0600X0900.BW.STD.PB.060UC444.MXX",
+      "prices": {
+        "USD": 2089
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/8af053acd5e353f1f4d3f66c3cbb38e8bb3f5df37ce2f249639eec443898e7d1/cover.pdf",
+          "sha256": "8af053acd5e353f1f4d3f66c3cbb38e8bb3f5df37ce2f249639eec443898e7d1"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/0743738f604dc98d40731608042f9fb8c3cf8b82a6b5b46ccafb3ba7b28b7182/interior.pdf",
+          "sha256": "0743738f604dc98d40731608042f9fb8c3cf8b82a6b5b46ccafb3ba7b28b7182"
+        }
+      },
+      "approved": true,
+      "demo_cents": 2490,
+      "website_url": "/books/en-philip-h-sheridan-personal-memoirs-volume-ii/",
+      "bibliographic_source": "catalog/author-wave-books-20261205.json#en-philip-h-sheridan-personal-memoirs-volume-ii",
+      "cover": "/assets/images/cover-en-philip-h-sheridan-personal-memoirs-volume-ii-trade-20261222.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_rough_riders_sheridan_i_ii_lulu_pakete_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
+    },
+    {
       "sku": "ISBN_9783912883596",
       "work": "GWS_001",
       "title": "Woodcraft (Illustrated)",
