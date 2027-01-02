@@ -19,7 +19,7 @@
     },
     {
       "id": "RAI",
-      "title": "Rai Cultura · Collodi and Pinocchio",
+      "title": "Rai Cultura · Collodi and Pinocchio", "title_de": "Rai Cultura · Collodi und Pinocchio",
       "url": "https://www.raicultura.it/speciali/pinocchio",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -68,7 +68,7 @@
   "locales": {
     "de": {
       "tagline": "Eine Holzfigur gerät in die wirkliche Welt.",
-      "intro": "Collodis Pinocchio begegnet Hunger, Verführung, Betrug und der Schwierigkeit, aus einer guten Absicht eine Handlung zu machen. Der Witz des Buches bleibt an eine sehr konkrete Welt gebunden.",
+      "intro": "Collodis Pinocchio lernt Hunger, Verführung und Betrug kennen und erfährt, wie schwer es ist, einer guten Absicht die Tat folgen zu lassen. Der Witz des Buches lebt von einer handfesten, alltäglichen Welt.",
       "orientation": "Hinter dem Kinderbuch steht ein Florentiner Journalist und Satiriker. Die Schnelligkeit seiner Sprache und der scharfe Sinn für gesellschaftliche Rollen prägen auch die Geschichte der Holzpuppe.",
       "origin": [
         "Carlo Lorenzini wurde 1826 in Florenz geboren. Den Namen Collodi entlehnte er dem Ort, mit dem die Herkunft seiner Mutter verbunden war."
@@ -79,9 +79,9 @@
       "literature": [
         "Die Buchausgabe von 1883 bündelte eine Abenteuerfolge, deren phantastische Gestalten in einer Welt alltäglicher Nöte handeln. Das Wunderbare schärft den Blick auf diese Wirklichkeit."
       ],
-      "legacy": "Collodis Kunst hält Strenge und Komik in einer beweglichen Spannung. Pinocchios Irrwege lassen sich wiederlesen, weil sie nie ganz in einer einzelnen Lehre aufgehen.",
-      "bridge": "Die Ausgabe erschließt die rasche, eigensinnige Erzählung hinter dem weltweit vertrauten Namen.",
-      "description": "Collodis Pinocchio begegnet Hunger, Verführung, Betrug und der Schwierigkeit, aus einer guten Absicht eine Handlung zu machen. Der Witz des Buches bleibt an eine sehr konkrete Welt gebunden.",
+      "legacy": "Bei Collodi stehen Strenge und Komik in lebendiger Spannung. Pinocchios Irrwege lassen sich immer wieder lesen, weil sie nie ganz in einer einzelnen Lehre aufgehen.",
+      "bridge": "Die Ausgabe führt zu der raschen, eigensinnigen Erzählung hinter dem weltweit vertrauten Namen.",
+      "description": "Collodis Pinocchio lernt Hunger, Verführung und Betrug kennen und erfährt, wie schwer es ist, einer guten Absicht die Tat folgen zu lassen. Der Witz des Buches lebt von einer handfesten, alltäglichen Welt.",
       "claimRefs": [
         "F01",
         "F02"

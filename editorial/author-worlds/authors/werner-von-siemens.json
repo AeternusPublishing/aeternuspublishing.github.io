@@ -19,7 +19,7 @@
     },
     {
       "id": "MPI",
-      "title": "Max Planck Institute for the History of Science · Werner Siemens",
+      "title": "Max Planck Institute for the History of Science · Werner Siemens", "title_de": "Max-Planck-Institut für Wissenschaftsgeschichte · Werner Siemens",
       "url": "https://vlp.mpiwg-berlin.mpg.de/people/data?id=per306",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -88,7 +88,7 @@
   "locales": {
     "de": {
       "tagline": "Von der Werkstatt zur elektrischen Welt.",
-      "intro": "Siemens erzählt den technischen Fortschritt aus der Nähe des Versuchs. Hinter dem späteren Unternehmen stehen Werkstattarbeit, ungelöste Aufgaben und die Verbindung wissenschaftlicher Einsicht mit unternehmerischem Wagnis.",
+      "intro": "Siemens erzählt vom technischen Fortschritt als einer, der die Versuche selbst anstellte. Hinter dem späteren Unternehmen stehen Werkstattarbeit, ungelöste Aufgaben und die Verbindung wissenschaftlicher Einsicht mit unternehmerischem Wagnis.",
       "orientation": "Die Lebenserinnerungen führen in jene Jahrzehnte, in denen Telegraphie und elektrische Energie neue Verbindungen und neue Industrien ermöglichten.",
       "origin": [
         "Die preußische Artillerie- und Ingenieurausbildung eröffnete ihm den Zugang zu Mathematik, Physik und technischen Versuchen. Der Offiziersberuf ging dem Unternehmer voraus."
@@ -99,9 +99,9 @@
       "literature": [
         "Die 1892 erschienenen Lebenserinnerungen verbinden Familiengeschichte, technische Erklärung und Geschäftsbericht. Der Autor macht Entscheidungen nachvollziehbar, ohne seine eigene Rolle aus dem Mittelpunkt zu nehmen."
       ],
-      "legacy": "Siemens bewahrt die Perspektive eines Erfinders, für den eine Erkenntnis erst in der brauchbaren Anwendung ihre volle Wirkung entfaltete. Seine Erinnerungen erschließen die Entstehung einer Industrie aus einzelnen Problemen und Entscheidungen.",
+      "legacy": "Siemens schreibt als Erfinder, für den eine Erkenntnis erst in der brauchbaren Anwendung ihre volle Wirkung entfaltete. Seine Erinnerungen zeigen, wie eine Industrie aus einzelnen Problemen und Entscheidungen entstand.",
       "bridge": "Die Ausgabe führt hinter den vertrauten Firmennamen zum experimentierenden Ingenieur und zum Aufbau eines Unternehmens.",
-      "description": "Siemens erzählt den technischen Fortschritt aus der Nähe des Versuchs. Hinter dem späteren Unternehmen stehen Werkstattarbeit, ungelöste Aufgaben und die Verbindung wissenschaftlicher Einsicht mit unternehmerischem Wagnis.",
+      "description": "Siemens erzählt vom technischen Fortschritt als einer, der die Versuche selbst anstellte. Hinter dem späteren Unternehmen stehen Werkstattarbeit, ungelöste Aufgaben und die Verbindung wissenschaftlicher Einsicht mit unternehmerischem Wagnis.",
       "claimRefs": [
         "F01",
         "F02",

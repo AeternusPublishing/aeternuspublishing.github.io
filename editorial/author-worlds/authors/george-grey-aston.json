@@ -102,9 +102,9 @@
   },
   "locales": {
     "de": {
-      "tagline": "Ein Marineoffizier schreibt über Menschen und Institutionen des Empire.",
+      "tagline": "Ein Offizier der Royal Marines schreibt über Menschen und Institutionen des Empire.",
       "intro": "George Grey Aston diente in der Royal Marine Artillery, arbeitete im Nachrichtendienst und lehrte in Greenwich. Als Autor wandte er sich neben der Strategie auch der Biografie des Duke of Connaught zu.",
-      "orientation": "Land und See beschäftigten Aston im selben Beruf. In seinen Schriften stellt sich die Frage, wie die verschiedenen Teile einer Streitmacht zusammenarbeiten.",
+      "orientation": "Aston hatte es in seinem Beruf mit Land und See zugleich zu tun. Seine Schriften fragen, wie die verschiedenen Teile einer Streitmacht zusammenarbeiten.",
       "origin": [
         "Aston wurde 1861 in der Kapkolonie geboren. Er kam über die Westminster School und die Ausbildung in Greenwich 1879 zur Royal Marine Artillery."
       ],
@@ -127,7 +127,7 @@
     },
     "en": {
       "tagline": "A Royal Marine writes about the people and institutions of empire.",
-      "intro": "George Grey Aston served in the Royal Marine Artillery, worked in naval intelligence and taught at Greenwich. Alongside his strategic writing he produced a life of the Duke of Connaught.",
+      "intro": "George Grey Aston served in the Royal Marine Artillery, worked in naval intelligence, and taught at Greenwich. Alongside his strategic writing he produced a life of the Duke of Connaught.",
       "orientation": "Aston’s professional life crossed the boundary between the services. His books repeatedly ask how land and sea power work together.",
       "origin": [
         "Aston was born in Cape Colony in 1861. He studied at Westminster School and Greenwich before joining the Royal Marine Artillery in 1879."
@@ -139,8 +139,8 @@
         "Aston published Sea, Land and Air Strategy in 1914, and Memories of a Marine in 1919. His Royal Highness the Duke of Connaught and Strathearn appeared in 1929."
       ],
       "legacy": "His bibliography extends from the practical problems of joint operations to biography and public service.",
-      "bridge": "The 1929 life of the Duke of Connaught and Strathearn brings Aston’s interest in service to a biographical subject.",
-      "description": "George Grey Aston served in the Royal Marine Artillery, worked in naval intelligence and taught at Greenwich. Alongside his strategic writing he produced a life of the Duke of Connaught.",
+      "bridge": "Aston’s 1929 biography follows the Duke of Connaught and Strathearn, Queen Victoria’s third son, from the Guards Brigade at Tel-el-Kebir to Rideau Hall.",
+      "description": "George Grey Aston served in the Royal Marine Artillery, worked in naval intelligence, and taught at Greenwich. Alongside his strategic writing he produced a life of the Duke of Connaught.",
       "claimRefs": [
         "F01",
         "F02",

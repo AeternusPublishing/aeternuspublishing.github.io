@@ -20,7 +20,7 @@
     },
     {
       "id": "BOOK",
-      "title": "Edward Frederick Knight · Where Three Empires Meet (1893), Central Secretariat Library copy",
+      "title": "Edward Frederick Knight · Where Three Empires Meet (1893), Central Secretariat Library copy", "title_de": "Edward Frederick Knight · Where Three Empires Meet (1893), Exemplar der Central Secretariat Library",
       "url": "https://archive.org/details/india.history.resource.84410",
       "note": "Title, preface and chapters on Kashmir, Gilgit and Hunza–Nagar.",
       "checked": "2026-12-05"
@@ -115,7 +115,7 @@
       "literature": [
         "Where Three Empires Meet erschien 1893. Knight stellt die Schauplätze in den Zusammenhang britischer, russischer und chinesischer Macht und beschreibt zugleich die eigene politische Welt der Bergstaaten."
       ],
-      "legacy": "Sein Bericht lohnt sich dort, wo die Reisebeobachtung zeigt, aus welchen alltäglichen Lasten Grenzpolitik bestand.",
+      "legacy": "Lesenswert ist sein Bericht vor allem, wo er zeigt, aus welchen alltäglichen Lasten Grenzpolitik bestand.",
       "bridge": "Where Three Empires Meet führt von Kaschmir über die Hochgebirgswege nach Gilgit und in das Gebiet von Hunza und Nagar.",
       "description": "Edward Frederick Knight reiste über Kaschmir und Ladakh in die Grenzregion um Gilgit. Aus der Reise und seiner Beobachtung des Hunza-Nagar-Feldzugs entstand Where Three Empires Meet.",
       "claimRefs": [
@@ -128,8 +128,8 @@
     },
     "en": {
       "tagline": "A correspondent takes the road to Gilgit.",
-      "intro": "Edward Frederick Knight travelled through Kashmir and Ladakh to the frontier around Gilgit. His journey and his reporting on the Hunza–Nagar campaign supplied the material for Where Three Empires Meet.",
-      "orientation": "Roads, passes and the people obliged to carry loads make imperial geography a practical matter in Knight’s account.",
+      "intro": "Edward Frederick Knight traveled through Kashmir and Ladakh to the frontier around Gilgit. His journey and his reporting on the Hunza–Nagar campaign supplied the material for Where Three Empires Meet.",
+      "orientation": "Roads, passes, and the people obliged to carry loads make imperial geography a practical matter in Knight’s account.",
       "origin": [
         "Born in 1852, Knight trained as a barrister before his work as a correspondent."
       ],
@@ -137,11 +137,11 @@
         "In 1891 he reported on the Hunza–Nagar campaign. He was later severely wounded at Belmont while covering the South African War and lost his right arm."
       ],
       "literature": [
-        "Where Three Empires Meet appeared in 1893. It considers the frontier in relation to Britain, Russia and China and attends to the politics of the mountain states themselves."
+        "Where Three Empires Meet appeared in 1893. It considers the frontier in relation to Britain, Russia, and China and attends to the politics of the mountain states themselves."
       ],
-      "legacy": "The strength of the book is the way the traveller’s eye makes the burden of frontier government visible.",
-      "bridge": "Where Three Empires Meet leads from Kashmir along mountain roads towards Gilgit, Hunza and Nagar.",
-      "description": "Edward Frederick Knight travelled through Kashmir and Ladakh to the frontier around Gilgit. His journey and his reporting on the Hunza–Nagar campaign supplied the material for Where Three Empires Meet.",
+      "legacy": "The strength of the book is the way the traveler’s eye makes the burden of frontier government visible.",
+      "bridge": "Where Three Empires Meet leads from Kashmir along mountain roads toward Gilgit, Hunza, and Nagar.",
+      "description": "Edward Frederick Knight traveled through Kashmir and Ladakh to the frontier around Gilgit. His journey and his reporting on the Hunza–Nagar campaign supplied the material for Where Three Empires Meet.",
       "claimRefs": [
         "F01",
         "F02",
@@ -165,7 +165,7 @@
     "height": 900,
     "caption": {
       "de": "Edward Frederick Knight. Frontispiz von The Awakening of Turkey, 1909, digital koloriert.",
-      "en": "Edward Frederick Knight. Frontispiece of The Awakening of Turkey, 1909, digitally colourised."
+      "en": "Edward Frederick Knight. Frontispiece of The Awakening of Turkey, 1909, digitally colorized."
     }
   },
   "timeline": [

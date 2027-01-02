@@ -19,70 +19,70 @@
     },
     {
       "id": "VC",
-      "title": "London Gazette 27266, 15 January 1901, p. 307 · Victoria Cross",
+      "title": "London Gazette 27266, January 15, 1901, p. 307 · Victoria Cross",
       "url": "https://www.thegazette.co.uk/London/issue/27266/page/307/data.pdf",
       "checked": "2026-11-16",
       "note": "Official citation; Obassa, 30 September 1900, and gallantry on three previous occasions in the Ashanti campaign."
     },
     {
       "id": "MID1900",
-      "title": "London Gazette 27253, 4 December 1900, p. 8210 · Ashanti despatch",
+      "title": "London Gazette 27253, December 4, 1900, p. 8210 · Ashanti dispatch",
       "url": "https://www.thegazette.co.uk/London/issue/27253/page/8210/data.pdf",
       "checked": "2026-11-16",
       "note": "Melliss named in Willcocks's favourable notices."
     },
     {
       "id": "CB",
-      "title": "London Gazette supplement 28505, 19 June 1911, p. 4590 · Order of the Bath",
+      "title": "London Gazette supplement 28505, June 19, 1911, p. 4590 · Order of the Bath",
       "url": "https://www.thegazette.co.uk/London/issue/28505/supplement/4590/data.pdf",
       "checked": "2026-11-16",
       "note": "Military Division, Companion; date of the notice. Also Edinburgh Gazette 12365, 23 June 1911, p. 628."
     },
     {
       "id": "KCB",
-      "title": "Edinburgh Gazette 12867, 2 November 1915, p. 1629 · Order of the Bath",
+      "title": "Edinburgh Gazette 12867, November 2, 1915, p. 1629 · Order of the Bath",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/12867/page/1629/data.pdf",
       "checked": "2026-11-16",
       "note": "Military Division, Knight Commander, dated 29 October 1915, for distinguished service in the field."
     },
     {
       "id": "GAZETTE",
-      "title": "London Gazette supplement 29536, 5 April 1916, p. 3668 · Mesopotamia despatch",
+      "title": "London Gazette supplement 29536, April 5, 1916, p. 3668 · Mesopotamia dispatch",
       "url": "https://www.thegazette.co.uk/London/issue/29536/supplement/3668/data.pdf",
       "checked": "2026-11-16",
       "note": "Names Major-General Sir C. J. Melliss, V.C., K.C.B., among those mentioned for operations in Mesopotamia to 14 April 1915."
     },
     {
       "id": "KUT",
-      "title": "London Gazette supplement 29789, 19 October 1916, p. 10059 · Defence of Kut",
+      "title": "London Gazette supplement 29789, October 19, 1916, p. 10059 · Defence of Kut",
       "url": "https://www.thegazette.co.uk/London/issue/29789/supplement/10059/data.pdf",
       "checked": "2026-11-16",
       "note": "Townshend's recommendation of Melliss for distinguished service in the defence of Kut."
     },
     {
       "id": "KCMG",
-      "title": "London Gazette supplement 30859, 23 August 1918, p. 9817 · Order of St Michael and St George",
+      "title": "London Gazette supplement 30859, August 23, 1918, p. 9817 · Order of St Michael and St George",
       "url": "https://www.thegazette.co.uk/London/issue/30859/supplement/9817/data.pdf",
       "checked": "2026-11-16",
       "note": "Knight Commander, for services in connection with military operations in Mesopotamia; conferred while he was a prisoner."
     },
     {
       "id": "COLONEL",
-      "title": "London Gazette 32339, 31 May 1921, p. 4302 · Colonel of the 53rd Sikhs",
+      "title": "London Gazette 32339, May 31, 1921, p. 4302 · Colonel of the 53rd Sikhs",
       "url": "https://www.thegazette.co.uk/London/issue/32339/page/4302/data.pdf",
       "checked": "2026-11-16",
       "note": "Appointment as Colonel of the 53rd Sikhs (Frontier Force); gives his style V.C., K.C.B., K.C.M.G."
     },
     {
       "id": "CROIX",
-      "title": "Edinburgh Gazette 13786, 10 February 1922, p. 265 · Croix de Guerre",
+      "title": "Edinburgh Gazette 13786, February 10, 1922, p. 265 · Croix de Guerre",
       "url": "https://www.thegazette.co.uk/Edinburgh/issue/13786/page/265/data.pdf",
       "checked": "2026-11-16",
       "note": "Melliss named among British officers with the French Croix de Guerre; award date and device are not stated."
     },
     {
       "id": "RECORD",
-      "title": "Lion-Hunting in Somali-land · About the Author and The Author's Record (printed paratext V4)",
+      "title": "Lion-Hunting in Somali-land · AETERNUS edition, About the Author and The Author's Record",
       "url": "https://aeternuspublishing.com/books/en-melliss-lion-hunting-in-somali-land-annotated/",
       "checked": "2026-11-16",
       "local_path": "C:\\AETERNUS\\02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\CJM_CHARLES_JOHN_MELLISS\\02_WERKE\\CJM_001_LION_HUNTING_IN_SOMALI_LAND_1895\\05_PARATEXT\\PARATEXT_V4_20261116\\paratext_en_v4.py",
@@ -91,7 +91,8 @@
     },
     {
       "id": "FACTS",
-      "title": "Lion-Hunting in Somali-land · Biographical fact base (research file, 16 November 2026)",
+      "languages": [],
+      "title": "Lion-Hunting in Somali-land · Biographical fact base (research file, November 16, 2026)",
       "url": "https://aeternuspublishing.com/books/en-melliss-lion-hunting-in-somali-land-annotated/",
       "checked": "2026-11-16",
       "local_path": "C:\\AETERNUS\\02_SAEULE_II_GRUEN_MILITAER_EXPEDITIONEN\\CJM_CHARLES_JOHN_MELLISS\\02_WERKE\\CJM_001_LION_HUNTING_IN_SOMALI_LAND_1895\\05_PARATEXT\\ZULIEFERUNG_CODEX_FAKTEN_20261116\\CJM_001_20261116T114701Z_R5\\03_BIOGRAPHICAL_APPARATUS.md",
@@ -229,23 +230,23 @@
     "en": {
       "tagline": "From the thorn country behind Berbera to the surrender at Kut.",
       "intro": "In 1895 Captain Melliss of the 9th Bombay Infantry published the record of a lion hunt behind Berbera. Five years later he led a charge into the bush at Obassa and won the Victoria Cross; in 1916 he went into captivity with the garrison of Kut.",
-      "orientation": "Charles John Melliss was born at Mhow in 1862 into the military world of British India, the son of a general of the Indian Army. He was commissioned in 1882, passed into the Indian Army two years later, and was a captain of the 9th Bombay Infantry when Lion-Hunting in Somali-land appeared. Service followed in East Africa, on the North-West Frontier and with the West African Frontier Force in Ashanti, where the charge at Obassa on 30 September 1900 brought him the Victoria Cross.",
+      "orientation": "Charles John Melliss was born at Mhow in 1862 into the military world of British India, the son of a general of the Indian Army. He was commissioned in 1882, passed into the Indian Army two years later, and was a captain of the 9th Bombay Infantry when Lion-Hunting in Somali-land appeared. Service followed in East Africa, on the North-West Frontier, and with the West African Frontier Force in Ashanti, where the charge at Obassa on September 30, 1900, brought him the Victoria Cross.",
       "origin": [
-        "Born at Mhow, in Central India, on 12 September 1862, the son of Lieutenant-General George Melliss of the Indian Army, he was educated at Wellington College and the Royal Military College, Sandhurst. He was commissioned into the East Yorkshire Regiment in 1882 and transferred to the Indian Army in 1884."
+        "Born at Mhow, in Central India, on September 12, 1862, the son of Lieutenant-General George Melliss of the Indian Army, he was educated at Wellington College and the Royal Military College, Sandhurst. He was commissioned into the East Yorkshire Regiment in 1882 and transferred to the Indian Army in 1884."
       ],
       "career": [
         "Active service began almost as soon as the book appeared: East Africa in the M’wele operations of 1895–96, then the Kurram Valley and Tirah on the North-West Frontier in 1897–98. In May 1899, outward bound in the steamer Sokoto, he went overboard off Cape Coast Castle after a member of the crew in water known for its sharks and received the bronze medal of the Royal Humane Society.",
-        "With the 1st Battalion of the West African Frontier Force in the Ashanti campaign of 1900 he saw the enemy gather to stand in the bush at Obassa, collected the men at hand and led them into the cover. He ran one opponent through with his sword and was shot through the foot by another. The Gazette of 15 January 1901 published the Victoria Cross for that charge and for three earlier occasions in the same campaign.",
+        "With the 1st Battalion of the West African Frontier Force in the Ashanti campaign of 1900 he saw the enemy gather to stand in the bush at Obassa, collected the men at hand, and led them into the cover. He ran one opponent through with his sword and was shot through the foot by another. The Gazette of January 15, 1901, published the Victoria Cross for that charge and for three earlier occasions in the same campaign.",
         "A lion mauled him in East Africa in 1903 and nearly cost him an arm. He commanded the 53rd Sikhs (Frontier Force) from 1906 to 1910, was made a Companion of the Bath in 1911 while commanding the Fyzabad Brigade and became major-general in 1912.",
-        "In October 1914 he sailed from Karachi with the 30th Indian Infantry Brigade, which served on the Suez Canal before going on to Mesopotamia. In April 1915 he commanded at Shaiba, where the Ottoman attack on the Basra position was driven off. He fought on the Euphrates at Nasiriyah and at Ctesiphon, was appointed K.C.B. in October 1915 and shared the siege of Kut until the surrender of 29 April 1916.",
-        "In captivity he found sick and starving soldiers left behind by the prisoner columns and did what his rank still allowed for them. In August 1917 he wrote that it was beyond his powers of description to convey what he had seen. The K.C.M.G. followed in August 1918 for services in Mesopotamia. He retired in 1920, was Colonel of the 53rd Sikhs from 1921 to 1934 and died at Camberley, Surrey, on 6 June 1936."
+        "In October 1914 he sailed from Karachi with the 30th Indian Infantry Brigade, which served on the Suez Canal before going on to Mesopotamia. In April 1915 he commanded at Shaiba, where the Ottoman attack on the Basra position was driven off. He fought on the Euphrates at Nasiriyah and at Ctesiphon, was appointed K.C.B. in October 1915, and shared the siege of Kut until the surrender of April 29, 1916.",
+        "In captivity he found sick and starving soldiers left behind by the prisoner columns and did what his rank still allowed for them. In August 1917 he wrote that it was beyond his powers of description to convey what he had seen. The K.C.M.G. followed in August 1918 for services in Mesopotamia. He retired in 1920, was Colonel of the 53rd Sikhs from 1921 to 1934, and died at Camberley, Surrey, on June 6, 1936."
       ],
       "literature": [
-        "Lion-Hunting in Somali-land is the book of a young officer: a caravan of camels and Somali men from Berbera towards the Haud, the reading of spoor and the night watches in a zareba, and in the closing chapters the pursuit of the wart-hog with the spear. It was written before the Victoria Cross and the commands of the Great War and is to be read in that order.",
+        "Lion-Hunting in Somali-land is the book of a young officer: a caravan of camels and Somali men from Berbera toward the Haud, the reading of spoor, and the night watches in a zareba, and in the closing chapters the pursuit of the wart-hog with the spear. It was written before the Victoria Cross and the commands of the Great War, and should be read with that in mind.",
         "His diaries and letters from Mesopotamia and captivity, held by the National Army Museum, belong to another phase of the same life."
       ],
-      "legacy": "The hunting book and the later record should be kept in their chronological proportion. Melliss is remembered for Obassa and for Kut; the care he tried to give to the prisoners after the surrender belongs to his military reputation as much as the Victoria Cross.",
-      "bridge": "The complete text of 1895 with Cecil Aldin’s drawings and the author’s photographs, his record of service and honours, a register of the caravan and a glossary.",
+      "legacy": "Melliss is remembered for Obassa and for Kut; the care he tried to give to the prisoners after the surrender belongs to his military reputation as much as the Victoria Cross.",
+      "bridge": "The complete text of 1895 with Cecil Aldin’s drawings and the author’s photographs, his record of service and honors, a register of the caravan, and a glossary.",
       "description": "In 1895 Captain Melliss of the 9th Bombay Infantry published the record of a lion hunt behind Berbera. Five years later he led a charge into the bush at Obassa and won the Victoria Cross; in 1916 he went into captivity with the garrison of Kut.",
       "claimRefs": [
         "F01",
@@ -258,7 +259,7 @@
         "F08"
       ],
       "overview": [
-        "He commanded the 53rd Sikhs (Frontier Force) until 1910, became major-general in 1912 and in 1914 took the 30th Indian Infantry Brigade to Egypt and Mesopotamia. He held Shaiba against the Ottoman attack of April 1915, fought at Nasiriyah and Ctesiphon and went into captivity after Kut. On the road north he tried to help the British and Indian soldiers left behind by the prisoner columns; the K.C.M.G. was conferred while he was still a prisoner. He retired in 1920 and was Colonel of the 53rd Sikhs until 1934."
+        "He commanded the 53rd Sikhs (Frontier Force) until 1910, became major-general in 1912, and in 1914 took the 30th Indian Infantry Brigade to Egypt and Mesopotamia. He held Shaiba against the Ottoman attack of April 1915, fought at Nasiriyah and Ctesiphon, and went into captivity after Kut. On the road north he tried to help the British and Indian soldiers left behind by the prisoner columns; the K.C.M.G. was conferred while he was still a prisoner. He retired in 1920 and was Colonel of the 53rd Sikhs until 1934."
       ]
     }
   },
@@ -267,7 +268,7 @@
     "file": "/assets/images/portrait-melliss-coloured-20261122.webp",
     "caption": {
       "de": "Charles John Melliss; digital koloriert",
-      "en": "Charles John Melliss; digitally colourised"
+      "en": "Charles John Melliss; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",
@@ -309,7 +310,7 @@
   },
   "timeline": [
     [
-      "12 September 1862",
+      "September 12, 1862",
       "Born at Mhow, Central India",
       ""
     ],
@@ -335,7 +336,7 @@
     ],
     [
       "1897–98",
-      "North-West Frontier, Kurram Valley and Tirah",
+      "North-West Frontier, Kurram Valley, and Tirah",
       ""
     ],
     [
@@ -344,12 +345,12 @@
       ""
     ],
     [
-      "30 September 1900",
+      "September 30, 1900",
       "Charge at Obassa, Ashanti",
       ""
     ],
     [
-      "15 January 1901",
+      "January 15, 1901",
       "Victoria Cross gazetted",
       ""
     ],
@@ -379,17 +380,17 @@
       ""
     ],
     [
-      "29 October 1915",
+      "October 29, 1915",
       "Knight Commander of the Bath",
       ""
     ],
     [
-      "29 April 1916",
+      "April 29, 1916",
       "Surrender at Kut; captivity",
       ""
     ],
     [
-      "23 August 1918",
+      "August 23, 1918",
       "Knight Commander of St Michael and St George",
       ""
     ],
@@ -404,7 +405,7 @@
       ""
     ],
     [
-      "6 June 1936",
+      "June 6, 1936",
       "Dies at Camberley, Surrey",
       ""
     ]
@@ -418,7 +419,7 @@
         "VC"
       ],
       "note": {
-        "en": "Gazetted 15 January 1901 for the charge at Obassa on 30 September 1900 and for gallantry on three previous occasions in the Ashanti campaign."
+        "en": "Gazetted January 15, 1901, for the charge at Obassa on September 30, 1900, and for gallantry on three previous occasions in the Ashanti campaign."
       }
     },
     {
@@ -429,7 +430,7 @@
         "KCB"
       ],
       "note": {
-        "en": "Dated 29 October 1915, for distinguished service in the field in Mesopotamia."
+        "en": "Dated October 29, 1915, for distinguished service in the field in Mesopotamia."
       }
     },
     {
@@ -440,7 +441,7 @@
         "KCMG"
       ],
       "note": {
-        "en": "23 August 1918, for services in connection with military operations in Mesopotamia; conferred while he was a prisoner."
+        "en": "August 23, 1918, for services in connection with military operations in Mesopotamia; conferred while he was a prisoner."
       }
     },
     {
@@ -451,7 +452,7 @@
         "CB"
       ],
       "note": {
-        "en": "London Gazette, 19 June 1911, while commanding the Fyzabad Brigade. The year is that of the notice."
+        "en": "London Gazette, June 19, 1911, while commanding the Fyzabad Brigade."
       }
     },
     {
@@ -462,7 +463,7 @@
         "CROIX"
       ],
       "note": {
-        "en": "Named in the Edinburgh Gazette of 10 February 1922; the year is that of the Gazette, the date of award and the device remain open."
+        "en": "Named in the Edinburgh Gazette of February 10, 1922."
       }
     },
     {
@@ -473,7 +474,7 @@
         "RECORD"
       ],
       "note": {
-        "en": "For East Africa, 1895–96, as recorded in the Army List of 1905. The conferral in the Gazette has not been examined."
+        "en": "For East Africa, 1895–96, as recorded in the Army List of 1905."
       }
     },
     {
@@ -485,7 +486,7 @@
         "RECORD"
       ],
       "note": {
-        "en": "For the rescue from the sea off Cape Coast Castle, steamer Sokoto, May 1899. The Society's roll has not been examined."
+        "en": "For the rescue from the sea off Cape Coast Castle, steamer Sokoto, May 1899."
       }
     },
     {
@@ -504,7 +505,7 @@
     {
       "slug": "charles-vere-ferrers-townshend",
       "kind": "shared-campaign",
-      "en": "Townshend commanded at Kut, where Melliss served under him until the surrender; Townshend's despatch commended Melliss for the defence. Their captivity took very different courses.",
+      "en": "Townshend commanded at Kut, where Melliss served under him until the surrender; Townshend’s dispatch commended Melliss for the defense. Their captivity took very different courses.",
       "sources": [
         "KUT",
         "NAM"

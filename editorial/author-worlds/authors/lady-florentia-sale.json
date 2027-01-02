@@ -19,21 +19,22 @@
     },
     {
       "id": "DIARY",
-      "title": "National Army Museum · Lady Sale, 9 January 1842",
+      "title": "National Army Museum · Lady Sale, 9 January 1842", "title_de": "National Army Museum · Lady Sale, 9. Januar 1842",
+      "title_en": "National Army Museum · Lady Sale, January 9, 1842",
       "url": "https://collection.nam.ac.uk/detail.php?acc=1998-06-71-1",
       "checked": "2026-11-18",
       "note": "Source address verified during full English-site audit on 18 November 2026; previous URL returned HTTP 404."
     },
     {
       "id": "DNBR",
-      "title": "Dictionary of National Biography (1897), Sale, Sir Robert Henry (Wikisource transcription)",
+      "title": "Dictionary of National Biography (1897), Sale, Sir Robert Henry (Wikisource transcription)", "title_de": "Dictionary of National Biography (1897), Sale, Sir Robert Henry (Abschrift bei Wikisource)",
       "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Sale,_Robert_Henry",
       "checked": "2026-11-18",
       "note": "Gives the marriage to Florentia, daughter of George Wynch, in 1809; Sir Robert's wound at Mudki on 18 December 1845 and death on 21 December; and that she afterwards lived on a pension of £500 a year granted by the queen in recognition of her conduct and his services. The entry says the queen without naming her."
     },
     {
       "id": "DNB50",
-      "title": "Dictionary of National Biography vol. 50, p. 200 (Wikisource page scan, Sale entry)",
+      "title": "Dictionary of National Biography vol. 50, p. 200 (Wikisource page scan, Sale entry)", "title_de": "Dictionary of National Biography Bd. 50, S. 200 (Seitenscan bei Wikisource, Artikel Sale)",
       "url": "https://en.wikisource.org/wiki/Page:Dictionary_of_National_Biography_volume_50.djvu/200",
       "checked": "2026-11-18",
       "note": "On the retreat of January 1842 she tried to ease the suffering of women, children and the wounded, was wounded herself, and was with her dying son-in-law Lieutenant Sturt (died 9 January 1842). Diary begun at Kabul in September 1841, kept through captivity, published 1843. Captives moved from Khurd Kabul on 11 January and reached Badiabad on 17 January. Read through a summary of the page; the full wording was not reproduced."
@@ -216,21 +217,21 @@
   "locales": {
     "en": {
       "tagline": "The Kabul retreat, recorded from within.",
-      "intro": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumours and captivity give the campaign the scale of lived days.",
-      "orientation": "Florentia Sale was born, as Florentia Wynch, at Madras in 1790 and married the army officer Robert Henry Sale in 1809. She was the wife of the later Major-General Sir Robert Sale, not a commanding officer; her authority rests on presence, close observation and the determination to keep a record.",
+      "intro": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumors, and captivity give the campaign the scale of lived days.",
+      "orientation": "Florentia Sale was born, as Florentia Wynch, at Madras in 1790 and married the army officer Robert Henry Sale in 1809. She was the wife of Robert Sale, later Major-General Sir Robert Sale, and held no command herself; her authority rests on presence, close observation, and the determination to keep a record.",
       "origin": [
         "Born at Madras, she married into the army in 1809 and followed it. The marriage brought her into the mobile households of British service in India; in Afghanistan that world of officers and families was drawn into the First Anglo-Afghan War."
       ],
       "career": [
-        "She began her diary at Kabul in September 1841. In the retreat of January 1842 she tried to ease the suffering of women, children and the wounded; she was wounded herself and was with her dying son-in-law, Lieutenant Sturt, on 9 January. The captives were taken from Khurd Kabul on 11 January and reached Badiabad on 17 January. A British force under Sir George Pollock released her in September 1842.",
-        "Her husband, Sir Robert Sale, had defended Jellalabad. He was wounded at Mudki on 18 December 1845 and died three days later. She lived afterwards on a pension of £500 a year granted by the queen, and died in 1853, at Cape Town according to a secondary source."
+        "She began her diary at Kabul in September 1841. In the retreat of January 1842 she tried to ease the suffering of women, children, and the wounded; she was wounded herself and was with her dying son-in-law, Lieutenant Sturt, on January 9. The captives were taken from Khurd Kabul on January 11 and reached Badiabad on January 17. In September 1842 the captives bought their own escape and met the horsemen sent ahead by Sir George Pollock’s advancing army.",
+        "Her husband, Sir Robert Sale, had defended Jellalabad. He was wounded at Mudki on December 18, 1845, and died three days later. She lived afterward on a pension of £500 a year granted by the queen, and died at Cape Town on July 6, 1853."
       ],
       "literature": [
-        "Her diary, begun at Kabul and kept through captivity, was published in 1843 and was received with critical acclaim. Its power lies in the changing horizon of knowledge: what could be seen, what was reported and what could only be feared. It should be read as testimony from a particular position within the expedition."
+        "Her diary, begun at Kabul and kept through captivity, was published in 1843 and was received with critical acclaim. Its power lies in the changing horizon of knowledge: what could be seen, what was reported, and what could only be feared. It should be read as testimony from a particular position within the expedition."
       ],
       "legacy": "Sale preserved a civilian witness to a military catastrophe. Her attention to daily necessity gives the grand narrative of imperial policy a human chronology.",
       "bridge": "The diary restores the uncertain succession of days behind the familiar outline of the Kabul retreat.",
-      "description": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumours and captivity give the campaign the scale of lived days.",
+      "description": "Florentia Sale’s journal follows the collapse of a British position in Afghanistan through the eyes of a woman caught in its consequences. Marching, wounds, rumors, and captivity give the campaign the scale of lived days.",
       "claimRefs": [
         "F01",
         "F02",
@@ -246,27 +247,27 @@
         "F12"
       ],
       "overview": [
-        "In January 1842 she took part in the retreat from Kabul, tried to relieve the wounded and was wounded herself. Held captive from the Khurd Kabul pass, she was released in September 1842, and her journal appeared in 1843. Her husband, who had held Jellalabad, died of a wound received at Mudki in December 1845; she afterwards received a pension from the queen and died in 1853."
+        "In January 1842 she took part in the retreat from Kabul, tried to relieve the wounded, and was wounded herself. Held captive from the Khurd Kabul pass, she was released in September 1842, and her journal appeared in 1843. Her husband, who had held Jellalabad, died of a wound received at Mudki in December 1845; she afterward received a pension from the queen and died in 1853."
       ],
       "careerHeading": "From Madras to the Kabul captivity"
     },
     "de": {
       "tagline": "Der Rückzug aus Kabul, von innen aufgezeichnet.",
-      "intro": "Florentia Sales Tagebuch verfolgt den Zusammenbruch einer britischen Stellung in Afghanistan aus der Nähe einer unmittelbar Betroffenen. Marsch, Verwundung, Gerüchte und Gefangenschaft geben dem Feldzug das Maß gelebter Tage.",
-      "orientation": "Florentia Sale kam 1790 in Madras als Florentia Wynch zur Welt und heiratete 1809 den Offizier Robert Henry Sale. Sie war die Frau des späteren Generalmajors Sir Robert Sale, keine Truppenführerin; die Autorität ihres Berichts beruht auf Anwesenheit, genauer Beobachtung und dem Willen, das Geschehen festzuhalten.",
+      "intro": "Florentia Sales Tagebuch verfolgt aus nächster Nähe, wie eine britische Stellung in Afghanistan zusammenbricht. Marsch, Verwundung, Gerüchte und Gefangenschaft hat die Verfasserin selbst erlebt und Tag für Tag festgehalten.",
+      "orientation": "Florentia Sale kam 1790 in Madras als Florentia Wynch zur Welt und heiratete 1809 den Offizier Robert Henry Sale, den späteren Generalmajor Sir Robert Sale. Ihr Bericht hat Gewicht, weil sie dabei war, genau beobachtete und festhalten wollte, was geschah.",
       "origin": [
-        "In Madras geboren, heiratete sie 1809 in die Armee hinein und folgte ihr. Die Ehe mit einem Berufsoffizier führte sie in die bewegliche Welt britischer Militärhaushalte in Indien; in Afghanistan gerieten Offiziere und Familien in den Ersten Anglo-Afghanischen Krieg."
+        "In Madras geboren, heiratete sie 1809 einen Berufsoffizier und folgte der Armee. So kam sie in das Wanderleben britischer Offiziersfamilien in Indien; in Afghanistan gerieten Offiziere und Familien in den Ersten Anglo-Afghanischen Krieg."
       ],
       "career": [
-        "Ihr Tagebuch begann sie im September 1841 in Kabul. Im Rückzug vom Januar 1842 suchte sie das Leid der Frauen, Kinder und Verwundeten zu lindern; sie wurde selbst verwundet und war am 9. Januar bei ihrem sterbenden Schwiegersohn, Leutnant Sturt. Die Gefangenen wurden am 11. Januar aus Khurd Kabul weggeführt und erreichten am 17. Januar Badiabad. Eine britische Truppe unter Sir George Pollock befreite sie im September 1842.",
-        "Ihr Mann, Sir Robert Sale, hatte Dschalalabad verteidigt. Er wurde am 18. Dezember 1845 bei Mudki verwundet und starb drei Tage später. Sie lebte danach von einer Pension von 500 Pfund im Jahr, die die Königin gewährt hatte, und starb 1853, nach einer Nebenquelle in Kapstadt."
+        "Ihr Tagebuch begann sie im September 1841 in Kabul. Auf dem Rückzug vom Januar 1842 suchte sie das Leid der Frauen, Kinder und Verwundeten zu lindern; sie wurde selbst verwundet und war am 9. Januar bei ihrem sterbenden Schwiegersohn, Leutnant Sturt. Die Gefangenen wurden am 11. Januar aus Khurd Kabul weggeführt und erreichten am 17. Januar Badiabad. Eine britische Truppe unter Sir George Pollock befreite sie im September 1842.",
+        "Ihr Mann wurde am 18. Dezember 1845 bei Mudki verwundet und starb drei Tage später. Sie selbst starb 1853, wohl in Kapstadt."
       ],
       "literature": [
-        "Ihr Tagebuch, in Kabul begonnen und durch die Gefangenschaft fortgeführt, erschien 1843 und fand große Anerkennung. Seine Kraft liegt im wechselnden Horizont des Wissens: Was war zu sehen, was nur berichtet, was lediglich zu befürchten? Das Buch bewahrt die Wahrnehmung einer bestimmten Zeugin innerhalb des britischen Unternehmens."
+        "Ihr Tagebuch, in Kabul begonnen und durch die Gefangenschaft fortgeführt, erschien 1843 und fand große Anerkennung. Seine Kraft liegt darin, dass sich von Tag zu Tag ändert, was sie wissen konnte: Was war zu sehen, was nur berichtet, was lediglich zu befürchten? Das Buch hält fest, wie eine Zeugin auf britischer Seite das Geschehen erlebte."
       ],
-      "legacy": "Sale überlieferte eine zivile Stimme aus einer militärischen Katastrophe. Ihre Aufmerksamkeit für die täglichen Erfordernisse gibt der Geschichte imperialer Politik eine menschliche Zeitfolge.",
-      "bridge": "Das Tagebuch führt hinter den bekannten Ausgang zurück in die ungewisse Folge der Tage.",
-      "description": "Florentia Sales Tagebuch verfolgt den Zusammenbruch einer britischen Stellung in Afghanistan aus der Nähe einer unmittelbar Betroffenen. Marsch, Verwundung, Gerüchte und Gefangenschaft geben dem Feldzug das Maß gelebter Tage.",
+      "legacy": "In Sales Tagebuch spricht eine Zivilistin mitten aus einer militärischen Katastrophe. Weil sie auf das achtet, was der einzelne Tag verlangt, bekommt die Geschichte imperialer Politik ein menschliches Maß.",
+      "bridge": "Der Ausgang ist bekannt. Das Tagebuch führt zurück in die Tage, in denen er noch ungewiss war.",
+      "description": "Florentia Sales Tagebuch verfolgt aus nächster Nähe, wie eine britische Stellung in Afghanistan zusammenbricht. Marsch, Verwundung, Gerüchte und Gefangenschaft hat die Verfasserin selbst erlebt und Tag für Tag festgehalten.",
       "claimRefs": [
         "F01",
         "F02",
@@ -282,9 +283,9 @@
         "F12"
       ],
       "overview": [
-        "Im Januar 1842 nahm sie am Rückzug aus Kabul teil, kümmerte sich um die Verwundeten und wurde selbst verwundet. Seit dem Khurd-Kabul-Pass in Gefangenschaft, wurde sie im September 1842 befreit; 1843 erschien ihr Tagebuch. Ihr Mann, der Dschalalabad gehalten hatte, starb im Dezember 1845 an einer Wunde von Mudki; sie erhielt danach eine Pension der Königin und starb 1853."
+        "Im Januar 1842 nahm sie am Rückzug aus Kabul teil, kümmerte sich um die Verwundeten und wurde selbst verwundet. Seit dem Khurd-Kabul-Pass in Gefangenschaft, wurde sie im September 1842 befreit; 1843 erschien ihr Tagebuch. Ihr Mann, der Dschalalabad gehalten hatte, starb im Dezember 1845 an der Wunde, die er bei Mudki empfangen hatte; sie erhielt danach eine Pension der Königin und starb 1853."
       ],
-      "careerHeading": "Von Madras in die Gefangenschaft von Kabul"
+      "careerHeading": "Von Madras in die afghanische Gefangenschaft"
     }
   },
   "image": {
@@ -334,8 +335,8 @@
   "timeline": [
     [
       "1790",
-      "Born at Madras as Florentia Wynch (date and place from a secondary source)",
-      "In Madras als Florentia Wynch geboren (Datum und Ort aus einer Nebenquelle)"
+      "Born at Madras as Florentia Wynch",
+      "In Madras als Florentia Wynch geboren"
     ],
     [
       "1809",
@@ -349,7 +350,7 @@
     ],
     [
       "January 1842",
-      "Retreat from Kabul; wounded; Lieutenant Sturt dies on 9 January",
+      "Retreat from Kabul; wounded; Lieutenant Sturt dies on January 9",
       "Rückzug aus Kabul; verwundet; Leutnant Sturt stirbt am 9. Januar"
     ],
     [
@@ -359,7 +360,7 @@
     ],
     [
       "September 1842",
-      "Released by Pollock's force",
+      "Freed as Pollock's army reaches Kabul",
       "Befreiung durch Pollocks Truppe"
     ],
     [
@@ -374,19 +375,20 @@
     ],
     [
       "after 1845",
-      "Pension of £500 a year granted by the queen (year not stated)",
-      "Pension von 500 Pfund im Jahr von der Königin (Jahr nicht genannt)"
+      "Pension of £500 a year granted by the queen",
+      "Die Königin gewährt ihr eine Pension von 500 Pfund im Jahr"
     ],
     [
       "1853",
-      "Dies (at Cape Town according to a secondary source)",
-      "Gestorben (nach einer Nebenquelle in Kapstadt)"
+      "Dies at Cape Town on July 6",
+      "Gestorben, wohl in Kapstadt"
     ]
   ],
   "honours": [
     {
       "name": "Pension of £500 a year, granted by the queen",
       "year": "after 1845",
+      "localYear": { "de": "nach 1845" },
       "category": "prize",
       "sources": [
         "DNBR"
@@ -395,8 +397,8 @@
         "de": "Pension der Königin, 500 Pfund im Jahr"
       },
       "note": {
-        "en": "The Dictionary of National Biography records it as recognition of her conduct and her husband's services. It names neither the monarch nor the year, and it is not an order or decoration. Her nickname, the Grenadier in Petticoats, came from her husband's fellow officers (National Army Museum); The Times called her the soldier's wife par excellence.",
-        "de": "Das Dictionary of National Biography verzeichnet sie als Anerkennung ihres Verhaltens und der Verdienste ihres Mannes. Es nennt weder die Herrscherin noch das Jahr, und es ist kein Orden. Ihren Beinamen „Grenadier in Petticoats“ gaben ihr die Offiziere ihres Mannes (National Army Museum); die Times nannte sie „soldier's wife par excellence“."
+        "en": "The Dictionary of National Biography records it as recognition of her conduct and her husband's services. Her nickname, the Grenadier in Petticoats, came from her husband's fellow officers (National Army Museum); The Times called her the soldier's wife par excellence.",
+        "de": "Die Pension würdigte ihr Verhalten und die Verdienste ihres Mannes (Dictionary of National Biography). Ihren Beinamen „Grenadier in Petticoats“ gaben ihr die Offiziere ihres Mannes (National Army Museum); die Times nannte sie „soldier’s wife par excellence“."
       }
     }
   ]

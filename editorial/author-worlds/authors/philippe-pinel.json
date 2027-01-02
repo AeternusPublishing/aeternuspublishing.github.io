@@ -30,7 +30,7 @@
       "title": "L'Information psychiatrique 2012/7, p. 549 (Cairn)",
       "url": "https://stm.cairn.info/revue-l-information-psychiatrique-2012-7-page-549?lang=fr",
       "checked": "2026-11-16",
-      "note": "Chief physician at the Salpêtrière and professor of internal pathology at the École de santé in 1795; lectures on mental alienation to the Société médicale d'émulation."
+      "note": "Chief physician at the Salpêtrière and professor of internal pathology at the École de santé in 1795; lectures on mental alienation to the Société médicale d’émulation."
     },
     {
       "id": "CTHS",
@@ -116,7 +116,7 @@
       "id": "F04",
       "kind": "historical-fact",
       "status": "BELEGT",
-      "statement": "He developed his work on mental alienation in lectures to the Société médicale d'émulation; the Traité médico-philosophique sur l'aliénation mentale, ou la manie was published at Paris by Richard, Caille et Ravier in the Republican year IX (1800–01).",
+      "statement": "He developed his work on mental alienation in lectures to the Société médicale d’émulation; the Traité médico-philosophique sur l'aliénation mentale, ou la manie was published at Paris by Richard, Caille et Ravier in the Republican year IX (1800–01).",
       "sources": [
         "CAIRN2012",
         "BNF_CCFR",
@@ -212,7 +212,7 @@
   "timeline": [
     [
       "1745",
-      "Born in the Tarn, 20 April",
+      "Born in the Tarn, April 20",
       ""
     ],
     [
@@ -247,7 +247,7 @@
     ],
     [
       "1826",
-      "Dies in Paris, 25 October",
+      "Dies in Paris, October 25",
       ""
     ]
   ],
@@ -255,7 +255,7 @@
     {
       "slug": "john-conolly",
       "kind": "thematic-comparison",
-      "en": "Two physicians' accounts of how an asylum should be governed: Pinel at Bicêtre and the Salpêtrière around 1800, Conolly at Hanwell from 1839. No personal acquaintance or influence is asserted.",
+      "en": "Two physicians’ accounts of how an asylum should be governed: Pinel at Bicêtre and the Salpêtrière around 1800, Conolly at Hanwell from 1839. ",
       "sources": [
         "TREATISE1806"
       ]
@@ -281,28 +281,28 @@
   },
   "locales": {
     "en": {
-      "tagline": "The physician who learnt the wards of Bicêtre from the man who ran them, and wrote down what he saw.",
+      "tagline": "The physician who learned the wards of Bicêtre from the man who ran them, and wrote down what he saw.",
       "intro": "Philippe Pinel was appointed physician at Bicêtre, the great Paris hospital for men, in 1793, in the years of the Revolution. Two years later he became chief physician at the Salpêtrière, the hospital for women. What he observed in their wards, case by case, became the Traité médico-philosophique sur l'aliénation mentale of the Republican year IX, which reached English readers in 1806 as A Treatise on Insanity.",
       "orientation": "Pinel set the inherited systems of classification aside and resolved to collect facts. He built his species of mental derangement from what he saw, and beside them he set the order of a well-run hospital: the governor, the daily bread, the workshop, a limited liberty within the walls. The governor at Bicêtre, Jean-Baptiste Pussin, appears in the book by name and by deed.",
       "overview": [
         "He came to the work for which he is remembered late, in his late forties, through the hospitals of Paris after 1789, when the Revolution was remaking the institutions of the capital along with its government.",
-        "The later picture of Pinel striking the chains from the insane belongs to nineteenth-century painting. His own book gives the practical management of the wards to Pussin, and describes what Pinel learnt from him."
+        "The later picture of Pinel striking the chains from the insane belongs to nineteenth-century painting. His own book gives the practical management of the wards to Pussin, and describes what Pinel learned from him."
       ],
       "originHeading": "The Tarn and Paris",
-      "careerHeading": "Bicêtre, the Salpêtrière and the Treatise",
+      "careerHeading": "Bicêtre, the Salpêtrière, and the Treatise",
       "origin": [
-        "Philippe Pinel was born on 20 April 1745 in the Tarn, in the south of France. His work as a physician of the insane began in Paris, in the hospitals of the capital, in the years of the Revolution."
+        "Philippe Pinel was born on April 20, 1745, in the Tarn, in the south of France. His work as a physician of the insane began in Paris, in the hospitals of the capital, in the years of the Revolution."
       ],
       "career": [
-        "In 1793 he was appointed physician at Bicêtre. Its wards for the insane were in the practical charge of the governor, Jean-Baptiste Pussin, whose daily management of the patients Pinel watched and afterwards described. In 1795 he became chief physician at the Salpêtrière and, in the same year, professor of internal pathology at the École de santé in Paris.",
-        "He developed his thinking on mental alienation in lectures to the Société médicale d'émulation. In the Republican year IX, which spans 1800 and 1801, the Paris house of Richard, Caille et Ravier published his Traité médico-philosophique sur l'aliénation mentale, ou la manie. In 1803 he was elected a member of the Institut national, in the class of the physical and mathematical sciences. He issued a second, enlarged edition in 1809. Jean-Étienne Dominique Esquirol dedicated his thesis Des passions (1805) to him and called himself his disciple. Philippe Pinel died in Paris on 25 October 1826."
+        "In 1793 he was appointed physician at Bicêtre. Its wards for the insane were in the practical charge of the governor, Jean-Baptiste Pussin, whose daily management of the patients Pinel watched and afterward described. In 1795 he became chief physician at the Salpêtrière and, in the same year, professor of internal pathology at the École de santé in Paris.",
+        "He developed his thinking on mental alienation in lectures to the Société médicale d’émulation. In the Republican year IX, which spans 1800 and 1801, the Paris house of Richard, Caille et Ravier published his Traité médico-philosophique sur l'aliénation mentale, ou la manie. In 1803 he was elected a member of the Institut national, in the class of the physical and mathematical sciences. He issued a second, enlarged edition in 1809. Jean-Étienne Dominique Esquirol dedicated his thesis Des passions (1805) to him and called himself his disciple. Philippe Pinel died in Paris on October 25, 1826."
       ],
       "literature": [
         "In 1806 the Sheffield physician David Daniel Davis put the first French edition into English as A Treatise on Insanity, and prefaced it with an introduction of his own on the writers who had gone before. The volume follows a General Plan through six sections: periodical insanity, the moral treatment of insanity, the malformation of the skull, the species of mental derangement, the internal management of asylums, and medical treatment. Two engraved plates of skulls and a folding table of the cases treated at Bicêtre complete it.",
         "The book reads as the record of a physician in the wards: medicines weighed in grains and scruples, bread weighed in pounds, and every patient and every movement of the house entered in a table."
       ],
-      "legacy": "Pinel's distinction lies in what he recorded and how: observation before system, and the governance of a hospital treated as part of medicine. The register of his life is short on private detail and long on wards, chairs and editions.",
-      "bridge": "A Treatise on Insanity (1806). An English AETERNUS edition of the Sheffield text of 1806, word for word, with the original plates and table, a glossary and a medical retrospect, appears in the Anthracite Series.",
+      "legacy": "Pinel's distinction lies in what he recorded and how: observation before system, and the governance of a hospital treated as part of medicine. The register of his life is short on private detail and long on wards, chairs, and editions.",
+      "bridge": "A Treatise on Insanity (1806). An English AETERNUS edition of the Sheffield text of 1806, word for word, with the original plates and tables, a glossary, and a medical retrospect, appears in the Anthracite Series.",
       "description": "Philippe Pinel, M.D. (1745–1826), physician at Bicêtre and chief physician at the Salpêtrière in Paris, author of the Traité médico-philosophique sur l'aliénation mentale, published in English in 1806 as A Treatise on Insanity. An English AETERNUS edition appears in the Anthracite Series.",
       "claimRefs": [
         "F01",

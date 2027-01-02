@@ -15,16 +15,16 @@ const author = {
 // Descriptions follow METADATEN/INGRAM_PAPERBACK.json of each package.
 const features = {
   I: ['Complete text of the New York 1864 first edition, Volume I',
-    'Historical Introduction, Afterword and Publisher’s Note',
+    'Historical Introduction, Afterword, and Publisher’s Note',
     'Biographical record: commissions, honors, titles',
     'Dramatis Personae of over 400 persons with life dates',
     'Glossary of 387 entries with page references',
     'Chronology, 1786–1866, and Note on the Text'],
   II: ['Complete text of the New York 1864 first edition, Volume II',
-    'Historical Introduction, Afterword and Publisher’s Note',
+    'Historical Introduction, Afterword, and Publisher’s Note',
     'Dramatis Personae of some 340 persons with life dates',
     'Glossary of 341 entries with page references',
-    'Index of the first edition for both volumes, page references reset',
+    'Index of the first edition for both volumes, page references keyed to this edition',
     'Chronology, 1786–1866, and Note on the Text']
 };
 const blurbs = {
@@ -45,14 +45,14 @@ const blurbs = {
     'Among Scott’s officers are young men whose names will later dominate the American Civil War: Robert E. Lee, Ulysses S. Grant, Thomas J. Jackson, and George B. McClellan.',
     'But the greatest crisis of Scott’s life is still to come.',
     'As the Union fractures in 1861, the aging Virginian remains loyal while Robert E. Lee goes south. Scott guards Lincoln’s inauguration and proposes a continental strategy whose principal elements will help shape the struggle for the Republic’s survival. In Washington his statue stands cast from the bronze of guns taken in Mexico.',
-    '<strong>These are the memoirs of the soldier who led America’s march to Mexico City — and lived to see the army he helped build divided against itself.</strong>'
+    '<strong>These are the memoirs of the soldier who led America’s march to Mexico City—and lived to see the army he helped build divided against itself.</strong>'
   ]
 };
 const strip = html => html.replace(/<[^>]+>/g, '');
 
 const volumes = [
   ['I', 'The Making of an American General', 348, ['9783676052443', '9783676052450', '9783676052764'],
-    'Scott recalls the War of 1812 and his formation as an American general.', '10f6c40ee6f28c827a92e42c3f20c43fc20d2d449cea6dc08f8977cacec857b2'],
+    'Scott recalls the War of 1812 and his rise as an American general.', '10f6c40ee6f28c827a92e42c3f20c43fc20d2d449cea6dc08f8977cacec857b2'],
   ['II', 'The Conquest of Mexico and the Fate of the Union', 328, ['9783676052467', '9783676052474', '9783676052771'],
     'Scott recounts his campaign in Mexico and his later years in the United States Army.', '0e20ec02380e673c1dfb5058b2ba30fa3ea4c186e0e64325033be2593f6dcab7']
 ];

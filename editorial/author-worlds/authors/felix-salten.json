@@ -12,7 +12,7 @@
   "sources": [
     {
       "id": "VIENNA",
-      "title": "Wien Museum / Wienbibliothek · Im Schatten von Bambi, exhibition dossier",
+      "title": "Wien Museum / Wienbibliothek · Im Schatten von Bambi, exhibition dossier", "title_de": "Wien Museum / Wienbibliothek · Im Schatten von Bambi, Dossier zur Ausstellung",
       "url": "https://www.wienmuseum.at/fileadmin/user_upload/Presse_Neu/Ausstellungen/2020/Felix_Salten/Presseinformation_Felix_Salten_D.pdf",
       "checked": "2026-10-20",
       "note": "Joint institutional exhibition dossier; working replacement for the former Wienbibliothek URL (404). States actual publication in late 1922."
@@ -75,18 +75,18 @@
     "de": {
       "tagline": "Hinter Bambi steht ein ganzes Wiener Schriftstellerleben.",
       "intro": "Felix Salten gehörte zur literarischen und journalistischen Welt Wiens, lange bevor sein Name mit einem Reh verbunden wurde. Kritik, Feuilleton und Erzählung schulten den Blick, der auch seine Tiergeschichten trägt.",
-      "orientation": "Bambi erschließt eine Waldwelt aus der Nähe ihrer Bewohner. Das Buch ist dichter und härter, als es die spätere Vertrautheit seiner Hauptfigur vermuten lässt.",
+      "orientation": "Bambi zeigt den Wald aus der Nähe seiner Bewohner. Das Buch ist dichter und härter, als die vertraute Gestalt seines Helden vermuten lässt.",
       "origin": [
-        "1869 in Budapest als Siegmund Salzmann geboren, wuchs Salten in Wien auf. Frühe Erwerbsarbeit begleitete den Beginn seiner schriftstellerischen Tätigkeit."
+        "1869 in Budapest als Siegmund Salzmann geboren, wuchs Salten in Wien auf. Er musste früh Geld verdienen und begann daneben zu schreiben."
       ],
       "career": [
         "Journalismus und Theaterkritik bildeten die Grundlage seiner Laufbahn. Nach dem nationalsozialistischen Machtantritt in Österreich musste der jüdische Schriftsteller 1939 in die Schweiz fliehen. Dort verbrachte er seine letzten Jahre."
       ],
       "literature": [
-        "Bambi, Ende 1922 erschienen und gewöhnlich unter dem Ausgabenjahr 1923 geführt, verbindet genaue Wahrnehmung mit einer Erzählung über Schutz, Gefahr und das Erwachsenwerden. Die Tiere erhalten eigene Erfahrungshorizonte; der Mensch bleibt eine Macht von außerhalb ihrer Welt."
+        "Bambi erschien Ende 1922; gewöhnlich wird das Jahr 1923 genannt. Das Buch verbindet genaue Wahrnehmung mit einer Erzählung über Schutz, Gefahr und das Erwachsenwerden. Jedes Tier erlebt den Wald auf seine Weise; der Mensch bleibt eine Macht von außerhalb."
       ],
-      "legacy": "Saltens Wald gewinnt seine Kraft aus dem Ernst des Überlebens. Die Rückkehr zum Buch macht die Eigenart eines Autors sichtbar, dessen übriges Werk hinter einer weltberühmten Gestalt zurücktrat.",
-      "bridge": "Die Ausgabe führt zur literarischen Waldgeschichte und zu ihrer eigenen, unverkürzten Tonlage.",
+      "legacy": "Saltens Wald gewinnt seine Kraft aus dem Ernst des Überlebens. Wer das Buch wieder aufschlägt, begegnet einem eigenwilligen Autor, dessen übriges Werk hinter einer weltberühmten Gestalt zurücktrat.",
+      "bridge": "Die Ausgaben bringen Saltens Waldgeschichten ungekürzt und in ihrem eigenen Ton.",
       "description": "Felix Salten gehörte zur literarischen und journalistischen Welt Wiens, lange bevor sein Name mit einem Reh verbunden wurde. Kritik, Feuilleton und Erzählung schulten den Blick, der auch seine Tiergeschichten trägt.",
       "claimRefs": [
         "F01",

@@ -127,8 +127,8 @@
   "locales": {
     "en": {
       "tagline": "Engineer of the Corps, chronicler of the Upper Missouri.",
-      "intro": "Hiram Martin Chittenden came to the history of the West as an engineer. The Missouri first reached him as a problem of channels, banks and snags; the men who had trapped along it reached him through the papers of the old St. Louis fur houses.",
-      "orientation": "His life ran on two tracks at once: the public works of the Corps of Engineers, from the Yellowstone roads to the locks at Salmon Bay, and the patient reconstruction of a trade that had left its record in ledgers, letters and the memory of old rivermen.",
+      "intro": "Hiram Martin Chittenden came to the history of the West as an engineer. The Missouri first reached him as a problem of channels, banks, and snags; the men who had trapped along it reached him through the papers of the old St. Louis fur houses.",
+      "orientation": "His life ran on two tracks at once: the public works of the Corps of Engineers, from the Yellowstone roads to the locks at Salmon Bay, and the patient reconstruction of a trade that had left its record in ledgers, letters, and the memory of old rivermen.",
       "origin": [
         "Born in 1858 in Yorkshire Township, Cattaraugus County, New York, the eldest child of a farming family, he went from the Ten Broeck Free Academy to Cornell University on a scholarship and entered the United States Military Academy at West Point in 1880."
       ],
@@ -140,8 +140,8 @@
         "The historical half of his Yellowstone book of 1895 drew him from the geysers to the men who had seen them first, and from those men to the business that had sent them into the mountains. The American Fur Trade of the Far West, published in three volumes in 1902, follows that business from the trading posts of the Missouri to the rendezvous of the Rocky Mountains and the caravans to Santa Fe.",
         "The steamboat history of 1903, built on the recollections of the pilot Joseph La Barge, and the edition of Father Pierre-Jean De Smet's letters with Alfred Talbot Richardson in 1905 came from the same ground."
       ],
-      "legacy": "He wrote of the fur trade as an engineer judges a river: by its channels, its costs and its hazards. The locks at Salmon Bay have borne his name since 1956.",
-      "bridge": "The AETERNUS edition sets all three volumes of The American Fur Trade of the Far West from the first edition of 1902, with the map, the appendices and a new apparatus.",
+      "legacy": "He wrote of the fur trade as an engineer judges a river: by its channels, its costs, and its hazards. The locks at Salmon Bay have borne his name since 1956.",
+      "bridge": "The AETERNUS edition sets all three volumes of The American Fur Trade of the Far West from the first edition of 1902, with the map, the appendices, and a new apparatus.",
       "description": "Hiram Martin Chittenden, engineer of the Corps of Engineers of the United States Army and historian of the American fur trade of the Far West.",
       "claimRefs": ["F1", "F2", "F3", "F4", "F5", "F6", "F7"]
     }

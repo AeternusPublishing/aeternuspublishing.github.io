@@ -135,17 +135,17 @@
   "locales": {
     "en": {
       "tagline": "Subaltern of Wellington’s army, Chaplain-General of the Forces, historian of Jellalabad.",
-      "intro": "George Robert Gleig went to war at seventeen and spent the rest of a long life writing about soldiers. He carried the memory of the Nivelle and New Orleans into the pulpit, into Chelsea Hospital and into the office of Chaplain-General of the Forces.",
-      "orientation": "Gleig’s writing falls into two kinds. Where he writes of service he knew, in the Peninsula and America, he writes as a witness. Where he writes of Afghanistan, India or Wellington’s campaigns as a whole, he writes as a compiler who names his sources; Sale’s Brigade states its method in the Advertisement.",
+      "intro": "George Robert Gleig went to war at seventeen and spent the rest of a long life writing about soldiers. He carried the memory of the Nivelle and New Orleans into the pulpit, into Chelsea Hospital, and into the office of Chaplain-General of the Forces.",
+      "orientation": "Gleig’s writing falls into two kinds. Where he writes of service he knew, in the Peninsula and America, he writes as a witness. Where he writes of Afghanistan, India, or Wellington’s campaigns as a whole, he writes as a compiler who names his sources; Sale’s Brigade states its method in the Advertisement.",
       "origin": [
         "The son of George Gleig, later Bishop of Brechin, and of Janet Hamilton, he was schooled at Stirling and Leith and went on to Glasgow. A Snell exhibition took him to Balliol in 1811, and he gave it up within months for a commission in the 85th."
       ],
       "career": [
-        "Promoted lieutenant, he joined the army in Spain in 1813 and was present at San Sebastian, the Bidassoa, the Nivelle, the Nive and the investment of Bayonne. In America the 85th fought at Bladensburg, entered Washington, stood before Baltimore and New Orleans and took Fort Bowyer. Placed on half-pay after the war, he took his Oxford degrees, married in 1819 and was ordained in 1820.",
+        "Promoted lieutenant, he joined the army in Spain in 1813 and was present at San Sebastian, the Bidassoa, the Nivelle, the Nive, and the investment of Bayonne. In America the 85th fought at Bladensburg, entered Washington, stood before Baltimore and New Orleans, and took Fort Bowyer. Placed on half-pay after the war, he took his Oxford degrees, married in 1819, and was ordained in 1820.",
         "He held the livings of Ash and Ivychurch in Kent before Lord John Russell appointed him chaplain of Chelsea Hospital in 1834. As Chaplain-General he led the Army’s chaplaincy for three decades and, as Inspector-General of Military Schools from 1846 to 1857, its schooling. St Paul’s made him prebendary of Willesden in 1848."
       ],
       "literature": [
-        "The Subaltern first appeared in Blackwood’s and was followed by Campaigns of the British Army at Washington and New Orleans, The Chelsea Pensioners, a History of India, and lives of Sir Thomas Munro, Warren Hastings, Clive and the Duke of Wellington. Sale’s Brigade in Afghanistan, published by John Murray in 1846, was written within months of the last act: Sale had fallen at Moodkee in December 1845, and Gleig finished the book knowing that Sale could no longer read it."
+        "Campaigns of the British Army at Washington and New Orleans came out in 1821. The Subaltern first appeared in Blackwood’s and was followed by The Chelsea Pensioners, a History of India, and lives of Sir Thomas Munro, Warren Hastings, Clive, and the Duke of Wellington. Sale’s Brigade in Afghanistan, published by John Murray in 1846, was written within months of the last act: Sale had fallen at Moodkee in December 1845, and Gleig finished the book knowing that Sale could no longer read it."
       ],
       "legacy": "Gleig kept the voice of the regimental officer alive in an institution that rarely listened to it. His books record what campaigns looked like from the line of march, and his Jellalabad narrative preserves the journals of men who held a broken fortress through a winter of disaster.",
       "bridge": "Sale’s Brigade in Afghanistan follows Sale’s brigade from the Khoord Kabul to the walls of Jellalabad, written from the journals of the officers who held them.",
@@ -159,7 +159,7 @@
         "F06"
       ],
       "overview": [
-        "Born at Stirling in 1796, the son of a future Bishop of Brechin, Gleig gave up a Snell exhibition at Balliol for an ensigncy in the 85th Foot. He fought in the Pyrenees and before Bayonne in 1813–14, then crossed to America, where the 85th marched on Washington and attacked the lines before New Orleans. He was wounded in both theatres, and out of those years came The Subaltern, the book that made his name.",
+        "Born at Stirling in 1796, the son of a future Bishop of Brechin, Gleig gave up a Snell exhibition at Balliol for an ensigncy in the 85th Foot. He fought in the Pyrenees and before Bayonne in 1813–14, then crossed to America, where the 85th marched on Washington and attacked the lines before New Orleans. He was wounded in both theaters, and out of those years came The Subaltern, the book that made his name.",
         "Peace returned him to Oxford and to holy orders. He served Kentish parishes, became chaplain of Chelsea Hospital in 1834 and then Chaplain-General of the Forces, an office he held until 1875; from 1846 he was also Inspector-General of Military Schools. In the autumn of 1845 he met the officers of the 13th Light Infantry at Walmer and wrote, from their journals and the regiment’s Orderly Books, Sale’s Brigade in Afghanistan. He died in 1888 in his ninety-third year."
       ],
       "careerHeading": "From the 85th Foot to the Chaplain-General’s office"
@@ -199,7 +199,7 @@
   },
   "timeline": [
     [
-      "20 April 1796",
+      "April 20, 1796",
       "Born at Stirling"
     ],
     [
@@ -228,7 +228,7 @@
     ],
     [
       "1844 or 1846",
-      "Chaplain-General of the Forces (DNB 1844, Army List 2 July 1846)"
+      "Chaplain-General of the Forces (DNB 1844, Army List July 2, 1846)"
     ],
     [
       "1846",
@@ -243,7 +243,7 @@
       "Resigns as Chaplain-General"
     ],
     [
-      "9 July 1888",
+      "July 9, 1888",
       "Dies at Stratfield Turgis"
     ]
   ],
@@ -251,13 +251,15 @@
     {
       "name": "War Medal with three clasps",
       "year": "attested 1868",
+      "localYear": { "de": "spätestens 1868", "en": "by 1868" },
+      
       "category": "decoration",
       "sources": [
         "ARMYLIST",
         "DNB"
       ],
       "note": {
-        "en": "Recorded in the Army List of 1868 and by the DNB for his Peninsular service. The medal was instituted only in 1847; neither source names the three clasps. Open: the individual medal-roll entry."
+        "en": "Recorded in the Army List of 1868 and by the DNB for his Peninsular service. The medal was instituted only in 1847; neither source names the three clasps."
       }
     },
     {

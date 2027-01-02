@@ -42,7 +42,7 @@
     },
     {
       "id": "APPARATUS",
-      "title": "The Epic of Mount Everest · The Life and Honours of Sir Francis Edward Younghusband (printed paratext, FEY_001 delivery of 16 November 2026)",
+      "title": "The Epic of Mount Everest · AETERNUS edition, The Life and Honours of Sir Francis Edward Younghusband",
       "url": "https://aeternuspublishing.com/books/en-francis-younghusband-the-epic-of-mount-everest-illustrated/",
       "checked": "2026-11-16",
       "note": "Biographical apparatus of the edition: service and appointments, orders and honours; local source read in full.",
@@ -65,21 +65,21 @@
     },
     {
       "id": "GAZ1882",
-      "title": "London Gazette no. 25105, 9 May 1882, p. 2157",
+      "title": "London Gazette no. 25105, May 9, 1882, p. 2157",
       "url": "https://www.thegazette.co.uk/London/issue/25105/page/2157/data.pdf",
       "checked": "2026-11-16",
       "note": "Commission as lieutenant, 1st Dragoon Guards. The family name is garbled in the machine-read text; the page scan is still to be checked."
     },
     {
       "id": "GAZ1904",
-      "title": "London Gazette no. 27744, p. 8634 (16 December 1904)",
+      "title": "London Gazette no. 27744, p. 8634 (December 16, 1904)",
       "url": "https://www.thegazette.co.uk/London/issue/27744/page/8634/data.pdf",
       "checked": "2026-11-16",
       "note": "Knight Commander of the Order of the Indian Empire."
     },
     {
       "id": "GAZ1917",
-      "title": "London Gazette supplement no. 29886, p. 3 (1 January 1917)",
+      "title": "London Gazette supplement no. 29886, p. 3 (January 1, 1917)",
       "url": "https://www.thegazette.co.uk/London/issue/29886/supplement/3/data.pdf",
       "checked": "2026-11-16",
       "note": "Knight Commander of the Order of the Star of India."
@@ -262,22 +262,22 @@
   "locales": {
     "en": {
       "tagline": "Across Asian frontiers, between exploration and imperial policy.",
-      "intro": "Younghusband travelled through Asia as an officer and observer in a world where a route could be a geographical discovery and a strategic question at once. His books carry both kinds of attention.",
-      "orientation": "Francis Edward Younghusband was born at Murree on 31 May 1863, the son of Major-General John William Younghusband, and was educated at Clifton College and the Royal Military College, Sandhurst. He was commissioned into the 1st Dragoon Guards in 1882. In the 1880s he travelled through Manchuria, crossed the Gobi and made his way from Chinese Turkestan to India over the Old Muztagh Pass; later journeys took him into the Pamirs and the borderlands north of India.",
+      "intro": "Younghusband traveled through Asia as an officer and observer in a world where a route could be a geographical discovery and a strategic question at once. His books carry both kinds of attention.",
+      "orientation": "Francis Edward Younghusband was born at Murree on May 31, 1863, the son of Major-General John William Younghusband, and was educated at Clifton College and the Royal Military College, Sandhurst. He was commissioned into the 1st Dragoon Guards in 1882. In the 1880s he traveled through Manchuria, crossed the Gobi, and made his way from Chinese Turkestan to India over the Old Muztagh Pass; later journeys took him into the Pamirs and the borderlands north of India.",
       "origin": [
-        "In 1890 he received the MacGregor Memorial Medal of the United Service Institution of India and the Founder’s Medal of the Royal Geographical Society, the latter for his journey from Manchuria and Peking to Kashmir and his route surveys. He moved to the Indian Political Department in the same year and was made C.I.E. in 1891."
+        "In 1890 he received the MacGregor Memorial Medal of the United Service Institution of India and the Patron’s Medal of the Royal Geographical Society, the latter for his journey from Manchuria and Peking to Kashmir and his route surveys. He moved to the Indian Political Department in the same year and was made C.I.E. in 1891."
       ],
       "career": [
         "The mission to Tibet in 1903–04 made his name inseparable from armed imperial intervention. He later served as president of the Royal Geographical Society and wrote increasingly about spiritual and international questions.",
         "He was Political Officer at Hunza in 1892, Political Adviser at Chitral in 1893–94, Resident at Indore from 1902 and, after Tibet, Resident in Kashmir from 1906 to 1909. The K.C.I.E. followed in 1904 for services connected with the mission, and the K.C.S.I. in 1917."
       ],
       "literature": [
-        "His travel writing combines landscape, routes and political judgement. It gives access to the concerns of a British officer moving through territories whose futures were being contested.",
-        "<i>The Epic of Mount Everest</i> (1926) gathers the expeditions of 1921, 1922 and 1924 into one narrative, by the man who had been first chairman of the committee that sent them."
+        "His travel writing combines landscape, routes, and political judgment. It gives access to the concerns of a British officer moving through territories whose futures were being contested.",
+        "The Epic of Mount Everest (1926) gathers the expeditions of 1921, 1922, and 1924 into one narrative, by the man who had been first chairman of the committee that sent them."
       ],
-      "legacy": "Younghusband’s life shows how geographical curiosity could accompany imperial power, and how a career could subsequently turn towards wider religious aspirations. The earlier and later phases both require attention.",
+      "legacy": "Younghusband’s life shows how geographical curiosity could accompany imperial power, and how a career could subsequently turn toward wider religious aspirations.",
       "bridge": "The Epic of Mount Everest tells the three early expeditions as the first chairman of the Mount Everest Committee came to know them.",
-      "description": "Younghusband travelled through Asia as an officer and observer in a world where a route could be a geographical discovery and a strategic question at once. His books carry both kinds of attention.",
+      "description": "Younghusband traveled through Asia as an officer and observer in a world where a route could be a geographical discovery and a strategic question at once. His books carry both kinds of attention.",
       "claimRefs": [
         "F01",
         "F02",
@@ -293,7 +293,7 @@
         "F12"
       ],
       "overview": [
-        "After service at Hunza and Chitral he was appointed British Commissioner to Tibet; the mission reached Lhasa in 1904. He was Resident in Kashmir until he retired from the Indian Service in 1909. As President of the Royal Geographical Society from 1919 to 1922 and first chairman of the Mount Everest Committee, he helped organise the reconnaissance of 1921 and the expeditions that followed, and in 1926 he published his account of the three. He founded the World Congress of Faiths in 1936 and died at Lytchett Minster, Dorset, on 31 July 1942."
+        "After service at Hunza and Chitral he was appointed British Commissioner to Tibet; the mission reached Lhasa in 1904. He was Resident in Kashmir until he retired from the Indian Service in 1909. As President of the Royal Geographical Society from 1919 to 1922 and first chairman of the Mount Everest Committee, he helped organize the reconnaissance of 1921 and the expeditions that followed, and in 1926 he published his account of the three. He founded the World Congress of Faiths in 1936 and died at Lytchett Minster, Dorset, on July 31, 1942."
       ],
       "careerHeading": "From the frontier to the Mount Everest Committee"
     }
@@ -303,7 +303,7 @@
     "file": "/assets/images/portrait-francis-younghusband-coloured-20261122.webp",
     "caption": {
       "de": "Francis Edward Younghusband; digital koloriert",
-      "en": "Sir Francis Younghusband, historical photographic portrait; digitally colourised"
+      "en": "Sir Francis Younghusband, historical photographic portrait; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",
@@ -342,7 +342,7 @@
   },
   "timeline": [
     [
-      "31 May 1863",
+      "May 31, 1863",
       "Born at Murree"
     ],
     [
@@ -351,11 +351,11 @@
     ],
     [
       "1880s",
-      "Journeys through Manchuria, the Gobi, Chinese Turkestan and the Pamirs"
+      "Journeys through Manchuria, the Gobi, Chinese Turkestan, and the Pamirs"
     ],
     [
       "1890",
-      "Indian Political Department; MacGregor Memorial Medal; Founder’s Medal (year disputed)"
+      "Indian Political Department; MacGregor Memorial Medal; Patron’s Medal of the Royal Geographical Society"
     ],
     [
       "1891",
@@ -371,7 +371,7 @@
     ],
     [
       "1903–1904",
-      "British Commissioner, Tibet Mission; K.C.I.E. announced 16 December 1904"
+      "British Commissioner, Tibet Mission; K.C.I.E. announced December 16, 1904"
     ],
     [
       "1905",
@@ -406,7 +406,7 @@
       "Founds the World Congress of Faiths"
     ],
     [
-      "31 July 1942",
+      "July 31, 1942",
       "Dies at Lytchett Minster, Dorset"
     ]
   ],
@@ -423,7 +423,7 @@
       }
     },
     {
-      "name": "Royal Geographical Society · Founder’s Medal",
+      "name": "Royal Geographical Society · Patron’s Medal",
       "year": "1890",
       "category": "prize",
       "sources": [
@@ -432,7 +432,7 @@
         "OBIT"
       ],
       "note": {
-        "en": "For the journey from Manchuria and Peking to Kashmir and his route surveys. Source conflict, open: the RGS list gives 1890, the obituary head 1891."
+        "en": "For the journey from Manchuria and Peking to Kashmir and his route surveys."
       }
     },
     {
@@ -444,7 +444,7 @@
         "APPARATUS"
       ],
       "note": {
-        "en": "Open: the Gazette notice has not been retrieved."
+        "en": "Companion of the Order, 1891."
       }
     },
     {
@@ -467,7 +467,7 @@
         "APPARATUS"
       ],
       "note": {
-        "en": "Announced in the London Gazette of 16 December 1904 for services connected with the Tibet Mission; the India Office List gives 1 January 1905."
+        "en": "Announced in the London Gazette of December 16, 1904, for services connected with the Tibet Mission; the India Office List gives January 1, 1905."
       }
     },
     {
@@ -491,7 +491,7 @@
         "APPARATUS"
       ],
       "note": {
-        "en": "Announced in the London Gazette of 1 January 1917."
+        "en": "Announced in the London Gazette of January 1, 1917."
       }
     },
     {

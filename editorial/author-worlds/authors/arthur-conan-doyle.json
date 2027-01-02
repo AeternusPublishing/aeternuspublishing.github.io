@@ -19,7 +19,7 @@
     },
     {
       "id": "ESTATE",
-      "title": "Arthur Conan Doyle · Official literary estate",
+      "title": "Arthur Conan Doyle · Official literary estate", "title_de": "Arthur Conan Doyle · Offizielle Seite der Nachlassverwaltung",
       "url": "https://www.arthurconandoyle.com/",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -88,20 +88,20 @@
   "locales": {
     "en": {
       "tagline": "Beyond Baker Street: the historical novelist.",
-      "intro": "Conan Doyle’s fame can conceal the breadth of his ambitions. Alongside the detective story stands a writer of historical romance who sought to recover the movement, loyalties and material life of an earlier age.",
+      "intro": "Conan Doyle’s fame can conceal the breadth of his ambitions. Alongside the detective story stands a writer of historical romance who sought to recover the movement, loyalties, and material life of an earlier age.",
       "orientation": "The White Company belongs to that ambition. Its medieval world is the work of a nineteenth-century novelist reading and imagining history.",
       "origin": [
         "Born in Edinburgh and trained in medicine, he began writing while pursuing a medical career. Literary success eventually displaced the practice."
       ],
       "career": [
-        "Sherlock Holmes brought international recognition, but historical fiction remained a serious claim upon his energies. The knighthood of 1902 belongs to his later public life, not to the medieval world he recreated."
+        "Sherlock Holmes brought international recognition, but historical fiction remained a serious claim upon his energies. He was knighted in 1902."
       ],
       "literature": [
-        "The White Company, published in 1891, follows an English company through the wars of the fourteenth century. Dialogue, movement and contrasting temperaments give the historical framework a storyteller’s life."
+        "The White Company, published in 1891, follows an English company through the wars of the fourteenth century. Dialogue, movement, and contrasting temperaments give the historical framework a storyteller’s life."
       ],
       "legacy": "Conan Doyle’s historical fiction shows how fully his narrative gifts extended beyond detection. It rewards readers who know his most famous creation with a different scale of adventure.",
       "bridge": "The three volumes of The White Company follow one continuous romance; their book pages present the respective editions and formats.",
-      "description": "Conan Doyle’s fame can conceal the breadth of his ambitions. Alongside the detective story stands a writer of historical romance who sought to recover the movement, loyalties and material life of an earlier age.",
+      "description": "Conan Doyle’s fame can conceal the breadth of his ambitions. Alongside the detective story stands a writer of historical romance who sought to recover the movement, loyalties, and material life of an earlier age.",
       "claimRefs": [
         "F01",
         "F02",
@@ -109,21 +109,21 @@
       ]
     },
     "de": {
-      "tagline": "Jenseits der Baker Street: der historische Romancier.",
-      "intro": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der Bewegung, Bindungen und Lebensverhältnisse einer früheren Welt wieder sichtbar machen wollte.",
-      "orientation": "The White Company gehört zu diesem Vorhaben. Sein Mittelalter ist die gelehrte und erzählerische Rekonstruktion eines Schriftstellers des 19. Jahrhunderts.",
+      "tagline": "Jenseits der Baker Street: der Verfasser historischer Romane.",
+      "intro": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der eine vergangene Welt mit ihrem Leben und ihren Bindungen wieder sichtbar machen wollte.",
+      "orientation": "Auch The White Company verfolgt diese Absicht. Sein Mittelalter ist das Bild, das sich ein Schriftsteller des 19. Jahrhunderts als Gelehrter und als Erzähler von dieser Zeit machte.",
       "origin": [
         "In Edinburgh geboren und zum Arzt ausgebildet, begann Conan Doyle während seiner medizinischen Laufbahn zu schreiben. Der literarische Erfolg verdrängte schließlich die Praxis."
       ],
       "career": [
-        "Sherlock Holmes machte ihn international bekannt. Die historische Erzählung blieb dennoch ein wesentlicher Teil seines Selbstverständnisses. Der Ritterschlag von 1902 gehört zu seiner späteren öffentlichen Laufbahn."
+        "Sherlock Holmes machte ihn international bekannt. Die historische Erzählung blieb dennoch ein wesentlicher Teil seines Selbstverständnisses. 1902 wurde er zum Ritter geschlagen."
       ],
       "literature": [
-        "The White Company erschien 1891 und folgt einer englischen Kompanie durch die Kriege des 14. Jahrhunderts. Gespräch, Bewegung und gegensätzliche Charaktere beleben das historische Gerüst."
+        "The White Company erschien 1891 und folgt einer englischen Kompanie durch die Kriege des 14. Jahrhunderts. Lebhafte Gespräche und gegensätzliche Charaktere beleben das historische Gerüst."
       ],
-      "legacy": "Seine historischen Romane zeigen, wie weit Conan Doyles Erzählerkunst über die Detektivgeschichte hinausreicht. Dem Leser des Sherlock Holmes erschließen sie einen anderen Maßstab des Abenteuers.",
-      "bridge": "Die drei Bände von The White Company bilden einen zusammenhängenden Roman. Die englischen Ausgaben sind auf der englischen Verlagsseite einzeln erschlossen.",
-      "description": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der Bewegung, Bindungen und Lebensverhältnisse einer früheren Welt wieder sichtbar machen wollte.",
+      "legacy": "Seine historischen Romane zeigen, wie weit Conan Doyles Erzählerkunst über die Detektivgeschichte hinausreicht. Dem Leser des Sherlock Holmes eröffnen sie eine ganz andere Art von Abenteuer.",
+      "bridge": "Die drei Bände von The White Company bilden einen zusammenhängenden Roman. Die englischen Ausgaben werden auf der englischen Verlagsseite einzeln vorgestellt.",
+      "description": "Conan Doyles Ruhm verdeckt leicht die Breite seines Anspruchs. Neben dem Detektivschriftsteller steht ein Verfasser historischer Romane, der eine vergangene Welt mit ihrem Leben und ihren Bindungen wieder sichtbar machen wollte.",
       "claimRefs": [
         "F01",
         "F02",
@@ -136,7 +136,7 @@
     "file": "/assets/images/portrait-arthur-conan-doyle-coloured-20261122.webp",
     "caption": {
       "de": "Porträt am Schreibtisch; Rekonstruktion nach einer Fotografie; digital koloriert.",
-      "en": "Portrait at his writing desk; reconstructed after a photograph; digitally colourised."
+      "en": "Portrait at his writing desk; reconstructed after a photograph; digitally colorized."
     },
     "approval": {
       "date": "2026-11-22",

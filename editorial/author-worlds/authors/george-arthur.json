@@ -74,18 +74,18 @@
   "locales": {
     "en": {
       "tagline": "A soldier’s life, written close to its subject.",
-      "intro": "Arthur’s Life of Lord Kitchener gives the career of a commander the breadth of a substantial biography. Campaigns, administration and the machinery of imperial service are gathered around the public figure.",
-      "orientation": "A biography written near its subject’s circle has a particular historical value. Access and sympathy can illuminate the record while also shaping its defence.",
+      "intro": "Arthur’s Life of Lord Kitchener gives the career of a commander the breadth of a substantial biography. Campaigns, administration, and the machinery of imperial service are gathered around the public figure.",
+      "orientation": "A biography written from within its subject’s circle has a particular historical value. Access and sympathy can illuminate the record while also shaping its defense.",
       "origin": [],
       "career": [
-        "Arthur’s military background informed his biographical work. His Kitchener volumes appeared in 1920, only four years after their subject’s death."
+        "Arthur had been a soldier, and had served as Kitchener’s personal private secretary during the War Office years. His Kitchener volumes appeared in 1920, only four years after their subject’s death."
       ],
       "literature": [
-        "The three-volume design allows campaigns and administrative work to unfold at length. The biographer’s selection and judgement remain part of what the reader must examine."
+        "The three-volume design allows campaigns and administrative work to unfold at length. The biographer’s selection and judgment remain part of what the reader must examine."
       ],
       "legacy": "The book preserves an early construction of Kitchener’s public memory. It belongs among the sources through which that reputation can be studied.",
       "bridge": "The separate volumes open successive parts of a large military and administrative career.",
-      "description": "Arthur’s Life of Lord Kitchener gives the career of a commander the breadth of a substantial biography. Campaigns, administration and the machinery of imperial service are gathered around the public figure.",
+      "description": "Arthur’s Life of Lord Kitchener gives the career of a commander the breadth of a substantial biography. Campaigns, administration, and the machinery of imperial service are gathered around the public figure.",
       "claimRefs": [
         "F01",
         "F02"
@@ -97,7 +97,7 @@
     "file": "/assets/images/portrait-george-arthur-coloured-20261122.webp",
     "caption": {
       "de": "George Arthur; digital koloriert",
-      "en": "Photographic portrait of Sir George Arthur; digitally colourised"
+      "en": "Photographic portrait of Sir George Arthur; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",

@@ -13,7 +13,7 @@
   "sources": [
     {
       "id": "DNB",
-      "title": "Robert Hamilton Vetch, “Outram, James”, Dictionary of National Biography, vol. 42 (London: Smith, Elder, 1895), pp. 372–380",
+      "title": "Robert Hamilton Vetch, “Outram, James,” Dictionary of National Biography, vol. 42 (London: Smith, Elder, 1895), pp. 372–380",
       "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Outram,_James",
       "note": "Parents, schooling, cadetship, Khandesh, marriage, brevets, Baroda, Oudh, Persia, Lucknow, honours, death, statues. It ascribes the annuity of £1,000 to a vote of the House of Commons; the page follows the resolutions of the East India Company printed in the work itself.",
       "checked": "2026-12-25"
@@ -53,7 +53,7 @@
     {
       "id": "F2",
       "kind": "historical-fact",
-      "statement": "Educated at Udny, at Mr Esson’s school in Aberdeen and at Marischal College; received a direct Indian cadetship in 1819 and was posted to the 4th Native Infantry of the Bombay Army, with rank as ensign from 2 May 1819.",
+      "statement": "Educated at Udny, at Mr. Esson’s school in Aberdeen and at Marischal College; received a direct Indian cadetship in 1819 and was posted to the 4th Native Infantry of the Bombay Army, with rank as ensign from 2 May 1819.",
       "sources": [
         "DNB"
       ]
@@ -164,7 +164,7 @@
     {
       "id": "F14",
       "kind": "historical-fact",
-      "statement": "Lieut.-General Sir James Outram’s Campaign in India, 1857–1858, a collection of General Orders, despatches and correspondence, was printed in London by Smith, Elder in 1860 for private circulation only.",
+      "statement": "Lieut.-General Sir James Outram’s Campaign in India, 1857–1858, a collection of General Orders, dispatches, and correspondence, was printed in London by Smith, Elder in 1860 for private circulation only.",
       "sources": [
         "CAMP"
       ]
@@ -206,25 +206,25 @@
   },
   "locales": {
     "en": {
-      "tagline": "Soldier of the Bombay Army, Political Officer and Commander in Oudh.",
-      "intro": "At Cawnpore on 16 September 1857 Major-General Sir James Outram held the senior rank and the government of Oudh, and the garrison of the Residency at Lucknow lay besieged beyond the Ganges. By his Division Order he gave the command of the relief to Brigadier-General Henry Havelock, whose troops had already fought for it, and would, the order ran, “cheerfully waive his rank in favour of that officer on this occasion”.",
-      "orientation": "He served India for forty years in two trades at once: as a soldier who raised a corps among the hill tribes of Khandesh and commanded armies in Persia and Oudh, and as a political officer at the courts of Baroda and Lucknow. The book that carries his name is not a memoir. It is his orders, his despatches and the despatches of his brother generals, set side by side.",
+      "tagline": "Soldier of the Bombay Army, Political Officer, and Commander in Oudh.",
+      "intro": "At Cawnpore on September 16, 1857, Major-General Sir James Outram held the senior rank and the government of Oudh, and the garrison of the Residency at Lucknow lay besieged beyond the Ganges. By his Division Order he gave the command of the relief to Brigadier-General Henry Havelock, whose troops had already fought for it, and he himself would, the order ran, “cheerfully waive his rank in favour of that officer on this occasion.”",
+      "orientation": "He served India for forty years in two trades at once: as a soldier who raised a corps among the hill tribes of Khandesh and commanded armies in Persia and Oudh, and as a political officer at the courts of Baroda and Lucknow. The book that carries his name is not a memoir. It is his orders, his dispatches and the dispatches of his brother generals, set side by side.",
       "origin": [
-        "James Outram was born on 29 January 1803 at Butterley Hall in Derbyshire, the son of Benjamin Outram and Margaret Anderson. He was schooled at Udny and in Aberdeen, at Mr Esson’s school and then at Marischal College, and in 1819 took a direct cadetship in the army of the Honourable East India Company. He was posted as Ensign to the 4th Native Infantry of the Bombay Army.",
+        "James Outram was born on January 29, 1803, at Butterley Hall in Derbyshire, the son of Benjamin Outram and Margaret Anderson. He was schooled at Udny and in Aberdeen, at Mr. Esson’s school and then at Marischal College, and in 1819 took a direct cadetship in the army of the Honourable East India Company. He was posted as Ensign to the 4th Native Infantry of the Bombay Army.",
         "In 1825 he was given the task of raising a corps of Bhil light infantry in Khandesh. In December 1835, at Bombay, he married his cousin, Margaret Clementina; their only son, Francis Boyd, succeeded to the baronetcy."
       ],
       "career": [
-        "The years in Afghanistan and Sind earned him a brevet majority in 1839. At Sukkur in November 1842 Sir Charles James Napier gave his health as the “Bayard of India”, and the name stayed with him. In 1843 came a brevet lieutenant-colonelcy and admission as a Companion of the Most Honourable Order of the Bath. Political work followed: Resident at Baroda from 1847, then, from November 1854, Resident at the Court of Lucknow, in the same month in which he was promoted Major-General. When Oudh was annexed in February 1856 he governed it as Chief Commissioner, and in the same month was made Knight Commander of the Bath.",
+        "The years in Afghanistan and Sind earned him a brevet majority in 1839. At Sukkur in November 1842 Sir Charles James Napier gave his health as the “Bayard of India,” and the name stayed with him. In 1843 came a brevet lieutenant-colonelcy and admission as a Companion of the Most Honourable Order of the Bath. Political work followed: Resident at Baroda from 1847, then, from November 1854, Resident at the Court of Lucknow, in the same month in which he was promoted Major-General. When Oudh was annexed in February 1856 he governed it as Chief Commissioner, and in the same month was made Knight Commander of the Bath.",
         "Failing health sent him to England. From England he was chosen for the united military and diplomatic command of the Persian Expedition, fought the actions of Khushab and Mohammerah in 1857, and was made Knight Grand Cross of the Order for that service. He landed at Calcutta at the end of July 1857 into the Mutiny, was given two divisions of the Bengal Army and named once more Chief Commissioner of Oudh, the office that Sir Henry Montgomery Lawrence had held until his death in the besieged Residency.",
-        "At Cawnpore he left the relief of Lucknow to Brigadier-General Henry Havelock and went forward as a volunteer. He led the charge of the volunteer cavalry at Mangalwar, and on 25 September was wounded in the arm on the way to the Residency. On the next day he resumed the command. He kept the Residency and the palaces until Sir Colin Campbell, Commander-in-Chief in India, broke through in November, stood on the plain of the Alambagh through the winter, and in March 1858 commanded the force on the north bank of the Gomti in the capture of Lucknow.",
-        "Parliament voted him its thanks, the Crown made him a baronet, and the East India Company granted him an annuity of £1,000 (Court of Directors, 9 June 1858; confirmed by the Court of Proprietors). He was promoted Lieutenant-General and took the seat of Military Member of the Governor-General’s Council; the City of London voted him its Freedom with a sword of a hundred guineas. At Dum Dum he founded a club for soldiers, the Outram Institute. His health gave way in July 1860, and he gave up his seat. The new Order of the Star of India received him as a Knight in 1861, and the University of Oxford made him an honorary Doctor of Civil Law. He died at Pau, in the south of France, on 11 March 1863, and Westminster Abbey gave him a public funeral."
+        "At Cawnpore he left the relief of Lucknow to Brigadier-General Henry Havelock and went forward as a volunteer. He led the charge of the volunteer cavalry at Mangalwar, and on September 25 was wounded in the arm on the way to the Residency. On the next day he resumed the command. He kept the Residency and the palaces until Sir Colin Campbell, Commander-in-Chief in India, broke through in November, stood on the plain of the Alambagh through the winter, and in March 1858 commanded the force on the north bank of the Gomti in the capture of Lucknow.",
+        "Parliament voted him its thanks, the Crown made him a baronet, and the East India Company granted him an annuity of £1,000 (Court of Directors, June 9, 1858; confirmed by the Court of Proprietors). He was promoted Lieutenant-General and took the seat of Military Member of the Governor-General’s Council; the City of London voted him its Freedom with a sword of a hundred guineas. At Dum Dum he founded a club for soldiers, the Outram Institute. His health gave way in July 1860, and he gave up his seat. The new Order of the Star of India received him as a Knight in 1861, and the University of Oxford made him an honorary Doctor of Civil Law. He died at Pau, in the south of France, on March 11, 1863, and Westminster Abbey gave him a public funeral."
       ],
       "literature": [
-        "Lieut.-General Sir James Outram’s Campaign in India, 1857–1858 was printed in London by Smith, Elder and Co. in 1860, for private circulation only. It gathers the General Orders, despatches, returns and telegrams of the relief of Lucknow, the defence of the Alambagh and the capture of the city, with the correspondence up to the day when Sir Colin Campbell effected the relief.",
-        "The papers are printed as Outram sent them, his own beside those of Havelock, of Colonel John Eardley Wilmot Inglis and of Campbell. They were written by men who did not know how it would end."
+        "Lieut.-General Sir James Outram’s Campaign in India, 1857–1858 was printed in London by Smith, Elder and Co. in 1860, for private circulation only. It gathers the General Orders, dispatches, returns, and telegrams of the relief of Lucknow, the defense of the Alambagh, and the capture of the city, with the correspondence up to the day when Sir Colin Campbell effected the relief.",
+        "The papers are printed as Outram sent them, his own beside those of Havelock, of Colonel John Eardley Wilmot Inglis, and of Campbell. They were written by men who did not know how it would end."
       ],
-      "legacy": "His grave in the nave of Westminster Abbey bears the words “The Bayard of India”. John Henry Foley’s equestrian statue of him was raised on the Maidan at Calcutta, and Matthew Noble’s statue stands on the Thames Embankment. He gave away the command. He kept the field.",
-      "bridge": "The AETERNUS edition of Outram’s Campaign in India is in preparation: the complete text of the privately printed edition of 1860, with an account of the author, a glossary, a list of the principal persons and an order of battle drawn from the work’s own orders and returns.",
+      "legacy": "His grave in the nave of Westminster Abbey bears the words “The Bayard of India.” John Henry Foley’s equestrian statue of him was raised on the Maidan at Calcutta, and Matthew Noble’s statue stands on the Thames Embankment. He gave away the command. He kept the field.",
+      "bridge": "The AETERNUS edition of Outram’s Campaign in India is in preparation: the complete text of the privately printed edition of 1860, with an account of the author, a glossary, a list of the principal persons, and an order of battle drawn from the work’s own orders and returns.",
       "description": "Lieutenant-General Sir James Outram (1803–1863), soldier and political officer in India, who gave the command of the relief of Lucknow to Henry Havelock in 1857 and rode with the column as a volunteer.",
       "claimRefs": [
         "F1",
@@ -316,7 +316,7 @@
     "file": "/assets/images/portrait-james-outram-cover-20261225.webp",
     "caption": {
       "de": "Sir James Outram. Porträt vom Umschlag der AETERNUS-Ausgabe „Outram’s Campaign in India“, nach dem Stich von Joseph Brown nach einer Daguerreotypie von Antoine Claudet; digital koloriert.",
-      "en": "Sir James Outram. Portrait from the cover of the AETERNUS edition of Outram’s Campaign in India, after Joseph Brown’s engraving from a daguerreotype by Antoine Claudet; digitally colourised."
+      "en": "Sir James Outram. Portrait from the cover of the AETERNUS edition of Outram’s Campaign in India, after Joseph Brown’s engraving from a daguerreotype by Antoine Claudet; digitally colorized."
     },
     "approval": {
       "date": "2026-12-21",
@@ -330,7 +330,7 @@
   "timeline": [
     [
       "1803",
-      "Born at Butterley Hall, Derbyshire, 29 January",
+      "Born at Butterley Hall, Derbyshire, January 29",
       null
     ],
     [
@@ -370,7 +370,7 @@
     ],
     [
       "1857",
-      "Persian Expedition; Knight Grand Cross of the Bath; relief of Lucknow, 25 September",
+      "Persian Expedition; Knight Grand Cross of the Bath; relief of Lucknow, September 25",
       null
     ],
     [
@@ -390,7 +390,7 @@
     ],
     [
       "1863",
-      "Dies at Pau, 11 March; buried in Westminster Abbey",
+      "Dies at Pau, March 11; buried in Westminster Abbey",
       null
     ]
   ],
@@ -404,7 +404,7 @@
     {
       "en": [
         "The Residency, Lucknow",
-        "Entered on 25 September 1857 and held until November."
+        "Entered on September 25, 1857, and held until November."
       ]
     },
     {

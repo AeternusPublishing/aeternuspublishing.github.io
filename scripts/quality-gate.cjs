@@ -31,6 +31,7 @@ const BLOCKING = [
   ['collections', node, ['scripts/check-collections.cjs']],
   ['green collections EN', node, ['scripts/check-green-collections.cjs'], prod],
   ['international EN', node, ['scripts/check-international.cjs'], prod],
+  ['protected names EN (titles, honours, series keep their spelling)', node, ['scripts/check-protected-names.cjs']],
   ['history DE+EN', node, ['scripts/check-history.cjs']],
   ['editorial DE', node, ['scripts/check-editorial.cjs']],
   ['QR targets (printed in books)', node, ['scripts/check-qr-targets.js']],

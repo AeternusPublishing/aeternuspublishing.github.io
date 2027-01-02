@@ -170,7 +170,7 @@
   },
   "locales": {
     "de": {
-      "tagline": "Heimat wird zur Frage des Kindes.",
+      "tagline": "Wo ist ein Kind zu Hause?",
       "intro": "Spyris Bergwelt ist ein Ort der Zugehörigkeit, aber auch der Trennung. Ihre Geschichten gewinnen ihre Bewegung aus dem Abstand zwischen dem Platz, den Erwachsene einem Kind geben, und dem Ort, an dem es leben kann.",
       "orientation": "Die beiden Heidi-Bände gehören zu einem größeren Werk für Kinder und Erwachsene. Religiöse Zuversicht und genaue Kenntnis seelischer Bedrängnis durchziehen diese Erzählungen.",
       "origin": [
@@ -183,10 +183,10 @@
         "1884 verlor sie den Sohn und den Ehemann. Sie schrieb weiter, unter anderem Cornelli wird erzogen (1890) und Schloss Wildenstein (1892), und starb am 7. Juli 1901 in Zürich."
       ],
       "literature": [
-        "Die Geschichten führen zwischen Berg und Stadt, Geborgenheit und Fremde. Der Wechsel des Ortes verändert die Möglichkeiten der Figuren und die Beziehungen, von denen sie abhängig sind."
+        "Die Geschichten bewegen sich zwischen Berg und Stadt, Geborgenheit und Fremde. Der Wechsel des Ortes verändert die Möglichkeiten der Figuren und die Beziehungen, von denen sie abhängig sind."
       ],
-      "legacy": "Spyri gab kindlicher Sehnsucht nach Zugehörigkeit eine dauerhafte literarische Gestalt. Die Kraft ihrer Bücher liegt in den konkreten Bindungen, durch die Heilung und Selbstvertrauen möglich werden.",
-      "bridge": "Die Ausgabe kehrt zur Erzählung zurück, deren Figuren längst zum gemeinsamen Bildgedächtnis gehören.",
+      "legacy": "Spyri hat der Sehnsucht des Kindes, irgendwo hinzugehören, eine bleibende Gestalt gegeben. Ihre Bücher leben von den Menschen, durch die ein Kind gesund wird und Vertrauen zu sich selbst fasst.",
+      "bridge": "Die Ausgabe kehrt zu der Erzählung zurück, deren Figuren längst jeder vor Augen hat.",
       "description": "Spyris Bergwelt ist ein Ort der Zugehörigkeit, aber auch der Trennung. Ihre Geschichten gewinnen ihre Bewegung aus dem Abstand zwischen dem Platz, den Erwachsene einem Kind geben, und dem Ort, an dem es leben kann.",
       "claimRefs": [
         "F01",
@@ -220,7 +220,7 @@
           {
             "title": "Heimatlos",
             "year": "1878",
-            "text": "In Sils-Maria im Engadin wächst der kleine Rico auf, dem sein italienischer Vater mit Liedern, Mundharmonika und einmal mit einer Geige die Musik öffnet. In der zweiten Geschichte steht das blasse Wiseli frierend am Schlittenhang, bis ein Junge ihm seinen Schlitten gibt. Zwei Kinder, die ihren Platz erst finden müssen."
+            "text": "In Sils-Maria im Engadin wächst der kleine Rico auf, dem sein italienischer Vater mit Liedern, Mundharmonika und einmal mit einer Geige die Welt der Musik öffnet. In der zweiten Geschichte steht das blasse Wiseli frierend am Schlittenhang, bis ein Junge ihm seinen Schlitten gibt. Zwei Kinder, die ihren Platz erst finden müssen."
           },
           {
             "title": "Schloss Wildenstein",
@@ -235,7 +235,7 @@
           {
             "title": "Ein Blatt auf Vrony’s Grab",
             "year": "1871",
-            "text": "Hier beginnt alles: die erste Erzählung, in Bremen erschienen, ohne den Namen der Verfasserin. Mit über vierzig Jahren trat Johanna Spyri damit hervor. Neun Jahre später erschien „Heidi“."
+            "text": "Hier beginnt alles: die erste Erzählung, in Bremen erschienen, ohne den Namen der Verfasserin. Neun Jahre später erschien „Heidi“."
           }
         ],
         "story": {
@@ -245,7 +245,7 @@
             "Hirzel, 1827. Auf der Höhe über dem Zürichsee wird einem Landarzt und einer Dichterin eine Tochter geboren: Johanna Louise Heusser. Sie lernt in Zürich Sprachen und Musik, in Yverdon Französisch, und kehrt zurück, um die jüngeren Schwestern zu unterrichten.",
             "1852 heiratet sie den Juristen Johann Bernhard Spyri und zieht nach Zürich. Die ersten Jahre in der Stadt sind dunkel vor Schwermut. Das ändert sich erst, als ihr Mann 1868 Stadtschreiber wird und die Familie ins Stadthaus zieht.",
             "Und dann, mit über vierzig Jahren, beginnt sie zu erzählen. 1871 erscheint in Bremen „Ein Blatt auf Vrony’s Grab“, ohne ihren Namen. Im Sommer 1879 schreibt sie den ersten Teil von „Heidi“; 1880 und 1881 liegen beide Bände bei Friedrich Andreas Perthes in Gotha vor, und ein Mädchen von der Alm geht um die Welt.",
-            "Hinter diesem einen Namen ist vieles verschwunden. Sechzehn Bände umfasst allein die Reihe ihrer Geschichten für Kinder und auch für Solche, welche die Kinder lieb haben. Darin stehen Erzählungen von einem Knaben im Engadin, von einem kranken Mädchen am Rhein, von einem verlassenen Schloss und von einem wilden Kind am rauschenden Illerbach. Zum Jubiläum sollen sie wieder gelesen werden."
+            "Hinter diesem einen Namen ist vieles verschwunden. Sechzehn Bände umfasst allein die Reihe „Geschichten für Kinder und auch für Solche, welche die Kinder lieb haben“. Darin stehen Erzählungen von einem Knaben im Engadin, von einem kranken Mädchen am Rhein, von einem verlassenen Schloss und von einem wilden Kind am rauschenden Illerbach. Zum Jubiläum sollen sie wieder gelesen werden."
           ]
         },
         "lead": {
@@ -270,13 +270,13 @@
           "title": "Wo die Kindheit ein Zuhause hat",
           "intro": [
             "Wer Johanna Spyri liebgewonnen hat, wird auch in diesen Büchern manches wiederfinden, was ihm vertraut und kostbar geworden ist. Sie führen in deutsche Bürgerhäuser, auf alte Landsitze in Kentucky, in die Straßen des viktorianischen London und auf die Bauernhöfe Neuenglands.",
-            "Es sind Geschichten aus einer anderen Zeit, geschrieben von Menschen, die um die Würde der Kindheit wussten und die großen Dinge des Lebens in den kleinen zu erkennen vermochten."
+            "Es sind Geschichten aus einer anderen Zeit, geschrieben von Menschen, die Kinder ernst nahmen und das Große im Kleinen sahen."
           ],
           "books": [
             {
               "author": "Agnes Sapper",
               "title": "Die Familie Pfäffling",
-              "text": "Sieben Kinder, ein bescheidenes Einkommen und ein Haus voller Musik. Agnes Sapper erzählt vom Reichtum einer Familie, die an irdischen Gütern wenig besitzt und doch unendlich viel zu geben hat. Eines der herzlichsten Bücher der deutschen Familienliteratur – voller Güte, heiterer Vernunft und jener stillen Größe, die im täglichen Füreinander sichtbar wird.",
+              "text": "Sieben Kinder, ein bescheidenes Einkommen und ein Haus voller Musik. Agnes Sapper erzählt vom Reichtum einer Familie, die an irdischen Gütern wenig besitzt und doch unendlich viel zu geben hat. Ein herzliches Familienbuch voller Güte und heiterer Vernunft.",
               "status": "In Vorbereitung"
             },
             {
@@ -290,14 +290,14 @@
               "author": "Hesba Stretton",
               "year": "1867",
               "title": "Jessica’s First Prayer",
-              "text": "Unter den Eisenbahnbrücken des viktorianischen London friert ein armes, verlassenes Kind. Eine kleine Begegnung am wärmenden Kohlenfeuer wird zum Anfang einer tiefen Wandlung. Hesba Stretton schrieb eine der bewegendsten christlichen Kindergeschichten des neunzehnten Jahrhunderts – von Barmherzigkeit, Gebet und einem Licht, das selbst in die dunkelsten Winkel einer großen Stadt zu dringen vermag.",
+              "text": "Unter den Eisenbahnbrücken des viktorianischen London friert ein armes, verlassenes Kind. Eine kleine Begegnung am wärmenden Kohlenfeuer wird zum Anfang einer tiefen Wandlung. Hesba Stretton erzählt von Barmherzigkeit, von Gebet und von einem Licht, das selbst in die dunkelsten Winkel einer großen Stadt dringt.",
               "status": "In Vorbereitung · Englisch, danach Deutsch"
             },
             {
               "author": "Lucy Larcom",
               "year": "1889",
               "title": "A New England Girlhood",
-              "text": "Zwischen den Spindeln Neuenglands wächst ein Mädchen heran, das sich nach Büchern, Gedichten und geistiger Freiheit sehnt. Lucy Larcom erinnert sich an eine Kindheit, in der Arbeit und Entbehrung ihren Platz hatten, ohne die Seele um ihre Schönheit zu bringen. Das aufrichtige Zeugnis einer versunkenen amerikanischen Lebenswelt.",
+              "text": "Zwischen den Spindeln Neuenglands wächst ein Mädchen heran, das sich nach Büchern, Gedichten und geistiger Freiheit sehnt. Lucy Larcom erinnert sich an eine Kindheit, in der Arbeit und Entbehrung ihren Platz hatten und die dennoch schön war. Das aufrichtige Zeugnis einer versunkenen amerikanischen Lebenswelt.",
               "status": "In Vorbereitung · Englisch, danach Deutsch"
             },
             {
@@ -316,21 +316,21 @@
       "intro": "Johanna Spyri, born Johanna Louise Heusser, came from a country doctor’s house at Hirzel, on a ridge above the Lake of Zurich. She was past forty when she wrote her first story. In the summer of 1879 she wrote the first part of Heidi.",
       "orientation": "Hirzel lies among orchards and hay meadows, with the snow mountains drawn along the southern sky. From there she moved into the narrow streets of Zurich, and they lay heavily on her. What it is to pine for open ground she did not have to invent.",
       "origin": [
-        "Johanna Louise Heusser was born at Hirzel on 12 June 1827, one of six children. Her father, Johann Jakob Heusser, a farmer’s son, attended the sick of the surrounding parishes. Her mother, Meta Heusser-Schweizer, was a poet of the Pietist faith, whose verses spoke to God as to someone in the next room.",
+        "Johanna Louise Heusser was born at Hirzel on June 12, 1827, one of six children. Her father, Johann Jakob Heusser, a farmer’s son, attended the sick of the surrounding parishes. Her mother, Meta Heusser-Schweizer, was a poet of the Pietist faith, whose verses spoke to God as to someone in the next room.",
         "She went to the village school and took lessons from the pastor. At sixteen she was sent to an aunt in Zurich to study languages and music, and then for more than a year to Yverdon, in the French-speaking west, to perfect her French. From 1845 she was at home again, teaching her younger sisters and reading her way through the poets by herself."
       ],
       "career": [
         "In 1852 she married Johann Bernhard Spyri, a lawyer and newspaper editor, and moved with him into the city. Zurich was then a meeting place of the German-speaking world. Richard Wagner was living there in exile, and for his fortieth birthday in 1853 she wrote, unsigned, the words of a festive song. The family of the poet Conrad Ferdinand Meyer were among her friends.",
         "A son, Bernhard Diethelm, was born in 1855. She passed through years of deep melancholy, which lasted until 1868, when her husband became town clerk of Zurich and the family moved into the official residence. From 1875 to 1892 she served on the board that supervised the city’s higher school for girls.",
-        "In 1884 her only son died, not yet thirty, and before the year was out her husband followed him. She took rooms in the Escher houses in Zurich, spent some weeks of each year at Montreux on the Lake of Geneva, and went on writing. Johanna Spyri died in Zurich on 7 July 1901, at the age of seventy-four. She lies in the Sihlfeld cemetery."
+        "In 1884 her only son died, not yet thirty, and before the year was out her husband followed him. She took rooms in the Escher houses in Zurich, spent some weeks of each year at Montreux on the Lake of Geneva, and went on writing. Johanna Spyri died in Zurich on July 7, 1901, at the age of seventy-four. She lies in the Sihlfeld cemetery."
       ],
       "literature": [
         "A clergyman, Cornelius Rudolf Viëtor of Bremen, persuaded her to write a story. Ein Blatt auf Vrony’s Grab (A Leaf on Vrony’s Grave) appeared in 1871 without her name. After her mother’s death in 1876 she turned to stories for the young. In all she left forty-eight tales, thirty-two of them for children.",
         "Heidi came out at Gotha in two parts, dated 1880 and 1881. It tells of an orphan who is left with her grandfather high above the Rhine, learns the names of the goats and the flowers, and is then sent away to a rich, silent house in Frankfurt, where a lonely girl is waiting for a friend.",
         "Cornelli wird erzogen followed in 1890 and Schloss Wildenstein in 1892. Her last story, Die Stauffer-Mühle, bears the date of the year she died."
       ],
-      "legacy": "What the child has received on the mountain, she carries with her. What she learns in the city, she brings to good use. The two parts of Heidi form one great story of faith, hope and love, set in a Europe of goat bells and hymn-books, spinning wheels and mountain paths, where the Alps and the German cities still belonged to one world.",
-      "bridge": "Forthcoming: Heidi, both parts complete in one volume, unabridged and newly translated from Johanna Spyri’s German. With a frontispiece and seventeen plates, a glossary of places, plants and customs, and a guide to every person and goat of importance.",
+      "legacy": "What the child has received on the mountain, she carries with her. What she learns in the city, she puts to good use. The two parts of Heidi form one great story of faith, hope, and love, set in a Europe of goat bells and hymn-books, spinning wheels and mountain paths, where the Alps and the German cities still belonged to one world.",
+      "bridge": "Forthcoming: Heidi, both parts complete in one volume, unabridged and newly translated from Johanna Spyri’s German. With a frontispiece and seventeen plates, a glossary of places, plants, and customs, and a guide to every person and goat of importance.",
       "description": "Johanna Spyri (1827–1901), author of Heidi: her life between Hirzel and Zurich, her tales, and the forthcoming AETERNUS edition of Heidi, newly translated and complete.",
       "claimRefs": [
         "F01",
@@ -385,7 +385,7 @@
   "timeline": [
     [
       "1827",
-      "Born at Hirzel, Canton of Zurich, 12 June",
+      "Born at Hirzel, Canton of Zurich, June 12",
       "Geboren am 12. Juni in Hirzel, Kanton Zürich"
     ],
     [
@@ -445,7 +445,7 @@
     ],
     [
       "1901",
-      "Dies in Zurich, 7 July; buried in the Sihlfeld cemetery",
+      "Dies in Zurich, July 7; buried in the Sihlfeld cemetery",
       "Gestorben am 7. Juli in Zürich; Grab auf dem Friedhof Sihlfeld"
     ]
   ],

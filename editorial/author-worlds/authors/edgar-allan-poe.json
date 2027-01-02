@@ -2,7 +2,7 @@
   "schema": "AETERNUS_AUTHOR_WORLD_V1",
   "slug": "edgar-allan-poe",
   "name": "Edgar Allan Poe",
-  "dates": "19 January 1809 – 7 October 1849",
+  "dates": "1809–1849",
   "depth": "expanded",
   "scope": {
     "de": false,
@@ -127,21 +127,21 @@
     "en": {
       "tagline": "The calculating mind and the haunted imagination.",
       "intro": "A cipher on a scrap of parchment, an ancestral house on the edge of collapse, a letter hidden in plain sight: Poe makes the smallest detail carry the weight of a whole story. His tales lead reason and terror into the same room.",
-      "orientation": "Poe's working world was the American magazine: a place for stories, reviews and argument, and a precarious source of income. The poet of The Raven was also an exacting editor. His fiction brings that discipline to extremes of fear, speculation and analytical pursuit.",
+      "orientation": "Poe's working world was the American magazine: a place for stories, reviews, and argument, and a precarious source of income. The poet of The Raven was also an exacting editor. His fiction brings that discipline to extremes of fear, speculation, and analytical pursuit.",
       "origin": [
         "Born in Boston to actors, Poe lost his mother in early childhood. John and Frances Allan brought him up in Richmond; schooling in Britain and a brief period at the University of Virginia widened the geography of his youth."
       ],
       "career": [
         "In 1827, the year of Tamerlane and Other Poems, he enlisted in the United States Army. He rose to sergeant major before leaving for a different course. West Point followed in 1830; court-martial ended his time there in 1831.",
-        "Editing took him through the Southern Literary Messenger, Burton's Gentleman's Magazine and Graham's Magazine. In New York he briefly owned the Broadway Journal. The Raven brought fame in 1845; the business of literature remained insecure. Virginia died in 1847, and Eureka appeared the following year."
+        "Editing took him through the Southern Literary Messenger, Burton's Gentleman's Magazine, and Graham's Magazine. In New York he briefly owned the Broadway Journal. The Raven brought fame in 1845; the business of literature remained insecure. His wife, Virginia, died in 1847, and Eureka appeared the following year."
       ],
       "literature": [
-        "The twelve tales collected in 1845 hold several kinds of invention together. Dupin follows the relations between facts; the narrator of The Black Cat attempts to account for his own violence; the house of Usher binds landscape, sound and apprehension into a single pressure. The methods differ, but every selected detail matters.",
-        "Read in their original order, the stories move between ciphers, catastrophe, speculative dialogue and the crowded city. This is a more various Poe than a gallery of Gothic horrors alone can suggest."
+        "The twelve tales collected in 1845 hold several kinds of invention together. Dupin follows the relations between facts; the narrator of The Black Cat attempts to account for his own violence; the house of Usher binds landscape, sound, and apprehension into a single pressure. The methods differ, but every selected detail matters.",
+        "Read in their original order, the stories move between ciphers, catastrophe, speculative dialogue, and the crowded city. This is a more various Poe than a gallery of Gothic horrors alone can suggest."
       ],
-      "legacy": "Poe's stories make reading an active contest with appearances. We listen to a voice, weigh its evidence and discover how readily attention can be directed elsewhere. The attraction lies as much in that controlled movement as in the revelation at the end.",
-      "bridge": "The twelve stories of Tales recover the shape of the 1845 collection, with its mysteries, speculative encounters and Gothic interiors.",
-      "description": "Edgar Allan Poe (1809–1849): poet, critic, editor and author of Tales. Explore his life and the AETERNUS English edition, coming 4 November 2026.",
+      "legacy": "Poe's stories make reading an active contest with appearances. We listen to a voice, weigh its evidence, and discover how readily attention can be directed elsewhere. The attraction lies as much in that controlled movement as in the revelation at the end.",
+      "bridge": "The twelve stories of Tales recover the shape of the 1845 collection, with its mysteries, speculative encounters, and Gothic interiors.",
+      "description": "Edgar Allan Poe (1809–1849): poet, critic, editor, and author of Tales. Explore his life and the AETERNUS English edition.",
       "claimRefs": [
         "F01",
         "F02",
@@ -155,7 +155,7 @@
   "timeline": [
     [
       "1809",
-      "Born in Boston on 19 January."
+      "Born in Boston on January 19."
     ],
     [
       "1827",
@@ -175,7 +175,7 @@
     ],
     [
       "1849",
-      "Dies in Baltimore on 7 October."
+      "Dies in Baltimore on October 7."
     ]
   ],
   "honours": [],
@@ -185,7 +185,7 @@
     "file": "/assets/images/portrait-edgar-allan-poe-coloured-20261122.webp",
     "caption": {
       "de": "Edgar Allan Poe, Rekonstruktion nach einer Daguerreotypie, um 1849; digital koloriert",
-      "en": "Edgar Allan Poe, reconstructed from a daguerreotype of about 1849; digitally colourised"
+      "en": "Edgar Allan Poe, reconstructed from a daguerreotype of about 1849; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",

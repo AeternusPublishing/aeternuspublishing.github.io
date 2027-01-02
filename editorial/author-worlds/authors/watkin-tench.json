@@ -149,23 +149,23 @@
   },
   "locales": {
     "en": {
-      "tagline": "Officer of Marines, Explorer and Chronicler of the First Settlement.",
+      "tagline": "Officer of Marines, Explorer, and Chronicler of the First Settlement.",
       "intro": "Watkin Tench went to the end of the known world with a sword and a pen. A captain-lieutenant of Marines, he sailed with the First Fleet to Botany Bay in 1787 and wrote, from the edge of a continent no European had settled, the first full accounts of the colony that became Australia.",
       "orientation": "He saw everything first and wrote it down at once: the landing at Sydney Cove, the hunger of the early years, the march west to the river the Governor named the Nepean, the long and uneasy meeting with the people of the land. His curiosity was his compass; in his own words, a new country was to an active mind an inexhaustible source of curiosity and speculation.",
       "origin": [
-        "He was born at Chester between May 1758 and May 1759, the son of Fisher Tench, a dancing master who kept a boarding school in the city. On 25 January 1776 he was commissioned second lieutenant in His Majesty’s Marine Forces, and the war in America took him to sea at once; when the Mermaid was driven ashore on the American coast in 1778 he spent three months a prisoner in Maryland."
+        "He was born at Chester between May 1758 and May 1759, the son of Fisher Tench, a dancing master who kept a boarding school in the city. On January 25, 1776, he was commissioned second lieutenant in His Majesty’s Marine Forces, and the war in America took him to sea at once; when the Mermaid was driven ashore on the American coast in 1778 he spent three months a prisoner in Maryland."
       ],
       "career": [
-        "Peace put him on half-pay, and the Government was then fitting out a fleet to found a colony at Botany Bay. Tench volunteered. He sailed in the Charlotte on 13 May 1787 and came to Botany Bay on 20 January 1788, one of the four officers commanding the companies of the Marine battalion. He lived at Port Jackson until 18 December 1791, commanded the outpost at Rose Hill, explored towards the mountains with his friend Second Lieutenant William Dawes and led the march of June 1789 that struck the Nepean.",
-        "War with France called him back to sea. In November 1794 three French seventy-fours took the Alexander, and he spent some six months a prisoner in France. He rose through the brevets, commanded the Plymouth Division of the Royal Marines and was made lieutenant-general in the Army in July 1821. He died at Devonport on 7 May 1833."
+        "Peace put him on half-pay, and the Government was then fitting out a fleet to found a colony at Botany Bay. Tench volunteered. He sailed in the Charlotte on May 13, 1787, and came to Botany Bay on January 20, 1788, one of the four officers commanding the companies of the Marine battalion. He lived at Port Jackson until December 18, 1791, commanded the outpost at Rose Hill, explored toward the mountains with his friend Second Lieutenant William Dawes, and led the march of June 1789 that struck the Nepean.",
+        "War with France called him back to sea. In November 1794 three French seventy-fours took the Alexander, and he spent some six months a prisoner in France. He rose through the brevets, commanded the Plymouth Division of the Royal Marines, and was made lieutenant-general in the Army in July 1821. He died at Devonport on May 7, 1833."
       ],
       "literature": [
         "A Narrative of the Expedition to Botany Bay was written in the first months at Sydney Cove and published in London by John Debrett in 1789. A Complete Account of the Settlement at Port Jackson followed in 1793 and carried the story of the colony to the end of 1791.",
         "Together the two books are the clearest eyewitness record of the founding years of New South Wales, written by an officer who read Milton and Voltaire and looked at a strange land without contempt."
       ],
-      "legacy": "Every history of the founding of Australia returns to Tench. His two narratives are where the colony first speaks in a living voice: observant, humane, and honest about hunger, failure and violence alike.",
-      "bridge": "An English AETERNUS edition of Botany Bay and Port Jackson is in preparation: both narratives of 1789 and 1793 complete, with a publisher’s note, an author profile, an afterword, a glossary, a list of persons and a newly drawn map.",
-      "description": "Watkin Tench (1758/59–1833), officer of Marines of the First Fleet, explorer of New South Wales and author of the first full accounts of the settlement at Botany Bay and Port Jackson.",
+      "legacy": "Every history of the founding of Australia returns to Tench. His two narratives are where the colony first speaks in a living voice: observant, humane, and honest about hunger, failure, and violence alike.",
+      "bridge": "An English AETERNUS edition of Botany Bay and Port Jackson is in preparation: both narratives of 1789 and 1793 complete, with a publisher’s note, an author profile, an afterword, a glossary, a list of persons, and a newly drawn map.",
+      "description": "Watkin Tench (1758/59–1833), officer of Marines of the First Fleet, explorer of New South Wales, and author of the first full accounts of the settlement at Botany Bay and Port Jackson.",
       "claimRefs": [
         "F1",
         "F2",
@@ -192,7 +192,7 @@
   "timeline": [
     [
       "1776",
-      "Commissioned second lieutenant of Marines, 25 January",
+      "Commissioned second lieutenant of Marines, January 25",
       null
     ],
     [
@@ -202,12 +202,12 @@
     ],
     [
       "1787",
-      "Sails with the First Fleet in the Charlotte, 13 May",
+      "Sails with the First Fleet in the Charlotte, May 13",
       null
     ],
     [
       "1788",
-      "Arrives at Botany Bay, 20 January",
+      "Arrives at Botany Bay, January 20",
       null
     ],
     [
@@ -217,7 +217,7 @@
     ],
     [
       "1791",
-      "Leaves Port Jackson, 18 December",
+      "Leaves Port Jackson, December 18",
       null
     ],
     [
@@ -237,7 +237,7 @@
     ],
     [
       "1833",
-      "Died at Devonport, 7 May",
+      "Died at Devonport, May 7",
       null
     ]
   ],
@@ -245,7 +245,7 @@
     {
       "en": [
         "Sydney Cove, Port Jackson",
-        "The harbour where the First Fleet landed in January 1788 and where Tench lived until December 1791."
+        "The harbor where the First Fleet landed in January 1788 and where Tench lived until December 1791."
       ]
     },
     {

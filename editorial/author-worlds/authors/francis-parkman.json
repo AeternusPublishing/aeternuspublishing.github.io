@@ -12,7 +12,7 @@
   "sources": [
     {
       "id": "TRAIL",
-      "title": "National Park Service · Historic Resource Study bibliography",
+      "title": "National Park Service · Historic Resource Study bibliography", "title_de": "National Park Service · Bibliografie der Historic Resource Study",
       "url": "https://www.nps.gov/oreg/learn/historyculture/upload/NPS-HRS-Biblio-Update2015-web.pdf",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -69,7 +69,7 @@
     "en": {
       "tagline": "From the western trail to the contest for a continent.",
       "intro": "Parkman carried a historian’s questions into the American West and returned with the experience behind The Oregon Trail. Movement across the plains gave physical substance to a literary imagination already occupied by the struggle for North America.",
-      "orientation": "The traveller of 1846 and the later historian are closely related. Landscape becomes setting, remembered encounter becomes narrative, and the author’s own assumptions shape both.",
+      "orientation": "The traveler of 1846 and the later historian are closely related. Landscape becomes setting, remembered encounter becomes narrative, and the author’s own assumptions shape both.",
       "origin": [
         "A Boston education placed him in the literary culture of New England. His western journey took him beyond its libraries into the terrain and communities he wished to describe."
       ],
@@ -88,9 +88,9 @@
       ]
     },
     "de": {
-      "tagline": "Vom westlichen Pfad zum Kampf um einen Kontinent.",
-      "intro": "Parkman nahm die Fragen eines Historikers mit in den amerikanischen Westen. Aus der Reise entstand Der Oregon Trail. Die Ebenen und ihre Bewohner gaben einer literarischen Vorstellungskraft Gestalt, die sich mit der Geschichte Nordamerikas beschäftigte.",
-      "orientation": "Der Reisende von 1846 und der spätere Geschichtsschreiber gehören zusammen. Landschaft wird Schauplatz, Erinnerung wird Erzählung; die Voraussetzungen des Autors prägen beides.",
+      "tagline": "Vom Weg nach Westen zum Kampf um einen Kontinent.",
+      "intro": "Parkman nahm die Fragen eines Historikers mit in den amerikanischen Westen. Aus der Reise entstand Der Oregon Trail. Die Ebenen und ihre Bewohner prägten die Vorstellungskraft des späteren Geschichtsschreibers Nordamerikas.",
+      "orientation": "Der Reisende von 1846 und der spätere Geschichtsschreiber gehören zusammen: Was Parkman mitbrachte, prägte, was er sah und wie er davon erzählte.",
       "origin": [
         "Seine Herkunft aus Boston verband ihn mit der literarischen Kultur Neuenglands. Die Reise nach Westen führte ihn aus deren Bibliotheken in die Landschaften und Gemeinschaften, die er beschreiben wollte."
       ],
@@ -98,11 +98,11 @@
         "Die Fahrt von 1846 lieferte den Stoff für das 1849 erschienene Buch. Das weit größere Geschichtswerk France and England in North America galt dem langen Ringen europäischer Mächte und ihrer indianischen Verbündeten."
       ],
       "literature": [
-        "Der Oregon Trail ist eine gestaltete Reiseerzählung. Die Bilder von Indianern und Auswanderern bezeugen Parkmans Standort ebenso wie seine erhebliche Beschreibungskraft."
+        "Der Oregon Trail ist eine gestaltete Reiseerzählung. Die Bilder von Indianern und Auswanderern verraten Parkmans Standpunkt ebenso wie seine große Gabe der Beschreibung."
       ],
-      "legacy": "Seine Leistung verbindet historische Erzählung und räumliche Anschauung. Eine genaue Lektüre fragt nach dem Gesehenen und nach dem ordnenden Blick, der ihm Form gab.",
+      "legacy": "Parkman verbindet geschichtliche Erzählung mit der Anschauung der Landschaft. Wer ihn genau liest, achtet auf das Gesehene und auf den Blick, der es geordnet hat.",
       "bridge": "Der Reisebericht zeigt die Begegnung eines jungen Beobachters von der Ostküste mit einer ihm noch fremden Welt.",
-      "description": "Parkman nahm die Fragen eines Historikers mit in den amerikanischen Westen. Aus der Reise entstand Der Oregon Trail. Die Ebenen und ihre Bewohner gaben einer literarischen Vorstellungskraft Gestalt, die sich mit der Geschichte Nordamerikas beschäftigte.",
+      "description": "Parkman nahm die Fragen eines Historikers mit in den amerikanischen Westen. Aus der Reise entstand Der Oregon Trail. Die Ebenen und ihre Bewohner prägten die Vorstellungskraft des späteren Geschichtsschreibers Nordamerikas.",
       "claimRefs": [
         "F01",
         "F02"
@@ -114,7 +114,7 @@
     "file": "/assets/images/portrait-parkman.webp",
     "caption": {
       "de": "Historische Fotografie; digital restauriert, teilweise rekonstruiert und vergrößert.",
-      "en": "Historical photograph; digitally restored, partly reconstructed and enlarged."
+      "en": "Historical photograph; digitally restored, partly reconstructed, and enlarged."
     },
     "approval": {
       "date": "2026-10-21",

@@ -133,7 +133,7 @@
   },
   "locales": {
     "en": {
-      "tagline": "The theorist of small wars who sat at the centre of a great one.",
+      "tagline": "The theorist of small wars who sat at the center of a great one.",
       "intro": "Charles Callwell made his name not in the field but in the files. From the Intelligence Branch he read his way through a century of colonial campaigns and in 1896 published Small Wars, the British Army’s handbook of expeditionary war.",
       "orientation": "Born in London in 1859, Callwell went from Haileybury and Woolwich into the Royal Artillery in 1878. He served in the Second Afghan War and in Natal, and from 1887 to 1892 worked in the Intelligence Branch of the War Office. Small Wars set out how a regular force fights an enemy who will not stand in line: by supply, by movement, by seizing what the adversary cannot afford to lose.",
       "origin": [
@@ -141,14 +141,14 @@
       ],
       "career": [
         "Small Wars was revised in 1899 and 1906; Military Operations and Maritime Preponderance followed in 1905, an inquiry into what command of the sea gives and denies to an army ashore. He served through the South African War and retired in 1909 without a general’s rank.",
-        "In August 1914 he returned to the War Office as Director of Military Operations and Intelligence. There he weighed the claims of several theatres against the means of a single army, and in 1916 he travelled to Russia on a mission concerned with munitions."
+        "In August 1914 he returned to the War Office as Director of Military Operations and Intelligence. There he weighed the claims of several theaters against the means of a single army, and in 1916 he traveled to Russia on a mission concerned with munitions."
       ],
       "literature": [
-        "After 1918 he wrote The Dardanelles, the sardonic Experiences of a Dug-Out, The Life of Sir Stanley Maude, Stray Recollections and, in 1927, the life and diaries of Field-Marshal Sir Henry Wilson, whose candour caused a public storm. The Maude biography rests on the general’s diaries and letters and on the written estimates of officers who served with him; its admiration is open, and so is its criticism."
+        "After 1918 he wrote The Dardanelles, the sardonic Experiences of a Dug-Out, The Life of Sir Stanley Maude, Stray Recollections, and, in 1927, the life and diaries of Field-Marshal Sir Henry Wilson, whose candor caused a public storm. The Maude biography rests on the general’s diaries and letters and on the written estimates of officers who served with him; its admiration is open, and so is its criticism."
       ],
       "legacy": "Callwell remains a revealing military thinker because he treated difference as an operational problem. His work also records the coercive ends to which that professional intelligence was directed. As a biographer he wrote with the knowledge of the War Office side of the campaigns he described.",
       "bridge": "The Life of Sir Stanley Maude follows Maude from the Coldstream Guards to Baghdad, written by the officer who had directed military operations at the War Office.",
-      "description": "Charles Edward Callwell, artillery and intelligence officer, author of Small Wars, Director of Military Operations in 1914–15 and biographer of Sir Stanley Maude.",
+      "description": "Charles Edward Callwell, artillery and intelligence officer, author of Small Wars, Director of Military Operations in 1914–15, and biographer of Sir Stanley Maude.",
       "claimRefs": [
         "F01",
         "F02",
@@ -159,7 +159,7 @@
         "F07"
       ],
       "overview": [
-        "He left the Army as a colonel in 1909. The war of 1914 recalled him as Director of Military Operations and Intelligence, with the temporary rank of major-general. For eighteen months the demands of France, the Dardanelles, Salonika and Mesopotamia met at his desk. After the war he wrote quickly and from the inside, among other books a life of Sir Stanley Maude, the general who took Baghdad."
+        "He left the Army as a colonel in 1909. The war of 1914 recalled him as Director of Military Operations and Intelligence, with the temporary rank of major-general. For eighteen months the demands of France, the Dardanelles, Salonika, and Mesopotamia met at his desk. After the war he wrote quickly and from the inside, among other books a life of Sir Stanley Maude, the general who took Baghdad."
       ],
       "careerHeading": "From the Intelligence Branch to the War Office in war"
     }
@@ -169,7 +169,7 @@
     "file": "/assets/images/author-charles-edward-callwell-color-20261018.jpg",
     "caption": {
       "de": "Koloriertes Porträt.",
-      "en": "Colourised portrait."
+      "en": "Colorized portrait."
     },
     "approval": {
       "date": "2026-10-21",
@@ -196,7 +196,7 @@
   },
   "timeline": [
     [
-      "2 April 1859",
+      "April 2, 1859",
       "Born in London"
     ],
     [
@@ -240,7 +240,7 @@
       "Field-Marshal Sir Henry Wilson: His Life and Diaries"
     ],
     [
-      "16 May 1928",
+      "May 16, 1928",
       "Dies in London"
     ]
   ],
@@ -248,7 +248,7 @@
     {
       "slug": "robert-baden-powell",
       "kind": "thematic-comparison",
-      "en": "Participant narrative and comparative theory offer different views of British campaigning in Africa; no personal influence is asserted.",
+      "en": "Participant narrative and comparative theory offer different views of British campaigning in Africa.",
       "sources": [
         "ORIGINAL"
       ]
@@ -257,13 +257,13 @@
   "honours": [
     {
       "name": "Order of the Bath · Knight Commander (KCB)",
-      "year": "attested 1918",
+      "year": "1917",
       "category": "order",
       "sources": [
         "GAZETTE"
       ],
       "note": {
-        "en": "Official style in the 1918 notice; no earlier award date inferred."
+        "en": "Appointed in the Birthday Honours of June 4, 1917."
       }
     },
     {

@@ -6,6 +6,11 @@ module.exports = function(eleventyConfig){
     eleventyConfig.addFilter('shelfBooks', shelf.recent);
     eleventyConfig.addFilter('shelfAuthors', shelf.authors);
     eleventyConfig.addFilter('newest', shelf.newest);
+    eleventyConfig.addFilter('relatedBooks', id => {
+        const { books } = require('./src/_data/catalogue');
+        const ids = require('./catalog/kinship-de.cjs').related(books)[id];
+        return ids.map(other => books.find(book => book.id === other));
+    });
     eleventyConfig.addFilter('firstItems', (items, count) => items.slice(0, count));
     eleventyConfig.addFilter('seriesWorks', (books, series) =>
         seriesWorks(books.filter(book => book.series === series), 'de'));

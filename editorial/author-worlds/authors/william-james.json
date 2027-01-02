@@ -3,6 +3,7 @@
   "slug": "william-james",
   "name": "William James",
   "dates": "† 1827",
+  "localDates": { "en": "d. 1827" },
   "depth": "expanded",
   "scope": {
     "de": true,
@@ -101,7 +102,7 @@
     "de": {
       "tagline": "Ein Jurist prüft die Zahlen hinter den Seegefechten.",
       "intro": "William James war Jurist in Jamaika und schrieb später über die britische Marine. In seiner Naval History of Great Britain stehen neben der Erzählung auch Tabellen, anhand derer sich Schiffe und Kräfte vergleichen lassen.",
-      "orientation": "James nahm die Aussagen der am Krieg beteiligten Seiten als Gegenstand der Prüfung. Die Stärke der Besatzungen und die Bewaffnung der Schiffe beeinflussen sein Urteil über die Gefechte.",
+      "orientation": "James prüfte, was die am Krieg beteiligten Seiten behaupteten. Die Stärke der Besatzungen und die Bewaffnung der Schiffe bestimmten sein Urteil über die Gefechte mit.",
       "origin": [
         "James arbeitete von 1801 bis 1813 in Jamaika als Anwalt. Zu seiner Praxis gehörte das dortige Vizeadmiralitätsgericht."
       ],
@@ -123,20 +124,20 @@
     },
     "en": {
       "tagline": "A lawyer examines the numbers behind naval action.",
-      "intro": "William James practised law in Jamaica and later became a naval historian. His Naval History of Great Britain places a narrative of operations alongside tables for comparing ships and strength.",
-      "orientation": "James treated the rival accounts of the belligerents as evidence to be tested. The guns carried by a ship and the men available to serve them mattered to his judgement of the action.",
+      "intro": "William James practiced law in Jamaica and later became a naval historian. His Naval History of Great Britain places a narrative of operations alongside tables for comparing ships and strength.",
+      "orientation": "James treated the rival accounts of the belligerents as evidence to be tested. The guns carried by a ship and the men available to serve them mattered to his judgment of the action.",
       "origin": [
-        "From 1801 to 1813 James practised law in Jamaica, including in the vice-admiralty court."
+        "From 1801 to 1813 James practiced law in Jamaica, including in the vice-admiralty court."
       ],
       "career": [
-        "In 1816 he published a pamphlet on the principal naval actions between Britain and the United States. He compared the dimensions, armament and crews of their frigates."
+        "In 1816 he published a pamphlet on the principal naval actions between Britain and the United States. He compared the dimensions, armament, and crews of their frigates."
       ],
       "literature": [
         "The Naval History begins with the war of 1793 and follows the succeeding campaigns at sea. Tables and lists accompany the narrative. James died in 1827."
       ],
-      "legacy": "His history retains its particular character through the combination of documents, figures and accounts of action.",
+      "legacy": "His history retains its particular character through the combination of documents, figures, and accounts of action.",
       "bridge": "The Naval History of Great Britain joins the chronology of Britain’s naval wars to a substantial tabular record.",
-      "description": "William James practised law in Jamaica and later became a naval historian. His Naval History of Great Britain places a narrative of operations alongside tables for comparing ships and strength.",
+      "description": "William James practiced law in Jamaica and later became a naval historian. His Naval History of Great Britain places a narrative of operations alongside tables for comparing ships and strength.",
       "claimRefs": [
         "F01",
         "F02",
@@ -159,7 +160,7 @@
     "height": 1000,
     "caption": {
       "de": "William James. Stich von W. Read nach W. McCall, 1836. Ausschnitt aus dem Frontispiz zu Band I, ETH-Bibliothek Zürich. Moderne digitale Kolorierung.",
-      "en": "William James. Engraving by W. Read after W. McCall, 1836. Detail from the frontispiece to volume I, ETH Library Zurich. Modern digital colourisation."
+      "en": "William James. Engraving by W. Read after W. McCall, 1836. Detail from the frontispiece to volume I, ETH Library Zurich. Modern digital colorization."
     }
   },
   "timeline": [
@@ -175,7 +176,7 @@
     ],
     [
       "1822",
-      "Early Naval History edition",
+      "First edition of The Naval History of Great Britain begins; five volumes by 1824",
       "Frühe Ausgabe der Naval History"
     ],
     [

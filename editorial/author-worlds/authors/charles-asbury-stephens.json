@@ -12,7 +12,8 @@
   "sources": [
     {
       "id": "CAS001",
-      "title": "AETERNUS-Ausgabe »Eine Kindheit in Maine« / “When Life Was Young”: Über den Autor",
+      "title": "AETERNUS-Ausgabe »Eine Kindheit in Maine« / “When Life Was Young”: Über den Autor", "title_de": "AETERNUS-Ausgabe „Eine Kindheit in Maine“ / „When Life Was Young“: Über den Autor",
+      "title_en": "When Life Was Young · AETERNUS edition, About the Author",
       "url": "https://aeternus-verlag.de/autoren/charles-asbury-stephens/",
       "checked": "2026-12-30",
       "note": "Alle Angaben dieser Seite stehen im Buch (Paratext V4, Faktenbasis des Werks)."
@@ -73,16 +74,16 @@
         "In diesem Buch kann man es. Hinter dem Ofenrohr regt sich schon etwas in dem alten Porzellankrug. Wenn alles gut geht, gibt es morgen zum Abendbrot für jeden Jungen ein ganzes Wagenrad."
       ],
       "legacy": "Das Stephens Memorial Hospital in Norway, Maine, trägt seinen Namen.",
-      "bridge": "Die Apfelbäume blühen, in den Großen Wäldern soll es Bären geben, und sechs Enkel finden bei zwei alten Menschen ein Zuhause: »Eine Kindheit in Maine« erzählt von einem Sommer und Herbst, der bleibt.",
+      "bridge": "Die Apfelbäume blühen, in den Großen Wäldern soll es Bären geben, und sechs Enkel finden bei zwei alten Menschen ein Zuhause: „Eine Kindheit in Maine“ erzählt von einem Sommer und einem Herbst, die bleiben.",
       "description": "Von einem Hof am Upton Ridge in Norway, Maine, führte sein Weg nach Kansas, nach Bowdoin und in die Redaktion von The Youth’s Companion, bis nach Archangelsk und Sumatra. Am Ende kehrte er an den Pennesseewassee zurück und stellte im eigenen Laboratorium die große Frage, warum die lebende Zelle altert.",
       "claimRefs": [
         "F01"
       ]
     },
     "en": {
-      "tagline": "Physician by the lake, storyteller of youth: the man who gave an American childhood its monument.",
-      "intro": "From a farm on Upton Ridge in Norway, Maine, his road led to Kansas, to Bowdoin and into the offices of The Youth’s Companion, as far afield as Archangel and Sumatra. In the end he came back to Lake Pennesseewassee and, in a laboratory of his own, asked the great question of why the living cell grows old.",
-      "orientation": "Before Charles Asbury Stephens made his name as a writer in Boston, he tried his luck in Kansas. There was no job to be had there; he bought an ax, but there was no money in chopping wood either. When he had just enough left for the cheapest ticket toward home, he set out and walked the last stretch. For the journey to Boston his parents sold a cow; so he remembered it himself.",
+      "tagline": "Physician by the lake, storyteller of youth: the man who raised a monument to an American childhood.",
+      "intro": "From a farm on Upton Ridge in Norway, Maine, his road led to Kansas, to Bowdoin, into the offices of The Youth’s Companion, and as far afield as Archangel and Sumatra. In the end he came back to Lake Pennesseewassee and, in a laboratory of his own, asked the great question of why the living cell grows old.",
+      "orientation": "Before Charles Asbury Stephens made his name as a writer in Boston, he tried his luck in Kansas. There was no job to be had there; he bought an ax, but there was no money in chopping wood either. When he had just enough left for the cheapest ticket toward home, he set out and walked the last stretch. For the journey to Boston his parents sold a cow, or so he himself remembered.",
       "origin": [
         "Born on a farm on Upton Ridge in Norway, Maine, he was the son of Simon Stevens and Harriet N. Upton Stevens. Early in his writing life Charles Asbury Stevens changed the spelling of his last name to Stephens, out of consideration, he said, for his parents. He entered Bowdoin College in 1866, belonged to the class of 1869, and subsequently taught at the Norway Liberal Institute."
       ],
@@ -99,7 +100,7 @@
       ],
       "legacy": "Stephens Memorial Hospital in Norway, Maine, bears his name.",
       "bridge": "The apple trees are in bloom, there are bears in the Great Woods, and six grandchildren find a home with two old people: When Life Was Young tells of a summer and autumn that endure.",
-      "description": "From a farm on Upton Ridge in Norway, Maine, his road led to Kansas, to Bowdoin and into the offices of The Youth’s Companion, as far afield as Archangel and Sumatra. In the end he came back to Lake Pennesseewassee and, in a laboratory of his own, asked the great question of why the living cell grows old.",
+      "description": "From a farm on Upton Ridge in Norway, Maine, his road led to Kansas, to Bowdoin, into the offices of The Youth’s Companion, and as far afield as Archangel and Sumatra. In the end he came back to Lake Pennesseewassee and, in a laboratory of his own, asked the great question of why the living cell grows old.",
       "claimRefs": [
         "F01"
       ]

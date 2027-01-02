@@ -19,7 +19,7 @@
     },
     {
       "id": "BOOK1898",
-      "title": "With Kitchener to Khartum, 1898 edition, digitised copy",
+      "title": "With Kitchener to Khartum, 1898 edition, digitized copy",
       "url": "https://archive.org/details/in.ernet.dli.2015.284801",
       "checked": "2026-11-19",
       "note": "Second-edition witness identified in GST_001 Note on This Edition. Book is a contemporary eyewitness account."
@@ -96,13 +96,13 @@
     "en": {
       "tagline": "A correspondent on the road to Khartum.",
       "intro": "George Warrington Steevens moved from classical scholarship to reporting the world at speed. In 1898 the Daily Mail correspondent followed the Anglo-Egyptian army into the Sudan and wrote the campaign as he saw it.",
-      "orientation": "His account brings the railway, the river and the men of the army into the same story as the battles of the Atbara and Omdurman.",
+      "orientation": "His account brings the railway, the river, and the men of the army into the same story as the battles of the Atbara and Omdurman.",
       "origin": [
-        "Born in Sydenham in 1869, Steevens attended the City of London School and Balliol College, Oxford. He took first-class honours in classics and became a fellow of Pembroke College in 1893."
+        "Born in Sydenham in 1869, Steevens attended the City of London School and Balliol College, Oxford. He took first-class honors in classics and became a fellow of Pembroke College in 1893."
       ],
       "career": [
-        "He joined the Daily Mail in 1896. Assignments took him to the United States and to the Greco-Turkish War before he accompanied Kitchener’s army in the Sudan. In 1899 he reported from India and Rennes, then travelled to South Africa.",
-        "During the siege of Ladysmith he contracted enteric fever. He died there on 15 January 1900, before the town was relieved."
+        "He joined the Daily Mail in 1896. Assignments took him to the United States and to the Greco-Turkish War before he accompanied Kitchener’s army in the Sudan. In 1899 he reported from India and Rennes, then traveled to South Africa.",
+        "During the siege of Ladysmith he contracted enteric fever. He died there on January 15, 1900, before the town was relieved."
       ],
       "literature": [
         "With Kitchener to Khartum grew from Steevens’s dispatches and appeared in 1898. His account moves between the mechanics of an expedition and the experience of those who marched and fought in it."
@@ -149,7 +149,7 @@
     "status": "verified",
     "file": "/assets/images/portrait-george-warrington-steevens-collier-reconstruction.png",
     "caption": {
-      "en": "George Warrington Steevens, after John Collier’s 1898 portrait. Modern generative restoration and conjectural colour."
+      "en": "George Warrington Steevens, after John Collier’s 1898 portrait. Modern generative restoration and conjectural color."
     },
     "rights": "John Collier (1850–1934); photogravure published in Things Seen (1900). Historical rights research records the work as public domain but notes a remaining question concerning the reproduction process; verify for website distribution before publication.",
     "provenance": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1901_supplement/Steevens,_George_Warrington (portrait and 1900 reproduction); GST_001 BILDNACHWEIS_V5.json, source JP2 SHA-256 45a1b40e606569bbd8d7d1bded7f67b87caeb64ec0b5acc31806e114848611b7.",

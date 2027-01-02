@@ -195,25 +195,25 @@
   },
   "locales": {
     "en": {
-      "tagline": "Seaman, Buccaneer and Author.",
-      "intro": "He carried his journal across the Isthmus of Darien in a joint of bamboo, stopped at both ends with wax, and swam the rivers with it. William Dampier left England early in 1679 and saw the Downs again on 16 September 1691. Between the two lay the coasts of Spanish America, the whole width of the Pacific, the shore of New Holland and a gale off Sumatra in an open canoe.",
-      "orientation": "He went out with buccaneers, and looked about him as few of them did. While his companions counted silver, Dampier wrote down winds and currents, harbours and soundings, plants, beasts and peoples. The treasure fleet escaped them. The journal came home.",
+      "tagline": "Seaman, Buccaneer, and Author.",
+      "intro": "He carried his journal across the Isthmus of Darien in a joint of bamboo, stopped at both ends with wax, and swam the rivers with it. William Dampier left England early in 1679 and saw the Downs again on September 16, 1691. Between the two lay the coasts of Spanish America, the whole width of the Pacific, the shore of New Holland, and a gale off Sumatra in an open canoe.",
+      "orientation": "He went out with buccaneers, and looked about him as few of them did. While his companions counted silver, Dampier wrote down winds and currents, harbors and soundings, plants, beasts, and peoples. The treasure fleet escaped them. The journal came home.",
       "origin": [
-        "The parish of East Coker in Somerset baptised a William Dampier on 5 September 1651. He was apprenticed to the sea, sailed in the John and Martha in 1671 and 1672, and served in the Royal Prince in 1673. By his own account he spent about three years cutting logwood in the Bay of Campeachy.",
+        "The parish of East Coker in Somerset baptized a William Dampier on September 5, 1651. He was apprenticed to the sea, sailed in the John and Martha in 1671 and 1672, and served in the Royal Prince in 1673. By his own account he spent about three years cutting logwood in the Bay of Campeachy.",
         "In 1678, in Dorset, he married a wife named Judith. Early in the next year he took passage for Jamaica, and he did not see England again for twelve years."
       ],
       "career": [
-        "On 5 April 1680 he landed on the Isthmus with a company of buccaneers and crossed to the South Sea. A year later he came back over the mountains on foot with a small party, through deep rivers and with the rains coming on. In August 1683 he sailed again, from Virginia, and by Cape Horn. In May 1685 he was in the Bay of Panama when the Spanish fleet stood in sight, fourteen sail, and the great stroke of the buccaneers failed.",
-        "On 31 March 1686 Captain Swan’s Cygnet and her bark left the coast of Mexico for Guam, with maize for less than sixty days. The ship went on to Mindanao, and without her captain to New Holland; in January 1688 she lay in King Sound, near the present Broome. At the Nicobar Islands Dampier went ashore, and on 15 May 1688 put out for Achin with seven companions in an outrigger canoe. The storm that met them he ranked above every other danger of his life.",
-        "The book of 1697 gave him a ship of the King. In 1699 he commanded the Roebuck, landed at Dirk Hartog Island at the entrance of Shark Bay on 6 August, and lost her at Ascension on the passage home. In 1703 he took the St George to the South Sea. In 1708 he sailed once more, as Pilot for the South Seas under Captain Woodes Rogers, in the voyage that took Alexander Selkirk off Juan Fernández. He made his will in November 1714 and died in the following March, the first person known to have sailed round the world three times."
+        "On April 5, 1680, he landed on the Isthmus with a company of buccaneers and crossed to the South Sea. A year later he came back over the mountains on foot with a small party, through deep rivers and with the rains coming on. In August 1683 he sailed again, from Virginia, and by Cape Horn. In May 1685 he was in the Bay of Panama when the Spanish fleet stood in sight, fourteen sail, and the great stroke of the buccaneers failed.",
+        "On March 31, 1686, Captain Swan’s Cygnet and her bark left the coast of Mexico for Guam, with maize for less than sixty days. The ship went on to Mindanao, and without her captain to New Holland; in January 1688 she lay in King Sound, near the present Broome. At the Nicobar Islands Dampier went ashore, and on May 15, 1688, put out for Achin with seven companions in an outrigger canoe. The storm that met them he ranked above every other danger of his life.",
+        "The book of 1697 won him a King’s ship. In 1699 he commanded the Roebuck, landed at Dirk Hartog Island at the entrance of Shark Bay on August 6, and lost her at Ascension on the passage home. In 1703 he took the St George to the South Sea. In 1708 he sailed once more, as Pilot for the South Seas under Captain Woodes Rogers, in the voyage that took Alexander Selkirk off Juan Fernández. He made his will in November 1714 and died in the following March, the first person known to have sailed round the world three times."
       ],
       "literature": [
         "A New Voyage Round the World was printed in London for James Knapton in 1697, with maps. It is a sea journal that stops to look: at the coconut palm and the breadfruit of Guam, the tides of a strange coast, the way a Moskito man strikes a turtle. Dampier says what he saw, what he was told, and which was which.",
         "Voyages and Descriptions followed in 1699, and after it the account of the voyage to New Holland in the Roebuck."
       ],
-      "legacy": "James Cook, Matthew Flinders, Alexander von Humboldt and Charles Darwin are named among his readers, and the National Portrait Gallery in London counts his voyages among the sources of Gulliver’s Travels. Spain kept her silver. England gained a seaman’s record of three oceans.",
-      "bridge": "The AETERNUS edition of A New Voyage Round the World is in preparation: the complete text of the first edition of 1697, carefully modernised in spelling and punctuation, with the original maps, an account of the author, dramatis personae and a glossary.",
-      "description": "William Dampier (1651–1715), seaman, buccaneer and author of A New Voyage Round the World, who sailed round the world three times and landed in New Holland in 1688.",
+      "legacy": "James Cook, Matthew Flinders, Alexander von Humboldt, and Charles Darwin are named among his readers, and the National Portrait Gallery in London counts his voyages among the sources of Gulliver’s Travels. Spain kept her silver. England gained a seaman’s record of three oceans.",
+      "bridge": "The AETERNUS edition of A New Voyage Round the World is in preparation: the complete text of the first edition of 1697, carefully modernized in spelling and punctuation, with the original maps, an account of the author, dramatis personae, and a glossary.",
+      "description": "William Dampier (1651–1715), seaman, buccaneer, and author of A New Voyage Round the World, who sailed around the world three times and landed in New Holland in 1688.",
       "claimRefs": [
         "F1",
         "F2",
@@ -238,7 +238,7 @@
   "timeline": [
     [
       "1651",
-      "Baptised at East Coker, Somerset, 5 September",
+      "Baptized at East Coker, Somerset, September 5",
       null
     ],
     [
@@ -253,7 +253,7 @@
     ],
     [
       "1686",
-      "Leaves Cape Corrientes for Guam, 31 March",
+      "Leaves Cape Corrientes for Guam, March 31",
       null
     ],
     [
@@ -263,7 +263,7 @@
     ],
     [
       "1691",
-      "Anchors in the Downs, 16 September",
+      "Anchors in the Downs, September 16",
       null
     ],
     [
@@ -273,7 +273,7 @@
     ],
     [
       "1699",
-      "Commands the Roebuck; lands at Dirk Hartog Island, 6 August",
+      "Commands the Roebuck; lands at Dirk Hartog Island, August 6",
       null
     ],
     [

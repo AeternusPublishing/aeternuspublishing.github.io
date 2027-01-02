@@ -78,7 +78,7 @@
   "locales": {
     "en": {
       "tagline": "A Ranger’s six years, remembered after the frontier changed.",
-      "intro": "Gillett wrote from service rather than from an imagined West. His recollections follow a young Ranger through patrols, pursuit and the violence of the Texas borderlands.",
+      "intro": "Gillett wrote from service rather than from an imagined West. His recollections follow a young Ranger through patrols, pursuit, and the violence of the Texas borderlands.",
       "orientation": "The memoir is a veteran’s later reconstruction. Its immediacy should be read beside the distance between the events of 1875–81 and their publication in 1921.",
       "origin": [
         "Born in Austin in 1856, he worked with cattle before joining the Frontier Battalion in 1875."
@@ -87,11 +87,11 @@
         "Six years with the Rangers led to policing in El Paso and a later life in ranching. His record includes both the pursuit of outlaws and actions whose legality was disputed."
       ],
       "literature": [
-        "The book organises a working life into memorable episodes. It preserves the Ranger’s understanding of duty, danger and the boundary between pursuit and retribution."
+        "The book organizes a working life into memorable episodes. It preserves the Ranger’s understanding of duty, danger, and the boundary between pursuit and retribution."
       ],
       "legacy": "Gillett’s value as a witness comes with his standpoint. The Texas he describes is a contested borderland seen through the service of one armed institution.",
       "bridge": "The memoir connects the familiar figure of the Texas Ranger with the practical and contested business of frontier policing.",
-      "description": "Gillett wrote from service rather than from an imagined West. His recollections follow a young Ranger through patrols, pursuit and the violence of the Texas borderlands.",
+      "description": "Gillett wrote from service rather than from an imagined West. His recollections follow a young Ranger through patrols, pursuit, and the violence of the Texas borderlands.",
       "claimRefs": [
         "F01",
         "F02",
@@ -99,21 +99,21 @@
       ]
     },
     "de": {
-      "tagline": "Sechs Rangerjahre, erinnert nach dem Wandel des Grenzlands.",
-      "intro": "Gillett schrieb aus eigenem Dienst. Seine Erinnerungen folgen einem jungen Ranger auf Patrouillen, bei Verfolgungen und durch die Gewalt des texanischen Grenzlands.",
-      "orientation": "Das Buch ist die spätere Rückschau eines Veteranen. Zwischen den Ereignissen von 1875–81 und ihrer Veröffentlichung 1921 liegt ein beträchtlicher Abstand.",
+      "tagline": "Sechs Jahre als Ranger, aufgeschrieben, als sich das Grenzland längst gewandelt hatte.",
+      "intro": "Gillett schrieb, was er im Dienst selbst erlebt hatte. Seine Erinnerungen folgen einem jungen Ranger auf Patrouillen und Verfolgungsritten durch das gewalttätige texanische Grenzland.",
+      "orientation": "Das Buch ist die Rückschau eines Veteranen auf die Jahre 1875 bis 1881.",
       "origin": [
-        "1856 in Austin geboren, arbeitete Gillett zunächst mit Vieh, bevor er 1875 dem Frontier Battalion beitrat."
+        "1856 in Austin geboren, arbeitete Gillett zunächst in der Viehwirtschaft, bevor er 1875 dem Frontier Battalion beitrat."
       ],
       "career": [
         "Auf sechs Rangerjahre folgten Polizeidienst in El Paso und ein Leben als Rancher. Seine Laufbahn umfasst die Verfolgung von Gesetzlosen ebenso wie Unternehmungen, deren Rechtmäßigkeit umstritten war."
       ],
       "literature": [
-        "Der Bericht ordnet ein Berufsleben in einprägsame Episoden. Er bewahrt die Vorstellung eines Rangers von Pflicht, Gefahr und der Grenze zwischen Verfolgung und Vergeltung."
+        "Der Bericht ordnet ein Berufsleben in einprägsame Episoden. Er zeigt, was ein Ranger unter Pflicht und Gefahr verstand und wo für ihn die Grenze zwischen Verfolgung und Vergeltung lag."
       ],
-      "legacy": "Gilletts Zeugnis hat einen bestimmten Standort. Das Texas seiner Erinnerungen ist ein umkämpftes Grenzland, gesehen aus dem Dienst einer bewaffneten Institution.",
-      "bridge": "Die Erinnerungen verbinden die bekannte Gestalt des Texas Rangers mit dem konkreten und umstrittenen Geschäft der Grenzlandpolizei.",
-      "description": "Gillett schrieb aus eigenem Dienst. Seine Erinnerungen folgen einem jungen Ranger auf Patrouillen, bei Verfolgungen und durch die Gewalt des texanischen Grenzlands.",
+      "legacy": "Gillett schreibt von einem bestimmten Standpunkt aus. Das Texas seiner Erinnerungen ist ein umkämpftes Grenzland, gesehen von einem Mann in bewaffnetem Dienst.",
+      "bridge": "Die Erinnerungen zeigen hinter der bekannten Gestalt des Texas Rangers den umstrittenen Alltag der Polizei im Grenzland.",
+      "description": "Gillett schrieb, was er im Dienst selbst erlebt hatte. Seine Erinnerungen folgen einem jungen Ranger auf Patrouillen und Verfolgungsritten durch das gewalttätige texanische Grenzland.",
       "claimRefs": [
         "F01",
         "F02",
@@ -126,7 +126,7 @@
     "file": "/assets/images/portrait-james-b-gillett-coloured-20261122.webp",
     "caption": {
       "de": "James B. Gillett als Texas Ranger, historisches Autorenporträt; digital koloriert",
-      "en": "James B. Gillett as a Texas Ranger, historical author portrait; digitally colourised"
+      "en": "James B. Gillett as a Texas Ranger, historical author portrait; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",

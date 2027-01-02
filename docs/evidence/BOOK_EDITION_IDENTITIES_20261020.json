@@ -433,7 +433,7 @@
       ],
       "formats": [
         {
-          "label": "Kindle",
+          "label": "E-Book",
           "isbn13": "9783912883138",
           "productform": "ebook",
           "tokens": [
@@ -802,7 +802,7 @@
       ],
       "formats": [
         {
-          "label": "Kindle",
+          "label": "E-Book",
           "isbn13": null,
           "productform": "ebook",
           "tokens": [

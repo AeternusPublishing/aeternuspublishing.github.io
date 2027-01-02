@@ -158,7 +158,7 @@
         "DCB"
       ],
       "note": {
-        "en": "Created 1 January 1918, during his command in England."
+        "en": "Created January 1, 1918, during his command in England."
       }
     },
     {
@@ -185,7 +185,7 @@
     }
   ],
   "timeline": [
-    ["1848", "Born on 5 January in Medonte Township, Upper Canada", ""],
+    ["1848", "Born on January 5 in Medonte Township, Upper Canada", ""],
     ["1870", "Volunteer in the Red River expedition under Colonel Garnet Wolseley", ""],
     ["1873", "Joins the North-West Mounted Police; goes west with the first contingent", ""],
     ["1885", "Leads the mounted scouts of the Alberta Field Force; superintendent", ""],
@@ -194,27 +194,27 @@
     ["1901", "Divisional command in the South African Constabulary; C.B. and M.V.O.", ""],
     ["1915", "Forty Years in Canada published; commands the 2nd Canadian Division", ""],
     ["1918", "K.C.M.G.", ""],
-    ["1919", "Dies at Putney, London, on 30 January", ""]
+    ["1919", "Dies at Putney, London, on January 30", ""]
   ],
   "locales": {
     "en": {
-      "tagline": "Mounted Police officer, soldier and the Lion of the Yukon.",
-      "intro": "Major-General Sir Samuel Benfield Steele, K.C.M.G., C.B., M.V.O. (1848–1919), served on the Canadian frontier for more than four decades, from the first march of the North-West Mounted Police to the gold rush on the Klondike.",
+      "tagline": "Mounted Police officer, soldier, and the Lion of the Yukon.",
+      "intro": "Major-General Sir Samuel Benfield Steele, K.C.M.G., C.B., M.V.O. (1848–1919), served Canada as soldier and policeman for more than four decades, from the Red River expedition of 1870 to the First World War.",
       "orientation": "His memoir follows a policeman and soldier from the Red River and the prairies to the Yukon and South Africa, at the posts where the authority of the young Dominion had to be established in person.",
       "originHeading": "Upper Canada and the Red River",
-      "careerHeading": "Police, Klondike and war",
+      "careerHeading": "Police, Klondike, and war",
       "origin": [
-        "Steele was born on 5 January 1848 in Medonte Township, Upper Canada, the son of a former Royal Navy officer, Elmes Yelverton Steele. He entered the militia as a young man and in 1870 volunteered for the expedition under Colonel Garnet Wolseley to the Red River, where he first met the political and military questions of the Canadian West."
+        "Steele was born on January 5, 1848, in Medonte Township, Upper Canada, the son of a former Royal Navy officer, Elmes Yelverton Steele. He entered the militia as a young man and in 1870 volunteered for the expedition under Colonel Garnet Wolseley to the Red River, where he first met the political and military questions of the Canadian West."
       ],
       "career": [
         "In 1873 he joined the newly formed North-West Mounted Police and went west with its first contingent. He kept order along the construction of the Canadian Pacific Railway and in 1885 led the mounted scouts of the Alberta Field Force in the pursuit of Big Bear; in August of that year he became superintendent.",
-        "In February 1898 he was sent to the Yukon at the height of the Klondike Gold Rush. On the passes and from September 1898 in Dawson he enforced customs, safety and order among prospectors, merchants and adventurers. The name by which the Yukon still remembers him, the Lion of the Yukon, comes from these months. He left the territory in September 1899.",
-        "In 1900 Steele commanded Lord Strathcona's Horse in South Africa and from 1901 held a divisional command in the South African Constabulary. Promoted major-general in December 1914, he commanded the 2nd Canadian Division in 1915 and then the South-Eastern District of England. He was created K.C.M.G. in 1918 and died at Putney on 30 January 1919."
+        "In January 1898 he was ordered to the Yukon at the height of the Klondike Gold Rush. On the passes and from September 1898 in Dawson he enforced customs, safety, and order among prospectors, merchants, and adventurers. The name by which the Yukon still remembers him, the Lion of the Yukon, comes from these months. He left the territory in September 1899.",
+        "In 1900 Steele commanded Lord Strathcona's Horse in South Africa and from 1901 held a divisional command in the South African Constabulary. Promoted major-general in December 1914, he commanded the 2nd Canadian Division in 1915 and then the South-Eastern District of England. He was created K.C.M.G. in 1918 and died at Putney on January 30, 1919."
       ],
       "literature": [
-        "Forty Years in Canada (1915) is Steele's own account of the Great North-West, with a closing account of his service in South Africa. It is written from the marches, the isolated police posts and the head of a column, not from a distance."
+        "Forty Years in Canada (1915) is Steele's own account of the Great North-West, with a closing account of his service in South Africa. "
       ],
-      "legacy": "The memoir preserves the experience of a man who met Canadian history on arduous marches, in isolated posts, among the people of the frontier and at the head of his men.",
+      "legacy": "The memoir preserves the experience of a man who met Canadian history on arduous marches, in isolated posts, among the people of the frontier, and at the head of his men.",
       "bridge": "Forty Years in Canada: Reminiscences of the Great North-West, with Some Account of His Service in South Africa.",
       "description": "Samuel Benfield Steele (1848–1919), North-West Mounted Police officer, the Lion of the Yukon, and author of Forty Years in Canada.",
       "claimRefs": [
@@ -238,7 +238,7 @@
     "file": "/assets/images/portrait-samuel-benfield-steele-cover-20261122.webp",
     "caption": {
       "de": "Samuel Benfield Steele. Porträt vom Umschlag der AETERNUS-Ausgabe „Forty Years in Canada“; digital koloriert.",
-      "en": "Samuel Benfield Steele. Portrait from the cover of the AETERNUS edition of Forty Years in Canada; digitally colourised."
+      "en": "Samuel Benfield Steele. Portrait from the cover of the AETERNUS edition of Forty Years in Canada; digitally colorized."
     },
     "approval": {
       "date": "2026-11-22",

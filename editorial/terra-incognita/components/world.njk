@@ -53,6 +53,9 @@
   </div>
 </section>
 {%- set tiBook = t.onward.start.book %}{% include "editorial/terra-incognita/components/onward.njk" %}
+{%- if t.lang == 'de' %}
+<p class="shell ti-credit">Leben und Werk der Autoren: {% for a in themenwelten.authorsOf.terra %}<a href="{{ a.url }}">{{ a.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+{%- endif %}
 <p class="shell ti-credit">{{ t.ui.credit }}</p>
 </div>
 <script src="/assets/js/terra-incognita.js?v=20261227a" defer></script>

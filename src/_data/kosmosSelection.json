@@ -79,7 +79,7 @@
       "language": "Deutsch",
       "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-tierhelden.webp",
       "subtitle": "Acht Lebensbilder aus Setons Spätwerk",
-      "summary": "Acht Lebensbilder aus Setons Spätwerk — von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt und eingerichtet.",
+      "summary": "Acht Lebensbilder, von der Slum-Katze bis zum Wolf von Winnipeg. Neu übersetzt.",
       "landingUrl": "https://aeternus-verlag.de/buecher/tierhelden-portraits-aus-der-wildnis/",
       "amazonUrl": "https://www.amazon.de/dp/B0HFDJS2L6",
       "sourceUrl": "https://aeternus-verlag.de/autoren/ernest-thompson-seton/"
@@ -205,7 +205,7 @@
       "language": "Deutsch",
       "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-waldhandwerk-band-ii.webp",
       "subtitle": "Zweiter Band: Das Handwerk des Waldläufers",
-      "summary": "Band II führt von Feuer ohne Streichholz über Fährtenlesen, Botanik und Sternkunde bis zum Bau von Zufluchten und Holzkanus.",
+      "summary": "Band II führt von Feuer ohne Streichholz über Fährtenlesen, Botanik und Sternkunde bis zum Bau von Unterständen und Holzkanus.",
       "landingUrl": "https://aeternus-verlag.de/buecher/das-buch-des-waldhandwerks-und-der-indianerweisheit-band-ii/",
       "amazonUrl": "",
       "sourceUrl": "https://aeternus-verlag.de/autoren/ernest-thompson-seton/"
@@ -339,7 +339,7 @@
     {
       "id": "haggard",
       "title": "König Salomos Schatzkammer",
-      "author": "H. Rider Haggard",
+      "author": "Henry Rider Haggard",
       "year": "1885",
       "region": "africa",
       "location": [
@@ -831,7 +831,7 @@
       ],
       "place": "Hessen · Überlieferungsraum",
       "status": "Im Programm",
-      "statusDetail": "Märchenlinie der Reihe Bernstein",
+      "statusDetail": "Märchen der Bernstein-Reihe",
       "language": "Deutsch",
       "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-grimm-band-i.webp",
       "subtitle": "Märchen in ihrer dunklen Gestalt",
@@ -990,7 +990,7 @@
     {
       "id": "haggard-en-hrh_001",
       "title": "King Solomon’s Mines",
-      "author": "H. Rider Haggard",
+      "author": "Henry Rider Haggard",
       "year": "1885",
       "region": "africa",
       "location": [
@@ -1011,7 +1011,7 @@
     {
       "id": "haggard-en-hrh_002",
       "title": "Allan Quatermain",
-      "author": "H. Rider Haggard",
+      "author": "Henry Rider Haggard",
       "year": "1887",
       "region": "africa",
       "location": [
@@ -1032,7 +1032,7 @@
     {
       "id": "haggard-en-hrh_003",
       "title": "Nada the Lily",
-      "author": "H. Rider Haggard",
+      "author": "Henry Rider Haggard",
       "year": "1892",
       "region": "africa",
       "location": [
@@ -1053,7 +1053,7 @@
     {
       "id": "haggard-en-hrh_005",
       "title": "She",
-      "author": "H. Rider Haggard",
+      "author": "Henry Rider Haggard",
       "year": "1887",
       "region": "africa",
       "location": [
@@ -1074,7 +1074,7 @@
     {
       "id": "haggard-en-hrh_006",
       "title": "Ayesha",
-      "author": "H. Rider Haggard",
+      "author": "Henry Rider Haggard",
       "year": "1905",
       "region": "asia",
       "location": [
@@ -1108,7 +1108,7 @@
       "language": "Deutsch",
       "coverImageUrl": "https://aeternus-verlag.de/assets/images/cover-cd001-de-v105-20261113.webp",
       "subtitle": "Der Pakt mit dem Geist. Eine Weihnachtsphantasie.",
-      "summary": "Ein Fremder mit Redlaws eigenem Gesicht bietet ihm an, die Erinnerung an Leid und Unrecht auszulöschen.",
+      "summary": "Dem Chemiker Redlaw begegnet ein Fremder mit seinem eigenen Gesicht und bietet ihm an, die Erinnerung an Leid und Unrecht auszulöschen.",
       "landingUrl": "https://aeternus-verlag.de/buecher/der-heimgesuchte/",
       "amazonUrl": "",
       "sourceUrl": "https://aeternus-verlag.de/autoren/charles-dickens/"
@@ -1372,7 +1372,7 @@
     {
       "source": "indian-lore-ii",
       "target": "woodcraft",
-      "reason": "Feuer, Zufluchten und Kanubau"
+      "reason": "Feuer, Unterstände und Kanubau"
     },
     {
       "source": "shelters",

@@ -19,7 +19,7 @@
     },
     {
       "id": "LOCAL",
-      "title": "Nessmuk · Biographical outline",
+      "title": "Nessmuk · Biographical outline", "title_de": "Nessmuk · Lebensabriss",
       "url": "https://www.nessmuksltd.com/who-is-nessmuk",
       "checked": "2026-10-20",
       "note": "Institutional biography or collection description; retrieved 20 October 2026"
@@ -68,37 +68,37 @@
   "locales": {
     "en": {
       "tagline": "Travel light enough to notice the country.",
-      "intro": "Writing as Nessmuk, Sears made a case for going into the woods with less. His subject was the practical freedom won by a light pack, a manageable boat and knowledge that could take the place of equipment.",
-      "orientation": "Woodcraft belongs to the nineteenth-century world of American sporting journals and woodland travel. Its small scale is deliberate: a camp, a fire, a meal and the judgement of one traveller.",
+      "intro": "Writing as Nessmuk, Sears made a case for going into the woods with less. His subject was the practical freedom won by a light pack, a manageable boat, and knowledge that could take the place of equipment.",
+      "orientation": "Woodcraft belongs to the nineteenth-century world of American sporting journals and woodland travel. Its small scale is deliberate: a camp, a fire, a meal, and the judgment of one traveler.",
       "origin": [],
       "career": [
         "His journeys and outdoor journalism supplied material for a handbook built around use rather than display. The experienced camper speaks through preferences tested in the field."
       ],
       "literature": [
-        "Woodcraft organises shelter, tools, food and movement into a readable art of living outdoors. Particular recommendations belong to their period; the larger argument concerns proportion between means and purpose."
+        "Woodcraft organizes shelter, tools, food, and movement into a readable art of living outdoors. Particular recommendations belong to their period; the larger argument concerns proportion between means and purpose."
       ],
-      "legacy": "Nessmuk’s enduring appeal is the independence of his practical judgement. He makes room for the landscape by reducing the burden carried through it.",
+      "legacy": "Nessmuk’s enduring appeal is the independence of his practical judgment. He makes room for the landscape by reducing the burden carried through it.",
       "bridge": "The handbook leads directly from the author’s experience to the work of making a camp.",
-      "description": "Writing as Nessmuk, Sears made a case for going into the woods with less. His subject was the practical freedom won by a light pack, a manageable boat and knowledge that could take the place of equipment.",
+      "description": "Writing as Nessmuk, Sears made a case for going into the woods with less. His subject was the practical freedom won by a light pack, a manageable boat, and knowledge that could take the place of equipment.",
       "claimRefs": [
         "F01",
         "F02"
       ]
     },
     "de": {
-      "tagline": "Leicht genug reisen, um die Landschaft wahrzunehmen.",
-      "intro": "Unter dem Namen Nessmuk warb Sears für den Weg in den Wald mit geringer Last. Ein leichtes Gepäck, ein handliches Boot und erworbene Kenntnisse sollten die Bewegungsfreiheit des Reisenden sichern.",
+      "tagline": "Leicht reisen und mehr vom Land sehen.",
+      "intro": "Unter dem Namen Nessmuk warb Sears dafür, mit leichtem Gepäck in den Wald zu gehen. Ein handliches Boot und eigene Kenntnisse sollten dem Reisenden die Bewegungsfreiheit sichern.",
       "orientation": "Woodcraft gehört in die Welt amerikanischer Jagd- und Freiluftzeitschriften des 19. Jahrhunderts. Der kleine Maßstab ist Absicht: ein Lager, ein Feuer, eine Mahlzeit und das Urteil eines einzelnen Reisenden.",
       "origin": [],
       "career": [
-        "Reisen und Freiluftjournalismus lieferten den Stoff für ein Handbuch, das den Gebrauch über die Schaustellung stellt. Hinter seinen Vorlieben steht die erprobte Erfahrung des Lagerlebens."
+        "Reisen und Freiluftjournalismus lieferten den Stoff für ein Handbuch, dem der Nutzen mehr gilt als die Schau. Hinter Sears’ Vorlieben steht die eigene Erfahrung des Lagerlebens."
       ],
       "literature": [
-        "Woodcraft ordnet Unterkunft, Werkzeug, Nahrung und Fortbewegung zu einer lesbaren Kunst des Lebens im Freien. Einzelne Empfehlungen sind ihrer Zeit verpflichtet; der größere Gedanke betrifft das Verhältnis zwischen Aufwand und Zweck."
+        "Woodcraft macht aus Unterkunft, Werkzeug, Nahrung und Fortbewegung eine anschauliche Kunst des Lebens im Freien. Einzelne Empfehlungen sind zeitgebunden; der größere Gedanke gilt dem Verhältnis von Aufwand und Zweck."
       ],
-      "legacy": "Nessmuks bleibender Reiz liegt in der Unabhängigkeit seines praktischen Urteils. Wer die Last verringert, gewinnt Aufmerksamkeit für das Land, durch das er zieht.",
-      "bridge": "Das Handbuch verbindet die Erfahrung des Autors unmittelbar mit der Arbeit am eigenen Lager.",
-      "description": "Unter dem Namen Nessmuk warb Sears für den Weg in den Wald mit geringer Last. Ein leichtes Gepäck, ein handliches Boot und erworbene Kenntnisse sollten die Bewegungsfreiheit des Reisenden sichern.",
+      "legacy": "Nessmuks bleibender Reiz liegt in der Unabhängigkeit seines praktischen Urteils. Wer die Last verringert, hat den Blick frei für das Land, durch das er zieht.",
+      "bridge": "Was der Autor selbst erprobt hat, zeigt das Handbuch an der Arbeit im Lager.",
+      "description": "Unter dem Namen Nessmuk warb Sears dafür, mit leichtem Gepäck in den Wald zu gehen. Ein handliches Boot und eigene Kenntnisse sollten dem Reisenden die Bewegungsfreiheit sichern.",
       "claimRefs": [
         "F01",
         "F02"
@@ -109,8 +109,8 @@
     "status": "publisher-approved",
     "file": "/assets/images/portrait-george-washington-sears-coloured-20261122.webp",
     "caption": {
-      "de": "George Washington Sears, »Nessmuk«, Holzstich nach einer Fotografie, um 1887; digital koloriert",
-      "en": "George Washington Sears, “Nessmuk,” wood engraving after a photograph, about 1887; digitally colourised"
+      "de": "George Washington Sears, „Nessmuk“, Holzstich nach einer Fotografie, um 1887; digital koloriert",
+      "en": "George Washington Sears, “Nessmuk,” wood engraving after a photograph, about 1887; digitally colorized"
     },
     "approval": {
       "date": "2026-11-22",
@@ -124,7 +124,7 @@
     "status": "publisher-approved",
     "file": "/assets/images/portrait-sears.webp",
     "caption": {
-      "de": "George Washington Sears, »Nessmuk«, Holzstich nach einer Fotografie, um 1887",
+      "de": "George Washington Sears, „Nessmuk“, Holzstich nach einer Fotografie, um 1887",
       "en": "George Washington Sears, “Nessmuk,” wood engraving after a photograph, about 1887"
     },
     "approval": {
@@ -138,7 +138,7 @@
         "site": "de",
         "portrait": {
           "file": "portrait-sears",
-          "alt": "George Washington Sears, »Nessmuk«, Holzstich nach einer Fotografie, um 1887",
+          "alt": "George Washington Sears, „Nessmuk“, Holzstich nach einer Fotografie, um 1887",
           "modern": true
         }
       },

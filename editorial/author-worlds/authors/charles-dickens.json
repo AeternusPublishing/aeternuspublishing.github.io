@@ -2,7 +2,8 @@
   "schema": "AETERNUS_AUTHOR_WORLD_V1",
   "slug": "charles-dickens",
   "name": "Charles John Huffam Dickens",
-  "dates": "7.2.1812 – 9.6.1870",
+  "dates": "1812–1870",
+  "localDates": { "en": "1812–1870" },
   "depth": "expanded",
   "scope": {
     "de": true,
@@ -41,7 +42,7 @@
     },
     {
       "id": "TEXT1848",
-      "title": "Charles Dickens · The Haunted Man and the Ghost’s Bargain (1848), Oxford copy",
+      "title": "Charles Dickens · The Haunted Man and the Ghost’s Bargain (1848), Oxford copy", "title_de": "Charles Dickens · The Haunted Man and the Ghost’s Bargain (1848), Exemplar in Oxford",
       "url": "https://books.google.com/books?id=riMEAAAAQAAJ",
       "checked": "2026-10-26",
       "note": "Title and three chapters; CD001 frozen EN core63141f2e01c1e5d5ff4a1d3d16c256adc0e839b1490a291b1d44d0b0018d6b02. Plot observations were checked against the fully read book. Public-domain original, not a modern synopsis."
@@ -140,7 +141,7 @@
   "locales": {
     "en": {
       "tagline": "The crowded city and the solitary room.",
-      "intro": "A debtor’s prison, a newspaper office, a winter room lit by the fire: Dickens gives a place its own voices and movements. His fiction brings comedy, apprehension and human need into close company. In The Haunted Man, the most private wish sets a whole small world in motion.",
+      "intro": "A debtor’s prison, a newspaper office, a winter room lit by the fire: Dickens gives a place its own voices and movements. His fiction brings comedy, apprehension, and human need into close company. In The Haunted Man, the most private wish sets a whole small world in motion.",
       "orientation": "Dickens’s London contains people who scarcely seem to inhabit the same city: the secure and the precarious, the learned man alone with his books and the family making room for another child. His stories find the points at which those lives touch.",
       "origin": [
         "Charles John Huffam Dickens was born in Portsmouth in 1812. In 1824 his father was imprisoned for debt and Charles worked in a blacking factory. These are documented circumstances of his childhood; they do not explain every character he later created."
@@ -151,11 +152,11 @@
       ],
       "literature": [
         "The Christmas books bring a supernatural disturbance into everyday rooms and streets. A Christmas Carol appeared in 1843. The Haunted Man, published in 1848, closes that sequence with the chemist Redlaw and a gift whose consequences spread beyond its recipient.",
-        "The three chapters move between Redlaw’s isolation, the crowded Tetterby household and Milly Swidger’s visits to the sick and lonely. Their contrasting voices give the story its scale. The question of memory becomes a question about the attention one person can give another."
+        "The three chapters move between Redlaw’s isolation, the crowded Tetterby household, and Milly Swidger’s visits to the sick and lonely. Their contrasting voices give the story its scale. The question of memory becomes a question about the attention one person can give another."
       ],
       "legacy": "The force of these scenes lies in their particularity: a repeated phrase, a baby too heavy for the child carrying it, a seat beside the fire. Dickens makes an argument through the people who must live with its consequences.",
       "bridge": "The Haunted Man and the Ghost’s Bargain, the last of the Christmas books, is in preparation at AETERNUS. Publication details will follow.",
-      "description": "Charles Dickens: his life, journalism and Christmas books, with The Haunted Man and the Ghost’s Bargain in preparation at AETERNUS.",
+      "description": "Charles Dickens: his life, journalism, and Christmas books, with The Haunted Man and the Ghost’s Bargain in preparation at AETERNUS.",
       "claimRefs": [
         "F01",
         "F02",
@@ -170,7 +171,7 @@
       "intro": "Ein Schuldgefängnis, eine Zeitungsredaktion, ein winterliches Zimmer am Feuer: Dickens gibt jedem Ort seine eigenen Stimmen und Bewegungen. Komik, Unruhe und menschliche Not stehen bei ihm dicht beieinander. Im Heimgesuchten setzt ein höchst persönlicher Wunsch eine ganze kleine Welt in Bewegung.",
       "orientation": "In Dickens’ London leben Menschen, die kaum dieselbe Stadt zu bewohnen scheinen: die Gesicherten und die Bedrängten, der Gelehrte allein mit seinen Büchern und die Familie, die für ein weiteres Kind Platz schafft. Seine Erzählungen suchen die Berührungspunkte dieser Leben.",
       "origin": [
-        "Charles John Huffam Dickens wurde 1812 in Portsmouth geboren. 1824 kam sein Vater wegen Schulden ins Gefängnis; Charles arbeitete in einer Fabrik für Schuhwichse. Das sind belegte Umstände seiner Kindheit. Sie erklären nicht jede Gestalt, die er später schuf."
+        "Charles John Huffam Dickens wurde 1812 in Portsmouth geboren. 1824 kam sein Vater wegen Schulden ins Gefängnis; Charles arbeitete in einer Fabrik für Schuhwichse. Diese Erfahrungen erklären nicht jede Gestalt, die er später schuf."
       ],
       "career": [
         "Auf die Arbeit in einer Anwaltskanzlei folgten Stenografie und Journalismus. Die unter dem Namen Boz veröffentlichten Skizzen und der Vertrag für die Pickwick Papers von 1836 eröffneten ihm einen zweiten Weg als Erzähler. Später trat er selbst vor seine Leser; 1858 begannen die bezahlten öffentlichen Lesungen.",
@@ -178,7 +179,7 @@
       ],
       "literature": [
         "Die Weihnachtsbücher lassen das Übernatürliche in alltägliche Zimmer und Straßen eindringen. Auf A Christmas Carol von 1843 folgte 1848 als letztes Buch dieser Reihe The Haunted Man: die Geschichte des Chemikers Redlaw und einer Gabe, deren Folgen weit über ihren Empfänger hinausreichen.",
-        "Die drei Kapitel führen von Redlaws Einsamkeit in die dicht besetzte Wohnung der Tetterbys und zu Milly Swidgers Besuchen bei Kranken und Einsamen. Aus dem Wechsel ihrer Stimmen gewinnt die Erzählung ihren Maßstab. Die Frage nach der Erinnerung wird zur Frage nach der Aufmerksamkeit, die ein Mensch einem anderen schenken kann."
+        "Die drei Kapitel führen von Redlaws Einsamkeit in die dicht besetzte Wohnung der Tetterbys und zu Milly Swidgers Besuchen bei Kranken und Einsamen. Vom Wechsel ihrer Stimmen lebt die Erzählung. Die Frage nach der Erinnerung wird zur Frage nach der Aufmerksamkeit, die ein Mensch einem anderen schenken kann."
       ],
       "legacy": "Die Kraft dieser Szenen liegt im Einzelnen: in einer wiederkehrenden Wendung, einem Säugling, der für das Kind, das ihn trägt, zu schwer ist, einem Platz am Feuer. Dickens entwickelt einen Gedanken durch die Menschen, die mit seinen Folgen leben müssen.",
       "bridge": "Der Heimgesuchte – Der Pakt mit dem Geist. Eine Weihnachtsphantasie.",

@@ -3,7 +3,7 @@ const normalize = value => String(value || '').replace(/[^0-9X]/g, '');
 const commissioned = ['horace-kephart','william-henry-harrison-murray','warren-hastings-miller','elihu-stewart'];
 const pages = [...commissioned, 'richard-jefferies','daniel-carter-beard'];
 const american = new Set(['horace-kephart','william-henry-harrison-murray','warren-hastings-miller','daniel-carter-beard']);
-const spelling = (text, slug) => american.has(slug) ? text.replace(/\bcentre\b/g,'center').replace(/\bbehaviour\b/g,'behavior').replace(/\btravelling\b/g,'traveling').replace(/\bjudgement\b/g,'judgment') : text.replace(/\bjudgment\b/g,'judgement');
+const spelling = (text, slug) => american.has(slug) ? text.replace(/\bcentre\b/g,'center').replace(/\bbehaviour\b/g,'behavior').replace(/\btravelling\b/g,'traveling').replace(/\bjudgement\b/g,'judgment') : text.replace(/\bjudgment\b/g,'judgment');
 const relevant = id => /^(?:ETS_|BP_|RJE_|DCB_|KEP_|WHM_|WHMILL_|ESW_)/.test(id || '');
 function registerRows(book) {
   const isbns = new Set((typeof book.isbn === 'object' ? Object.values(book.isbn) : [book.isbn, ...(book.formats||[]).map(f=>f.isbn)]).filter(Boolean).map(normalize));

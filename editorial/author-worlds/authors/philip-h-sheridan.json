@@ -20,7 +20,7 @@
     },
     {
       "id": "LOC",
-      "title": "Library of Congress · Philip Henry Sheridan Papers, chronology",
+      "title": "Library of Congress · Philip Henry Sheridan Papers, chronology", "title_de": "Library of Congress · Philip Henry Sheridan Papers, Zeittafel",
       "url": "https://www.loc.gov/collections/philip-henry-sheridan-papers/articles-and-essays/timeline/",
       "note": "West Point, regimental and army commands, appointments, death and burial.",
       "checked": "2026-12-05"
@@ -34,14 +34,14 @@
     },
     {
       "id": "CONGRESS",
-      "title": "U.S. Congressional Globe, 38th Congress, 2nd session, p. 416",
+      "title": "U.S. Congressional Globe, 38th Congress, 2nd session, p. 416", "title_de": "U.S. Congressional Globe, 38. Kongress, 2. Sitzungsperiode, S. 416",
       "url": "https://digital.library.unt.edu/ark:/67531/metadc30862/m1/418/",
       "note": "Record of congressional recognition for the Shenandoah campaign.",
       "checked": "2026-12-05"
     },
     {
       "id": "MEMOIRS",
-      "title": "Personal Memoirs of P. H. Sheridan · first edition, vol. I",
+      "title": "Personal Memoirs of P. H. Sheridan · first edition, vol. I", "title_de": "Personal Memoirs of P. H. Sheridan · Erstausgabe, Bd. I",
       "url": "https://archive.org/details/personalmemoirso01sher",
       "note": "Title page and the author’s account of his early life and the Civil War.",
       "checked": "2026-12-05"
@@ -141,13 +141,13 @@
         "Sheridan wurde 1831 geboren und wuchs in Ohio auf. 1853 schloss er die Militärakademie in West Point ab."
       ],
       "career": [
-        "1864 erhielt Sheridan das Feldkommando im Shenandoah-Tal. Der Sieg bei Cedar Creek am 19. Oktober brachte ihm und seinen Truppen den Dank des Kongresses.",
+        "1864 erhielt Sheridan das Kommando im Shenandoah-Tal. Der Sieg bei Cedar Creek am 19. Oktober brachte ihm und seinen Truppen den Dank des Kongresses.",
         "Nach dem Bürgerkrieg bekleidete Sheridan hohe Kommandos im Westen und leitete Feldzüge gegen indigene Nationen der Great Plains. 1888 wurde er zum General of the Army befördert. Er starb im August desselben Jahres in Massachusetts."
       ],
       "literature": [
         "Die Personal Memoirs erschienen 1888. In der Darstellung seiner Kommandos hält Sheridan fest, welche Nachrichten ihm zur Verfügung standen und wie er die Entwicklung der Feldzüge im Rückblick ordnete."
       ],
-      "legacy": "Der Bericht gibt dem Leser Zugang zum Urteil eines Unionsgenerals und zu der Ordnung, die er seiner Laufbahn im Rückblick gab.",
+      "legacy": "Die Erinnerungen zeigen, wie ein Unionsgeneral urteilte und wie er seine eigene Laufbahn sah.",
       "bridge": "Die Personal Memoirs erzählen Sheridans militärische Laufbahn in zwei Bänden.",
       "description": "Philip Henry Sheridan führte 1864 die Unionsarmee im Shenandoah-Tal. Seine Erinnerungen verfolgen den Weg vom jungen Offizier zu den Kommandos, mit denen er in die Endphase des Bürgerkriegs eingriff.",
       "claimRefs": [
@@ -162,18 +162,18 @@
     "en": {
       "tagline": "From the Shenandoah Valley to command of the Army.",
       "intro": "Philip Henry Sheridan commanded Union forces in the Shenandoah Valley in 1864. His memoirs follow his early service and the field commands through which he helped shape the end of the Civil War.",
-      "orientation": "The Shenandoah Valley was both a field of operations and a source of army supplies. Sheridan’s account is concerned throughout with the relation between ground, movement and the use of cavalry.",
+      "orientation": "The Shenandoah Valley was both a field of operations and a source of army supplies. Sheridan’s account is concerned throughout with the relation between ground, movement, and the use of cavalry.",
       "origin": [
         "Born in 1831, Sheridan grew up in Ohio and graduated from West Point in 1853."
       ],
       "career": [
-        "Sheridan took field command in the Shenandoah in 1864. Congress thanked him and his troops for their service in the campaign, which included the victory at Cedar Creek on 19 October.",
+        "Sheridan took field command in the Shenandoah in 1864. Congress thanked him and his troops for their service in the campaign, which included the victory at Cedar Creek on October 19.",
         "After the war, Sheridan held senior commands in the West and directed campaigns against Indigenous nations of the Great Plains. He attained the rank of General of the Army in 1888 and died in Massachusetts that August."
       ],
       "literature": [
         "Personal Memoirs appeared in 1888. Sheridan reconstructs the decisions of his field commands from the standpoint of the officer who had to make them."
       ],
-      "legacy": "The memoirs preserve the judgement of a Union commander and the shape he gave to his own career.",
+      "legacy": "The memoirs preserve the judgment of a Union commander and the shape he gave to his own career.",
       "bridge": "The Personal Memoirs present Sheridan’s military career in two volumes.",
       "description": "Philip Henry Sheridan commanded Union forces in the Shenandoah Valley in 1864. His memoirs follow his early service and the field commands through which he helped shape the end of the Civil War.",
       "claimRefs": [
@@ -204,7 +204,7 @@
     "height": 1200,
     "caption": {
       "de": "Philip Henry Sheridan, historisches Foto, US National Archives (526708). Digital koloriert.",
-      "en": "Philip Henry Sheridan, historical photograph, US National Archives (526708). Digitally colourised."
+      "en": "Philip Henry Sheridan, historical photograph, US National Archives (526708). Digitally colorized."
     }
   },
   "timeline": [
@@ -251,7 +251,7 @@
     {
       "de": [
         "Shenandoah-Tal",
-        "Hier führte Sheridan 1864 das Feldkommando der Union."
+        "Hier befehligte Sheridan 1864 die Truppen der Union."
       ],
       "en": [
         "Shenandoah Valley",

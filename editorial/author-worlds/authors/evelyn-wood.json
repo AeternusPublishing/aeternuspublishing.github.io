@@ -14,6 +14,7 @@
     {
       "id": "NAM",
       "title": "National Army Museum · Colonel Sir Henry Evelyn Wood VC, c. 1880",
+      "title_en": "National Army Museum · Colonel Sir Henry Evelyn Wood VC, circa 1880",
       "url": "https://collection.nam.ac.uk/detail.php?acc=1951-04-22-36",
       "note": "Careers in the Royal Navy and Army, Victoria Cross, campaigns and field marshalship.",
       "checked": "2026-12-05"
@@ -34,8 +35,9 @@
     },
     {
       "id": "VC",
-      "title": "London Gazette, issue 22392, 22 May 1860",
-      "url": "https://www.thegazette.co.uk/London/issue/22392/data.pdf",
+      "title": "London Gazette, issue 22419, 4 September 1860, p. 3257", "title_de": "London Gazette, Nr. 22419, 4. September 1860, S. 3257",
+      "title_en": "London Gazette, issue 22419, September 4, 1860, p. 3257",
+      "url": "https://www.thegazette.co.uk/London/issue/22419/page/3257/data.pdf",
       "note": "Official notice of the Victoria Cross for actions in India.",
       "checked": "2026-12-05"
     }
@@ -145,21 +147,21 @@
     },
     "en": {
       "tagline": "A midshipman’s passage to field marshal.",
-      "intro": "Henry Evelyn Wood came to the British Army from the Royal Navy. He had served ashore in the Crimean War. His cavalry service in India and his commands in Africa led towards the rank of field marshal.",
+      "intro": "Henry Evelyn Wood came to the British Army from the Royal Navy. He had served ashore in the Crimean War. His cavalry service in India and his commands in Africa led toward the rank of field marshal.",
       "orientation": "Wood’s autobiography begins with the lessons of a young sailor and ends in the world of the Army’s senior command.",
       "origin": [
         "Wood was born in 1838 and entered naval service young. Wounded during the Crimean War, he transferred to the 13th Light Dragoons."
       ],
       "career": [
-        "Wood received the Victoria Cross for service in India. He served under Garnet Wolseley in the Ashanti War and commanded the Left Flank Column in the Zulu War of 1879. He served in the Transvaal, Egypt and Sudan.",
+        "Wood received the Victoria Cross for service in India. He served under Garnet Wolseley in the Ashanti War and commanded the Left Flank Column in the Zulu War of 1879. He served in the Transvaal, Egypt, and Sudan.",
         "After further staff and command appointments in Britain, Wood reached the rank of field marshal in 1903."
       ],
       "literature": [
-        "From Midshipman to Field Marshal opens with his naval service and the Crimea. Its first volume traces the steps that took Wood from a ship’s company into the cavalry."
+        "From Midshipman to Field Marshal opens with his naval service and the Crimea. Its first volume follows Wood from a ship’s company into the cavalry, and on to the Cape frontier in 1878."
       ],
-      "legacy": "Wood’s account records a career spent moving between theatres of imperial service and the Army’s institutions at home.",
-      "bridge": "Volume I follows Wood from his apprenticeship at sea to his first years of army service.",
-      "description": "Henry Evelyn Wood came to the British Army from the Royal Navy. He had served ashore in the Crimean War. His cavalry service in India and his commands in Africa led towards the rank of field marshal.",
+      "legacy": "Wood’s account records a career spent moving between theaters of imperial service and the Army’s institutions at home.",
+      "bridge": "Volume I follows Wood from his apprenticeship at sea to the Cape frontier in 1878.",
+      "description": "Henry Evelyn Wood came to the British Army from the Royal Navy. He had served ashore in the Crimean War. His cavalry service in India and his commands in Africa led toward the rank of field marshal.",
       "claimRefs": [
         "F01",
         "F02",
@@ -187,8 +189,8 @@
     "width": 908,
     "height": 1200,
     "caption": {
-      "de": "Henry Evelyn Wood, Lock & Whitfield, veröffentlicht 1883. Digital koloriert.",
-      "en": "Henry Evelyn Wood, Lock & Whitfield, published 1883. Digitally colourised."
+      "de": "Henry Evelyn Wood. Aufnahme von Lock & Whitfield, veröffentlicht 1883. Digital koloriert.",
+      "en": "Henry Evelyn Wood, Lock & Whitfield, published 1883. Digitally colorized."
     }
   },
   "timeline": [
@@ -227,12 +229,13 @@
     {
       "name": "Victoria Cross",
       "year": "gazetted 1860",
+      "localYear": { "de": "1860" },
       "category": "decoration",
       "sources": [
         "VC"
       ],
       "note": {
-        "de": "Bekanntmachung 1860, für Taten in Indien.",
+        "de": "Für Taten in Indien.",
         "en": "Gazetted in 1860 for actions in India."
       }
     }

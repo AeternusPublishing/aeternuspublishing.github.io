@@ -25,7 +25,7 @@ eleventyComputed:
 {% endif %}
 {% if collection.books.length %}
 <section class="shell international-section" aria-labelledby="collection-books">
-  <div class="collection-section-head"><p class="kicker">{{ collection.books.length }} edition{% if collection.books.length != 1 %}s{% endif %}</p><h2 id="collection-books">The books.</h2><p>Each book page carries current formats, ISBNs and retailers. A forthcoming edition is marked as such.</p></div>
+  <div class="collection-section-head"><p class="kicker">{{ collection.books.length }} edition{% if collection.books.length != 1 %}s{% endif %}</p><h2 id="collection-books">The books.</h2><p>Each book page carries current formats, ISBNs, and retailers. A forthcoming edition is marked as such.</p></div>
   <div class="books-grid">{% for item in collection.books %}{% include 'book-card.njk' %}{% endfor %}</div>
 </section>
 {% endif %}

@@ -20,7 +20,7 @@
         "Paperback · Hardcover · Kindle · Available now"
       ]
     ],
-    "worksIntro": "The text of the first edition of 1885, with thirteen redrawn sketch plans, historical plates, a biography of Wilson, glossary, dramatis personae and order of battle. Paperback and hardcover are available now; the Kindle retailer link is under verification."
+    "worksIntro": "The text of the first edition of 1885, with thirteen redrawn sketch plans, historical plates, a biography of Wilson, glossary, dramatis personae and order of battle. Paperback and hardcover are available now; the Kindle edition has been published, and its retailer link will follow."
   },
   "book": {
     "work_id": "CWW_001",
@@ -32,10 +32,10 @@
     "status_line": "Available now",
     "availabilityNote": "Available now in paperback and hardcover.",
     "description": {
-      "short": "Wilson’s first-hand journal of the Desert Column and the final voyage towards Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates and an expanded biographical and military apparatus.",
-      "long": "Wilson’s first-hand journal of the Desert Column and the final voyage towards Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates and an expanded biographical and military apparatus."
+      "short": "Wilson’s first-hand journal of the Desert Column and the final voyage toward Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates, and an expanded biographical and military apparatus.",
+      "long": "Wilson’s first-hand journal of the Desert Column and the final voyage toward Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates, and an expanded biographical and military apparatus."
     },
-    "publisherDescriptionHTML": "<ul><li>Glossary</li><li>Dramatis Personae</li><li>Order of Battle</li><li>Biographical Apparatus</li></ul><p>This is the journal of the Desert March of 1885 and of the last voyage up the Nile to Khartoum, written by Sir Charles William Wilson, head of intelligence of the Nile Expedition. He wrote it up from his daily notes and published it in 1885.</p><p>Wilson records the crossing of the Bayuda stage by stage: the wells, the dura, the overloaded camels. He was in the square at Abu Klea and in command at Abu Kru, and he describes both actions with an officer's exactness. He gives the Mahdist Ansar their full due for discipline and courage. In Gordon's own steamers, crewed by Sudanese soldiers, he then forced the river to the junction of the two Niles. He arrived two days after the city had fallen and turned back under fire, through cataracts that wrecked both vessels.</p><p>This AETERNUS edition prints the text of the first edition, published by William Blackwood and Sons in Edinburgh and London. It adds a biography of Wilson across his whole life, from the survey of Jerusalem to the Ordnance Survey and the War Office. It also gives his final style and honours, an order of battle drawn from the book's own returns, a dramatis personae of the men who appear in it, a glossary of Sudanese and military terms, and an afterword that sets the campaign on its ground: water, distance and time.</p>",
+    "publisherDescriptionHTML": "<ul><li>Glossary</li><li>Dramatis Personae</li><li>Order of Battle</li><li>Biographical Apparatus</li></ul><p>This is the journal of the Desert March of 1885 and of the last voyage up the Nile to Khartoum, written by Sir Charles William Wilson, head of intelligence of the Nile Expedition. He wrote it up from his daily notes and published it in 1885.</p><p>Wilson records the crossing of the Bayuda stage by stage: the wells, the dura, the overloaded camels. He was in the square at Abu Klea and in command at Abu Kru, and he describes both actions with an officer's exactness. He gives the Mahdist Ansar their full due for discipline and courage. In Gordon's own steamers, crewed by Sudanese soldiers, he then forced the river to the junction of the two Niles. He arrived two days after the city had fallen and turned back under fire, through cataracts that wrecked both vessels.</p><p>This AETERNUS edition prints the text of the first edition, published by William Blackwood and Sons in Edinburgh and London. It adds a biography covering the whole of Wilson’s life, from the survey of Jerusalem to the Ordnance Survey and the War Office. It also gives his final style and honors, an order of battle drawn from the book's own returns, a dramatis personae of the men who appear in it, a glossary of Sudanese and military terms, and an afterword that sets the campaign on its ground: water, distance, and time.</p>",
     "retailer_formats": [
       {
         "label": "Paperback",
@@ -70,7 +70,7 @@
         "price_display": "US list price $9.99",
         "status": "LIVE",
         "links": [],
-        "availability_note": "Kindle edition · retailer link under verification."
+        "availability_note": "Published · retailer link to follow"
       }
     ],
     "links": {
@@ -97,14 +97,14 @@
         "width": 900,
         "height": 1350,
         "caption": "The 0.45-inch Gardner gun, two-barrel naval pattern, 1886 · page 51 of this edition.",
-        "alt": "Gardner gun historical technical plate reproduced on page 51 of From Korti to Khartum"
+        "alt": "Historical technical plate of the Gardner gun, reproduced on page 51 of From Korti to Khartum"
       }
     ],
     "supplement": {
       "id": "companion-map",
       "kicker": "Free companion map",
       "title": "The campaign on the map.",
-      "description": "Follow the Desert Column from Korti through Abu Klea to the Nile, then trace Wilson’s steamer voyage towards Khartum. This separately downloadable map includes a campaign chronology and a detailed river inset.",
+      "description": "Follow the Desert Column from Korti through Abu Klea to the Nile, then trace Wilson’s steamer voyage toward Khartoum. This separately downloadable map includes a campaign chronology and a detailed river inset.",
       "download": "/assets/downloads/wilson-korti-to-khartum-companion-map-a2.pdf",
       "downloadLabel": "Download the free A2 map (PDF · 1.2 MB)",
       "preview": "/assets/images/cww001-companion-map-a2-preview.jpg",
@@ -117,8 +117,8 @@
     "legacy": {
       "modal": {
         "metadata": "AETERNUS · Green Series · 244 print pages · Thirteen redrawn sketch plans · Two Admiralty plates",
-        "summary": "Wilson’s first-hand journal of the Desert Column and the final voyage towards Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates and an expanded biographical and military apparatus.",
-        "sample": "Wilson’s first-hand journal of the Desert Column and the final voyage towards Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates and an expanded biographical and military apparatus.",
+        "summary": "Wilson’s first-hand journal of the Desert Column and the final voyage toward Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates, and an expanded biographical and military apparatus.",
+        "sample": "Wilson’s first-hand journal of the Desert Column and the final voyage toward Gordon’s Khartoum in 1885, with thirteen redrawn sketch plans, historical plates, and an expanded biographical and military apparatus.",
         "status": "Available in paperback and hardcover"
       }
     }

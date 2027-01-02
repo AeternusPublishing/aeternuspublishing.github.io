@@ -66,22 +66,22 @@ const DE = {
     ['1869', 'Kapitän Nemos Nautilus gleitet durch die Meere, von Elektrizität getrieben. Am 21. Januar 1954 läuft das erste Unterseeboot mit Kernantrieb vom Stapel. Auch dieses Boot heißt Nautilus.'],
     ['1888', 'André Laurie will den Mond nicht besuchen, sondern herabholen, mit einem Berg, der zum Magneten wird. Es ist nie geschehen. Aber wer den Roman gelesen hat, sieht den Mond ein wenig anders an.'],
     ['1895', 'Wells baut eine Maschine, die nicht durch den Raum fährt, sondern durch die Zeit. Auf diese Abreise warten wir noch.']] },
-  onward: { title: 'Die Reise ist noch nicht zu Ende', lead: 'Hinter jedem dieser Bücher wartet ein weiteres. Manchmal führt der Weg zurück zu seinem Ursprung, manchmal tiefer in dieselbe Welt — und manchmal dorthin, wo man ihn am wenigsten vermutet hätte.',
+  onward: { title: 'Die Reise ist noch nicht zu Ende', lead: 'Hinter jedem dieser Bücher wartet ein weiteres. Manchmal führt der Weg zurück zu seinem Ursprung, manchmal tiefer in dieselbe Welt, und manchmal dorthin, wo man ihn am wenigsten vermutet hätte.',
     labels: { thread: 'Dem unsichtbaren Faden folgen', stay: 'Im selben Reich verweilen', turn: 'Einen neuen Horizont entdecken' } }
 };
 const EN = {
   lang: 'en', url: '/collections/terra-incognita/',
-  ui: { start: 'Begin the journey', map: 'Unfold the map', prep: 'In preparation', credit: 'All scenes on this page were newly produced for the publisher.' },
+  ui: { start: 'Begin the journey', map: 'Unfold the map', prep: 'In preparation', credit: 'All scenes on this page were newly created for AETERNUS and are not period images.' },
   hero: {
     title: 'Terra Incognita', line: 'The world still kept its secrets.',
     text: 'Past the last charted coast, far down beneath the seas and high above the clouds lay realms where no one had ever set foot. Some of those who found them carried neither rifle nor compass. They had only a pen.',
-    alt: 'Three travellers on a high cliff look out at dawn over an unknown coast'
+    alt: 'Three travelers on a high cliff look out at dawn over an unknown coast'
   },
   ways: { title: 'Seven Ways into the Unknown', lead: 'Where are you drawn? Above the clouds, beneath the waves, or to those lost realms of which only old books still speak?' },
   gates: [
     { id: 'air', img: 'luft', name: 'Into the Air', short: 'Where the earth sinks away beneath the clouds.',
       alt: 'A balloon above the clouds, its mirror image beside it in the mist',
-      text: 'A wicker basket, a few yards of silk, a fair wind. Three travellers asked for nothing more to cross a continent whose heart was still a blank upon the map.',
+      text: 'A wicker basket, a few yards of silk, a fair wind. Three travelers asked for nothing more to cross a continent whose heart was still a blank upon the map.',
       books: [{ title: 'Five Weeks in a Balloon', author: 'Jules Verne', year: '1863', cover: 'ballon-en', text: 'Africa below them, and above them only the wind. With this voyage Verne set out for all the others.' }] },
     { id: 'earth', img: 'erde', name: 'Beneath the Earth', short: 'Down among the oldest secrets of our planet.',
       alt: 'Two men before gigantic white mushrooms in a world underground',
@@ -89,7 +89,7 @@ const EN = {
       books: [{ title: 'Journey to the Centre of the Earth', author: 'Jules Verne', year: '1864', cover: 'mitte-en', text: 'Three men, one rope, and a sea on which no sun has ever risen.' }] },
     { id: 'sea', img: 'meer', name: 'To the Floor of the Sea', short: 'Where strange lights burn in the everlasting dark.',
       alt: 'A lighted dome of glass on the sea floor, with fish swarming round it',
-      text: 'The sea has always kept its own counsel. Melville hunted his white whale from ocean to ocean. Verne sent the Nautilus gliding down into the deep. And there, on the very bottom, André Laurie lit the lamps of a civilisation long since drowned.',
+      text: 'The sea has always kept its own counsel. Melville hunted his white whale from ocean to ocean. Verne sent the Nautilus gliding down into the deep. And there, on the very bottom, André Laurie lit the lamps of a civilization long since drowned.',
       books: [
         { title: 'Moby-Dick', author: 'Herman Melville', year: '1851', text: 'A white whale. A captain who will not forgive. And between them the boundless solitude of the ocean.' },
         { title: 'Twenty Thousand Leagues Under the Sea', author: 'Jules Verne', year: '1869–70', text: 'Aboard the Nautilus, Captain Nemo throws open a world that had been closed to mankind since the beginning.' },
@@ -103,11 +103,11 @@ const EN = {
         { book: 'en-h-rider-haggard-she', title: 'She', author: 'Henry Rider Haggard', year: '1887', text: 'She has waited two thousand years in the caves of Kôr. She is still waiting.' },
         { book: 'en-h-rider-haggard-nada-the-lily', title: 'Nada the Lily', author: 'Henry Rider Haggard', year: '1892', text: 'A song of love and ruin from the old Zulu kingdom.' },
         { book: 'en-h-rider-haggard-ayesha', title: 'Ayesha', author: 'Henry Rider Haggard', year: '1905', text: 'The flame in the caves was not the end. The road leads on, into the mountains of Asia.' },
-        { book: 'en-robert-louis-stevenson-treasure-island-annotated', title: 'Treasure Island', author: 'Robert Louis Stevenson', year: '1883', text: 'A sea chest, a chart, a man with one leg. Adventure has smelt of salt ever since.' },
+        { book: 'en-robert-louis-stevenson-treasure-island-annotated', title: 'Treasure Island', author: 'Robert Louis Stevenson', year: '1883', text: 'A sea chest, a chart, a man with one leg. Adventure has smelled of salt ever since.' },
         { book: 'en-arthur-conan-doyle-the-lost-world', title: 'The Lost World', author: 'Arthur Conan Doyle', year: '1912', text: 'Up on the plateau an age goes on that everywhere else has turned to stone.' }] },
     { id: 'world', img: 'rund', name: 'Around the World', short: 'Over oceans, continents and far horizons.',
       alt: 'Horsemen racing beside a railway train across a snowbound plain',
-      text: 'Steamer, sledge, elephant and railway: the earth had grown small enough to go round, and was still large enough to be lost in.',
+      text: 'Steamer, sledge, elephant, and railway: the earth had grown small enough to go round, and was still large enough to be lost in.',
       books: [
         { title: 'Around the World in Eighty Days', author: 'Jules Verne', year: '1873', cover: 'tage-en', text: 'One man, one wager, one watch, and the whole earth in between.' },
         { title: 'Round the World on Fivepence', author: 'Paul d’Ivoi and Henri Chabrillat', year: '1894', cover: 'pfennig-en', text: 'A fortune awaits the man who can circle the globe with next to nothing in his pocket.' }] },
@@ -132,7 +132,7 @@ const EN = {
       ['André Laurie', 'Hetzel bought Laurie’s manuscript, and Verne wrote it anew. So “The Begum’s Fortune” came into the world, with Verne’s name alone upon the title page.', 'Jules Verne']] },
   future: { title: 'When the Future Was Still a Dream', lead: 'Long before anyone walked upon the moon, and before the engines of our own day went down into the deep, there were writers who had already made the journey in their minds.', items: [
     ['1865', 'Verne sends three men from Florida to the moon in a shell fired from a gun. In July 1969 three men leave Florida once more. They travel by rocket, and they arrive.'],
-    ['1869', 'Captain Nemo’s Nautilus glides through the seas, driven by electricity. On 21 January 1954 the first nuclear-powered submarine goes down the slipway. She too is called Nautilus.'],
+    ['1869', 'Captain Nemo’s Nautilus glides through the seas, driven by electricity. On January 21, 1954, the first nuclear-powered submarine goes down the slipway. She too is called Nautilus.'],
     ['1888', 'André Laurie would not visit the moon but fetch it down, with a mountain turned into a magnet. It never came to pass. Yet no one who has read him looks at the moon in quite the same way.'],
     ['1895', 'Wells builds a machine that travels not through space but through time. For that departure we are waiting still.']] },
   onward: { title: 'The Journey Is Not Yet Over', lead: 'Behind each of these books another is waiting. Sometimes the path leads back to where it began, sometimes deeper into the same world, and sometimes to the one place you would never have thought to look.',

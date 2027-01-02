@@ -12,6 +12,13 @@
   },
   "sources": [
     {
+      "id": "DNB",
+      "title": "Dictionary of National Biography · Rawlinson, Sir Henry Creswicke",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Rawlinson,_Henry_Creswicke",
+      "checked": "2027-01-01",
+      "note": "Grand Cross of the Bath 1889; Political Agent at Kandahar from October 1840; baronetcy 1891."
+    },
+    {
       "id": "MEMOIR1898",
       "title": "George Rawlinson, A Memoir of Major-General Sir Henry Creswicke Rawlinson (London: Longmans, Green, and Co., 1898), with an introduction by Field-Marshal Lord Roberts; Internet Archive scan memoirofmajorgen00rawlrich (University of California Libraries)",
       "url": "https://archive.org/details/memoirofmajorgen00rawlrich",
@@ -180,8 +187,16 @@
         "MEMOIR1898"
       ],
       "note": {
-        "en": "Conferred on 4 February 1856, after his return from Baghdad."
+        "en": "Conferred on February 4, 1856, after his return from Baghdad."
       }
+    },
+    {
+      "name": "Order of the Bath · Knight Grand Cross (G.C.B.)",
+      "year": "1889",
+      "category": "order",
+      "sources": [
+        "DNB"
+      ]
     },
     {
       "name": "Baronet of the United Kingdom",
@@ -191,14 +206,14 @@
         "MEMOIR1898"
       ],
       "note": {
-        "en": "Among the last honours conferred on him by the Crown."
+        "en": "Among the last honors conferred on him by the Crown."
       }
     }
   ],
   "timeline": [
     [
       "1810",
-      "Born on 11 April at Chadlington, Oxfordshire",
+      "Born on April 11 at Chadlington, Oxfordshire",
       ""
     ],
     [
@@ -208,11 +223,11 @@
     ],
     [
       "1833–1839",
-      "Persia: reorganising the Shah's troops; Kermanshah; copying the Behistun inscription",
+      "Persia: reorganizing the Shah's troops; Kermanshah; copying the Behistun inscription",
       ""
     ],
     [
-      "1839–1842",
+      "1840–1842",
       "Political Agent at Kandahar during the Afghan War",
       ""
     ],
@@ -257,37 +272,42 @@
       ""
     ],
     [
+      "1889",
+      "Knight Grand Cross of the Order of the Bath (G.C.B.)",
+      ""
+    ],
+    [
       "1891",
       "Created a baronet",
       ""
     ],
     [
       "1895",
-      "Dies in London on 5 March",
+      "Dies in London on March 5",
       ""
     ]
   ],
   "locales": {
     "en": {
-      "tagline": "Soldier, envoy and decipherer of Behistun, who warned of the Russian advance on India.",
-      "intro": "Major-General Sir Henry Creswicke Rawlinson, Bart., K.C.B. (1810–1895), served in Persia and Afghanistan, copied the trilingual inscription of Darius on the rock of Behistun and, as a member of the Council of India, argued in 1875 that the security of India was being decided far beyond its frontier.",
-      "orientation": "His book collects the papers in which a soldier-political officer, scholar and member of the Council of India set out the Russian advance across Central Asia, the position of Persia and Afghanistan, and the measures he thought Britain would have to take.",
-      "originHeading": "Oxfordshire, Bombay and Persia",
-      "careerHeading": "Kandahar, Baghdad, Tehran and the India Council",
+      "tagline": "Soldier, envoy, and decipherer of Behistun, who warned of the Russian advance on India.",
+      "intro": "Major-General Sir Henry Creswicke Rawlinson, Bart., G.C.B. (1810–1895), served in Persia and Afghanistan, copied the trilingual inscription of Darius on the rock of Behistun, and, as a member of the Council of India, argued in 1875 that the security of India was being decided far beyond its frontier.",
+      "orientation": "His book collects the papers in which a soldier-political officer, scholar, and member of the Council of India set out the Russian advance across Central Asia, the position of Persia and Afghanistan, and the measures he thought Britain would have to take.",
+      "originHeading": "Oxfordshire, Bombay, and Persia",
+      "careerHeading": "Kandahar, Baghdad, Tehran, and the India Council",
       "origin": [
-        "Rawlinson was born at Chadlington, Oxfordshire, on 11 April 1810. At seventeen he sailed for India as a cadet of the East India Company and landed at Bombay on 27 October 1827. He learned Persian well enough to be chosen in 1833 for the small body of Indian Army officers sent to reorganise the Shah's troops.",
-        "In Persia he commanded bodies of Persian troops, carried civil duties in the province of Kermanshah and began copying the rock inscriptions of Hamadan and Behistun. The great inscription of Darius, cut high on a cliff face, became the work of his life."
+        "Rawlinson was born at Chadlington, Oxfordshire, on April 11, 1810. At seventeen he sailed for India as a cadet of the East India Company and landed at Bombay on October 27, 1827. He learned Persian well enough to be chosen in 1833 for the small body of Indian Army officers sent to reorganize the Shah's troops.",
+        "In Persia he commanded bodies of Persian troops, carried out civil duties in the province of Kermanshah, and began copying the rock inscriptions of Hamadan and Behistun. The great inscription of Darius, cut high on a cliff face, became the work of his life."
       ],
       "career": [
         "When relations with Persia were broken off over Herat he returned to India, and in the Afghan War of 1839–1842 he served as Political Agent at Kandahar beside General Nott. He then declined more lucrative offices and asked for the political agency at Baghdad, where he worked from 1844 to 1849 and again from 1851 to 1855 on the cuneiform records and the excavations of Assyria.",
-        "Back in England he was created a civil K.C.B. in 1856, became a director of the East India Company, entered Parliament for Reigate and sat on the first Council of India in 1858. In 1859 and 1860 he served as Envoy and Minister at Tehran, resigning when control of the mission passed from the India Office to the Foreign Office. He sat for Frome from 1865, returned to the Council of India for life in 1868 and was elected President of the Royal Geographical Society in 1871. He was created a baronet in 1891 and died in London on 5 March 1895."
+        "Back in England he was created a civil K.C.B. in 1856, became a director of the East India Company, entered Parliament for Reigate, and sat on the first Council of India in 1858. In 1859 and 1860 he served as Envoy and Minister at Tehran, resigning when control of the mission passed from the India Office to the Foreign Office. He sat for Frome from 1865, returned to the Council of India for life in 1868, and was elected President of the Royal Geographical Society in 1871. He was made a Knight Grand Cross of the Order of the Bath in 1889, was created a baronet in 1891, and died in London on March 5, 1895."
       ],
       "literature": [
-        "England and Russia in the East (1875) gathers papers from the Calcutta Review and the Quarterly Review with chapters prepared for the volume. Rawlinson describes the Russian advance from the Caspian towards the Oxus, the position of Persia and Afghanistan, and the measures he thought necessary for the defence of India, including the possible occupation of Herat and Kandahar and a share of the cost for the Imperial Treasury. The folding map of Central Asia, coloured under his own responsibility, belongs to the argument."
+        "England and Russia in the East (1875) gathers papers from the Calcutta Review and the Quarterly Review with chapters prepared for the volume. Rawlinson follows the Russian advance from the Caspian toward the Oxus and sets out what the defense of India might require, including the occupation of Herat and Kandahar, with the Imperial Treasury bearing a share of the cost. The folding map of Central Asia, colored under his own responsibility, belongs to the argument."
       ],
       "legacy": "Rawlinson insisted that an empire could lose the security of its frontiers long before an enemy crossed them, and he brought the knowledge of the frontier into the councils where its fate was decided.",
       "bridge": "England and Russia in the East: A Series of Papers on the Political and Geographical Condition of Central Asia. An English AETERNUS edition of the first printing of 1875 is in preparation in the Green Series.",
-      "description": "Sir Henry Creswicke Rawlinson (1810–1895), soldier, envoy, decipherer of Behistun and author of England and Russia in the East (1875). An English AETERNUS edition is in preparation.",
+      "description": "Sir Henry Creswicke Rawlinson (1810–1895), soldier, envoy, decipherer of Behistun, and author of England and Russia in the East (1875). An English AETERNUS edition is in preparation.",
       "claimRefs": [
         "F01",
         "F02",
@@ -305,13 +325,13 @@
     }
   },
   "rank": {
-    "en": "Major-General Sir Henry Creswicke Rawlinson, Bart., K.C.B."
+    "en": "Major-General Sir Henry Creswicke Rawlinson, Bart., G.C.B."
   },
   "image": {
     "status": "verified",
     "file": "/assets/images/portrait-henry-creswicke-rawlinson-1898-holl.jpg",
     "caption": {
-      "en": "Sir Henry Creswicke Rawlinson at the age of seventy-five, c. 1885. After the oil painting by Frank Holl."
+      "en": "Sir Henry Creswicke Rawlinson at the age of seventy-five, circa 1885. After the oil painting by Frank Holl."
     },
     "rights": "Photomechanical reproduction (Walker & Boutall) of an oil painting by Frank Holl (1845–1888), published as the frontispiece of George Rawlinson, A Memoir of Major-General Sir Henry Creswicke Rawlinson (London, 1898); painter and publication in the public domain.",
     "provenance": "https://archive.org/details/memoirofmajorgen00rawlrich (leaf 8, caption 'Sir Henry C. Rawlinson at the age of 75 from an oil painting by Frank Holl R.A.'); source PNG SHA-256 fdfb4466d60db1e85198dd3b07381c843ee5e912f07c480101ad35783bb7528b.",

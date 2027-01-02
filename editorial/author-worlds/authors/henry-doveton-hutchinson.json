@@ -19,49 +19,53 @@
     },
     {
       "id": "IBD1915",
-      "title": "The Indian Biographical Dictionary (1915) · Hutchinson, Lieut.-Gen. Henry Doveton (Wikisource transcription, p. 195 of the book)",
+      "title": "The Indian Biographical Dictionary (1915) · Hutchinson, Lieut.-Gen. Henry Doveton (Wikisource transcription, p. 195 of the book)", "title_de": "The Indian Biographical Dictionary (1915) · Hutchinson, Lieut.-Gen. Henry Doveton (Abschrift bei Wikisource, S. 195 des Buches)",
       "url": "https://en.wikisource.org/wiki/Page:The_Indian_Biographical_Dictionary.djvu/235",
       "checked": "2026-11-18",
-      "note": "Lieut.-Gen., C.S.I. (1903), Indian Army (retired); eldest son of Dr T. Cayley Hutchinson, Deputy Inspector-General of Hospitals; married 1874; raised 2nd Bn 3rd Gurkha Rifles 1891; commanded troops in Chitral 1896; special duty India Office 1901–2; Assistant Military Secretary (Indian Affairs) 1902–4; Director of Staff Duties, War Office, 1904–8. Entries of this kind were largely supplied by their subjects; the transcription misprints the birth year as 1817."
+      "note": "Lieut.-Gen., C.S.I. (1903), Indian Army (retired); eldest son of Dr. T. Cayley Hutchinson, Deputy Inspector-General of Hospitals; married 1874; raised 2nd Bn 3rd Gurkha Rifles 1891; commanded troops in Chitral 1896; special duty India Office 1901–2; Assistant Military Secretary (Indian Affairs) 1902–4; Director of Staff Duties, War Office, 1904–8. Entries of this kind were largely supplied by their subjects; the transcription misprints the birth year as 1817."
     },
     {
       "id": "TIRAH",
-      "title": "H. D. Hutchinson · The Campaign in Tirah, 1897–1898 (Macmillan, 1898), title page and preface",
+      "title": "H. D. Hutchinson · The Campaign in Tirah, 1897–1898 (Macmillan, 1898), title page and preface", "title_de": "H. D. Hutchinson · The Campaign in Tirah, 1897–1898 (Macmillan, 1898), Titelblatt und Vorwort",
       "url": "https://archive.org/details/campaignintirah00hutcgoog",
       "checked": "2026-11-18",
       "note": "Title page: Colonel H. D. Hutchinson, Director of Military Education in India, based (by permission) on letters contributed to The Times; lists his earlier works. Preface signed ‘H. D. Hutchinson, Colonel’, London, 1 September 1898. Full text read."
     },
     {
       "id": "NATURE",
-      "title": "Nature 59 (2 February 1899), p. 315 · ‘The Campaign in the Tirah’ (notice)",
+      "title": "Nature 59 (2 February 1899), p. 315 · “The Campaign in the Tirah” (notice)", "title_de": "Nature 59 (2. Februar 1899), S. 315 · “The Campaign in the Tirah” (Anzeige)",
+      "title_en": "Nature 59 (February 2, 1899), p. 315 · “The Campaign in the Tirah” (notice)",
       "url": "https://www.nature.com/articles/059315b0",
       "checked": "2026-11-18",
       "note": "The notice calls the book largely a reprint of the author’s letters to The Times and adds that he supplied an introduction on the causes of the outbreak and an appendix on the lessons of the campaign. Only the abstract was read."
     },
     {
       "id": "GAZ1871",
-      "title": "London Gazette no. 23702, p. 385 (February 1871)",
+      "title": "London Gazette no. 23702, p. 385 (February 1871)", "title_de": "London Gazette Nr. 23702, S. 385 (Februar 1871)",
       "url": "https://www.thegazette.co.uk/London/issue/23702/page/385/data.pdf",
       "checked": "2026-11-18",
       "note": "77th Foot: Ensign Henry Doveton Hutchinson allowed to receive the value of his commission on transfer to the Indian Staff Corps, dated 4 February 1871. Page scan read by OCR."
     },
     {
       "id": "GAZ1879",
-      "title": "London Gazette no. 24770, p. 5876 (India Office notice of 11 October 1879)",
+      "title": "London Gazette no. 24770, p. 5876 (India Office notice of 11 October 1879)", "title_de": "London Gazette Nr. 24770, S. 5876 (Bekanntmachung des India Office vom 11. Oktober 1879)",
+      "title_en": "London Gazette no. 24770, p. 5876 (India Office notice of October 11, 1879)",
       "url": "https://www.thegazette.co.uk/London/issue/24770/page/5876/data.pdf",
       "checked": "2026-11-18",
       "note": "Bengal Staff Corps, substantive promotions: Lieutenant Henry Doveton Hutchinson to be Captain, dated 6 July 1879. Page scan read by OCR."
     },
     {
       "id": "GAZ1903",
-      "title": "London Gazette supplement no. 27511, p. 2 (1 January 1903)",
+      "title": "London Gazette supplement no. 27511, p. 2 (1 January 1903)", "title_de": "London Gazette Beilage Nr. 27511, S. 2 (1. Januar 1903)",
+      "title_en": "London Gazette supplement no. 27511, p. 2 (January 1, 1903)",
       "url": "https://www.thegazette.co.uk/London/issue/27511/supplement/2/data.pdf",
       "checked": "2026-11-18",
       "note": "Order of the Star of India, Companions: ‘Colonel Henry Doveton Hutchinson, Indian Staff Corps, Assistant Military Secretary (for Indian Affairs) at the War Office’. Page scan read by OCR."
     },
     {
       "id": "GAZ1904",
-      "title": "London Gazette no. 27676, p. 3090 (13 May 1904)",
+      "title": "London Gazette no. 27676, p. 3090 (13 May 1904)", "title_de": "London Gazette Nr. 27676, S. 3090 (13. Mai 1904)",
+      "title_en": "London Gazette no. 27676, p. 3090 (May 13, 1904)",
       "url": "https://www.thegazette.co.uk/London/issue/27676/page/3090/data.pdf",
       "checked": "2026-11-18",
       "note": "List headed ‘To be Honorary Colonels’ (continued from p. 3089): 3rd Gurkha Rifles, Major-General H. D. Hutchinson, C.S.I. Page scan read by OCR."
@@ -301,22 +305,22 @@
   "locales": {
     "en": {
       "tagline": "A frontier campaign examined by a military educator.",
-      "intro": "Hutchinson’s account of Tirah joins the participant’s knowledge to the habits of an instructor. Routes, mountain positions and the handling of troops become the substance of military explanation.",
-      "orientation": "Henry Doveton Hutchinson was born on 13 September 1847, the son of Dr T. Cayley Hutchinson, later Deputy Inspector-General of Hospitals. As an ensign of the 77th Foot he passed into the Indian Staff Corps in February 1871 and was a captain of the Bengal Staff Corps by July 1879. He served in the Sikkim campaign of 1887–88 and in 1891 raised the 2nd Battalion of the 3rd Gurkha Rifles.",
+      "intro": "Hutchinson’s account of Tirah joins the participant’s knowledge to the habits of an instructor. Routes, mountain positions, and the handling of troops become the substance of military explanation.",
+      "orientation": "Henry Doveton Hutchinson was born on September 13, 1847, the son of Dr. T. Cayley Hutchinson, later Deputy Inspector-General of Hospitals. As an ensign of the 77th Foot he passed into the Indian Staff Corps in February 1871 and was a captain of the Bengal Staff Corps by July 1879. He served in the Sikkim campaign of 1887–88 and in 1891 raised the 2nd Battalion of the 3rd Gurkha Rifles.",
       "origin": [
-        "Ensign Hutchinson of the 77th Foot was permitted in February 1871 to transfer to the Indian Staff Corps, and the India Office notice of October 1879 made him a captain of the Bengal Staff Corps from 6 July of that year. In 1874 he married a daughter of Colonel Stuart-Menteith. The years before 1871, including the date of his first commission, are not documented here."
+        "Ensign Hutchinson of the 77th Foot was permitted in February 1871 to transfer to the Indian Staff Corps, and the India Office notice of October 1879 made him a captain of the Bengal Staff Corps from July 6 of that year. In 1874 he married a daughter of Colonel Stuart-Menteith. The years before 1871, including the date of his first commission, are not documented here."
       ],
       "career": [
-        "The frontier brought him to Sikkim in 1887–88, to the relief of Chitral in 1895 and to Tirah in 1897–98. In 1891 he raised the 2nd Battalion of the 3rd Gurkha Rifles, and in 1896 he commanded the troops in Chitral. The sources do not say in what capacity he was in the field at Tirah.",
-        "From 1896 to 1901 he directed military education in India. After special duty at the India Office in 1901–02 he became Assistant Military Secretary for Indian Affairs, and the Gazette of 1 January 1903 names him in that post at the War Office among the new Companions of the Star of India. As Director of Staff Duties at the War Office from 1904 to 1908 he stood at the centre of the army’s staff work. In May 1904 the Gazette lists him, then a major-general, as Honorary Colonel of the 3rd Gurkha Rifles."
+        "The frontier brought him to Sikkim in 1887–88, to the relief of Chitral in 1895, and to Tirah in 1897–98. In 1891 he raised the 2nd Battalion of the 3rd Gurkha Rifles, and in 1896 he commanded the troops in Chitral. The sources do not say in what capacity he was in the field at Tirah.",
+        "From 1896 to 1901 he directed military education in India. After special duty at the India Office in 1901–02 he became Assistant Military Secretary for Indian Affairs, and the Gazette of January 1, 1903, names him in that post at the War Office among the new Companions of the Star of India. As Director of Staff Duties at the War Office from 1904 to 1908 he stood at the center of the army’s staff work. In May 1904 the Gazette lists him, then a major-general, as Honorary Colonel of the 3rd Gurkha Rifles."
       ],
       "literature": [
-        "Military Sketching Made Easy and Field Fortification were handbooks for the officer’s own craft: reading ground, drawing it and fortifying it. The Story of Waterloo, The Story of 1812 and The Story of Corunna turned campaigns into narrative for the general reader.",
-        "The Campaign in Tirah, 1897–1898 appeared in 1898 with a preface dated 1 September. Its title page names him Director of Military Education in India and states that it rests on letters contributed to The Times. Nature noticed it in February 1899 as largely a reprint of those letters, with a new introduction on the causes of the rising and an appendix on the lessons of the campaign. In the preface he says that he keeps clear of the Government of India’s frontier policy and gives only so much of the notorious facts as lets the reader judge why the war was fought."
+        "Military Sketching Made Easy and Field Fortification were handbooks for the officer’s own craft: reading ground, drawing it, and fortifying it. The Story of Waterloo, The Story of 1812, and The Story of Corunna turned campaigns into narrative for the general reader.",
+        "The Campaign in Tirah, 1897–1898 appeared in 1898 with a preface dated September 1. Its title page names him Director of Military Education in India and states that it rests on letters contributed to The Times. Nature noticed it in February 1899 as largely a reprint of those letters, with a new introduction on the causes of the rising and an appendix on the lessons of the campaign. In the preface he says that he keeps clear of the Government of India’s frontier policy and gives only so much of the notorious facts as lets the reader judge why the war was fought."
       ],
       "legacy": "Hutchinson is valuable where the detail of operations becomes intelligible. His Tirah book is both reporting close to events and a teacher’s account, written by an officer whose post was the instruction of the Indian Army.",
-      "bridge": "The edition connects the mountain campaign with the practical questions of command, movement and supply.",
-      "description": "Hutchinson’s account of Tirah joins the participant’s knowledge to the habits of an instructor. Routes, mountain positions and the handling of troops become the substance of military explanation.",
+      "bridge": "The edition connects the mountain campaign with the practical questions of command, movement, and supply.",
+      "description": "Hutchinson’s account of Tirah joins the participant’s knowledge to the habits of an instructor. Routes, mountain positions, and the handling of troops become the substance of military explanation.",
       "claimRefs": [
         "F01",
         "F02",
@@ -333,28 +337,28 @@
         "F13"
       ],
       "overview": [
-        "The relief of Chitral in 1895 and the Tirah campaign of 1897–98 followed. From 1896 to 1901 he was Director of Military Education in India, and in 1898, as a colonel, he published The Campaign in Tirah. He then served at the India Office, as Assistant Military Secretary for Indian Affairs from 1902 and as Director of Staff Duties at the War Office from 1904 to 1908. He was made C.S.I. on 1 January 1903, was a major-general by 1904 and retired a lieutenant-general. He died in 1924."
+        "The relief of Chitral in 1895 and the Tirah campaign of 1897–98 followed. From 1896 to 1901 he was Director of Military Education in India, and in 1898, as a colonel, he published The Campaign in Tirah. He then served at the India Office, became Assistant Military Secretary for Indian Affairs in 1902, and was Director of Staff Duties at the War Office from 1904 to 1908. He was made C.S.I. on January 1, 1903, was a major-general by 1904, and retired a lieutenant-general. He died in 1924."
       ],
       "careerHeading": "From the Indian Staff Corps to the War Office"
     },
     "de": {
       "tagline": "Ein Grenzfeldzug im Blick eines militärischen Lehrers.",
-      "intro": "Hutchinson verbindet im Bericht über Tirah die Kenntnis des Beteiligten mit dem Blick des Ausbilders. Marschwege, Gebirgsstellungen und Truppenführung werden zum Gegenstand genauer militärischer Erklärung.",
-      "orientation": "Henry Doveton Hutchinson wurde am 13. September 1847 als Sohn des Arztes Dr. T. Cayley Hutchinson, später Deputy Inspector-General of Hospitals, geboren. Als Fähnrich des 77th Foot wechselte er im Februar 1871 in das Indian Staff Corps und war im Juli 1879 Hauptmann im Bengal Staff Corps. Er diente im Sikkim-Feldzug 1887–88 und stellte 1891 das 2. Bataillon der 3rd Gurkha Rifles auf.",
+      "intro": "Hutchinson verbindet im Bericht über Tirah die Kenntnis der Grenze mit dem Blick des Ausbilders. Marschwege, Gebirgsstellungen und Truppenführung erklärt er mit militärischer Genauigkeit.",
+      "orientation": "Henry Doveton Hutchinson wurde am 13. September 1847 als Sohn des Arztes Dr. T. Cayley Hutchinson, des späteren Deputy Inspector-General of Hospitals, geboren. Als Fähnrich des 77th Foot wechselte er im Februar 1871 in das Indian Staff Corps und war im Juli 1879 Hauptmann im Bengal Staff Corps. Er diente im Sikkim-Feldzug 1887–88 und stellte 1891 das 2. Bataillon der 3rd Gurkha Rifles auf.",
       "origin": [
-        "Fähnrich Hutchinson vom 77th Foot durfte im Februar 1871 in das Indian Staff Corps übertreten; die Bekanntmachung des India Office vom Oktober 1879 machte ihn zum 6. Juli desselben Jahres zum Hauptmann des Bengal Staff Corps. 1874 heiratete er eine Tochter von Oberst Stuart-Menteith. Die Jahre vor 1871, auch das Datum des ersten Patents, sind hier nicht belegt."
+        "Im Februar 1871 durfte der Fähnrich vom 77th Foot in das Indian Staff Corps übertreten. 1874 heiratete er eine Tochter von Oberst Stuart-Menteith. Am 6. Juli 1879 wurde er Hauptmann im Bengal Staff Corps."
       ],
       "career": [
-        "Die Grenze führte ihn 1887–88 nach Sikkim, 1895 zum Entsatz von Chitral und 1897–98 nach Tirah. 1891 stellte er das 2. Bataillon der 3rd Gurkha Rifles auf, 1896 befehligte er die Truppen in Chitral. In welcher Eigenschaft er in Tirah im Felde stand, sagen die Quellen nicht.",
-        "Von 1896 bis 1901 leitete er die militärische Ausbildung in Indien. Nach einem Sonderauftrag im India Office 1901–02 wurde er Assistant Military Secretary für indische Angelegenheiten; die Gazette vom 1. Januar 1903 nennt ihn in dieser Stellung im War Office unter den neuen Companions des Star of India. Als Director of Staff Duties im War Office stand er von 1904 bis 1908 im Mittelpunkt der Stabsarbeit der Armee. Im Mai 1904 führt ihn die Gazette als Generalmajor und Honorary Colonel der 3rd Gurkha Rifles."
+        "1896, im Jahr nach dem Entsatz, befehligte er die Truppen in Chitral.",
+        "Ein Sonderauftrag führte ihn 1901 und 1902 in das India Office. Als Director of Staff Duties stand er von 1904 bis 1908 im Mittelpunkt der Stabsarbeit der Armee. Im Mai 1904 erscheint er in der Gazette als Generalmajor und Honorary Colonel der 3rd Gurkha Rifles."
       ],
       "literature": [
-        "Military Sketching Made Easy und Field Fortification waren Handbücher für das Handwerk des Offiziers: Gelände lesen, zeichnen und befestigen. The Story of Waterloo, The Story of 1812 und The Story of Corunna erzählten Feldzüge für den allgemeinen Leser.",
-        "The Campaign in Tirah, 1897–1898 erschien 1898 mit einem Vorwort vom 1. September. Das Titelblatt nennt ihn Director of Military Education in India und sagt, das Buch beruhe auf Briefen an The Times. Nature zeigte es im Februar 1899 an: weithin ein Neudruck dieser Briefe, dazu eine neue Einleitung über die Ursachen des Aufstands und ein Anhang über die Lehren des Feldzugs. Im Vorwort erklärt er, die Grenzpolitik der indischen Regierung zu meiden und nur so viel der bekannten Tatsachen zu geben, dass der Leser selbst urteilen kann, wofür der Krieg geführt wurde."
+        "Military Sketching Made Easy und Field Fortification waren Handbücher für das Handwerk des Offiziers: Gelände lesen, zeichnen und befestigen. The Story of Waterloo, The Story of 1812 und The Story of Corunna erzählten Feldzüge für ein breites Publikum.",
+        "The Campaign in Tirah, 1897–1898 erschien 1898 und beruht auf Hutchinsons Briefen an The Times. Hinzu kamen eine neue Einleitung über die Ursachen des Aufstands und ein Anhang über die Lehren des Feldzugs. Im Vorwort erklärt er, die Grenzpolitik der indischen Regierung zu meiden und nur so viel der bekannten Tatsachen zu geben, dass der Leser selbst urteilen kann, wofür der Krieg geführt wurde."
       ],
-      "legacy": "Hutchinsons Stärke liegt in der Erklärung konkreter Operationen. Sein Tirah-Buch ist zeitnahe Berichterstattung und Lehrerbericht zugleich, geschrieben von einem Offizier, dessen Amt die Ausbildung der indischen Armee war.",
-      "bridge": "Die englische Ausgabe erschließt den Feldzug über die Fragen von Führung, Bewegung und Versorgung. Sie ist auf der englischen Verlagsseite verzeichnet.",
-      "description": "Hutchinson verbindet im Bericht über Tirah die Kenntnis des Beteiligten mit dem Blick des Ausbilders. Marschwege, Gebirgsstellungen und Truppenführung werden zum Gegenstand genauer militärischer Erklärung.",
+      "legacy": "Hutchinsons Stärke liegt in der Erklärung konkreter Operationen. Sein Tirah-Buch entstand dicht an den Ereignissen und will zugleich unterweisen; geschrieben hat es ein Offizier, dessen Amt die Ausbildung der indischen Armee war.",
+      "bridge": "Die englische Ausgabe schildert den Feldzug von den Fragen der Führung, Bewegung und Versorgung her. Sie finden sie auf der englischen Verlagsseite.",
+      "description": "Hutchinson verbindet im Bericht über Tirah die Kenntnis der Grenze mit dem Blick des Ausbilders. Marschwege, Gebirgsstellungen und Truppenführung erklärt er mit militärischer Genauigkeit.",
       "claimRefs": [
         "F01",
         "F02",
@@ -371,7 +375,7 @@
         "F13"
       ],
       "overview": [
-        "Es folgten der Entsatz von Chitral 1895 und der Tirah-Feldzug 1897–98. Von 1896 bis 1901 war er Director of Military Education in India, und 1898 veröffentlichte er als Oberst The Campaign in Tirah. Danach arbeitete er im India Office, ab 1902 als Assistant Military Secretary für indische Angelegenheiten und von 1904 bis 1908 als Director of Staff Duties im War Office. Am 1. Januar 1903 wurde er zum Companion des Order of the Star of India ernannt, war 1904 Generalmajor und trat als Generalleutnant in den Ruhestand. Er starb 1924."
+        "Es folgten der Entsatz von Chitral 1895 und der Tirah-Feldzug 1897–98. Von 1896 bis 1901 war er Director of Military Education in India, und 1898 veröffentlichte er als Oberst The Campaign in Tirah. Danach arbeitete er im India Office. Ab 1902 war er Assistant Military Secretary für indische Angelegenheiten und von 1904 bis 1908 Director of Staff Duties, beides im War Office. Am 1. Januar 1903 wurde er zum Companion des Order of the Star of India ernannt. 1904 war er Generalmajor; als Generalleutnant trat er in den Ruhestand. Er starb 1924."
       ],
       "careerHeading": "Vom Indian Staff Corps ins War Office"
     }
@@ -446,8 +450,8 @@
     ],
     [
       "1898",
-      "The Campaign in Tirah, 1897–1898 published (preface of 1 September)",
-      "The Campaign in Tirah, 1897–1898 erscheint (Vorwort vom 1. September)"
+      "The Campaign in Tirah, 1897–1898 published (preface of September 1)",
+      "The Campaign in Tirah, 1897–1898 erscheint"
     ],
     [
       "1901–02",
@@ -462,7 +466,7 @@
     [
       "1 January 1903",
       "Companion of the Order of the Star of India (C.S.I.)",
-      "Companion des Order of the Star of India (C.S.I.)"
+      "Companion des Order of the Star of India (CSI)"
     ],
     [
       "13 May 1904",
@@ -507,8 +511,8 @@
         "BUCK"
       ],
       "note": {
-        "en": "Gazetted on 1 January 1903 while Assistant Military Secretary for Indian Affairs; Buckland’s 1902 is superseded by the Gazette and the India Office List.",
-        "de": "In der Gazette vom 1. Januar 1903 als Assistant Military Secretary für indische Angelegenheiten ernannt; Bucklands Jahr 1902 ist durch Gazette und India Office List überholt."
+        "en": "Gazetted on January 1, 1903, while Assistant Military Secretary for Indian Affairs.",
+        "de": "Bekannt gegeben in der London Gazette vom 1. Januar 1903."
       }
     },
     {
@@ -522,8 +526,8 @@
         "de": "Honorary Colonel der 3rd Gurkha Rifles"
       },
       "note": {
-        "en": "Listed in the London Gazette of 13 May 1904; the date of appointment is open. His campaign medals are not listed because no medal roll naming him has been seen.",
-        "de": "In der London Gazette vom 13. Mai 1904 verzeichnet; das Ernennungsdatum ist offen. Feldzugsmedaillen sind nicht aufgeführt, da keine Medaillenrolle mit seinem Namen vorliegt."
+        "en": "Listed in the London Gazette of May 13, 1904; the date of appointment is not known.",
+        "de": "Verzeichnet in der London Gazette vom 13. Mai 1904."
       }
     }
   ]

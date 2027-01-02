@@ -103,7 +103,7 @@
     "de": {
       "tagline": "Der ältere Younghusband und der Dienst an der indischen Grenze.",
       "intro": "George John Younghusband diente in der britisch-indischen Armee. Die Erfahrungen, die er in Afghanistan, Burma und an der Nordwestgrenze sammelte, stehen hinter seinen Büchern über diesen Dienst.",
-      "orientation": "Indian Frontier Warfare blickt auf die Gelände- und Versorgungsfragen, die sich bei Feldzügen in den Gebirgen an der Grenze stellten.",
+      "orientation": "Indian Frontier Warfare behandelt die Fragen des Geländes und der Versorgung, die sich bei Feldzügen in den Gebirgen an der Grenze stellten.",
       "origin": [
         "George John Younghusband wurde 1859 geboren. 1878 trat er in die Armee ein. Sein jüngerer Bruder Francis Edward ging einen eigenen militärischen und politischen Weg."
       ],
@@ -111,7 +111,7 @@
         "Younghusband diente in Afghanistan, im Sudan und in Burma. 1895 gehörte er zur Entsatztruppe von Chitral. Im Ersten Weltkrieg befehligte er eine Division der indischen Armee, bevor er 1917 in den Ruhestand trat."
       ],
       "literature": [
-        "Indian Frontier Warfare erschien 1898 unter George John Younghusbands Namen. Die gemeinsam geführte Autorenwelt im Verlag verzeichnet die Laufbahnen beider Brüder."
+        "Indian Frontier Warfare erschien 1898. Eine gemeinsame Autorenseite stellt die Laufbahnen beider Brüder vor."
       ],
       "legacy": "Das Buch hält fest, was ein Offizier aus früheren Grenzfeldzügen für den Dienst seiner Zeit ableitete.",
       "bridge": "Indian Frontier Warfare gehört zu George John Younghusbands Schriften über die Nordwestgrenze.",
@@ -126,20 +126,20 @@
     },
     "en": {
       "tagline": "The elder Younghusband and the Indian frontier.",
-      "intro": "George John Younghusband served in the British Indian Army. His books on the frontier drew on the experience of an officer who had served in Afghanistan, Burma and on the North-West Frontier.",
+      "intro": "George John Younghusband served in the British Indian Army. His books on the frontier drew on the experience of an officer who had served in Afghanistan and Burma and on the North-West Frontier.",
       "orientation": "Indian Frontier Warfare examines the difficulties of ground and supply that arose when troops moved through the mountain country.",
       "origin": [
         "Born in 1859, George John joined the Army in 1878. His younger brother Francis Edward followed a distinct career in military and political service."
       ],
       "career": [
-        "George John served in Afghanistan, Sudan and Burma. In 1895 he served with the Chitral Relief Force. He held divisional command in the Indian Army in 1916 and retired in 1917."
+        "George John served in Afghanistan, Sudan, and Burma. In 1895 he served with the Chitral Relief Force. He held divisional command in the Indian Army in 1916 and retired in 1917."
       ],
       "literature": [
-        "Indian Frontier Warfare appeared in 1898 under George John Younghusband’s name. The publisher’s shared author page records the careers of both brothers."
+        "Indian Frontier Warfare appeared in 1898 under George John Younghusband’s name."
       ],
       "legacy": "The book preserves one officer’s reading of what earlier frontier campaigns could teach the Army of his day.",
-      "bridge": "Indian Frontier Warfare belongs to George John Younghusband’s writing on the North-West Frontier.",
-      "description": "George John Younghusband served in the British Indian Army. His books on the frontier drew on the experience of an officer who had served in Afghanistan, Burma and on the North-West Frontier.",
+      "bridge": "George John Younghusband’s study of 1898 examines mountain and forest campaigning, the holding of isolated posts, and the convoying of supplies, from Afghanistan and Chitral to Burma and Manipur.",
+      "description": "George John Younghusband served in the British Indian Army. His books on the frontier drew on the experience of an officer who had served in Afghanistan and Burma and on the North-West Frontier.",
       "claimRefs": [
         "F01",
         "F02",
@@ -167,7 +167,7 @@
     "height": 900,
     "caption": {
       "de": "George John Younghusband. Aufnahme aus The Navy and Army Illustrated, 1902, digital koloriert.",
-      "en": "George John Younghusband. Portrait published in The Navy and Army Illustrated, 1902, digitally colourised."
+      "en": "George John Younghusband. Portrait published in The Navy and Army Illustrated, 1902, digitally colorized."
     }
   },
   "timeline": [
@@ -204,7 +204,7 @@
       "sources": [
         "AIM"
       ],
-      "de": "Gemeinsame Autorenwelt der Brüder George John und Francis Edward.",
+      "de": "Gemeinsame Seite der Brüder George John und Francis Edward.",
       "en": "The shared author page for brothers George John and Francis Edward Younghusband."
     },
     {
@@ -213,7 +213,7 @@
       "sources": [
         "AIM"
       ],
-      "de": "Die eigene Autorenwelt seines Bruders Francis Edward.",
+      "de": "Die Seite seines Bruders Francis Edward.",
       "en": "The separate author page of his brother Francis Edward."
     }
   ]

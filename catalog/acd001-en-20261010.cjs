@@ -4,23 +4,23 @@ const volumes = [
   {
     roman: 'I', key: 'i', subtitle: 'Out of the Cloister', pages: 216,
     paperback: '978-3-67605-144-6', hardcover: '978-3-67605-145-3',
-    description: 'Alleyne Edricson leaves Beaulieu Abbey and meets Hordle John, Samkin Aylward and Sir Nigel Loring. The company begins to form.',
+    description: 'Published in 1891, Arthur Conan Doyle’s historical romance follows an English company through the wars of the fourteenth century. In this first of three volumes, Alleyne Edricson leaves Beaulieu Abbey and meets Hordle John, Samkin Aylward, and Sir Nigel Loring, and the company begins to form.',
     chapters: 'I–XII',
-    apparatus: 'Volume foreword, afterword and author profile'
+    apparatus: 'Volume foreword, afterword, and author profile'
   },
   {
     roman: 'II', key: 'ii', subtitle: 'Under the Banner', pages: 186,
     paperback: '978-3-67605-147-7', hardcover: '978-3-67605-148-4',
-    description: 'The company crosses the sea to Bordeaux and enters the military world of the Black Prince. Reputation and fellowship are tested in the field.',
+    description: 'The second of the three volumes of Doyle’s romance of the fourteenth century takes Alleyne Edricson, Hordle John, Samkin Aylward, and Sir Nigel Loring across the sea to Bordeaux and into the martial world of the Black Prince, where reputation and fellowship are tested in the field.',
     chapters: 'XIII–XXVI',
-    apparatus: 'Volume foreword, afterword and author profile'
+    apparatus: 'Volume foreword, afterword, and author profile'
   },
   {
     roman: 'III', key: 'iii', subtitle: 'Beyond the Pyrenees', pages: 200,
     paperback: '978-3-67605-150-7', hardcover: '978-3-67605-151-4',
-    description: 'Beyond the Pyrenees, the struggle for the crown of Castile draws the company into its final campaign. Loyalty and courage face their last trial.',
+    description: 'The closing volume of Doyle’s romance of the fourteenth century carries Alleyne Edricson and the White Company beyond the Pyrenees, where the struggle for the crown of Castile draws them into their final campaign and puts loyalty and courage to the last trial.',
     chapters: 'XXVII–XXXVIII',
-    apparatus: 'Volume foreword, afterword and historical essays'
+    apparatus: 'Volume foreword, afterword, and historical essays'
   }
 ];
 
@@ -53,7 +53,7 @@ module.exports = volumes.map(v => {
       { label: 'Paperback', isbn: v.paperback, links: [], status: 'EINGEREICHT' },
       { label: 'Hardcover', isbn: v.hardcover, links: [], status: 'EINGEREICHT' }
     ],
-    publisherDescriptionHTML: `<ul><li>Complete, unmodernised text of the London first edition of 1891</li><li>Volume ${v.roman} of three: chapters ${v.chapters}</li><li>Frontispiece and four plates made for this edition</li><li>${v.apparatus}</li></ul><p>${v.description}</p><p>Submitted to IngramSpark. The eProof and retail release are pending.</p>`,
+    publisherDescriptionHTML: `<ul><li>Complete, unmodernized text of the London first edition of 1891</li><li>Volume ${v.roman} of three: chapters ${v.chapters}</li><li>Frontispiece and four plates made for this edition</li><li>${v.apparatus}</li></ul><p>${v.description}</p><p>Submitted to IngramSpark. The eProof and retail release are pending.</p>`,
     provenance: `ACD_001 English Ingram V5 volume ${v.roman}, publisher decision 2026-10-09; submitted 2026-10-10`
   };
 });

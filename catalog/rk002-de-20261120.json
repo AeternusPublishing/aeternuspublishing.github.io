@@ -7,7 +7,7 @@
   "author": "Rudyard Kipling",
   "authorUrl": "/autoren/rudyard-kipling/",
   "authorSlug": "rudyard-kipling",
-  "authorIntro": "Kipling schrieb mit dem Ohr für Berufe, Milieus und wechselnde Sprechweisen. Soldaten, Kinder, Reisende und Tiere gewinnen ihre Gestalt durch die Regeln und Bindungen ihrer jeweiligen Welt.",
+  "authorIntro": "Kipling hatte ein Ohr für Berufe, Milieus und wechselnde Sprechweisen. Soldaten, Kinder, Reisende und Tiere gewinnen ihre Gestalt durch die Regeln und Bindungen ihrer jeweiligen Welt.",
   "portrait": {
     "file": "portrait-kipling",
     "alt": "Rudyard Kipling, historisches Autorenporträt",
@@ -19,7 +19,7 @@
   "publisherDescriptionHTML": "<ul><li>Neue deutsche Übersetzung nach der Londoner Erstausgabe 1901</li><li>Ungekürzt, mit allen Kapitelmottos und Liedern Kiplings</li><li>Zehn Bildtafeln von John Lockwood Kipling, restauriert</li><li>Neues Frontispiz, Autorenporträt, Vorwort und Nachwort</li><li>Glossar mit 64 Stichworten, Personen- und Ortsregister</li></ul><p><b>„Ich bin Kim. Ich bin Kim. Und was ist Kim?“</b></p><p>Kim ist der Sohn eines irischen Soldaten, Waise und aufgewachsen in den Gassen von Lahore, flink in jeder Sprache und jeder Verkleidung. Als ein alter tibetischer Lama in die Stadt kommt, um den Fluss des Pfeils zu suchen, wird Kim sein Schüler – und zugleich Bote im Großen Spiel, dem verdeckten Ringen der Mächte um die Grenzen Indiens.</p><p>Die gemeinsame Wanderung führt quer durch Nordindien bis in den Himalaya. Diese illustrierte Ausgabe bringt Kiplings Roman von 1901 ungekürzt in neuer deutscher Übersetzung, mit den Bildtafeln von John Lockwood Kipling.</p><p>BERNSTEIN-Reihe · AETERNUS Verlag</p><p><i>„Ein Werk von wahrem Genie, über und über strahlend von geistigem Licht wie der Himmel einer Frostnacht von Sternen.“</i><br/>The Atlantic Monthly, Dezember 1901</p>",
   "original": "Kim (1901)",
   "series": "bernstein",
-  "seriesName": "Bernstein",
+  "seriesName": "BERNSTEIN",
   "seriesColor": "#b7791f",
   "language": "de",
   "languageLabel": "Deutsch",
@@ -57,7 +57,7 @@
     "ingram_ebook": "FREIGEGEBEN"
   },
   "instagramUrl": "https://www.instagram.com/aeternus.verlag/p/Df93-vYuMGj/",
-  "metadata": "Druckausgaben · je 362 Seiten · 6 × 9 Zoll",
+  "metadata": "Druckausgaben · je 362 Seiten · 15,2 × 22,9 cm",
   "schema": {
     "@context": "https://schema.org",
     "@type": "Book",

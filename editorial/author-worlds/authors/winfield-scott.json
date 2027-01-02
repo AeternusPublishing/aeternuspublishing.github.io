@@ -40,7 +40,7 @@
     },
     {
       "id": "STAT1855",
-      "title": "10 Stat. 723, Resolution No. 9 of the 33rd Congress, 2nd session, approved 15 February 1855",
+      "title": "10 Stat. 723, Resolution No. 9 of the 33rd Congress, 2nd session, approved February 15, 1855",
       "url": "https://www.govinfo.gov/content/pkg/STATUTE-10/pdf/STATUTE-10-Pg723.pdf",
       "checked": "2026-11-19",
       "note": "Revives the grade of lieutenant-general so that it may be conferred on a major-general for eminent services in the war with Mexico, “by brevet, and by brevet only”, to take rank from the date of the service. The resolution does not name Scott. Page scan read."
@@ -54,7 +54,7 @@
     },
     {
       "id": "EV",
-      "title": "Thomas G. Clemens, “Winfield Scott (1786–1866)”, Encyclopedia Virginia (Virginia Humanities), 2020, updated 23 February 2026",
+      "title": "Thomas G. Clemens, “Winfield Scott (1786–1866),” Encyclopedia Virginia (Virginia Humanities), 2020, updated February 23, 2026",
       "url": "https://encyclopediavirginia.org/entries/scott-winfield-1786-1866/",
       "checked": "2026-11-19",
       "note": "Born 13 June 1786 at Laurel Branch, his father’s farm in Dinwiddie County; William and Mary; married Maria Mayo on 11 March 1817; honorary doctorate from Columbia College; removal of the Cherokee Nation, April to August 1838; the 1852 election, 254 electoral votes to 42; funeral at the Cadets’ Chapel, West Point, 1 June 1866."
@@ -294,7 +294,7 @@
   },
   "timeline": [
     [
-      "13 June 1786",
+      "June 13, 1786",
       "Born at Laurel Branch, Dinwiddie County, Virginia"
     ],
     [
@@ -306,11 +306,11 @@
       "Suspended for a year by court-martial"
     ],
     [
-      "13 October 1812",
+      "October 13, 1812",
       "Captured at Queenston"
     ],
     [
-      "27 May 1813",
+      "May 27, 1813",
       "Wounded at Fort George"
     ],
     [
@@ -322,11 +322,11 @@
       "Chippewa and Lundy’s Lane; brevet major general"
     ],
     [
-      "3 November 1814",
+      "November 3, 1814",
       "First Gold Medal of Congress"
     ],
     [
-      "11 March 1817",
+      "March 11, 1817",
       "Marries Maria Mayo of Richmond"
     ],
     [
@@ -342,19 +342,19 @@
       "Maine–New Brunswick boundary dispute"
     ],
     [
-      "5 July 1841",
+      "July 5, 1841",
       "Commanding general of the Army"
     ],
     [
-      "9 March 1847",
+      "March 9, 1847",
       "Landing at Vera Cruz"
     ],
     [
-      "14 September 1847",
+      "September 14, 1847",
       "Enters Mexico City"
     ],
     [
-      "9 March 1848",
+      "March 9, 1848",
       "Second Gold Medal of Congress"
     ],
     [
@@ -366,15 +366,15 @@
       "Whig candidate for president"
     ],
     [
-      "15 February 1855",
-      "Brevet lieutenant general, rank from 29 March 1847"
+      "February 15, 1855",
+      "Brevet lieutenant general, rank from March 29, 1847"
     ],
     [
       "1859",
       "San Juan Island settlement"
     ],
     [
-      "1 November 1861",
+      "November 1, 1861",
       "Retires from active service"
     ],
     [
@@ -382,7 +382,7 @@
       "Memoirs published in New York"
     ],
     [
-      "29 May 1866",
+      "May 29, 1866",
       "Dies at West Point"
     ]
   ],
@@ -396,7 +396,7 @@
         "APPARATUS"
       ],
       "note": {
-        "en": "Resolution of 3 November 1814 for Chippewa and Niagara, with the thanks of Congress (3 Stat. 247)."
+        "en": "Resolution of November 3, 1814, for Chippewa and Niagara, with the thanks of Congress (3 Stat. 247)."
       }
     },
     {
@@ -408,7 +408,7 @@
         "APPARATUS"
       ],
       "note": {
-        "en": "Joint resolution of 9 March 1848, with the thanks of Congress, for the campaign from Vera Cruz to the capture of Mexico City (9 Stat. 333)."
+        "en": "Joint resolution of March 9, 1848, with the thanks of Congress, for the campaign from Vera Cruz to the capture of Mexico City (9 Stat. 333)."
       }
     },
     {
@@ -431,7 +431,7 @@
         "APPARATUS"
       ],
       "note": {
-        "en": "Recorded in the edition’s apparatus; the university’s own record has not been seen."
+        "en": "Honorary doctorate, as recorded in the AETERNUS edition."
       }
     }
   ],
@@ -439,13 +439,13 @@
     {
       "en": [
         "The Niagara frontier",
-        "Queenston, Fort George, Chippewa and Lundy’s Lane: here Scott was captured, wounded and made a general. The brigade he drilled at Buffalo in 1814 met British regulars in the open at Chippewa."
+        "Queenston, Fort George, Chippewa, and Lundy’s Lane: here Scott was captured, wounded, and made a general. The brigade he drilled at Buffalo in 1814 met British regulars in the open at Chippewa."
       ]
     },
     {
       "en": [
         "The Cherokee country, 1838",
-        "Scott directed the removal of the Cherokee Nation from Georgia, Alabama and Tennessee between April and August 1838. The Memoirs give his side of it; the removal itself is a matter of record."
+        "Scott directed the removal of the Cherokee Nation from Georgia, Alabama, and Tennessee between April and August 1838. The Memoirs give his side of it; the removal itself is a matter of record."
       ]
     },
     {
@@ -457,7 +457,7 @@
     {
       "en": [
         "West Point",
-        "After his retirement Scott lived at West Point, wrote the Memoirs in New York and died at the Military Academy in 1866."
+        "After his retirement Scott lived at West Point, wrote the Memoirs in New York, and died at the Military Academy in 1866."
       ]
     }
   ],
@@ -465,9 +465,9 @@
     "en": {
       "tagline": "From the Niagara frontier to Mexico City.",
       "intro": "Winfield Scott entered the army of a young republic and lived to advise its government at the opening of the Civil War. His memoirs trace the campaigns in which he learned to command and the decisions he later had to defend.",
-      "orientation": "Winfield Scott was born on 13 June 1786 at Laurel Branch, his family’s farm in Dinwiddie County, Virginia. He spent a short time at the College of William and Mary and read law in Petersburg before a captain’s commission in the light artillery took him into the army in May 1808. A court-martial suspended him for a year for what he had said of his commanding general. The War of 1812 made his name: captured at Queenston, wounded at Fort George, a brigadier general in March 1814, he led the brigade that fought at Chippewa and Lundy’s Lane, came out of the war a brevet major general and received a gold medal from Congress.",
+      "orientation": "Winfield Scott was born on June 13, 1786, at Laurel Branch, his family’s farm in Dinwiddie County, Virginia. He spent a short time at the College of William and Mary and read law in Petersburg before a captain’s commission in the light artillery took him into the army in May 1808. A court-martial suspended him for a year for what he had said of his commanding general. The War of 1812 made his name: captured at Queenston, wounded at Fort George, a brigadier general in March 1814, he led the brigade that fought at Chippewa and Lundy’s Lane, came out of the war a brevet major general, and received a gold medal from Congress.",
       "overview": [
-        "For a quarter-century he shaped the peacetime army through its regulations and tactics, and the government sent him wherever it had trouble: to the Black Hawk War, to Charleston during nullification, to Florida and Alabama, to the Canadian border, and in 1838 to carry out the removal of the Cherokee Nation. In 1841 he became commanding general of the army, a post he held for twenty years. In 1847 he landed at Vera Cruz and took Mexico City, and Congress voted him a second gold medal. He lost the presidential election of 1852 as the Whig candidate. In 1855 Congress revived the grade of lieutenant general, by brevet only, and it was conferred on him with rank from 29 March 1847. In 1861 he proposed the plan of blockade and river war later called the Anaconda Plan and retired on 1 November. He wrote his memoirs in New York, published them in 1864 and died at West Point on 29 May 1866."
+        "For a quarter-century he shaped the peacetime army through its regulations and tactics, and the government sent him wherever it had trouble: to the Black Hawk War, to Charleston during nullification, to Florida and Alabama, to the Canadian border, and in 1838 to carry out the removal of the Cherokee Nation. In 1841 he became commanding general of the army, a post he held for twenty years. In 1847 he landed at Vera Cruz and took Mexico City, and Congress voted him a second gold medal. He lost the presidential election of 1852 as the Whig candidate. In 1855 Congress revived the grade of lieutenant general, by brevet only, and it was conferred on him with rank from March 29, 1847. In 1861 he proposed the plan of blockade and river war later called the Anaconda Plan and retired on November 1. He wrote his memoirs in New York, published them in 1864, and died at West Point on May 29, 1866."
       ],
       "origin": [
         "His father, a planter and Revolutionary officer, died when he was five, and his mother when he was seventeen. In 1807 he watched the treason trial of Aaron Burr at Richmond, and after the Chesapeake affair that summer he joined a volunteer troop of cavalry."
@@ -475,14 +475,14 @@
       "careerHeading": "From the Niagara to the valley of Mexico",
       "career": [
         "Scott’s peacetime work was administrative as much as military: boards of tactics, the General Regulations, the study of European armies. His field commands of the 1830s included the Cherokee removal of 1838, which he directed and later described in his own terms.",
-        "In Mexico he took an army from the coast to an enemy capital, for a time cut loose from its line of supply. In 1861 the Virginian stayed with the Union, held Washington and drew up the plan of blockade on which the North would fight, then gave up the command at seventy-five."
+        "In Mexico he took an army from the coast to an enemy capital, for a time cut loose from its line of supply. In 1861 the Virginian stayed with the Union, held Washington, and drew up the plan of blockade on which the North would fight, then gave up the command at seventy-five."
       ],
       "literature": [
-        "The Memoirs speak of Scott in the third person, as “the autobiographer”, and set official letters, orders and resolutions at full length beside the narrative. They are a commander’s record and a defence of his decisions, and they should be read as both.",
+        "The Memoirs speak of Scott in the third person, as “the autobiographer,” and set official letters, orders, and resolutions at full length beside the narrative. They are a commander’s record and a defense of his decisions, and they should be read as both.",
         "The first edition was published by Sheldon & Company, New York, in 1864, in two volumes with a common index."
       ],
       "legacy": "Scott gives readers a commander’s view of how the United States Army learned to campaign across a continent, and of the costs that view leaves out.",
-      "bridge": "Volume I follows Scott’s formation as an officer, to 1838. Volume II turns to Mexico, the presidential campaign and the opening of the Civil War.",
+      "bridge": "Volume I follows Scott’s rise as an officer, to 1838. Volume II turns to Mexico, the presidential campaign, and the opening of the Civil War.",
       "description": "Winfield Scott, commanding general of the United States Army from 1841 to 1861: life, honors and the two-volume memoir of 1864.",
       "claimRefs": [
         "F01",

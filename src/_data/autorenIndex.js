@@ -9,15 +9,21 @@ const specials = require('./authorSpecials.json');
 const { books } = require('./catalogue');
 const seriesVisible = require('./seriesVisible');
 
-const slugs = [...new Set([...authorsDe.map(a => a.slug), ...Object.keys(specials)])];
-const nameOf = slug => (authorsDe.find(a => a.slug === slug) || specials[slug] || {}).name || slug;
+// Autoren mit eigener Seite außerhalb der beiden Datenquellen.
+const EXTRA = { 'charles-asbury-stephens': { name: 'Charles Asbury Stephens', eyebrow: 'Bernstein-Reihe', books: [{ status: 'In Vorbereitung' }] } };
+const slugs = [...new Set([...authorsDe.map(a => a.slug), ...Object.keys(specials), ...Object.keys(EXTRA)])];
+// Deutsche Ausgaben, auch die angekündigten; in Vorbereitung stehende werden so benannt.
+const upcoming = book => { const known = books.find(b => b.cover === book.cover?.img); return known ? known.pending : /vorbereitung|demnächst/i.test(book.status || book.modal?.status || '') && !/erhältlich\b.*·|lieferbar|erschienen/i.test(book.status || ''); };
+const nameOf = slug => (authorsDe.find(a => a.slug === slug) || specials[slug] || EXTRA[slug] || {}).name || slug;
 
 const authors = slugs.map(slug => {
   let world = null;
   try { world = worlds.get(slug, 'de'); } catch (error) { world = null; }
   const de = books.filter(b => b.authorUrl === `/autoren/${slug}/`);
+  const record = authorsDe.find(a => a.slug === slug) || specials[slug] || EXTRA[slug] || {};
+  const german = record.editionLanguage === 'en' ? [] : record.books || [];
   const en = englishBooks.filter(b => b.author === slug);
-  const eyebrow = String((authorsDe.find(a => a.slug === slug) || specials[slug] || {}).eyebrow || '').toLowerCase();
+  const eyebrow = String((authorsDe.find(a => a.slug === slug) || specials[slug] || EXTRA[slug] || {}).eyebrow || '').toLowerCase();
   const fromEyebrow = [['grün', 'gruen'], ['anthrazit', 'anthrazit'], ['bernstein', 'bernstein'], ['blau', 'blau'], ['rot', 'rot'], ['purpur', 'purpur']].find(([word]) => eyebrow.includes(word))?.[1];
   const series = de[0]?.series || en[0]?.series || fromEyebrow || '';
   const name = String(world?.name || nameOf(slug)).replace(/<[^>]*>/g, '');
@@ -27,7 +33,7 @@ const authors = slugs.map(slug => {
     dates: world?.dates || (authorsDe.find(a => a.slug === slug) || {}).dates || '',
     portrait: world?.portrait?.file || '',
     monogram: ((parts[0]?.[0] || '') + (parts.length > 1 ? parts[parts.length - 1][0] : '')).toUpperCase(),
-    series, germanEditions: de.length, englishEditions: en.length
+    series, germanEditions: german.length, germanUpcoming: german.filter(upcoming).length, englishEditions: en.length
   };
 });
 
