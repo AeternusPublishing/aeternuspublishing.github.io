@@ -146,6 +146,6 @@ Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_te
 1. `node commerce/app/title-candidates.mjs` liest das Buchregister (nur lesend) und listet englische Druckausgaben mit ISBN, Seitenzahl, Listenpreis und fehlenden Nachweisen. Zuerst Titel, die anderswo schon verkauft werden.
 2. `node commerce/app/sync-catalog.cjs --write` holt Titel, Autor, ISBN, Umschlagbild und Buchseite aus dem Website-Katalog. Alles bleibt gesperrt.
 3. Seitenzahl und Lulu-Profil (`package`) eintragen. `node commerce/app/prepare-lulu.mjs` holt die Umschlagmaße für die Titel in `release-plan.json`. Lulu rechnet den Rücken anders als KDP und Ingram; der Umschlag wird dafür neu abgeleitet, der Innenteil bleibt.
-4. Druckdateien mit `verify-lulu.mjs` in der Testumgebung prüfen, im Dateispeicher ablegen, Adressen und sha256 in `print_assets` eintragen.
+4. Druckdateien mit `verify-lulu.mjs` in der Testumgebung prüfen, im privaten Ordner `E:/AETERNUS/Arbeitsdaten/WEBSHOP_DRUCKDATEIEN` als `<sha256>.pdf` ablegen (nie in Git, das Repo ist öffentlich), Adressen und sha256 in `print_assets` eintragen. Beim Ausrollen nimmt `build.mjs --print-assets <Ordner>` genau die Dateien freigegebener Ausgaben mit und stoppt bei Abweichung oder mehr als 25 MiB.
 5. Herstellung und Versand je Land über die Lulu-Kostenabfrage messen, Deckungsbeitrag rechnen, Preise dem Verleger vorlegen.
 6. Ein Muster je neuem Lulu-Profil. Danach `approved: true` mit Verlegerwort. Der Kaufknopf auf der Buchseite erscheint dann beim nächsten Websitebau von selbst (`catalog/direct-shop.cjs`).

@@ -1375,40 +1375,70 @@
       "cover": "/assets/images/cover-two-little-savages-en-fallback.jpg"
     },
     {
-      "sku": "ISBN_9783912883770",
+      "sku": "ETS_001_EN_HC",
       "work": "ETS_001",
       "title": "Wild Animals I Have Known (Annotated)",
       "author": "Ernest Thompson Seton",
       "language": "en",
       "format": "Hardcover",
       "isbn": "9783912883770",
-      "pages": null,
-      "package": null,
-      "prices": {},
-      "print_assets": null,
-      "approved": false,
+      "pages": 222,
+      "package": "0600X0900.BW.STD.CW.060UC444.MXX",
+      "prices": {
+        "USD": 2374
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/8e7503112536b963c90460726227df43c291be6e65bb7f30770981dbdcf867c1/cover.pdf",
+          "sha256": "8e7503112536b963c90460726227df43c291be6e65bb7f30770981dbdcf867c1"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/eb0bb1933a97b66915ed223ce5911fee4aa17a85066e7721dbf8e3d28eed2474/interior.pdf",
+          "sha256": "eb0bb1933a97b66915ed223ce5911fee4aa17a85066e7721dbf8e3d28eed2474"
+        }
+      },
+      "approved": true,
       "demo_cents": 3490,
       "website_url": "/books/en-ernest-thompson-seton-wild-animals-i-have-known-annotated/",
       "bibliographic_source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER/ETS_ERNEST_THOMPSON_SETON/02_WERKE/ETS_001_WILDE_TIERE_DIE_ICH_KANNTE_1898/06_PARATEXT/EN/KDP_METADATA_EN_V1.json",
-      "cover": "/assets/images/cover-ets001-en-20260923.jpg"
+      "cover": "/assets/images/cover-ets001-en-20260923.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_ets001_wild_animals_lulu_paket_v30_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
     },
     {
-      "sku": "ISBN_9783912883763",
+      "sku": "ETS_001_EN_PB",
       "work": "ETS_001",
       "title": "Wild Animals I Have Known (Annotated)",
       "author": "Ernest Thompson Seton",
       "language": "en",
       "format": "Paperback",
       "isbn": "9783912883763",
-      "pages": null,
-      "package": null,
-      "prices": {},
-      "print_assets": null,
-      "approved": false,
+      "pages": 222,
+      "package": "0600X0900.BW.STD.PB.060UC444.MXX",
+      "prices": {
+        "USD": 1899
+      },
+      "print_assets": {
+        "cover": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/81d072aaee8a59bdee438c3d755b73e26365631bf678ca3095516e3fb8120e1d/cover.pdf",
+          "sha256": "81d072aaee8a59bdee438c3d755b73e26365631bf678ca3095516e3fb8120e1d"
+        },
+        "interior": {
+          "url": "https://shop.aeternuspublishing.com/print-assets/ea1f7e100d396bdb7dbf7b6c99858f2d1488b9f1923fd614acd4abab1ac1fe21/interior.pdf",
+          "sha256": "ea1f7e100d396bdb7dbf7b6c99858f2d1488b9f1923fd614acd4abab1ac1fe21"
+        }
+      },
+      "approved": true,
       "demo_cents": 2490,
       "website_url": "/books/en-ernest-thompson-seton-wild-animals-i-have-known-annotated/",
       "bibliographic_source": "05_SAEULE_V_BERNSTEIN_JUGEND_ABENTEUER/ETS_ERNEST_THOMPSON_SETON/02_WERKE/ETS_001_WILDE_TIERE_DIE_ICH_KANNTE_1898/06_PARATEXT/EN/KDP_METADATA_EN_V1.json",
-      "cover": "/assets/images/cover-ets001-en-20260923.jpg"
+      "cover": "/assets/images/cover-ets001-en-20260923.jpg",
+      "approval": {
+        "decision": "decision_direktshop_usa_ets001_wild_animals_lulu_paket_v30_freigegeben_20270102",
+        "date": "2027-01-02"
+      }
     },
     {
       "sku": "ISBN_9783912883596",

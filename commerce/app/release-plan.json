@@ -3,10 +3,13 @@
   "live_enabled": false,
   "pilot_skus": [
     "CBB_001_EN_PB",
-    "CBB_001_EN_HC"
+    "CBB_001_EN_HC",
+    "ETS_001_EN_PB",
+    "ETS_001_EN_HC"
   ],
   "pilot_selection_status": "APPROVED",
   "pilot_selection_decision": "decision_direktshop_pilot_cbb001_usa_preis_5prozent_unter_liste_20261210",
+  "pilot_extension_decision": "decision_direktshop_usa_ets001_wild_animals_lulu_paket_v30_freigegeben_20270102",
   "initial_currency": "USD",
   "provider_billing_currency": "EUR",
   "requirements": [
