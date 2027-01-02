@@ -4,11 +4,14 @@ import releasePlan from './release-plan.json' with {type:'json'};
 import {providers} from './providers.mjs';
 import {productFindings} from './product-check.mjs';
 import {renderMessage} from './messages.mjs';
+import {CANCEL_WINDOW_MINUTES} from './public/checkout-notice.js';
 
 const now = () => new Date().toISOString();
 const uuid = () => crypto.randomUUID();
 const assert = (condition, message, status = 400) => {if (!condition) throw Object.assign(new Error(message), {status});};
 const statuses = ['QUOTED','PAYMENT_PENDING','PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION','SHIPPED','DELIVERED','CANCELLED','REFUND_PENDING','REFUNDED'];
+const usStates = new Set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' '));
+const MINUTE = 60*1000, DAY = 24*60*MINUTE;
 const fulfillmentRank = {PRINT_SUBMITTED:0, IN_PRODUCTION:1, SHIPPED:2, DELIVERED:3};
 const fromLulu = {CREATED:'PRINT_SUBMITTED', UNPAID:'PRINT_SUBMITTED', PAYMENT_IN_PROGRESS:'PRINT_SUBMITTED', PRODUCTION_DELAY:'PRINT_SUBMITTED', PRODUCTION_DELAYED:'PRINT_SUBMITTED', PRODUCTION_READY:'PRINT_SUBMITTED', IN_PRODUCTION:'IN_PRODUCTION', SHIPPED:'SHIPPED', DELIVERED:'DELIVERED', CANCELED:'CANCELLED', CANCELLED:'CANCELLED', REJECTED:'CANCELLED', ERROR:'CANCELLED'};
 const json = (data, status = 200) => new Response(JSON.stringify(data), {status, headers:{'Content-Type':'application/json; charset=utf-8'}});
@@ -41,6 +44,9 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   const keyPattern = live ? /^rk_live_/ : /^sk_test_/;
   const sessionPrefix = live ? 'cs_live_' : 'cs_test_';
   const pilot = live && env.LIVE_PILOT_ONLY === 'true';
+  // Paid orders wait this long before they reach the printer, so a cancellation in that time always stops the print.
+  const holdMinutes = Number(env.CANCEL_HOLD_MINUTES ?? (simulation ? 0 : CANCEL_WINDOW_MINUTES));
+  assert(Number.isInteger(holdMinutes) && holdMinutes >= 0 && holdMinutes <= 1440, 'Cancellation window invalid', 503);
   const offeredItems = pilot ? suppliedCatalog.items.filter(item => releasePlan.pilot_skus.includes(item.sku)) : suppliedCatalog.items;
   // The pilot requires both a released plan and the publisher's matching market setting.
   const openMarkets = () => live ? String(env.LIVE_COUNTRIES || '').split(',').map(x => x.trim().toUpperCase())
@@ -68,6 +74,10 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   }
   const event = (id, kind, data = {}) => query('INSERT INTO events VALUES (?,?,?,?,?)', uuid(), id, now(), kind, JSON.stringify(data));
   const mail = (order, kind, body) => query('INSERT INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)', uuid(), order.id, now(), kind, order.data.email, JSON.stringify(renderMessage(order,kind,body,env)));
+  // One message to the publisher per order and cause; the fixed id makes repeated runs harmless.
+  const alert = (order, code, details = {}) => query('INSERT OR IGNORE INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)',
+    `alert-${order.id}-${code}`, order.id, now(), 'OPERATOR_ALERT', env.OPERATOR_EMAIL || readiness.operator_email, JSON.stringify(renderMessage(order,'OPERATOR_ALERT',{code,...details},env)));
+  const withdrawalOf = id => query("SELECT id FROM requests WHERE order_id=? AND kind='WITHDRAWAL'",id).first();
   async function transition(order, status, extra = {}, message = {}) {
     assert(statuses.includes(status), 'Invalid status');
     const result = await query('UPDATE orders SET status=?,data=?,updated=? WHERE id=? AND status=?', status, JSON.stringify({...order.data,...extra}), now(), order.id, order.status).run();
@@ -86,6 +96,8 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     assert(openMarkets().includes(result.country_code), 'Direct sales are not open for this country', 409);
     assert(/^\+?[\d\s\-./()]{8,20}$/.test(result.phone_number), 'Phone number required by Lulu');
     assert(!['US','CA','AU'].includes(result.country_code) || /^[A-Z]{2,3}$/.test(result.state_code), 'State/province code required');
+    // The sales limit counts per state, so an invented code must never open a fresh one.
+    assert(result.country_code !== 'US' || usStates.has(result.state_code), 'Please choose a US state');
     return result;
   }
   async function quote(body) {
@@ -157,7 +169,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   async function completeCheckout(order, origin) {
     const session = simulation ? {id:`cs_test_${order.id}`,url:`${origin}/shop/?order=${order.id}#status`} : await provider.checkout(order,origin);
     assert(session.id?.startsWith(sessionPrefix) && (simulation ? new URL(session.url).origin === origin : new URL(session.url).origin === 'https://checkout.stripe.com'), 'Unexpected checkout response', 502);
-    await query('UPDATE orders SET session_id=?,data=?,updated=? WHERE id=? AND status=?', session.id,JSON.stringify({...order.data,checkout_url:session.url}),now(),order.id,'PAYMENT_PENDING').run();
+    await query('UPDATE orders SET session_id=?,data=?,updated=? WHERE id=? AND status=?', session.id,JSON.stringify({...order.data,checkout_url:session.url,shop_url:origin}),now(),order.id,'PAYMENT_PENDING').run();
     return {url:session.url,simulation};
   }
   async function paid(id, session, eventId) {
@@ -171,7 +183,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     const before = limit.gross ? await marketVolume(order.data.address) : null;
     try {await db.batch([
       query('INSERT INTO events VALUES (?,?,?,?,?)',eventId,id,now(),'PAYMENT_VERIFIED',JSON.stringify({session_id:session.id})),
-      query('UPDATE orders SET status=?,data=?,updated=? WHERE id=? AND status=?','PAID',JSON.stringify({...order.data,payment_intent:session.payment_intent}),now(),id,'PAYMENT_PENDING'),
+      query('UPDATE orders SET status=?,data=?,updated=? WHERE id=? AND status=?','PAID',JSON.stringify({...order.data,payment_intent:session.payment_intent,paid_at:now()}),now(),id,'PAYMENT_PENDING'),
       query('INSERT INTO documents VALUES (?,?,?,?,?)',uuid(),id,now(),live?'INVOICE':'INVOICE_DRAFT',JSON.stringify({schema_version:1,number:invoiceNumber,legal_status:live?'INVOICE':'DRAFT_NOT_A_TAX_INVOICE',order_id:id,issued:now(),
         seller:live?{name:env.SELLER_NAME,address:env.SELLER_ADDRESS,email:env.CUSTOMER_EMAIL||env.OPERATOR_EMAIL,phone:env.SELLER_PHONE||null,tax_note:env.SELLER_TAX_NOTE||null}:null,
         customer:{email:order.data.email,address:order.data.address},currency:order.data.currency,lines:order.data.items.map(i=>({sku:i.sku,isbn:i.isbn,title:i.title,quantity:i.quantity,unit_gross_cents:i.unit,line_gross_cents:i.unit*i.quantity})),shipping_gross_cents:order.data.delivery,total_gross_cents:order.data.total,retail_net_cents:order.data.retail_net,retail_tax_bps:order.data.tax_bps,seller_details_status:live?'FROM_PRODUCTION_CONFIGURATION':'REQUIRES_VERIFIED_LEGAL_MASTER_DATA'})),
@@ -191,8 +203,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   async function submit(id) {
     let order = await get(id);
     assert(order.status === 'PAID','Only confirmed payments can enter fulfillment',409);
-    const withdrawn = await query("SELECT id FROM requests WHERE order_id=? AND kind='WITHDRAWAL'",id).first();
-    assert(!withdrawn && !order.refunded,'Refund or withdrawal requires resolution before printing',409);
+    assert(!await withdrawalOf(id) && !order.refunded,'Refund or withdrawal requires resolution before printing',409);
     if (!simulation) {
       assert(!order.data.integration_fixture && Array.isArray(order.data.items) && order.data.items.length > 0,'Integration fixtures cannot print',409);
       for (const item of order.data.items) {
@@ -201,7 +212,12 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
         assert(JSON.stringify(current.print_assets) === JSON.stringify(item.print_assets) && current.package === item.package && current.pages === item.pages,'Print evidence changed after quotation',409);
       }
     }
-    order = await transition(order,'SUBMITTING');
+    // Claim and cancellation check in one statement: a cancellation that arrives at the same moment wins.
+    const claim = await query("UPDATE orders SET status='SUBMITTING',data=?,updated=? WHERE id=? AND status='PAID' AND refunded=0 AND NOT EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id AND kind='WITHDRAWAL')",
+      JSON.stringify({...order.data,submitted_at:now()}),now(),id).run();
+    assert(claim.meta.changes === 1,'Order changed concurrently; reload',409);
+    await event(id,'SUBMITTING').run();
+    order = await get(id);
     try {
       const job = simulation ? {id:`sim-${uuid()}`,status:{name:'CREATED'}} : await provider.submit(order);
       assert(job.id,'Print job id missing',502);
@@ -209,6 +225,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       return transition(await get(id),'PRINT_SUBMITTED',{lulu_status:job.status?.name || 'CREATED'},{job_id:String(job.id)});
     } catch {
       // No automatic retry: Lulu external_id is a reference, not documented as an idempotency guarantee.
+      await alert(order,'PRINT_SUBMISSION_UNKNOWN').run();
       return transition(await get(id),'SUBMISSION_UNKNOWN',{}, {reason:'Provider outcome uncertain; reconcile before any resubmission'});
     }
   }
@@ -227,8 +244,10 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     const job = simulation ? {status:{name:demoStatus || 'SHIPPED'},line_items:[]} : await provider.getJob(order.job_id);
     await query('UPDATE orders SET data=?,updated=? WHERE id=? AND status=?',JSON.stringify({...order.data,lulu_status:job.status?.name || 'UNKNOWN',last_provider_check:now()}),now(),id,order.status).run();
     const next = fromLulu[job.status?.name];
-    if (!next) {await event(id,'PROVIDER_STATUS_REVIEW',{status:job.status?.name || 'UNKNOWN'}).run(); return order;}
-    if (next === 'CANCELLED') {await event(id,'PROVIDER_FAILURE_REVIEW',{status:job.status.name}).run(); return order;}
+    const since = Date.now() - Date.parse(order.data.submitted_at || order.created);
+    if (job.status?.name === 'UNPAID' && since > 60*MINUTE) await alert(order,'PRINT_UNPAID',{job_id:order.job_id}).run();
+    if (!next) {await alert(order,'PRINT_STATUS_UNKNOWN',{job_id:order.job_id,status:job.status?.name || 'UNKNOWN'}).run(); await event(id,'PROVIDER_STATUS_REVIEW',{status:job.status?.name || 'UNKNOWN'}).run(); return order;}
+    if (next === 'CANCELLED') {await alert(order,'PRINT_JOB_FAILED',{job_id:order.job_id,status:job.status.name}).run(); await event(id,'PROVIDER_FAILURE_REVIEW',{status:job.status.name}).run(); return order;}
     if (fulfillmentRank[next] <= fulfillmentRank[order.status]) return order;
     const changed = await transition(order,next,{lulu_status:job.status.name,tracking:job.line_items || []});
     await mail(changed,'FULFILLMENT_UPDATE',{status:next,tracking:changed.data.tracking}).run();
@@ -236,12 +255,16 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   }
   async function withdrawal(order, body) {
     assert(!['QUOTED','PAYMENT_PENDING'].includes(order.status),'No confirmed order to withdraw',409);
-    const existing = await query("SELECT id FROM requests WHERE order_id=? AND kind='WITHDRAWAL'",order.id).first();
+    const existing = await withdrawalOf(order.id);
     if (existing) return {request_id:existing.id,received:true};
     const id = uuid();
     await db.batch([query('INSERT INTO requests VALUES (?,?,?,?,?)',id,order.id,now(),'WITHDRAWAL',JSON.stringify({email:order.data.email,note:String(body.note || '').slice(0,2000)})),
-      event(order.id,'WITHDRAWAL_RECEIVED',{request_id:id}),mail(order,'WITHDRAWAL_RECEIPT',{request_id:id,received:now()})]);
-    return {request_id:id,received:true};
+      event(order.id,'WITHDRAWAL_RECEIVED',{request_id:id})]);
+    // Read again after the request is stored: from here on submit() can no longer start the print.
+    const current = await get(order.id), stopped = current.status === 'PAID';
+    await db.batch([mail(order,'WITHDRAWAL_RECEIPT',{request_id:id,received:now(),stopped}),
+      alert(current,'CANCELLATION_REQUEST',{stopped,job_id:current.job_id})]);
+    return {request_id:id,received:true,stopped};
   }
   async function refund(order, body) {
     assert(!live,'Production refunds are handled in the Stripe dashboard',409);
@@ -267,16 +290,48 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       return {request_id:body.request_id,status:'MANUAL_RECONCILIATION_REQUIRED'};
     }
   }
-  const publicOrder = o => ({id:o.id,status:o.status,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
+  const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,cancellation_requested:requested,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
     items:o.data.items.map(i=>({sku:i.sku,title:i.title,format:i.format,quantity:i.quantity,unit:i.unit})),tracking:o.data.tracking || []});
   async function processQueue() {
-    const candidates=(await query("SELECT id,status FROM orders WHERE status IN ('PAID','PRINT_SUBMITTED','IN_PRODUCTION') ORDER BY created LIMIT 10").all()).results;
+    // New prints first, then the jobs not looked at for longest; cancelled and still-held orders take no slot.
+    const candidates=(await query(`SELECT id,status FROM orders WHERE status IN ('PRINT_SUBMITTED','IN_PRODUCTION') OR (status='PAID' AND refunded=0
+      AND COALESCE(json_extract(data,'$.paid_at'),'')<=? AND NOT EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id AND kind='WITHDRAWAL'))
+      ORDER BY status='PAID' DESC, updated LIMIT 10`,new Date(Date.now()-holdMinutes*MINUTE).toISOString()).all()).results;
     const result=[];
     for(const order of candidates) {
       try {const updated=order.status==='PAID'?await submit(order.id):await poll(order.id);result.push({id:order.id,status:updated.status});}
-      catch {result.push({id:order.id,status:'REVIEW_REQUIRED'});}
+      catch(error) {
+        result.push({id:order.id,status:'REVIEW_REQUIRED'});
+        await query('UPDATE orders SET updated=? WHERE id=?',now(),order.id).run(); // next run starts with the others
+        const current=await get(order.id);
+        if(current.status==='PAID'&&!await withdrawalOf(order.id))await alert(current,'PRINT_NOT_STARTED',{reason:error.status?error.message:'Technischer Fehler'}).run();
+        const checked=current.data.last_provider_check||current.data.submitted_at||current.created;
+        if(['PRINT_SUBMITTED','IN_PRODUCTION'].includes(current.status)&&Date.now()-Date.parse(checked)>DAY)await alert(current,'PRINT_STATUS_UNREACHABLE',{job_id:current.job_id}).run();
+      }
     }
+    await watch();
     return result;
+  }
+  // Orders nobody is moving: interrupted while being sent to the printer, or close to the promised 30 days to dispatch.
+  async function watch() {
+    const before = age => new Date(Date.now()-age).toISOString();
+    const rows=(await query(`SELECT id,status FROM orders WHERE (status='SUBMITTING' AND updated<?)
+      OR (status IN ('PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION') AND refunded=0 AND json_extract(data,'$.paid_at')<?)`,before(15*MINUTE),before(14*DAY)).all()).results;
+    for(const row of rows) {
+      const order=await get(row.id);
+      if(row.status==='SUBMITTING')await alert(order,'PRINT_SUBMISSION_UNKNOWN').run();
+      if((order.data.paid_at||'9')<before(14*DAY)&&!await withdrawalOf(row.id))await alert(order,'DISPATCH_DEADLINE',{job_id:order.job_id,paid:order.data.paid_at?.slice(0,10)}).run();
+    }
+  }
+  // Address data of orders that were never paid is not kept: gone 30 days after the last change.
+  async function purgeUnpaid() {
+    const old = `SELECT id FROM orders WHERE status IN ('QUOTED','PAYMENT_PENDING') AND updated<?
+      AND NOT EXISTS(SELECT 1 FROM events WHERE order_id=orders.id AND kind='PAYMENT_VERIFIED')
+      AND NOT EXISTS(SELECT 1 FROM documents WHERE order_id=orders.id) AND NOT EXISTS(SELECT 1 FROM outbox WHERE order_id=orders.id)
+      AND NOT EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id) ORDER BY updated LIMIT 50`;
+    const ids = (await query(old,new Date(Date.now()-30*DAY).toISOString()).all()).results.map(row=>row.id);
+    for (const id of ids) await db.batch([query('DELETE FROM events WHERE order_id=?',id),query("DELETE FROM orders WHERE id=? AND status IN ('QUOTED','PAYMENT_PENDING')",id)]);
+    return {deleted:ids.length};
   }
   async function route(request) {
     try {
@@ -307,7 +362,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       if (customer) {
         const order = await get(customer[1]);
         assert(safeEqual(request.headers.get('X-Order-Token') || '',order.token),'Order access denied',403);
-        if (request.method === 'GET' && !customer[2]) return json(publicOrder(order));
+        if (request.method === 'GET' && !customer[2]) return json(publicOrder(order,!!await withdrawalOf(order.id)));
         if (request.method === 'POST' && customer[2] === 'checkout') {
           const body = await request.json();
           assert(live ? body.accepted_terms === true : body.accepted_test === true, live ? 'Acceptance of the terms required' : 'Test acknowledgement required');
@@ -322,7 +377,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       if (path === '/api/admin/outbox' && request.method === 'GET') return json((await query('SELECT * FROM outbox ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/requests' && request.method === 'GET') return json((await query('SELECT * FROM requests ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/documents' && request.method === 'GET') return json((await query('SELECT * FROM documents ORDER BY created DESC LIMIT 500').all()).results);
-      const admin = path.match(/^\/api\/admin\/orders\/([a-f0-9-]+)\/(pay|submit|poll|refund|reconcile|events)$/);
+      const admin = path.match(/^\/api\/admin\/orders\/([a-f0-9-]+)\/(pay|submit|poll|refund|reconcile|cancel|events)$/);
       if (admin) {
         const order = await get(admin[1]); const action = admin[2];
         if (action === 'events' && request.method === 'GET') return json((await query('SELECT * FROM events WHERE order_id=? ORDER BY created',order.id).all()).results);
@@ -334,6 +389,8 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
           }
           if (action === 'submit') return json(publicOrder(await submit(order.id)));
           if (action === 'poll') return json(publicOrder(await poll(order.id,body.status)));
+          // Cancellations that arrive by email: same lock and same confirmation as the customer's own form.
+          if (action === 'cancel') return json(await withdrawal(order,{note:'Per E-Mail eingegangen, vom Verlag erfasst'}),201);
           if (action === 'reconcile') return json(publicOrder(await reconcile(order.id,body.job_id)));
           if (action === 'refund') return json(await refund(order,body));
         }
@@ -344,5 +401,5 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       return json({error:error.status ? error.message : 'Request failed; review operational log'},error.status || 502);
     }
   }
-  return {route,quote,get,paid,submit,poll,reconcile,refund,withdrawal,processQueue};
+  return {route,quote,get,paid,submit,poll,reconcile,refund,withdrawal,processQueue,purgeUnpaid};
 }

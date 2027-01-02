@@ -11,6 +11,7 @@ export default {
     const sandboxReady = env.MODE==='sandbox' && env.PRIVATE_DEPLOYMENT_VERIFIED==='true';
     const productionReady = env.MODE==='production' && env.PRODUCTION_DEPLOYMENT_VERIFIED==='true';
     if((sandboxReady || productionReady) && env.AUTO_FULFILLMENT==='true')ctx.waitUntil(createService(env).processQueue());
+    if(productionReady)ctx.waitUntil(createService(env).purgeUnpaid().catch(()=>null));
     // Queued messages go out on every run once mail is configured (MAIL_READY + SMTP secret).
     if(sandboxReady || productionReady)ctx.waitUntil(sendOutbox(env).catch(()=>null));
     if(env.MODE==='production' && !productionReady)ctx.waitUntil(sendSetupMailProbe(env));
@@ -32,6 +33,8 @@ export default {
     }
     // The signed Stripe endpoint authenticates the raw body itself.
     const needsAccess = path !== '/api/webhooks/stripe' && (!live || isAdminPath(path));
+    // legal.html describes the test environment only.
+    if (live && /^\/legal(?:\.html)?\/?$/.test(path)) return Response.redirect(env.TERMS_URL,302);
     if (needsAccess && !await verifyAccess(request.headers.get('Cf-Access-Jwt-Assertion'),env)) return new Response('Private access required',{status:401});
     let response;
     try {response=path.startsWith('/api/') ? await createService(env).route(request) : await env.ASSETS.fetch(request);}
