@@ -377,7 +377,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       if (path === '/api/admin/outbox' && request.method === 'GET') return json((await query('SELECT * FROM outbox ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/requests' && request.method === 'GET') return json((await query('SELECT * FROM requests ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/documents' && request.method === 'GET') return json((await query('SELECT * FROM documents ORDER BY created DESC LIMIT 500').all()).results);
-      const admin = path.match(/^\/api\/admin\/orders\/([a-f0-9-]+)\/(pay|submit|poll|refund|reconcile|events)$/);
+      const admin = path.match(/^\/api\/admin\/orders\/([a-f0-9-]+)\/(pay|submit|poll|refund|reconcile|cancel|events)$/);
       if (admin) {
         const order = await get(admin[1]); const action = admin[2];
         if (action === 'events' && request.method === 'GET') return json((await query('SELECT * FROM events WHERE order_id=? ORDER BY created',order.id).all()).results);
@@ -389,6 +389,8 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
           }
           if (action === 'submit') return json(publicOrder(await submit(order.id)));
           if (action === 'poll') return json(publicOrder(await poll(order.id,body.status)));
+          // Cancellations that arrive by email: same lock and same confirmation as the customer's own form.
+          if (action === 'cancel') return json(await withdrawal(order,{note:'Per E-Mail eingegangen, vom Verlag erfasst'}),201);
           if (action === 'reconcile') return json(publicOrder(await reconcile(order.id,body.job_id)));
           if (action === 'refund') return json(await refund(order,body));
         }

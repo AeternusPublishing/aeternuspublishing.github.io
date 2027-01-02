@@ -48,6 +48,12 @@ test('a cancellation within the window stops the print for good; customer and pu
   const alerts=await s.alerts();assert.equal(alerts.length,1);assert.equal(alerts[0].to,operator);assert.match(alerts[0].subject,/Druck angehalten/);assert.match(alerts[0].text,/Stripe/);
   assert.equal((await (await s.call(`/api/orders/${q.id}`,q.token)).json()).cancellation_requested,true);s.db.close();
 });
+test('a cancellation received by email can be entered by the publisher and stops the print',async()=>{
+  const s=shop(), q=await s.buy(), headers={Origin:origin,'Content-Type':'application/json'}, url=`${origin}/api/admin/orders/${q.id}/cancel`;
+  assert.equal((await s.svc.route(new Request(url,{method:'POST',headers,body:'{}'}))).status,401);
+  const r=await s.svc.route(new Request(url,{method:'POST',headers:{...headers,Authorization:`Bearer ${settings.ADMIN_TOKEN}`},body:'{}'}));
+  assert.equal((await r.json()).stopped,true);await assert.rejects(()=>s.svc.submit(q.id));s.db.close();
+});
 test('a cancellation that lands while the order is being claimed still wins over the printer',async()=>{
   const s=shop(), q=await s.buy();
   const real=s.db.prepare.bind(s.db);let raced=false;
