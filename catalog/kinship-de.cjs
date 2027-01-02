@@ -69,4 +69,5 @@ function related(books) {
     return [book.id, ids];
   }));
 }
-module.exports = { related };
+// Jedes neue Buch braucht einen eigenen Eintrag (docs/REDAKTION_WEBSITE.md); geprueft in scripts/check-editorial.cjs.
+module.exports = { related, KINSHIP };

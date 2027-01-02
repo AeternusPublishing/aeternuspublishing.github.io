@@ -550,7 +550,7 @@ module.exports = [
     },
     "eyebrow": "Grün · Militär, Expeditionen, Grenzräume",
     "tagline": "Ein Handbuch, das eine Weltbewegung auslöste.",
-    "intro": "Offizier, Kundschafter, Zeichner und Erzähler: Baden-Powell schrieb 1908 ein Anleitungsbuch für Jungen – und begründete damit unabsichtlich eine der größten Jugendbewegungen der Welt.",
+    "intro": "Offizier, Kundschafter, Zeichner und Erzähler: Baden-Powell schrieb 1908 ein Anleitungsbuch, mit dem bestehende Jugendverbände arbeiten sollten. Doch die Jungen schlossen sich von selbst zu Gruppen zusammen, und daraus entstand die Pfadfinderbewegung.",
     "metaDescription": "Robert Baden-Powell bei AETERNUS: Scouting for Boys in vollständiger deutscher Übersetzung, als Taschenbuch und Hardcover bei Amazon erhältlich.",
     "ogDescription": "Ein Handbuch, das eine Weltbewegung ausloeste. Leben und Werk von Robert Baden-Powell.",
     "bioKicker": "Biografie",

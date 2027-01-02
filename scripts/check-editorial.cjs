@@ -84,4 +84,11 @@ assert(tales.every(b => !b.pending && b.amazon.includes("amazon.de/dp/")), "Live
 const seton = read("/autoren/ernest-thompson-seton/");
 assert(seton.includes('href="/buecher/wilde-tiere-die-ich-kannte/"'));
 assert(!seton.includes('class="book-index">010<'), "Tenth book must be 10");
+// Die Editionsphilosophie ist vom Verleger freigegeben; die Pruefsumme nur nach seinem Wort erneuern.
+const i18n = require('../src/_data/i18n.js');
+const edition = ['edition.title', 'edition.p1', 'edition.p2', 'edition.p3', 'edition.p4', 'edition.p5', 'edition.p6', 'translation.promise'].map(key => i18n[key].de).join('\n');
+assert.equal(require('node:crypto').createHash('sha256').update(edition).digest('hex'), 'f66e5ac44f105c79446b7e3ad4992d321af917d8879ceafa4c0156b047a9b994', 'Edition text was changed without publisher approval (docs/REDAKTION_WEBSITE.md)');
+// Jedes Buch bekommt Empfehlungen nach literarischer Verwandtschaft, nicht nach Katalogreihenfolge.
+const { KINSHIP } = require('../catalog/kinship-de.cjs');
+assert.deepEqual(catalogue.books.filter(b => !KINSHIP[b.id]).map(b => b.id), [], 'New book without entry in catalog/kinship-de.cjs (docs/REDAKTION_WEBSITE.md)');
 console.log(JSON.stringify({ status: "PASS", editorialPages: pages.length, internalTargets: links, bookPages: catalogue.books.length, series: catalogue.series.length, sampleParagraphs: sample.paragraphs.length }, null, 2));
