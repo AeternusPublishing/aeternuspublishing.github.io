@@ -10,7 +10,8 @@ export default {
   async scheduled(_controller,env,ctx) {
     const sandboxReady = env.MODE==='sandbox' && env.PRIVATE_DEPLOYMENT_VERIFIED==='true';
     const productionReady = env.MODE==='production' && env.PRODUCTION_DEPLOYMENT_VERIFIED==='true';
-    if((sandboxReady || productionReady) && env.AUTO_FULFILLMENT==='true')ctx.waitUntil(createService(env).processQueue());
+    const print = env.AUTO_FULFILLMENT==='true';
+    if(productionReady || (sandboxReady && print))ctx.waitUntil(createService(env).processQueue({print}));
     if(productionReady)ctx.waitUntil(createService(env).purgeUnpaid().catch(()=>null));
     // Queued messages go out on every run once mail is configured (MAIL_READY + SMTP secret).
     if(sandboxReady || productionReady)ctx.waitUntil(sendOutbox(env).catch(()=>null));

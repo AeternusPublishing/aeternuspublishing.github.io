@@ -38,7 +38,7 @@ function prepare(){
   $('#filters').hidden=single&&catalog.items.length<=limit;
   if(!Object.keys(catalog.countries).length){$('#address').hidden=true;message(tr('Der Direktverkauf ist noch nicht geöffnet.','Direct sales are not open yet.'));}
 }
-function legalLinks(){if(!catalog.live)return;$('#legal-links').replaceChildren(...[[catalog.legal.terms,tr('AGB','Terms of sale')],[catalog.legal.withdrawal,tr('Storno und Rückgabe','Cancellations and returns')],[catalog.legal.privacy,tr('Datenschutz','Privacy')]]
+function legalLinks(){if(!catalog.live)return;$('#legal-links').replaceChildren(...[[catalog.legal.terms,tr('AGB','Terms of sale')],[catalog.legal.withdrawal,tr('Storno und Rückgabe','Cancellations and returns')],[catalog.legal.shipping,tr('Versand und Zahlung','Shipping and payment')],[catalog.legal.privacy,tr('Datenschutz','Privacy')],[catalog.legal.imprint,tr('Impressum','Legal notice')]]
   .filter(([href])=>href).flatMap(([href,text])=>{const a=node('a',text);a.href=href;return [a,document.createTextNode(' ')];}));}
 function translate(){document.documentElement.lang=lang;document.querySelectorAll('[data-de]').forEach(n=>{
   const text=n.dataset[lang]; if(n.firstChild?.nodeType===Node.TEXT_NODE)n.firstChild.nodeValue=text; else n.textContent=text;
@@ -55,7 +55,7 @@ function render(){
     if(b.cover){art=node('img');art.src=b.cover;art.alt=b.title;art.className='book-image';art.loading='lazy';}
     const available=(catalog.simulation||b.approved)&&Number.isSafeInteger(b.prices[currency])&&b.prices[currency]>0;
     const copy=node('div');copy.append(node('span',b.language==='en'?tr('ENGLISCHE AUSGABE','ENGLISH EDITION'):tr('DEUTSCHE AUSGABE','GERMAN EDITION'),'eyebrow'),node('h3',b.title),node('p',b.author),node('p',`${b.format} · ISBN ${b.isbn}`,'format'),node('p',available?money(b.prices[currency],currency):tr('Noch nicht freigegeben','Not yet approved'),'price'));
-    const add=node('button',available?tr('In den Warenkorb','Add to basket'):tr('Noch nicht bestellbar','Not available yet'),'primary'); add.disabled=!available;add.onclick=()=>{cart[b.sku]=Math.min(10,(cart[b.sku]||0)+1);changed();};copy.append(add);card.append(art,copy);list.append(card);
+    const add=node('button',available?tr('In den Warenkorb','Add to cart'):tr('Noch nicht bestellbar','Not available yet'),'primary'); add.disabled=!available;add.onclick=()=>{cart[b.sku]=Math.min(10,(cart[b.sku]||0)+1);changed();};copy.append(add);card.append(art,copy);list.append(card);
   }
   $('#cart-items').replaceChildren();let sum=0,count=0;
   for(const [sku,quantity] of Object.entries(cart)){const b=catalog.items.find(i=>i.sku===sku);if(!b||(!catalog.simulation&&!b.approved)||!Number.isSafeInteger(b.prices[currency])||b.prices[currency]<=0){delete cart[sku];continue;}
@@ -64,9 +64,9 @@ function render(){
     const remove=node('button',tr('Entfernen','Remove'));remove.onclick=()=>{delete cart[sku];changed();};
     row.append(input,node('span',money(b.prices[currency]*quantity,currency)),remove);$('#cart-items').append(row);sum+=b.prices[currency]*quantity;count+=quantity;
   }
-  if(!count)$('#cart-items').append(node('p',tr('Ihr Warenkorb ist noch leer.','Your basket is empty.')));
+  if(!count)$('#cart-items').append(node('p',tr('Ihr Warenkorb ist noch leer.','Your cart is empty.')));
   $('#cart-total').textContent=tr('Bücher: ','Books: ')+money(sum,currency)+tr(' · Versand wird berechnet.',' · Shipping calculated next.');
-  $('#cart-link').textContent=tr('Warenkorb','Basket')+` (${count})`;
+  $('#cart-link').textContent=tr('Warenkorb','Cart')+` (${count})`;
 }
 function changed(){localStorage.setItem('aeternus-cart',JSON.stringify(cart));quote=null;$('#quote').replaceChildren();render();}
 $('#country').onchange=changed;

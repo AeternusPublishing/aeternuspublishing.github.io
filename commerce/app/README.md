@@ -112,7 +112,7 @@ Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_te
   - Bei 80 % geht eine einmalige Meldung an den Betreiber (Postausgang `MARKET_LIMIT_WARNING`).
   - Bei 100 % nimmt der Shop in diesem Markt keine Bestellungen mehr an.
 - **Beleg:** Nach bestätigter Zahlung entsteht genau eine Rechnung `AET-<Jahr>-<Kennung>` mit Verkäuferangaben. Dazu kommt eine Bestellbestätigung mit Links zu AGB und Widerrufsbelehrung, Rechnungsnummer und Anschrift.
-- **Druck:** Je Bestellung ein Lulu-Druckauftrag mit Innenteil- und Umschlag-PDF per URL. Vor jedem Druck werden Freigabe und sha256 erneut geprüft. Die automatische Übergabe ist erst mit `AUTO_FULFILLMENT=true` aktiv.
+- **Druck:** Je Bestellung ein Lulu-Druckauftrag mit Innenteil- und Umschlag-PDF per URL. Vor jedem Druck werden Freigabe und sha256 erneut geprüft. Die automatische Übergabe ist erst mit `AUTO_FULFILLMENT=true` aktiv. Sonst gibt der Verlag jeden Druck in der Verwaltung frei und bekommt dafür nach Ablauf der Stornofrist eine Mail; Statusabfrage, Versandmails und Warnungen laufen trotzdem.
 - **Shop:** Die AGB-Zustimmung ersetzt den Testhinweis, der Knopf heißt „Zahlungspflichtig bestellen“. Verwaltung (`/admin`, `/api/admin`) nur hinter Cloudflare Access und Betreiberschlüssel.
 - **Noch offen vor dem ersten Markt:**
   - Mailversand aus dem Postausgang

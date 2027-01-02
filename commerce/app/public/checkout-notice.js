@@ -10,7 +10,7 @@ export function checkoutNotice(country,lang) {
     'Übliche Lieferzeit: zwei bis drei Wochen.'
   ]}:{title:'Printed for you: no change-of-mind returns',lines:[
     'You can cancel for a full refund until we can no longer stop the print order, usually about two hours after you order. After that, we do not accept returns or exchanges for a change of mind.',
-    'Damaged, faulty or wrong books are replaced or refunded in full.',
+    'Damaged, defective or wrong books are replaced or refunded in full.',
     'Usual delivery: two to three weeks.'
   ]};
 }
