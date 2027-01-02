@@ -133,14 +133,14 @@ test('providers: production uses api.lulu.com and live keys only; sandbox never 
   assert.ok(urls.every(u=>new URL(u).origin==='https://api.lulu.com'));
 });
 
-test('US pilot exposes only its two books and cannot open before a released pilot plan', async () => {
+test('US pilot exposes only its chosen editions and cannot open before a released pilot plan', async () => {
   const db = database();
   const calls = [];
   const svc = createService(productionEnv({DB:db,LIVE_PILOT_ONLY:'true',LIVE_COUNTRIES:'US,CA'}),stub(calls),undefined,openMarkets());
   const response = await call(svc,'/api/catalog');
   const productList = await response.json();
   assert.deepEqual(productList.items.map(item => [item.sku,item.prices.USD]).sort(),
-    [['CBB_001_EN_HC',2749],['CBB_001_EN_PB',1899]]);
+    [['CBB_001_EN_HC',2749],['CBB_001_EN_PB',1899],['ETS_001_EN_HC',2374],['ETS_001_EN_PB',1899]]);
   assert.equal(productList.live_enabled,false);
   assert.deepEqual(productList.countries,{});
   await assert.rejects(() => svc.quote(order()), /Direct sales are not open/);
