@@ -48,7 +48,7 @@ const readyTimeout=setTimeout(()=>secretReadyReject(new Error('Stripe listener n
 async function cleanup(){finished=true;listener?.kill();await new Promise(resolve=>server.close(resolve));db.close();}
 try {
   await ready;clearTimeout(readyTimeout);
-  const response=await service.route(new Request(`${origin}/api/orders/${id}/checkout`,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json','X-Order-Token':token},body:JSON.stringify({accepted_test:true})}));
+  const response=await service.route(new Request(`${origin}/api/orders/${id}/checkout`,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json','X-Order-Token':token},body:JSON.stringify({accepted_test:true,resident:true})}));
   if(!response.ok)throw new Error('Test Checkout could not be created');
   const checkout=await response.json();
   const fixturePath=join(folder,`webhook-${id}.json`);

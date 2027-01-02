@@ -24,7 +24,7 @@ function shop(provider={},extra={}) {
     call:(path,token,body)=>svc.route(new Request(origin+path,{method:body?'POST':'GET',headers:{Origin:origin,'Content-Type':'application/json','X-Order-Token':token},...(body?{body:JSON.stringify(body)}:{})})),
     async buy(state='NY') {
       const q=await svc.quote({email:'reader@example.com',language:'en',address:{name:'Jane Reader',street1:'1 Main St',city:'Albany',postcode:'12207',state_code:state,phone_number:'+1 518 555 0100',country_code:'US'},items:[{sku:product.sku,quantity:1}]});
-      assert.equal((await this.call(`/api/orders/${q.id}/checkout`,q.token,{accepted_terms:true})).status,200);
+      assert.equal((await this.call(`/api/orders/${q.id}/checkout`,q.token,{accepted_terms:true,resident:true})).status,200);
       const o=await svc.get(q.id);
       await svc.paid(o.id,{id:o.session_id,client_reference_id:o.id,amount_total:o.data.total,currency:'usd',livemode:true,payment_status:'paid'},`evt_${o.id}`);
       return q;
@@ -186,4 +186,68 @@ test('messages to US customers never speak of an EU right of withdrawal',()=>{
     const m=renderMessage({id:'0123456789',token:'t',data:{live,language,currency:'USD',address:{country_code:'US'},items:[],delivery:0,total:0}},kind,details,settings);
     assert.ok(!/withdrawal|widerruf/i.test(m.subject+m.text.replaceAll(settings.WITHDRAWAL_URL,'')));
   }
+});
+const day=days=>new Date(Date.now()+days*86400000).toISOString().slice(0,10);
+const admin=(s,id,action,body)=>s.svc.route(new Request(`${origin}/api/admin/orders/${id}/${action}`,{method:'POST',headers:{Origin:origin,'Content-Type':'application/json',Authorization:`Bearer ${settings.ADMIN_TOKEN}`},body:JSON.stringify(body)}));
+const codes=async s=>(await s.db.prepare("SELECT id FROM outbox WHERE kind='OPERATOR_ALERT'").all()).results.map(r=>r.id.replace(/^alert-[a-f0-9-]{36}-/,'')).sort();
+test('US checkout: no payment without the residence statement, and the statement and notice are kept',async()=>{
+  const s=shop(), q=await s.svc.quote({email:'reader@example.com',language:'en',address:{name:'Jane Reader',street1:'1 Main St',city:'Albany',postcode:'12207',state_code:'NY',phone_number:'+1 518 555 0100',country_code:'US'},items:[{sku:product.sku,quantity:1}]});
+  for(const body of [{accepted_terms:true},{accepted_terms:true,resident:false},{accepted_terms:true,resident:'yes'}]) {
+    const r=await s.call(`/api/orders/${q.id}/checkout`,q.token,body);assert.equal(r.status,409);assert.match((await r.json()).error,/email us before you order/);
+  }
+  assert.equal((await s.svc.get(q.id)).status,'QUOTED');
+  assert.equal((await s.call(`/api/orders/${q.id}/checkout`,q.token,{accepted_terms:true,resident:true})).status,200);
+  const {accepted}=(await s.svc.get(q.id)).data;
+  assert.equal(accepted.residence,'I normally live in the United States.');assert.match(accepted.notice.title,/no returns/);assert.ok(accepted.at);s.db.close();
+});
+test('a payment billed in another country is flagged before the print is released',async()=>{
+  const s=shop(), q=await s.svc.quote({email:'reader@example.com',language:'en',address:{name:'Jane Reader',street1:'1 Main St',city:'Albany',postcode:'12207',state_code:'NY',phone_number:'+1 518 555 0100',country_code:'US'},items:[{sku:product.sku,quantity:1}]});
+  await s.call(`/api/orders/${q.id}/checkout`,q.token,{accepted_terms:true,resident:true});const o=await s.svc.get(q.id);
+  const session={id:o.session_id,client_reference_id:o.id,amount_total:o.data.total,currency:'usd',livemode:true,payment_status:'paid',customer_details:{address:{country:'DE'}}};
+  await s.svc.paid(o.id,session,'evt_a');await s.svc.paid(o.id,session,'evt_b');
+  assert.deepEqual(await codes(s),['BILLING_COUNTRY_DIFFERS']);s.db.close();
+});
+test('a short first delay: silence is consent, the customer can still cancel for a full refund',async()=>{
+  const s=shop(), q=await s.buy();await s.change(q.id,{paid_at:ago(25*1440),lulu_status:'IN_PRODUCTION',last_provider_check:ago(5)},'IN_PRODUCTION');
+  await s.svc.processQueue({print:false});assert.ok((await codes(s)).includes('DISPATCH_NOTICE_DUE'));
+  assert.equal((await admin(s,q.id,'delay',{until:day(2),reason:'The printer is behind schedule.'})).status,400);
+  assert.equal((await admin(s,q.id,'delay',{until:day(20),reason:'The printer is behind schedule.'})).status,201);
+  const text=(await s.mails('DELAY_NOTICE'))[0];assert.match(text,/do not need to do anything/);assert.match(text,/cancel free of charge/);assert.match(text,/printer is behind schedule/);
+  const view=await (await s.call(`/api/orders/${q.id}`,q.token)).json();assert.equal(view.late_cancel,true);assert.equal(view.delay.consent_required,false);
+  await s.svc.processQueue({print:false});assert.equal((await s.mails('WITHDRAWAL_RECEIPT')).length,0);
+  const answer=await (await s.call(`/api/orders/${q.id}/withdrawal`,q.token,{lapsed:true})).json();assert.equal(answer.late,true);
+  assert.match((await s.mails('WITHDRAWAL_RECEIPT'))[0],/cancelled because of the delay.*within seven days/s);s.db.close();
+});
+test('a long delay without an express yes is cancelled and refunded; a yes keeps the order',async()=>{
+  for(const accept of [false,true]) {
+    const s=shop(), q=await s.buy();await s.change(q.id,{paid_at:ago(25*1440)});
+    assert.equal((await admin(s,q.id,'delay',{until:day(60),reason:'Paper is not available.'})).status,201);
+    assert.match((await s.mails('DELAY_NOTICE'))[0],/If we do not hear from you by then, we will cancel your order and refund you in full/);
+    if(accept)assert.equal((await s.call(`/api/orders/${q.id}/delay`,q.token,{})).status,200);
+    const {delay}=(await s.svc.get(q.id)).data;await s.change(q.id,{delay:{...delay,respond_by:ago(60)}});
+    await s.svc.processQueue({print:false});await s.svc.processQueue({print:false});
+    const receipts=await s.mails('WITHDRAWAL_RECEIPT');assert.equal(receipts.length,accept?0:1);
+    if(!accept){assert.match(receipts[0],/have not accepted the new shipping date/);await assert.rejects(()=>s.svc.submit(q.id));
+      assert.equal((await s.call(`/api/orders/${q.id}/delay`,q.token,{})).status,409);}
+    s.db.close();
+  }
+});
+test('every further delay needs an express yes, and no delay can be announced after the deadline',async()=>{
+  const s=shop(), q=await s.buy();await s.change(q.id,{paid_at:ago(25*1440)});
+  await admin(s,q.id,'delay',{until:day(10),reason:'The printer is behind schedule.'});
+  assert.equal((await admin(s,q.id,'delay',{until:day(15),reason:'The printer is still behind.'})).status,201);
+  assert.equal((await s.svc.get(q.id)).data.delay.consent_required,true);
+  assert.equal((await admin(s,q.id,'delay',{until:day(30),reason:'The printer is still behind.'})).status,409);
+  const late=await s.buy('CA');await s.change(late.id,{paid_at:ago(31*1440)});
+  assert.equal((await admin(s,late.id,'delay',{until:day(10),reason:'The printer is behind schedule.'})).status,409);
+  await s.svc.processQueue({print:false});assert.ok((await codes(s)).includes('DISPATCH_OVERDUE'));s.db.close();
+});
+test('a refund still open after three days is called in, and no longer once it is paid',async()=>{
+  const s=shop(), q=await s.buy();await s.call(`/api/orders/${q.id}/withdrawal`,q.token,{});
+  await s.svc.processQueue({print:false});assert.ok(!(await codes(s)).includes('REFUND_DUE'));
+  await s.db.prepare('UPDATE requests SET created=? WHERE order_id=?').bind(ago(4*1440),q.id).run();
+  await s.svc.processQueue({print:false});assert.equal((await codes(s)).filter(c=>c==='REFUND_DUE').length,1);
+  const p=await s.buy('CA');await s.call(`/api/orders/${p.id}/withdrawal`,p.token,{});await s.db.prepare('UPDATE requests SET created=? WHERE order_id=?').bind(ago(4*1440),p.id).run();
+  await s.db.prepare('UPDATE orders SET refunded=? WHERE id=?').bind((await s.svc.get(p.id)).data.total,p.id).run();
+  await s.svc.processQueue({print:false});assert.equal((await codes(s)).filter(c=>c==='REFUND_DUE').length,1);s.db.close();
 });

@@ -1,4 +1,4 @@
-import {checkoutNotice} from './checkout-notice.js';
+import {checkoutNotice,useTaxNotice} from './checkout-notice.js';
 const $=s=>document.querySelector(s);
 const node=(tag,text,cls)=>{const n=document.createElement(tag); if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 let lang=new URL(location.href).searchParams.get('lang') || localStorage.getItem('aeternus-language') || 'en';
@@ -60,7 +60,7 @@ function render(){
     art.append(node('span',b.author,'small'),node('strong',b.title),node('span','AETERNUS','small'));
     if(b.cover){art=node('img');art.src=b.cover;art.alt=b.title;art.className='book-image';art.loading='lazy';}
     const available=(catalog.simulation||b.approved)&&(!market()||market().formats.includes(b.format))&&!b.excluded_countries?.includes($('#country').value)&&Number.isSafeInteger(b.prices[currency])&&b.prices[currency]>0;
-    const copy=node('div');copy.append(node('span',b.language==='en'?tr('ENGLISCHE AUSGABE','ENGLISH EDITION'):tr('DEUTSCHE AUSGABE','GERMAN EDITION'),'eyebrow'),node('h3',b.title),node('p',b.author),node('p',`${b.format} · ISBN ${b.isbn}`,'format'),node('p',available?money(b.prices[currency],currency):tr('Noch nicht freigegeben','Not yet approved'),'price'));
+    const copy=node('div');copy.append(node('span',b.language==='en'?tr('ENGLISCHE AUSGABE','ENGLISH EDITION'):tr('DEUTSCHE AUSGABE','GERMAN EDITION'),'eyebrow'),node('h3',b.title),node('p',b.author),node('p',`${b.format} · ISBN ${b.isbn}`,'format'),...($('#country').value==='US'?[node('p',tr('Für Sie gedruckt. Keine Rückgabe, außer bei beschädigten, fehlerhaften oder falschen Büchern.','Printed to order. Nonreturnable unless damaged, defective or wrong.'),'format')]:[]),node('p',available?money(b.prices[currency],currency):tr('Noch nicht freigegeben','Not yet approved'),'price'));
     const add=node('button',available?tr('In den Warenkorb','Add to cart'):tr('Noch nicht bestellbar','Not available yet'),'primary'); add.disabled=!available;add.onclick=()=>{cart[b.sku]=Math.min(10,(cart[b.sku]||0)+1);changed();};copy.append(add);card.append(art,copy);list.append(card);
   }
   $('#cart-items').replaceChildren();let sum=0,count=0;
@@ -71,7 +71,9 @@ function render(){
     row.append(input,node('span',money(b.prices[currency]*quantity,currency)),remove);$('#cart-items').append(row);sum+=b.prices[currency]*quantity;count+=quantity;
   }
   if(!count)$('#cart-items').append(node('p',tr('Ihr Warenkorb ist noch leer.','Your cart is empty.')));
-  $('#cart-total').textContent=tr('Bücher: ','Books: ')+money(sum,currency)+tr(' · Versand wird berechnet.',' · Shipping calculated next.');
+  // The shipping price is fixed per order, so it is shown before anyone types an address.
+  const rates=market()?.shipping_cents,formats=Object.keys(cart).map(sku=>catalog.items.find(i=>i.sku===sku)?.format),freight=rates&&count&&!catalog.simulation?Math.max(...formats.map(f=>rates[f]??NaN)):NaN;
+  $('#cart-total').textContent=tr('Bücher: ','Books: ')+money(sum,currency)+(Number.isFinite(freight)?tr(' · Versand: ',' · Shipping: ')+money(freight,currency)+tr(' · Gesamt: ',' · Total: ')+money(sum+freight,currency):tr(' · Versand wird berechnet.',' · Shipping calculated next.'));
   $('#cart-link').textContent=tr('Warenkorb','Cart')+` (${count})`;
 }
 function changed(){localStorage.setItem('aeternus-cart',JSON.stringify(cart));quote=null;$('#quote').replaceChildren();render();}
@@ -83,13 +85,25 @@ $('#address').onsubmit=async event=>{event.preventDefault();try{
   quote=await api('/api/quote',{email,language:lang,address:form,items:Object.entries(cart).map(([sku,quantity])=>({sku,quantity}))});
   active=quote.id;sessionStorage.setItem('aeternus-active-order',active);sessionStorage.setItem(`aeternus-order-${active}`,quote.token);
   const area=$('#quote');area.replaceChildren();area.append(node('p',`${tr('Bücher','Books')}: ${money(quote.merchandise,quote.currency)} · ${tr('Versand','Shipping')}: ${money(quote.delivery,quote.currency)}`),node('p',tr('Gesamt: ','Total: ')+money(quote.total,quote.currency),'total'));
-  const notice=checkoutNotice($('#country').value,lang);if(notice){const box=node('div',undefined,'checkout-notice');box.append(node('strong',notice.title),...notice.lines.map(line=>node('p',line)));area.append(box);}
+  const notice=checkoutNotice($('#country').value,lang);if(notice){const box=node('div',undefined,'checkout-notice');box.append(node('strong',notice.title),...notice.lines.map(line=>node('p',line)));const tax=useTaxNotice($('#country').value,lang);if(tax)box.append(node('p',tax));area.append(box);}
+  // California BPC 17538(d): legal name and street address on the order screen, with the way to get them by email right next to them.
+  const {seller}=catalog;if(seller){const box=node('div',undefined,'checkout-seller');const mailto=node('a',seller.email);mailto.href=`mailto:${seller.email}`;
+    const ask=node('p',tr('Diese Angaben und unsere Rückgabebedingungen schicken wir Ihnen auch per E-Mail, spätestens fünf Tage nach Ihrer Anfrage an ','We will also email you this information and our return policy. Write to ')); ask.append(mailto,document.createTextNode(tr('.',' and you will have it within five days.')));
+    box.append(node('strong',tr('Ihr Verkäufer','Your seller')),node('p',seller.name),node('p',seller.address+(seller.phone?` · ${seller.phone}`:'')),ask);area.append(box);}
+  // Where the customer normally lives decides which consumer law applies. A plain fact, no waiver.
+  const residence=market()?.residence;let home=null;
+  if(residence){const set=node('fieldset');set.append(node('legend',tr('Wo leben Sie gewöhnlich?','Where do you normally live?')));
+    const away=node('p',tr('Bitte schreiben Sie uns vor der Bestellung. Wir klären mit Ihnen, wie Sie das Buch bekommen und welche Rechte für Sie gelten. ','Please email us before you order. We will work out with you how to get the book to you and which rights apply. '));away.hidden=true;
+    if(seller){const a=node('a',seller.email);a.href=`mailto:${seller.email}`;away.append(a);}
+    for(const [value,text] of [['yes',residence[lang]],['no',tr('Ich lebe gewöhnlich in einem anderen Land.','I normally live in another country.')]]){const option=node('label'),input=node('input');input.type='radio';input.name='residence';input.value=value;
+      input.onchange=()=>{home=value==='yes';away.hidden=home;ready();};option.append(input,document.createTextNode(' '+text));set.append(option);}
+    set.append(away);area.append(set);}
   const label=node('label');const check=node('input');check.type='checkbox';label.append(check);
   if(catalog.live){const link=(href,text)=>{const a=node('a',text);a.href=href;a.target='_blank';a.rel='noopener';return a;};
     label.append(document.createTextNode(tr(' Ich habe die ',' I have read the ')),link(catalog.legal.terms,tr('AGB','terms of sale')),document.createTextNode(tr(' und die ',' and the ')),link(returnsUrl(),market()?.returns_policy==='CANCELLATION'?tr('Stornobedingungen','cancellation policy'):tr('Widerrufsbelehrung','cancellation policy')),document.createTextNode(tr(' gelesen und akzeptiere die AGB.',' and accept the terms of sale.')));}
   else label.append(document.createTextNode(tr(' Ich habe verstanden: ausschließlich Testbestellung, keine echte Zahlung.',' I understand: test order only, no real payment.')));
-  const pay=node('button',catalog.live?tr('Zahlungspflichtig bestellen','Order and pay'):tr('Testbestellung fortsetzen','Continue test order'),'primary');pay.disabled=true;check.onchange=()=>pay.disabled=!check.checked;
-  pay.onclick=async()=>{pay.disabled=true;try{const result=await api(`/api/orders/${active}/checkout`,catalog.live?{accepted_terms:true}:{accepted_test:true});location.assign(result.url);}catch(error){message(error);pay.disabled=false;}};
+  const pay=node('button',catalog.live?tr('Zahlungspflichtig bestellen','Order and pay'):tr('Testbestellung fortsetzen','Continue test order'),'primary');pay.disabled=true;const ready=()=>{pay.disabled=!check.checked||(!!residence&&!home);};check.onchange=ready;
+  pay.onclick=async()=>{pay.disabled=true;try{const result=await api(`/api/orders/${active}/checkout`,{...(catalog.live?{accepted_terms:true}:{accepted_test:true}),...(residence?{resident:home===true}:{})});location.assign(result.url);}catch(error){message(error);pay.disabled=false;}};
   area.append(label,pay);$('#message').textContent='';
 }catch(error){message(error);}};
 function stage(data){
@@ -102,16 +116,23 @@ async function refresh(){if(!active)return;const data=await api(`/api/orders/${a
   for(const i of data.items)area.append(node('p',`${i.quantity} × ${i.title} · ${i.format}`));
   if(data.status==='PAYMENT_PENDING')area.append(node('p',catalog.live?tr('Die Zahlung wird bestätigt. Bitte diese Seite gleich neu laden.','Your payment is being confirmed. Please refresh this page shortly.'):tr('Die Zahlung wartet. In der lokalen Verwaltung kann sie simuliert werden.','Payment is pending. It can be simulated in local administration.')));
   // Under the cancellation policy customers can cancel until the order goes to the printer; a statutory right of withdrawal stays open longer.
-  const us=data.returns_policy?data.returns_policy==='CANCELLATION':data.country==='US',early=data.status==='PAID';
-  $('#withdrawal').hidden=data.cancellation_requested||['QUOTED','PAYMENT_PENDING','REFUNDED'].includes(data.status)||(us&&!early);
+  const us=data.returns_policy?data.returns_policy==='CANCELLATION':data.country==='US',early=data.status==='PAID',late=data.late_cancel;
+  $('#withdrawal').hidden=data.cancellation_requested||['QUOTED','PAYMENT_PENDING','REFUNDED'].includes(data.status)||(us&&!early&&!late);
   $('#withdrawal-title').textContent=us?tr('Bestellung stornieren','Cancel this order'):tr('Vertrag hier widerrufen','Withdraw from your contract');
-  $('#withdrawal-text').textContent=us?tr('Ihre Bestellung ist noch nicht im Druck. Wenn Sie jetzt stornieren, wird sie nicht gedruckt, und wir erstatten den vollen Betrag samt Versand.','Your order has not gone to print yet. If you cancel now, it will not be printed and we refund the full amount, including shipping.')
+  $('#withdrawal-text').textContent=us&&late?tr('Der Versand verzögert sich. Sie können kostenlos stornieren, und wir erstatten den vollen Betrag samt Versand binnen sieben Tagen.','Shipping is delayed. You can cancel free of charge, and we refund the full amount, including shipping, within seven days.'):us?tr('Ihre Bestellung ist noch nicht im Druck. Wenn Sie jetzt stornieren, wird sie nicht gedruckt, und wir erstatten den vollen Betrag samt Versand.','Your order has not gone to print yet. If you cancel now, it will not be printed and we refund the full amount, including shipping.')
     :tr('Der Widerruf wird dokumentiert; Sie erhalten eine Bestätigung per E-Mail.','Your withdrawal is recorded and confirmed by email.');
   $('#withdrawal-button').textContent=us?tr('Bestellung stornieren','Cancel order'):tr('Widerruf bestätigen','Confirm withdrawal');
-  if(us&&!early&&['SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION'].includes(data.status)&&!data.cancellation_requested)area.append(node('p',tr('Das Buch wird bereits für Sie gedruckt. Eine Stornierung ist hier nicht mehr möglich.','Your book is already with the printer, so it can no longer be cancelled here.')));
+  if(data.delay&&!data.cancellation_requested&&data.status!=='REFUNDED'&&!['SHIPPED','DELIVERED'].includes(data.status)){
+    const date=value=>new Intl.DateTimeFormat(lang,{dateStyle:'long',timeZone:'UTC'}).format(new Date(value));
+    area.append(node('p',tr(`Der Versand verzögert sich. Neuer Termin: spätestens ${date(data.delay.until)}. Grund: ${data.delay.reason}`,`Shipping is delayed. New date: by ${date(data.delay.until)}. Reason: ${data.delay.reason}`)));
+    if(data.delay.accepted)area.append(node('p',tr('Sie haben dem neuen Termin zugestimmt.','You have accepted the new date.')));
+    else{if(data.delay.consent_required)area.append(node('p',tr(`Bitte antworten Sie bis zum ${date(data.delay.respond_by)}. Sonst stornieren wir und erstatten den vollen Betrag.`,`Please reply by ${date(data.delay.respond_by)}. Otherwise we will cancel your order and refund you in full.`)));
+      const yes=node('button',tr('Neuen Termin annehmen','Accept the new date'),'primary');yes.onclick=async()=>{yes.disabled=true;try{await api(`/api/orders/${active}/delay`,{});await refresh();}catch(error){message(error);yes.disabled=false;}};area.append(yes);}
+  }
+  if(us&&!early&&!late&&['SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION'].includes(data.status)&&!data.cancellation_requested)area.append(node('p',tr('Das Buch wird bereits für Sie gedruckt. Eine Stornierung ist hier nicht mehr möglich.','Your book is already with the printer, so it can no longer be cancelled here.')));
 }
 $('#refresh').onclick=()=>refresh().catch(message);
 $('#withdrawal').onsubmit=async event=>{event.preventDefault();try{const result=await api(`/api/orders/${active}/withdrawal`,{note:new FormData(event.target).get('note')});await refresh();
-  $('#order-status').append(node('p',result.stopped?tr('Ihre Bestellung wird nicht gedruckt. Wir erstatten den vollen Betrag und haben Ihnen eine Bestätigung geschickt.','Your order will not be printed. We will refund the full amount and have emailed you a confirmation.')
+  $('#order-status').append(node('p',result.stopped||result.late?tr('Ihre Bestellung ist storniert. Wir erstatten den vollen Betrag samt Versand und schicken Ihnen eine Bestätigung.','Your order is cancelled. We will refund the full amount, including shipping, and email you a confirmation.')
     :tr('Ihre Nachricht ist eingegangen. Wir prüfen sie und schreiben Ihnen.','We have received your request and will email you.')));}catch(error){message(error);}};
 try{catalog=await api('/api/catalog');if(catalog.live)$('#testbar').hidden=true;else if(!catalog.simulation)$('#testbar').textContent=tr('SANDBOX · Testzahlungen / Testdruckaufträge','SANDBOX · test payments and test print orders only');prepare();const linked=wanted&&catalog.items.find(b=>b.isbn===wanted);if(linked)$('#search').value=linked.title;render();if(linked&&!active)$('#books').scrollIntoView();await refresh();}catch(error){message(error);}

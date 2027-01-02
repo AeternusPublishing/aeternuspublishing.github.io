@@ -26,4 +26,4 @@ export function marketFindings(code,market) {
 }
 // What the storefront may know about a country.
 export const publicMarket=market=>({name:market.name,currency:market.currency,formats:market.formats,returns_policy:market.returns_policy,
-  regions:market.regions?{label:market.regions.label,allowed:market.regions.allowed}:null,postcode:market.postcode||null,pages:market.pages||{}});
+  regions:market.regions?{label:market.regions.label,allowed:market.regions.allowed}:null,postcode:market.postcode||null,residence:market.residence||null,shipping_cents:market.shipping_cents||null,pages:market.pages||{}});
