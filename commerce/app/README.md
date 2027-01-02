@@ -121,3 +121,12 @@ Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_te
   - D1 anlegen und den Access-Zugang für die Verwaltung einrichten
   - Rechtsseiten online
   - Ende-zu-Ende-Probe mit einer echten Kleinbestellung
+
+## Stornosperre und Meldungen an den Verlag (02.01.2027)
+
+- **Stornosperre:** Eine bezahlte Bestellung wartet 120 Minuten (`CANCEL_HOLD_MINUTES`, Vorgabe aus `checkout-notice.js`), bevor `processQueue` sie an Lulu gibt. Eine Stornierung in dieser Zeit verhindert den Druck sicher; die Prüfung liegt in derselben Datenbankanweisung wie die Übergabe.
+- **Meldungen:** Der Shop schreibt an `OPERATOR_EMAIL` je Bestellung und Ursache genau einmal: Druckauftrag unklar, gescheitert, unbezahlt oder nicht begonnen, Stand nicht abrufbar, nach 14 Tagen nicht versandt, Stornierung eingegangen. Ohne Kundenanschrift.
+- **Bestelllink:** Die Bestätigung führt zur Bestellung samt Stornoknopf. Der Zugangsschlüssel steht hinter dem `#` und erreicht so kein Serverprotokoll.
+- **Löschfrist:** Nie bezahlte Bestellungen samt Anschrift werden 30 Tage nach der letzten Änderung gelöscht (nur Produktion).
+- **Bundesstaat:** Nur echte US-Kürzel; sonst ließe sich die Verkaufsgrenze je Staat umgehen.
+- Erstattungen laufen in der Produktion weiter von Hand über Stripe. Der Markt bleibt geschlossen.

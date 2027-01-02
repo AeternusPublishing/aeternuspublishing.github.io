@@ -2,3 +2,4 @@
 
 .book-image{width:145px;height:218px;object-fit:contain;box-shadow:5px 6px 12px #0002}.books{margin-bottom:1.5rem}#more{margin-bottom:2rem}@media(max-width:800px){.book-image{width:120px;height:180px}}
 .checkout-notice{border:2px solid var(--ink);padding:1rem 1.2rem;margin:1rem 0}.checkout-notice strong{font-size:1.1rem}.checkout-notice p{margin:.4rem 0}
+.fields select{width:100%;padding:.8rem;margin-top:.4rem;display:block}#legal-links a{margin-right:1.2rem}.checkout-notice+label{display:block;margin-bottom:1rem}

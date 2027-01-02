@@ -1,6 +1,6 @@
 // Plain-language returns and delivery notice shown next to the pay button, before payment (US pilot).
-// Keep it in step with the cancellation and shipping pages. Lulu can stop a print order only during
-// the production delay that providers.mjs requests (120 minutes).
+// Keep it in step with the cancellation and shipping pages. The shop itself holds a paid order for
+// this long before it goes to the printer (service.mjs); Lulu then adds the delay providers.mjs requests.
 export const CANCEL_WINDOW_MINUTES=120;
 export function checkoutNotice(country,lang) {
   if(country!=='US')return null;
