@@ -7,6 +7,8 @@ const alerts={
   PRINT_STATUS_UNKNOWN:d=>['Unbekannte Meldung der Druckerei',`Lulu meldet: ${d.status}. Diesen Stand kennt der Shop nicht.`,'Bitte den Auftrag bei Lulu ansehen.'],
   PRINT_STATUS_UNREACHABLE:()=>['Stand des Druckauftrags seit über einem Tag nicht abrufbar','Bitte den Auftrag bei Lulu ansehen.'],
   PRINT_NOT_STARTED:d=>['Bezahlte Bestellung wird nicht gedruckt',`Der Shop hat den Druck nicht begonnen: ${d.reason}`,'Bitte klären. Sonst den Betrag in Stripe erstatten.'],
+  REFUNDED_STILL_PRINTING:()=>['Voll erstattet, der Druckauftrag läuft noch','Der Kunde hat sein Geld zurück, das Buch wird aber weiter gedruckt.','Bitte sofort im Lulu-Konto versuchen, den Auftrag zu stornieren.'],
+  PARTIAL_REFUND_BEFORE_PRINT:()=>['Teilerstattung vor dem Druck, Druck angehalten','Der Shop druckt Bestellungen mit Teilerstattung nicht von selbst.','Bitte den Rest in Stripe erstatten oder den Druck bei Lulu von Hand veranlassen und dem Kunden schreiben.'],
   DISPATCH_DEADLINE:d=>['Bestellung nach 14 Tagen noch nicht versandt',`Bezahlt am ${d.paid}. Zugesagt ist der Versand binnen 30 Tagen.`,'Bitte bei Lulu nachfragen. Reicht die Zeit nicht, vor Ablauf dem Kunden schreiben und die kostenlose Stornierung anbieten.'],
   CANCELLATION_REQUEST:d=>d.stopped?['Bestellung storniert, Druck angehalten','Das Buch wird nicht gedruckt.','Bitte den vollen Betrag samt Versand binnen sieben Werktagen in Stripe erstatten.']
     :['Stornowunsch nach Übergabe an die Druckerei','Bitte sofort im Lulu-Konto versuchen, den Auftrag zu stornieren.','Gelingt das, den vollen Betrag in Stripe erstatten. Dem Kunden in jedem Fall schreiben.']
@@ -61,7 +63,7 @@ export function renderMessage(order,kind,details,env={}) {
     ?(english?'Your order had not gone to print and will not be printed. We will refund the full amount, including shipping, to your original payment method.':'Ihre Bestellung war noch nicht im Druck und wird nicht gedruckt. Wir erstatten den vollen Betrag samt Versand auf Ihrem Zahlungsweg.')
     :(english?'Your order has already been passed to the printer. We will check whether it can still be stopped and email you either way.':'Ihre Bestellung ist bereits an die Druckerei übergeben. Wir prüfen, ob sie sich noch anhalten lässt, und schreiben Ihnen in jedem Fall.'),
     `${english?'Received':'Eingang'}: ${details.received}`,`${english?'Reference':'Vorgang'}: ${details.request_id}`);
-  if(kind==='REFUND_RECEIPT')lines.push(`${english?'Amount':'Betrag'}: ${amounts.format(details.amount/100)}`,`${english?'Provider status':'Anbieterstand'}: ${details.provider_status}`);
+  if(kind==='REFUND_RECEIPT')lines.push(`${english?'Amount':'Betrag'}: ${amounts.format(details.amount/100)}`,live?(english?'The money goes back to the payment method you used. Your bank may need a few days to show it.':'Das Geld geht auf Ihr ursprüngliches Zahlungsmittel zurück. Bis es dort erscheint, können einige Tage vergehen.'):`${english?'Provider status':'Anbieterstand'}: ${details.provider_status}`);
   if(live) {
     if(kind==='ORDER_RECEIPT'&&env.TERMS_URL&&env.WITHDRAWAL_URL)lines.push('',
       english?`Terms of sale: ${env.TERMS_URL}`:`Allgemeine Geschäftsbedingungen: ${env.TERMS_URL}`,

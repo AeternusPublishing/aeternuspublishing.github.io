@@ -247,6 +247,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     const since = Date.now() - Date.parse(order.data.submitted_at || order.created);
     if (job.status?.name === 'UNPAID' && since > 60*MINUTE) await alert(order,'PRINT_UNPAID',{job_id:order.job_id}).run();
     if (!next) {await alert(order,'PRINT_STATUS_UNKNOWN',{job_id:order.job_id,status:job.status?.name || 'UNKNOWN'}).run(); await event(id,'PROVIDER_STATUS_REVIEW',{status:job.status?.name || 'UNKNOWN'}).run(); return order;}
+    if (next === 'CANCELLED' && order.refunded === order.data.total) return transition(await get(id),'REFUNDED',{},{provider:job.status.name});
     if (next === 'CANCELLED') {await alert(order,'PRINT_JOB_FAILED',{job_id:order.job_id,status:job.status.name}).run(); await event(id,'PROVIDER_FAILURE_REVIEW',{status:job.status.name}).run(); return order;}
     if (fulfillmentRank[next] <= fulfillmentRank[order.status]) return order;
     const changed = await transition(order,next,{lulu_status:job.status.name,tracking:job.line_items || []});
@@ -289,6 +290,24 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       await event(order.id,'REFUND_UNKNOWN',{request_id:body.request_id}).run();
       return {request_id:body.request_id,status:'MANUAL_RECONCILIATION_REQUIRED'};
     }
+  }
+  // Refunds issued in the Stripe dashboard (the only way in production) reach the shop here, so a refunded book is never printed.
+  // Stripe reports the running total per charge; repeated or late notices change nothing.
+  async function refundNotice(charge, eventId) {
+    assert(charge.livemode === live && Number.isSafeInteger(charge.amount_refunded) && charge.amount_refunded > 0, 'Refund notice invalid', 409);
+    const row = charge.payment_intent ? await query("SELECT id FROM orders WHERE json_extract(data,'$.payment_intent')=?",String(charge.payment_intent)).first() : null;
+    if (!row) return {ignored:true};
+    const before = await get(row.id);
+    assert(charge.currency?.toUpperCase() === before.data.currency && charge.amount_refunded <= before.data.total, 'Refund does not match order', 409);
+    const raised = await query('UPDATE orders SET refunded=?,updated=? WHERE id=? AND refunded<?',charge.amount_refunded,now(),row.id,charge.amount_refunded).run();
+    await query('INSERT OR IGNORE INTO events VALUES (?,?,?,?,?)',eventId,row.id,now(),'STRIPE_REFUND',JSON.stringify({refunded:charge.amount_refunded})).run();
+    let order = await get(row.id);
+    const full = order.refunded === order.data.total, dead = fromLulu[order.data.lulu_status] === 'CANCELLED';
+    if (full && (order.status === 'PAID' || (order.status === 'PRINT_SUBMITTED' && dead))) order = await transition(order,'REFUNDED');
+    else if (full && ['SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED'].includes(order.status)) await alert(order,'REFUNDED_STILL_PRINTING',{job_id:order.job_id}).run();
+    else if (order.status === 'PAID') await alert(order,'PARTIAL_REFUND_BEFORE_PRINT').run();
+    if (raised.meta.changes === 1) await mail(order,'REFUND_RECEIPT',{amount:charge.amount_refunded-before.refunded,currency:order.data.currency,provider_status:'succeeded'}).run();
+    return {received:true};
   }
   const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,cancellation_requested:requested,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
     items:o.data.items.map(i=>({sku:i.sku,title:i.title,format:i.format,quantity:i.quantity,unit:i.unit})),tracking:o.data.tracking || []});
@@ -354,6 +373,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
         await stripeSignature(raw,request.headers.get('Stripe-Signature'),env.STRIPE_WEBHOOK_SECRET);
         const payload = JSON.parse(raw);
         assert(payload.livemode === live && /^evt_/.test(payload.id || ''),'Webhook mode mismatch or invalid event',409);
+        if (payload.type === 'charge.refunded') return json(await refundNotice(payload.data.object,payload.id));
         if (!['checkout.session.completed','checkout.session.async_payment_succeeded'].includes(payload.type)) return json({ignored:true});
         if (payload.data.object.payment_status !== 'paid') return json({awaiting_payment:true});
         return json(await paid(payload.data.object.client_reference_id,payload.data.object,payload.id));
