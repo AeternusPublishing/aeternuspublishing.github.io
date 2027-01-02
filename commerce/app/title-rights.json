@@ -1,0 +1,5 @@
+{
+  "how_to": "Works the publisher has decided not to sell in certain countries. A catalogue item of such a work must carry the same excluded_countries; the shop then refuses it there.",
+  "WRB_001": {"excluded_countries": ["US", "ES"], "decision": "decision_wrb_vertrieb_ohne_usa_und_spanien_20261120", "until": "US 2036-12-31, ES 2031-12-31"},
+  "WRB_002": {"excluded_countries": ["US", "ES"], "decision": "decision_wrb_vertrieb_ohne_usa_und_spanien_20261120", "until": "US 2040-12-31, ES 2031-12-31"}
+}

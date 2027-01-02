@@ -3,6 +3,7 @@
 import {readFileSync} from 'node:fs';
 import catalog from './catalog.json' with {type:'json'};
 import {productFindings} from './product-check.mjs';
+import rights from './title-rights.json' with {type:'json'};
 const SOLD=['LIVE','EINGEREICHT','HOCHGELADEN','FREIGEGEBEN'],FORMATS={taschenbuch:'Paperback',hardcover:'Hardcover'};
 export function candidates(rows,items,currency='USD') {
   const byIsbn=new Map();
@@ -17,8 +18,10 @@ export function candidates(rows,items,currency='USD') {
   return [...byIsbn.values()].map(({rank,...c})=>{
     const item=items.find(i=>i.isbn===c.isbn);
     const needs=item?productFindings(item,currency):['NOT_IN_SHOP_CATALOG','PAGE_COUNT_MISSING','LULU_PROFILE_MISSING','PRICE_MISSING','COVER_EVIDENCE_MISSING','INTERIOR_EVIDENCE_MISSING','PRODUCT_NOT_APPROVED'];
+    const excluded=rights[c.work]?.excluded_countries||[];
+    if(excluded.length)needs.push(`NOT_FOR_SALE_IN:${excluded.join('+')}`);
     if(item?.pages&&c.pages&&item.pages!==c.pages)needs.push('PAGE_COUNT_DIFFERS');
-    return {...c,on_sale:rank===0,needs};
+    return {...c,on_sale:rank===0,excluded_countries:excluded,needs};
   }).sort((a,b)=>Number(b.on_sale)-Number(a.on_sale)||a.work.localeCompare(b.work)||b.format.localeCompare(a.format));
 }
 if(process.argv[1]?.replaceAll('\\','/').endsWith('/title-candidates.mjs')) {
