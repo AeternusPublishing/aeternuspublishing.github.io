@@ -129,4 +129,5 @@ Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_te
 - **Bestelllink:** Die Bestätigung führt zur Bestellung samt Stornoknopf. Der Zugangsschlüssel steht hinter dem `#` und erreicht so kein Serverprotokoll.
 - **Löschfrist:** Nie bezahlte Bestellungen samt Anschrift werden 30 Tage nach der letzten Änderung gelöscht (nur Produktion).
 - **Bundesstaat:** Nur echte US-Kürzel; sonst ließe sich die Verkaufsgrenze je Staat umgehen.
-- Erstattungen laufen in der Produktion weiter von Hand über Stripe. Der Markt bleibt geschlossen.
+- **Erstattung:** In der Produktion von Hand in Stripe. Die Rückmeldung `charge.refunded` trägt sie im Shop ein, hält einen noch nicht begonnenen Druck an, schreibt dem Kunden und warnt den Verlag, wenn der Druckauftrag schon läuft. **Der Live-Webhook in Stripe muss dafür neben den zwei Checkout-Ereignissen auch `charge.refunded` senden.**
+- Der Markt bleibt geschlossen.

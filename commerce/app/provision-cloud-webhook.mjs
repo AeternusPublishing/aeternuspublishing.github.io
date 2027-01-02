@@ -14,7 +14,7 @@ try{previous=JSON.parse(await readFile(new URL('./evidence/cloud-webhook-provisi
 // Stripe idempotency responses expire. Never create a second endpoint after that window.
 if(previous&&Date.now()-Date.parse(previous.verified_at)>12*60*60*1000)throw new Error('Endpoint already provisioned; do not recreate it. Use the existing Cloudflare signing secret.');
 const params=new URLSearchParams({url:endpoint,description:'AETERNUS private sandbox shop',
-  'enabled_events[0]':'checkout.session.completed','enabled_events[1]':'checkout.session.async_payment_succeeded'});
+  'enabled_events[0]':'checkout.session.completed','enabled_events[1]':'checkout.session.async_payment_succeeded','enabled_events[2]':'charge.refunded'});
 const response=await fetch('https://api.stripe.com/v1/webhook_endpoints',{method:'POST',
   headers:{Authorization:`Bearer ${env.STRIPE_KEY}`,'Idempotency-Key':'aeternus-private-cloud-webhook-20261007','Content-Type':'application/x-www-form-urlencoded'},
   body:params,signal:AbortSignal.timeout(20000)});

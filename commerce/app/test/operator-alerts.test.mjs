@@ -121,3 +121,42 @@ test('every alert renders in German',()=>{
   for(const code of ['PRINT_SUBMISSION_UNKNOWN','PRINT_JOB_FAILED','PRINT_UNPAID','PRINT_STATUS_UNKNOWN','PRINT_STATUS_UNREACHABLE','PRINT_NOT_STARTED','DISPATCH_DEADLINE','CANCELLATION_REQUEST'])
     assert.match(renderMessage(order,'OPERATOR_ALERT',{code}).text,/Bestellung: abcdef12/);
 });
+
+// Refunds are issued in the Stripe dashboard; the signed charge.refunded notice is the only way the shop learns of them.
+const secret='whsec_fixture';
+async function refundEvent(s,id,cents,{pi=`pi_${id}`,event='evt_refund_1',type='charge.refunded'}={}) {
+  const raw=JSON.stringify({id:event,type,livemode:true,data:{object:{livemode:true,payment_intent:pi,amount_refunded:cents,currency:'usd'}}}), t=Math.floor(Date.now()/1000);
+  const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(secret),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  const v1=Buffer.from(await crypto.subtle.sign('HMAC',key,new TextEncoder().encode(`${t}.${raw}`))).toString('hex');
+  return s.svc.route(new Request(origin+'/api/webhooks/stripe',{method:'POST',headers:{'Stripe-Signature':`t=${t},v1=${v1}`},body:raw}));
+}
+const paidShop=async provider=>{const s=shop(provider,{STRIPE_WEBHOOK_SECRET:secret}), q=await s.buy();await s.change(q.id,{payment_intent:`pi_${q.id}`,paid_at:ago(600)});return {s,q};};
+
+test('a full refund in the Stripe dashboard stops the print and is confirmed to the customer once',async()=>{
+  const {s,q}=await paidShop();
+  for(let i=0;i<2;i++)assert.equal((await refundEvent(s,q.id,q.total)).status,200);
+  await s.svc.processQueue();assert.equal(s.calls.length,0);
+  const o=await s.svc.get(q.id);assert.equal(o.status,'REFUNDED');assert.equal(o.refunded,q.total);
+  const mails=await s.mails('REFUND_RECEIPT');assert.equal(mails.length,1);assert.match(mails[0],/\$30\.99/);assert.doesNotMatch(mails[0],/Provider/);
+  assert.deepEqual(await s.alerts(),[]);s.db.close();
+});
+test('a partial refund before printing holds the print and tells the publisher',async()=>{
+  const {s,q}=await paidShop();
+  await refundEvent(s,q.id,500);await s.svc.processQueue();assert.equal(s.calls.length,0);
+  assert.match((await s.alerts())[0].subject,/Teilerstattung vor dem Druck/);
+  await refundEvent(s,q.id,q.total,{event:'evt_refund_2'});assert.equal((await s.svc.get(q.id)).status,'REFUNDED');
+  assert.match((await s.mails('REFUND_RECEIPT'))[1],/\$25\.99/);s.db.close();
+});
+test('a refund while the print job runs warns the publisher; once Lulu cancels, the order closes',async()=>{
+  let state='CREATED';const {s,q}=await paidShop({getJob:async()=>({status:{name:state}})});
+  await s.svc.processQueue();await refundEvent(s,q.id,q.total);
+  assert.equal((await s.svc.get(q.id)).status,'PRINT_SUBMITTED');
+  state='CANCELED';await s.svc.poll(q.id);assert.equal((await s.svc.get(q.id)).status,'REFUNDED');
+  const alerts=await s.alerts();assert.equal(alerts.length,1);assert.match(alerts[0].subject,/Druckauftrag läuft noch/);s.db.close();
+});
+test('refund notices for other payments or impossible amounts change nothing',async()=>{
+  const {s,q}=await paidShop();
+  assert.equal((await (await refundEvent(s,q.id,q.total,{pi:'pi_other'})).json()).ignored,true);
+  assert.equal((await refundEvent(s,q.id,q.total+1)).status,409);
+  assert.equal((await s.svc.get(q.id)).refunded,0);s.db.close();
+});

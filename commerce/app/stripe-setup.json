@@ -17,7 +17,7 @@
     "secret_storage":"OS or hosting secret vault; never repository or chat",
     "server_secrets":["STRIPE_KEY (sk_test_)","STRIPE_WEBHOOK_SECRET (whsec_)"],
     "webhook_path":"/api/webhooks/stripe",
-    "webhook_events":["checkout.session.completed","checkout.session.async_payment_succeeded"],
+    "webhook_events":["checkout.session.completed","checkout.session.async_payment_succeeded","charge.refunded"],
     "signature_tolerance_seconds":300,
     "fulfillment_trigger":"Verified signed webhook only; never the browser success redirect",
     "private_test_host_required":true,
