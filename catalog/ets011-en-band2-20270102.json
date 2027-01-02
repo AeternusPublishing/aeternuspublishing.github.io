@@ -1,0 +1,68 @@
+{
+  "id": "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+  "work_id": "ETS_011_BAND_II",
+  "language": "en",
+  "title": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+  "subtitle": "",
+  "author": "ernest-thompson-seton",
+  "authorName": "Ernest Thompson Seton",
+  "contributors": [],
+  "series": "bernstein",
+  "series_number": null,
+  "original_title": "The Book of Woodcraft and Indian Lore",
+  "original_publication_year": 1912,
+  "isbn": {
+    "paperback": "9783676053044",
+    "hardcover": "9783676053051",
+    "ebook": null
+  },
+  "formats": {},
+  "description": {
+    "short": "The second volume continues into camp management, cooking, games, woodland medicine, natural history, fungi, forestry, traditional crafts, and campfire narratives.",
+    "long": "The second volume continues into camp management, cooking, games, woodland medicine, natural history, fungi, forestry, traditional crafts, and campfire narratives."
+  },
+  "publisherDescriptionHTML": "<ul><li>Complete 1912 text, word for word</li><li>Seton’s own drawings from the first edition</li><li>Seton’s index for both volumes</li><li>Author portrait and biography</li><li>Glossary and Dramatis Personae</li></ul><p>Volume II of Ernest Thompson Seton’s <i>The Book of Woodcraft and Indian Lore</i> continues into camp management, cooking, games, woodland medicine, natural history, fungi, forestry, traditional crafts, and campfire narratives. The range reflects Seton’s understanding of outdoor life as a field of practical activity, observation, and shared experience.</p><p>These later sections may be read in sequence or consulted by subject. They preserve the interests, terminology, and explanatory methods of an early twentieth-century naturalist whose work joined close description with an experienced teacher’s wish to make knowledge accessible.</p><p>The new editorial material includes a preface, selected glossary, and afterword on the development and transmission of outdoor knowledge. The afterword considers Charles Alexander Eastman’s acknowledged contribution to Seton’s work and the practical connection with Horace Kephart. Together with Volume I, this edition presents a substantial classic of Woodcraft for readers interested in natural history, camp literature, and the pleasures of learning through experience.</p>",
+  "cover": "/assets/images/cover-ets011-en-band2-20270102.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/",
+  "authorUrl": "/authors/ernest-thompson-seton/",
+  "seriesName": "AMBER SERIES",
+  "seriesColor": "#b48137",
+  "brandOnly": true,
+  "legacy": {
+    "modal": {
+      "metadata": "AETERNUS"
+    }
+  },
+  "retailer_formats": [
+    {
+      "label": "Paperback",
+      "isbn": "9783676053044",
+      "links": []
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676053051",
+      "links": []
+    }
+  ],
+  "volume": "II",
+  "provenance": "Trade description of the released ETS_011 EN II hardcover package R22 (2027-01-01); Eastman’s name given in full. Front derived at 200 ppi from the released R17 paperback cover PDF sha256 139574a171260b97a081c104cb5d7fe380eae82aaa18348114bfd6aed05a0f0b, using front_rect_in of compiler report sha256 56f568fea858c37b5890fdd11bc0aab27cfc1cc9f64dc8bd6623e37ca74a95ca. Hardcover LIVE in the Buchregister since 2026-12-22."
+}

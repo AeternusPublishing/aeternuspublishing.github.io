@@ -3411,6 +3411,25 @@
       }
     },
     {
+      "id": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "type": "book",
+      "label": {
+        "de": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)",
+        "en": "The Book of Woodcraft and Indian Lore, Volume II (Illustrated)"
+      },
+      "author": "Ernest Thompson Seton",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-ets011-en-band2-20270102.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/",
+        "en": "https://aeternuspublishing.com/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/"
+      },
+      "summary": {
+        "de": "",
+        "en": "The second volume continues into camp management, cooking, games, woodland medicine, natural history, fungi, forestry, traditional crafts, and campfire narratives."
+      }
+    },
+    {
       "id": "book:en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
       "type": "book",
       "label": {
@@ -3446,6 +3465,25 @@
       "summary": {
         "de": "",
         "en": "In the summer of 1899 a railroad man took the measure of the northernmost possession of the United States. Edward Henry Harriman paid for the ship, and Clinton Hart Merriam chose the company: geologists, botanists, and zoologists from the federal bureaus and the universities, three painters and two photographers. These two volumes are the expedition’s own record: the voyage told by John Burroughs, the tidewater ice by John Muir, and the peoples of the coast and the salmon trade by George Bird Grinnell."
+      }
+    },
+    {
+      "id": "book:en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "type": "book",
+      "label": {
+        "de": "The Influence of Sea Power upon History (Annotated)",
+        "en": "The Influence of Sea Power upon History (Annotated)"
+      },
+      "author": "Alfred Thayer Mahan",
+      "language": "en",
+      "cover": "https://aeternuspublishing.com/assets/images/cover-atm001-en-20270102.jpg",
+      "url": {
+        "de": "https://aeternuspublishing.com/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/",
+        "en": "https://aeternuspublishing.com/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/"
+      },
+      "summary": {
+        "de": "",
+        "en": "Mahan asked what command of the sea had done to the nations that fought for it, and answered from the wars of 1660 to 1783."
       }
     },
     {
@@ -4689,6 +4727,14 @@
       }
     },
     {
+      "id": "author:Alfred Thayer Mahan",
+      "type": "author",
+      "label": {
+        "de": "Alfred Thayer Mahan",
+        "en": "Alfred Thayer Mahan"
+      }
+    },
+    {
       "id": "author:Arthur Campbell Yate",
       "type": "author",
       "label": {
@@ -5472,12 +5518,22 @@
       "type": "series"
     },
     {
+      "source": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "target": "series:bernstein",
+      "type": "series"
+    },
+    {
       "source": "book:en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
       "target": "series:gruen",
       "type": "series"
     },
     {
       "source": "book:en-harriman-alaska-expedition-alaska-1899",
+      "target": "series:gruen",
+      "type": "series"
+    },
+    {
+      "source": "book:en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
       "target": "series:gruen",
       "type": "series"
     },
@@ -6618,6 +6674,11 @@
       "type": "author"
     },
     {
+      "source": "book:en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "target": "author:Ernest Thompson Seton",
+      "type": "author"
+    },
+    {
       "source": "book:en-arthur-kerr-slessor-the-2nd-battalion-derbyshire-regiment-in-tirah",
       "target": "author:Arthur Kerr Slessor",
       "type": "author"
@@ -6625,6 +6686,11 @@
     {
       "source": "book:en-harriman-alaska-expedition-alaska-1899",
       "target": "author:John Burroughs, John Muir, George Bird Grinnell, and others",
+      "type": "author"
+    },
+    {
+      "source": "book:en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "target": "author:Alfred Thayer Mahan",
       "type": "author"
     },
     {
