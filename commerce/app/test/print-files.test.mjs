@@ -26,7 +26,7 @@ test('only unchanged files of approved editions reach the roll-out',()=>{
 });
 test('every approved edition is complete and carries the publisher decision',()=>{
   const approved=catalog.items.filter(i=>i.approved===true);
-  assert.deepEqual(approved.map(i=>i.sku).sort(),['ETS_001_EN_HC','ETS_001_EN_PB']);
+  assert.deepEqual(approved.map(i=>i.sku).sort(),['ETS_001_EN_HC','ETS_001_EN_PB','PHS_001_II_EN_HC','PHS_001_II_EN_PB','PHS_001_I_EN_HC','PHS_001_I_EN_PB','TR_002_EN_HC','TR_002_EN_PB']);
   for(const item of approved){
     assert.deepEqual(productFindings(item,'USD'),[]);
     assert.match(item.approval.decision,/^decision_[a-z0-9_]+$/);
