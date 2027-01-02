@@ -1,0 +1,73 @@
+{
+  "id": "en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+  "work_id": "ATM_001",
+  "language": "en",
+  "title": "The Influence of Sea Power upon History (Annotated)",
+  "subtitle": "1660–1783",
+  "author": "alfred-thayer-mahan",
+  "authorName": "Alfred Thayer Mahan",
+  "contributors": [],
+  "series": "gruen",
+  "collectionReviewPending": true,
+  "series_number": null,
+  "original_title": "The Influence of Sea Power upon History, 1660–1783",
+  "original_publication_year": 1890,
+  "isbn": {
+    "paperback": null,
+    "hardcover": "9783676054041",
+    "ebook": "9783676054058"
+  },
+  "formats": {},
+  "description": {
+    "short": "Mahan asked what command of the sea had done to the nations that fought for it, and answered from the wars of 1660 to 1783.",
+    "long": "Mahan asked what command of the sea had done to the nations that fought for it, and answered from the wars of 1660 to 1783."
+  },
+  "publisherDescriptionHTML": "<ul><li>Complete text of the first edition, Boston, 1890</li><li>All twenty-one battle plans redrawn, the general maps drawn anew</li><li>Glossary of the sea terms of the sailing navy, with word origins</li><li>Order of Battle, Chronology, and Dramatis Personae</li><li>Foreword, Life of the Author, and Afterword</li></ul><p>In the spring of 1890 a captain of the United States Navy, lately president of the Naval War College at Newport, published the lectures he had first conceived on a quiet station off the coast of Peru. His question was simple and enormous: what had command of the sea done to the nations that fought for it?</p><p>Alfred Thayer Mahan answered it from the wars of 1660 to 1783, when England, Holland, France, and Spain struggled for the trade of the Indies and America. He showed how position, coastline, population, national habit, and government made one people strong at sea and left another weak; how fleets that took no prizes could starve an enemy’s treasury; and how a single September week off the Chesapeake decided the independence of the United States. The battles are here in full: the Four Days’ Battle, Beachy Head and La Hougue, Quiberon Bay, Ushant, the Saints, and Suffren’s campaign off the coast of India.</p><p>This AETERNUS edition gives the complete text of the first Boston edition, with every one of its battle plans and maps newly prepared, a glossary of the sea terms of the sailing navy, a list of the principal persons, and an order of battle drawn from Mahan’s own figures.</p><p><strong>GREEN SERIES · Enduring Works of Geostrategy</strong></p>",
+  "cover": "/assets/images/cover-atm001-en-20270102.jpg",
+  "publication_date": null,
+  "pricing": {},
+  "availability": "COMING_SOON",
+  "links": {
+    "shop": null,
+    "amazon": null,
+    "ingram": null
+  },
+  "distribution_status": {
+    "own_shop": "NOT_CONFIGURED",
+    "amazon": "UNKNOWN",
+    "ingram": "UNKNOWN",
+    "other": {}
+  },
+  "commerce": {
+    "shopify_product_id": null,
+    "shopify_handle": null
+  },
+  "url": "/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/",
+  "authorUrl": "/authors/alfred-thayer-mahan/",
+  "seriesName": "GREEN SERIES",
+  "seriesColor": "#2d4a22",
+  "brandOnly": true,
+  "legacy": {
+    "modal": {
+      "metadata": "AETERNUS"
+    }
+  },
+  "retailer_formats": [
+    {
+      "label": "E-Book",
+      "isbn": "9783676054058",
+      "links": [
+        {
+          "label": "United States",
+          "url": "https://www.amazon.com/dp/B0HX5QXGVK"
+        }
+      ]
+    },
+    {
+      "label": "Hardcover",
+      "isbn": "9783676054041",
+      "links": []
+    }
+  ],
+  "provenance": "Trade description and e-book cover of the released ATM_001 EN package, PREFLIGHT_RESULT sha256 096cdc06aa80244d44a9b0ddc20285347a0a1dc6918d009990fba8029c16f6e1; cover sha256 f9a1faa114629d6397ca353301e355c76f3de325cfe19d66efcb3605de301575, reduced to 1201 px. E-book LIVE in the Buchregister since 2026-12-22 with ASIN B0HX5QXGVK; hardcover released, not yet on sale."
+}

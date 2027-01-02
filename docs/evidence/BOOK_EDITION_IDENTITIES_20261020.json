@@ -13214,6 +13214,120 @@
           ]
         }
       ]
+    },
+    {
+      "site": "en",
+      "id": "en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii",
+      "language": "en",
+      "url": "/books/en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii/",
+      "front_url": "/assets/images/cover-ets011-en-band2-20270102.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-ets011-en-band2-20270102.jpg",
+          "sha256": "f5898fab247e06400ecda9f466a08cd29e47bee248f34cda4317a34a4ce6cb88"
+        }
+      ],
+      "formats": [
+        {
+          "label": "Paperback",
+          "productform": "taschenbuch",
+          "isbn13": "9783676053044",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053044",
+              "isbn10": "3676053044",
+              "werk_kanon": "ETS_011_BAND_II",
+              "sprache": "en",
+              "produktform": "taschenbuch",
+              "asin": null,
+              "plattformen": "KDP:FREIGEGEBEN",
+              "source": "Buchregister, 2027-01-02"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676053051",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676053051",
+              "isbn10": "3676053052",
+              "werk_kanon": "ETS_011_BAND_II",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "asin": "3676053052",
+              "plattformen": "KDP:LIVE",
+              "source": "Buchregister, 2027-01-02"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "Trade description of the released ETS_011 EN II hardcover package R22 (2027-01-01), unchanged. Front derived at 200 ppi from the released R17 paperback cover PDF sha256 139574a171260b97a081c104cb5d7fe380eae82aaa18348114bfd6aed05a0f0b, using front_rect_in of compiler report sha256 56f568fea858c37b5890fdd11bc0aab27cfc1cc9f64dc8bd6623e37ca74a95ca. Hardcover LIVE in the Buchregister since 2026-12-22.",
+        "sha256": "f5898fab247e06400ecda9f466a08cd29e47bee248f34cda4317a34a4ce6cb88"
+      },
+      "review_20270102": "Edition and forms matched against released package and book register; rendered front reviewed visually."
+    },
+    {
+      "site": "en",
+      "id": "en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history",
+      "language": "en",
+      "url": "/books/en-alfred-thayer-mahan-the-influence-of-sea-power-upon-history/",
+      "front_url": "/assets/images/cover-atm001-en-20270102.jpg",
+      "assets": [
+        {
+          "path": "src/assets/images/cover-atm001-en-20270102.jpg",
+          "sha256": "1ed420633d2c49a615c6be5dfbc18917d35e76faa24aa2fcbed891c76c505123"
+        }
+      ],
+      "formats": [
+        {
+          "label": "E-Book",
+          "productform": "ebook",
+          "isbn13": "9783676054058",
+          "tokens": [
+            "B0HX5QXGVK"
+          ],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054058",
+              "isbn10": "3676054059",
+              "werk_kanon": "ATM_001",
+              "sprache": "en",
+              "produktform": "ebook",
+              "asin": "B0HX5QXGVK",
+              "plattformen": "KDP:LIVE",
+              "source": "Buchregister, 2027-01-02"
+            }
+          ]
+        },
+        {
+          "label": "Hardcover",
+          "productform": "hardcover",
+          "isbn13": "9783676054041",
+          "tokens": [],
+          "register_evidence": [
+            {
+              "isbn13": "9783676054041",
+              "isbn10": "3676054040",
+              "werk_kanon": "ATM_001",
+              "sprache": "en",
+              "produktform": "hardcover",
+              "asin": null,
+              "plattformen": "INGRAM:FREIGEGEBEN",
+              "source": "Buchregister, 2027-01-02"
+            }
+          ]
+        }
+      ],
+      "cover_source": {
+        "package_evidence": "Trade description and e-book cover of the released ATM_001 EN package, PREFLIGHT_RESULT sha256 096cdc06aa80244d44a9b0ddc20285347a0a1dc6918d009990fba8029c16f6e1; cover sha256 f9a1faa114629d6397ca353301e355c76f3de325cfe19d66efcb3605de301575, reduced to 1201 px. E-book LIVE in the Buchregister since 2026-12-22 with ASIN B0HX5QXGVK; hardcover released, not yet on sale.",
+        "sha256": "1ed420633d2c49a615c6be5dfbc18917d35e76faa24aa2fcbed891c76c505123"
+      },
+      "review_20270102": "Edition and forms matched against released package and book register; rendered front reviewed visually."
     }
   ],
   "additional_pages": [

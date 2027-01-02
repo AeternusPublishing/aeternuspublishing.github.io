@@ -313,6 +313,7 @@ for (const { slug, series, englishEditions } of require('./author-wave-profiles-
 englishBooks.push(...require('./author-wave-books-20261205.json'));
 englishBooks.push(...require('./author-wave-books-20261210.json'));
 englishBooks.push(require('./ets011-en-band1-20261210.json'));
+englishBooks.push(require('./ets011-en-band2-20270102.json'));
 // AKS_001: commissioned English author page and edition; retail links await LIVE.
 {
   const world = require('../editorial/author-worlds/authors/arthur-kerr-slessor.json');
@@ -349,7 +350,8 @@ englishBooks.push(require('./ets011-en-band1-20261210.json'));
     brandOnly: true, books: [], portrait: {modern: false}, editionStatus: world.editionStatus,
     editorialDraft: false, preparationNote: en.bridge});
 }
-// ATM_001: Mahan author page (QR target of the hardcover); the edition follows with its release.
+// ATM_001: Mahan author page (QR target of the hardcover) and edition; e-book on sale since 2026-12-22, hardcover to follow.
+englishBooks.push(require('./atm001-en-20270102.json'));
 {
   const world = require('../editorial/author-worlds/authors/alfred-thayer-mahan.json');
   const en = world.locales.en;

@@ -142,6 +142,7 @@ const definitions = [
     intro: 'Camp, canoe, and trail: the classic handbooks of woodcraft and the literature of the North American wilderness.',
     bookIds: [
       'en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-i',
+      'en-ernest-thompson-seton-the-book-of-woodcraft-and-indian-lore-volume-ii',
       'en-ernest-thompson-seton-edition-two-little-savages',
       'en-ernest-thompson-seton-edition-rolf',
       'en-ernest-thompson-seton-edition-arctic-prairies',
