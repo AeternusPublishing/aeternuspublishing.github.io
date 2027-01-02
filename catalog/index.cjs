@@ -369,8 +369,8 @@ englishBooks.push(require('./atm001-en-20270102.json'));
     brandOnly: true, books: [], portrait: {modern: false}, editionStatus: world.editionStatus,
     editorialDraft: false, preparationNote: en.bridge});
 }
-// WTE_001, JJS_001, LS_001, JSP_001, WBO_001, HMS_001, JO_001, WD_001: author pages as QR targets of the print editions; the editions follow with their release.
-for (const slug of ['watkin-tench', 'john-james-snodgrass', 'lawrence-shadwell', 'johanna-spyri', 'waldemar-bonsels', 'henry-morton-stanley', 'james-outram', 'william-dampier']) {
+// HST_001 (author page named by the printed QR code), WTE_001, JJS_001, LS_001, JSP_001, WBO_001, HMS_001, JO_001, WD_001: author pages as QR targets of the print editions; the editions follow with their release.
+for (const slug of ['watkin-tench', 'john-james-snodgrass', 'lawrence-shadwell', 'johanna-spyri', 'waldemar-bonsels', 'henry-morton-stanley', 'james-outram', 'william-dampier', 'hesba-stretton']) {
   const world = require('../editorial/author-worlds/authors/' + slug + '.json');
   const en = world.locales.en;
   authorsEn.push({slug: world.slug, name: world.name, dates: world.dates, tagline: en.tagline,
