@@ -2,13 +2,6 @@
   "schema_version": 1,
   "live_enabled": false,
   "operator_email": "kontakt@aeternus-verlag.de",
-  "countries": {
-    "DE": "EUR",
-    "US": "USD",
-    "GB": "GBP",
-    "CA": "CAD",
-    "AU": "AUD"
-  },
   "gates": [
     {
       "id": "lulu_account",
@@ -74,7 +67,7 @@
       "id": "hosting",
       "status": "VERIFIED_PRIVATE_SANDBOX",
       "owner": "operator",
-      "description": "Privater Worker, operator-only Access, Anmeldung, Verwaltung und D1 geprüft. Fünf Sandbox-Secrets und eigener Stripe-Testwebhook aktiv. Backup lokal und in separater Cloud-Datenbank erfolgreich wiederhergestellt. Kein Livebetrieb."
+      "description": "Privater Worker, operator-only Access, Anmeldung, Verwaltung und D1 geprÃ¼ft. FÃ¼nf Sandbox-Secrets und eigener Stripe-Testwebhook aktiv. Backup lokal und in separater Cloud-Datenbank erfolgreich wiederhergestellt. Kein Livebetrieb."
     },
     {
       "id": "live_release",

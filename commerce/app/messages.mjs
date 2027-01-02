@@ -17,8 +17,9 @@ const alerts={
 export function renderMessage(order,kind,details,env={}) {
   const english=order.data.language==='en';
   const live=order.data.live===true;
-  // US customers have a cancellation policy, not the EU right of withdrawal.
-  const us=order.data.address?.country_code==='US';
+  // Customers outside the EU and UK have a cancellation policy, not the EU right of withdrawal.
+  const us=order.data.returns_policy?order.data.returns_policy==='CANCELLATION':order.data.address?.country_code==='US';
+  const returnsUrl=order.data.returns_url||env.WITHDRAWAL_URL;
   const reference=order.id.slice(0,8).toUpperCase();
   const amounts=new Intl.NumberFormat(english?'en':'de',{style:'currency',currency:order.data.currency});
   const titles=live?{
@@ -68,9 +69,9 @@ export function renderMessage(order,kind,details,env={}) {
     `${english?'Received':'Eingang'}: ${details.received}`,`${english?'Reference':'Vorgang'}: ${details.request_id}`);
   if(kind==='REFUND_RECEIPT')lines.push(`${english?'Amount':'Betrag'}: ${amounts.format(details.amount/100)}`,live?(english?'The money goes back to the payment method you used. Your bank may need a few days to show it.':'Das Geld geht auf Ihr ursprüngliches Zahlungsmittel zurück. Bis es dort erscheint, können einige Tage vergehen.'):`${english?'Provider status':'Anbieterstand'}: ${details.provider_status}`);
   if(live) {
-    if(kind==='ORDER_RECEIPT'&&env.TERMS_URL&&env.WITHDRAWAL_URL)lines.push('',
+    if(kind==='ORDER_RECEIPT'&&env.TERMS_URL&&returnsUrl)lines.push('',
       english?`Terms of sale: ${env.TERMS_URL}`:`Allgemeine Geschäftsbedingungen: ${env.TERMS_URL}`,
-      english?`Cancellation and returns: ${env.WITHDRAWAL_URL}`:`${us?'Storno und Rückgabe':'Widerrufsbelehrung und Muster-Widerrufsformular'}: ${env.WITHDRAWAL_URL}`);
+      english?`Cancellation and returns: ${returnsUrl}`:`${us?'Storno und Rückgabe':'Widerrufsbelehrung und Muster-Widerrufsformular'}: ${returnsUrl}`);
     lines.push('',env.SELLER_NAME||'AETERNUS',env.SELLER_ADDRESS||'',env.CUSTOMER_EMAIL||env.OPERATOR_EMAIL||'');
     return {subject:`${titles[kind]} ${reference}`,text:lines.filter((l,i,a)=>!(l===''&&a[i-1]==='')).join('\n'),details};
   }

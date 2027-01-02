@@ -11,7 +11,8 @@ test('US checkout states returns rule, remedy and delivery time in both shop lan
   assert.match(de.lines.join(' '),/zwei bis drei Wochen/);
 });
 test('the US rule is never shown to customers with a statutory right of withdrawal',()=>{
-  for(const country of ['DE','GB','CA','AU'])assert.equal(checkoutNotice(country,'en'),null);
+  for(const country of ['DE','GB','IE','CA'])assert.equal(checkoutNotice(country,'en'),null);
+  for(const country of ['AU','NZ'])assert.match(checkoutNotice(country,'en').lines.join(' '),/you can choose a replacement or a full refund\. Your rights under the/);
 });
 test('the notice sits before the pay button and matches the production delay',()=>{
   const shop=readFileSync(new URL('../public/shop.js',import.meta.url),'utf8');

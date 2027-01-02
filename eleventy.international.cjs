@@ -41,8 +41,11 @@ module.exports = function(config) {
   });
   config.addFilter('existingImage', filename => filename && fs.existsSync(path.join(__dirname, 'src', filename.replace(/^\//, ''))) ? filename : null);
   config.addFilter('bookSchema', book => ({ '@context': 'https://schema.org', '@type': 'Book', name: book.title, description: book.description.short, inLanguage: book.language, url: 'https://aeternuspublishing.com' + book.url, author: { '@type': 'Person', name: book.authorName }, publisher: { '@type': 'Organization', name: book.brandOnly || book.work_id === 'NAJ_001' || book.work_id === 'HDH_001' ? 'AETERNUS' : 'AETERNUS PUBLISHING' }, ...(book.cover ? { image: 'https://aeternuspublishing.com' + book.cover } : {}) }));
+  const shop = require('./catalog/direct-shop.cjs');
+  config.addFilter('directBuy', isbn => shop.directBuy(isbn));
+  config.addFilter('directBuyBook', book => shop.directBuyBook(book));
   config.addFilter('productSchema', book => {
-    const url = catalog.directShopUrl(book, 'en');
+    const url = catalog.directShopUrl(book, 'en') || shop.directBuyBook(book)?.url;
     return url ? { '@context': 'https://schema.org', '@type': 'Product', name: book.title, sku: book.id, url } : null;
   });
   // Printed QR addresses wait for the visitor count (added by Cloudflare Pages) before forwarding.

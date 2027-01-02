@@ -2,6 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {database} from '../local-db.mjs';
 import {createService} from '../service.mjs';
+import {openMarkets} from './market-fixture.mjs';
 import {providers} from '../providers.mjs';
 
 const admin='test-admin-token-with-more-than-32-characters';
@@ -11,13 +12,13 @@ const product={sku:'LIVE_FIXTURE_PB',title:'Fixture Book',format:'Paperback',isb
 const productionEnv=(extra={})=>({MODE:'production',ADMIN_TOKEN:admin,STRIPE_KEY:'rk_live_fixture',STRIPE_WEBHOOK_SECRET:'whsec_fixture',
   SELLER_NAME:'AETERNUS PUBLISHING',SELLER_ADDRESS:'Zecher Weg 6, 19246 Zarrentin am Schaalsee, Germany',SELLER_PHONE:'+49 177 5061767',OPERATOR_EMAIL:'operator@example.invalid',
   TERMS_URL:'https://example.com/terms/',WITHDRAWAL_URL:'https://example.com/cancellation/',LIVE_COUNTRIES:'US,CA',MAIL_READY:'true',TAX_POLICY_APPROVED:'true',
-  SHIPPING_GROSS_USD:'599',SHIPPING_GROSS_CAD:'799',RETAIL_TAX_BPS_US:'0',RETAIL_TAX_BPS_CA:'0',PAYMENT_FEE_BPS:'325',PAYMENT_FEE_FIXED_USD:'30',PAYMENT_FEE_FIXED_CAD:'30',
-  FX_EUR_USD:'1.10',FX_EUR_CAD:'1.50',SALES_LIMIT_US:'10000',SALES_LIMIT_CA:'3000000',...extra});
+  PAYMENT_FEE_BPS:'325',...extra});
 function stub(calls=[]) {return {
   quote:async()=>{calls.push('quote');return {cost_cents:800,cost_currency:'EUR',raw:{}};},
   checkout:async order=>{calls.push('checkout');return {id:`cs_live_${order.id}`,url:'https://checkout.stripe.com/c/pay/fixture'};}
 };}
-function service(extra={},calls=[]) {const db=database();return {db,calls,service:createService({...productionEnv(extra),DB:db},stub(calls),{items:[product]})};}
+const limited=(changes={})=>openMarkets({tax:{retail_bps:0,sales_limit_cents:10000,...changes}});
+function service(extra={},calls=[],markets=limited()) {const db=database();return {db,calls,service:createService({...productionEnv(extra),DB:db},stub(calls),{items:[product]},markets)};}
 const usAddress=(state='NY')=>({name:'Reader',street1:'1 Main St',city:'Albany',postcode:'12207',state_code:state,phone_number:'+1 518 555 0100',country_code:'US'});
 const order=(address=usAddress())=>({email:'reader@example.com',language:'en',address,items:[{sku:product.sku,quantity:1}]});
 async function call(svc,path,data,token) {
@@ -59,14 +60,14 @@ test('Lulu EUR cost is converted with the reviewed rate and buffer, rounded up',
   assert.equal(o.data.cost,Math.ceil(800*1.10*1.05));
   assert.equal(o.data.live,true);
   db.close();
-  const missing=service({FX_EUR_USD:undefined});
-  await assert.rejects(()=>missing.service.quote(order()),/exchange rate/);
+  const missing=service({},[],openMarkets({fx_eur:null}));
+  await assert.rejects(()=>missing.service.quote(order()),/not open/);
   missing.db.close();
 });
 
 test('production prerequisites: mail ready and a sales limit per market',async()=>{
-  for(const [extra,pattern] of [[{MAIL_READY:'false'},/mail/],[{SALES_LIMIT_US:undefined},/sales limit missing/]]) {
-    const {service:svc,db}=service(extra);await assert.rejects(()=>svc.quote(order()),pattern);db.close();
+  for(const [extra,pattern,markets] of [[{MAIL_READY:'false'},/mail/],[{},/not open/,limited({sales_limit_cents:null})]]) {
+    const {service:svc,db}=service(extra,[],markets);await assert.rejects(()=>svc.quote(order()),pattern);db.close();
   }
 });
 
@@ -135,7 +136,7 @@ test('providers: production uses api.lulu.com and live keys only; sandbox never 
 test('US pilot exposes only its two books and cannot open before a released pilot plan', async () => {
   const db = database();
   const calls = [];
-  const svc = createService(productionEnv({DB:db,LIVE_PILOT_ONLY:'true',LIVE_COUNTRIES:'US,CA'}),stub(calls));
+  const svc = createService(productionEnv({DB:db,LIVE_PILOT_ONLY:'true',LIVE_COUNTRIES:'US,CA'}),stub(calls),undefined,openMarkets());
   const response = await call(svc,'/api/catalog');
   const productList = await response.json();
   assert.deepEqual(productList.items.map(item => [item.sku,item.prices.USD]).sort(),

@@ -103,10 +103,10 @@ Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_te
 - **Sperren:**
   - Der Worker antwortet erst mit `PRODUCTION_DEPLOYMENT_VERIFIED=true`.
   - Bestellungen nimmt er nur aus Ländern in `LIVE_COUNTRIES` an (leer = keine).
-  - Weitere Voraussetzungen: `MAIL_READY=true`, `TAX_POLICY_APPROVED=true`, geprüfte Versand-, Gebühren- und Kurswerte sowie eine Verkaufsgrenze je Markt.
+  - Weitere Voraussetzungen: `MAIL_READY=true`, `TAX_POLICY_APPROVED=true`, `PAYMENT_FEE_BPS` und ein vollständiger Ländereintrag ohne Befund (siehe „Länder“).
   - Ohne Verkäuferstammdaten und Rechtslinks startet der Dienst nicht.
 - **Schlüssel:** In der Produktion gelten nur Live-Schlüssel (`rk_live_`/`sk_live_`) und `api.lulu.com`; Live-Sitzungen (`cs_live_`), `livemode=true` an Zahlung und Webhook. Test und Live mischen sich nie.
-- **Währung:** Lulu rechnet in Kontowährung EUR (`LULU_ACCOUNT_CURRENCY`). Die Kosten werden mit dem hinterlegten Kurs `FX_EUR_<CUR>` plus Puffer `FX_BUFFER_BPS` (Standard 5 %) aufgerundet umgerechnet. Danach greift die Mindestmarge.
+- **Währung:** Lulu rechnet in Kontowährung EUR (`LULU_ACCOUNT_CURRENCY`). Die Kosten werden mit dem Kurs `fx_eur` des Landes (`country-config.json`) plus Puffer `FX_BUFFER_BPS` (Standard 5 %) aufgerundet umgerechnet. Danach greift die Mindestmarge.
 - **Verkaufsgrenzen (Steuerschwellen):**
   - Gezählt wird der Bruttobetrag je Markt über rollierende 365 Tage, in den USA je Bundesstaat.
   - Bei 80 % geht eine einmalige Meldung an den Betreiber (Postausgang `MARKET_LIMIT_WARNING`).
@@ -131,3 +131,21 @@ Verlegerwort 07.12.: „baue den Verkaufsmodus jetzt“ (`decision_direktshop_te
 - **Bundesstaat:** Nur echte US-Kürzel; sonst ließe sich die Verkaufsgrenze je Staat umgehen.
 - **Erstattung:** In der Produktion von Hand in Stripe. Die Rückmeldung `charge.refunded` trägt sie im Shop ein, hält einen noch nicht begonnenen Druck an, schreibt dem Kunden und warnt den Verlag, wenn der Druckauftrag schon läuft. **Der Live-Webhook in Stripe muss dafür neben den zwei Checkout-Ereignissen auch `charge.refunded` senden.**
 - Der Markt bleibt geschlossen.
+
+## Länder (02.01.2027)
+
+`country-config.json` ist der einzige Ort für Länderwerte: Währung, Buchformen, Versandpreis je Buchform, Regionen, Postleitzahl, Rückgaberegel, Steuersatz, Verkaufsgrenzen, Kurs und Zahlungsgebühr. Buchpreise stehen je Währung in `catalog.json`.
+
+- **Stand je Land:** `node commerce/app/market-status.mjs` nennt, was noch fehlt. Dieselbe Prüfung (`marketFindings`) sperrt den Shop.
+- **Ein Land öffnet nur mit allen drei Schlössern:** kein Befund, also auch `tax_approval` und `sale_approval` mit decision_id und Datum des Verlegers; Eintrag in `LIVE_COUNTRIES`; im Pilotbetrieb `release-plan.json live_enabled`. `blocked` sperrt immer.
+- **Neues Land:** Eintrag anlegen, Buchpreise in der Landeswährung ergänzen, Kassenhinweis in `public/checkout-notice.js` und eigene Seite zu Storno und Rückgabe (`pages.withdrawal`) bereitstellen, Lulu-Kosten messen, Verlegerwort eintragen.
+- **Versand:** Je Bestellung ein Versandpreis, der höchste der Buchformen im Korb.
+
+## Weitere Titel aufnehmen
+
+1. `node commerce/app/title-candidates.mjs` liest das Buchregister (nur lesend) und listet englische Druckausgaben mit ISBN, Seitenzahl, Listenpreis und fehlenden Nachweisen. Zuerst Titel, die anderswo schon verkauft werden.
+2. `node commerce/app/sync-catalog.cjs --write` holt Titel, Autor, ISBN, Umschlagbild und Buchseite aus dem Website-Katalog. Alles bleibt gesperrt.
+3. Seitenzahl und Lulu-Profil (`package`) eintragen. `node commerce/app/prepare-lulu.mjs` holt die Umschlagmaße für die Titel in `release-plan.json`. Lulu rechnet den Rücken anders als KDP und Ingram; der Umschlag wird dafür neu abgeleitet, der Innenteil bleibt.
+4. Druckdateien mit `verify-lulu.mjs` in der Testumgebung prüfen, im Dateispeicher ablegen, Adressen und sha256 in `print_assets` eintragen.
+5. Herstellung und Versand je Land über die Lulu-Kostenabfrage messen, Deckungsbeitrag rechnen, Preise dem Verleger vorlegen.
+6. Ein Muster je neuem Lulu-Profil. Danach `approved: true` mit Verlegerwort. Der Kaufknopf auf der Buchseite erscheint dann beim nächsten Websitebau von selbst (`catalog/direct-shop.cjs`).

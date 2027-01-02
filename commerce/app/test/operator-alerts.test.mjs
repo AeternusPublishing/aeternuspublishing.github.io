@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {database} from '../local-db.mjs';
 import {createService} from '../service.mjs';
+import {openMarkets} from './market-fixture.mjs';
+import {markets as configured} from '../country-config.mjs';
 import {renderMessage} from '../messages.mjs';
 import {CANCEL_WINDOW_MINUTES} from '../public/checkout-notice.js';
 
@@ -10,12 +12,11 @@ const origin='https://shop.example.com', operator='operator@example.invalid';
 const product={sku:'LIVE_FIXTURE_PB',title:'Fixture Book',format:'Paperback',isbn:'9780000000000',approved:true,pages:200,package:'0600X0900BWSTDPB060UW444MXX',
   prices:{USD:2500},print_assets:{cover:{url:'https://files.example.com/cover.pdf',sha256:'a'.repeat(64)},interior:{url:'https://files.example.com/interior.pdf',sha256:'b'.repeat(64)}}};
 const settings={MODE:'production',ADMIN_TOKEN:'test-admin-token-with-more-than-32-characters',STRIPE_KEY:'rk_live_fixture',SELLER_NAME:'AETERNUS',SELLER_ADDRESS:'Germany',OPERATOR_EMAIL:operator,
-  TERMS_URL:'https://example.com/terms/',WITHDRAWAL_URL:'https://example.com/cancellation/',LIVE_COUNTRIES:'US',MAIL_READY:'true',TAX_POLICY_APPROVED:'true',SHIPPING_GROSS_USD:'599',RETAIL_TAX_BPS_US:'0',
-  PAYMENT_FEE_BPS:'515',PAYMENT_FEE_FIXED_USD:'28',FX_EUR_USD:'1.10',SALES_LIMIT_US:'10000000'};
+  TERMS_URL:'https://example.com/terms/',WITHDRAWAL_URL:'https://example.com/cancellation/',LIVE_COUNTRIES:'US',MAIL_READY:'true',TAX_POLICY_APPROVED:'true',PAYMENT_FEE_BPS:'515'};
 function shop(provider={},extra={}) {
   const db=database(), calls=[];
   const svc=createService({...settings,...extra,DB:db},{quote:async()=>({cost_cents:800,cost_currency:'EUR',raw:{}}),checkout:async o=>({id:`cs_live_${o.id}`,url:'https://checkout.stripe.com/c/pay/x'}),
-    submit:async o=>{calls.push(o.id);return {id:4711,status:{name:'CREATED'}};},getJob:async()=>({status:{name:'IN_PRODUCTION'}}),...provider},{items:[product]});
+    submit:async o=>{calls.push(o.id);return {id:4711,status:{name:'CREATED'}};},getJob:async()=>({status:{name:'IN_PRODUCTION'}}),...provider},{items:[product]},openMarkets());
   const change=async(id,data,status)=>{const o=await svc.get(id);await db.prepare('UPDATE orders SET data=?,status=? WHERE id=?').bind(JSON.stringify({...o.data,...data}),status||o.status,id).run();};
   return {db,svc,calls,change,
     alerts:async()=>(await db.prepare("SELECT recipient,body FROM outbox WHERE kind='OPERATOR_ALERT' ORDER BY created").all()).results.map(r=>({to:r.recipient,...JSON.parse(r.body)})),
@@ -96,13 +97,12 @@ test('open print jobs never starve a new order',async()=>{
   const q=await s.buy();await s.change(q.id,{paid_at:ago(300)});await s.svc.processQueue();assert.deepEqual(s.calls,[q.id]);s.db.close();
 });
 test('invented US states are refused so the limit per state cannot be bypassed',async()=>{
-  const s=shop();await assert.rejects(()=>s.buy('ZZ'),/US state/);await assert.rejects(()=>s.buy('ABC'),/US state/);await s.buy('HI');s.db.close();
-  const source=readFileSync(new URL('../public/shop.js',import.meta.url),'utf8'), server=readFileSync(new URL('../service.mjs',import.meta.url),'utf8');
-  const list=text=>text.match(/'(AL AK [A-Z ]+ WY)'/)[1];assert.equal(list(source),list(server));assert.equal(list(server).split(' ').length,51);
+  const s=shop();await assert.rejects(()=>s.buy('ZZ'),/choose a state/);await assert.rejects(()=>s.buy('ABC'),/choose a state/);await s.buy('HI');s.db.close();
+  assert.equal(configured.US.regions.allowed.length,51);assert.equal(new Set(configured.US.regions.allowed).size,51);
 });
 test('unpaid orders are deleted after 30 days, paid ones never',async()=>{
   const s=shop(), paid=await s.buy();
-  const open=await s.svc.quote({email:'x@example.com',address:{name:'A',street1:'1 St',city:'B',postcode:'1',state_code:'NY',phone_number:'+1 518 555 0100',country_code:'US'},items:[{sku:product.sku,quantity:1}]});
+  const open=await s.svc.quote({email:'x@example.com',address:{name:'A',street1:'1 St',city:'B',postcode:'12207',state_code:'NY',phone_number:'+1 518 555 0100',country_code:'US'},items:[{sku:product.sku,quantity:1}]});
   assert.deepEqual(await s.svc.purgeUnpaid(),{deleted:0});
   await s.db.prepare('UPDATE orders SET updated=?').bind(ago(31*1440)).run();
   assert.deepEqual(await s.svc.purgeUnpaid(),{deleted:1});await assert.rejects(()=>s.svc.get(open.id),/not found/);assert.equal((await s.svc.get(paid.id)).status,'PAID');s.db.close();
