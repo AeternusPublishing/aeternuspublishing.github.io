@@ -48,7 +48,9 @@
     // US per state 100,000 USD or 200 orders (lowest common economic-nexus rule), Canada 30,000 CAD, Australia 75,000 AUD.
     // The shop warns the operator at 80 % and stops taking orders in that market at 100 %.
     "SALES_LIMIT_US": "10000000",
-    "SALES_LIMIT_COUNT_US": "200",
+    // 02.01.2027: 150 statt 200. Die Schwelle gilt in den meisten dieser Staaten schon BEI 200 Verkaeufen, und der Shop
+    // sieht Verkaeufe ueber andere Haendler nicht.
+    "SALES_LIMIT_COUNT_US": "150",
     "SALES_LIMIT_CA": "3000000",
     "SALES_LIMIT_AU": "7500000",
     // Reviewed 10.12.2026 for the US pilot (decision_direktshop_pilot_cbb001_usa_preis_5prozent_unter_liste_20261210):
