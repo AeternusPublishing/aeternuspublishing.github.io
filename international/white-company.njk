@@ -36,7 +36,7 @@ whiteCompanyPage: true
   <div class="format-list">
     {% for volume in whiteCompany.volumes %}
     <article>
-      <h3>{{ volume.title }}</h3>
+      <h3>{{ volume | volumePageTitle }}</h3>
       <p>Paperback · ISBN {{ volume.isbn.paperback }}<br>Hardcover · ISBN {{ volume.isbn.hardcover }}</p>
     </article>
     {% endfor %}

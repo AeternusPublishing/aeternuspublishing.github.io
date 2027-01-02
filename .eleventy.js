@@ -1,7 +1,8 @@
 module.exports = function(eleventyConfig){
     const { legacyEnglish, replaceLinks } = require('./catalog/site-routes.cjs');
     const moved = { ...legacyEnglish, '/sammlungen/gruen/': '/reihen/gruen/' };
-    const { seriesWorks } = require('./catalog/series-works.cjs');
+    const { seriesWorks, pageTitle } = require('./catalog/series-works.cjs');
+    eleventyConfig.addFilter('volumePageTitle', pageTitle); // shared author-world components
     const shelf = require('./catalog/shelf.cjs');
     eleventyConfig.addFilter('shelfBooks', shelf.recent);
     eleventyConfig.addFilter('shelfAuthors', shelf.authors);

@@ -59,7 +59,7 @@ author: {"slug": "charles-asbury-stephens", "name": "Charles Asbury Stephens", "
   <section class="aw-further" aria-labelledby="further-editions-title">
     <h3 id="further-editions-title">Further editions</h3>
     <ul class="wilderness-editions">
-    {% for item in furtherEditions %}<li data-work="{{ item.work_id }}"><h4><a href="{{ item.url }}"{% if item.language != 'en' %} hreflang="{{ item.language }}"{% endif %}>{{ item.title }}</a></h4><p>{{ item.authorName }} · {{ item.year }}{% if item.language != 'en' %} · German-language edition{% endif %}</p><p>{{ item.text }}</p></li>{% endfor %}
+    {% for item in furtherEditions %}<li data-work="{{ item.work_id }}"><h4><a href="{{ item.url }}"{% if item.language != 'en' %} hreflang="{{ item.language }}"{% endif %}>{{ item | volumePageTitle }}</a></h4><p>{{ item.authorName }} · {{ item.year }}{% if item.language != 'en' %} · German-language edition{% endif %}</p><p>{{ item.text }}</p></li>{% endfor %}
     </ul>
   </section>
   {% endif %}

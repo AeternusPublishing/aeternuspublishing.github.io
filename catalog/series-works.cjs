@@ -1,5 +1,5 @@
 const volume = /(?:^|[\s,·–-]+)(?:Volume|Band)\s+([IVXLCDM]+|\d+)\b/i;
-const volumeLabel = book => (book.title.match(volume) || book.subtitle?.match(volume))?.[1];
+const volumeLabel = book => (book.title.match(volume) || (typeof book.subtitle === 'string' && book.subtitle.match(volume)) || [])[1];
 const formatLabels = {
   en: { paperback: 'Paperback', hardcover: 'Hardcover', ebook: 'E-book' },
   de: { paperback: 'Taschenbuch', hardcover: 'Hardcover', ebook: 'E-Book' },
@@ -41,9 +41,14 @@ function seriesWorks(books, language) {
   return [...works.values()].map(work => ({ ...work, seriesEditions: work.seriesEditions.sort((a, b) => volumeNumber(a.band) - volumeNumber(b.band)), seriesFormats: [...work.seriesFormats] }));
 }
 
+// The title a reader sees for one edition. Some works carry the volume only in the subtitle; without it,
+// two different books would appear under the same name. The recorded title itself stays unchanged.
+// A card for the whole work (seriesEditions) lists its volumes separately.
 function pageTitle(book) {
+  if (!book || typeof book.title !== 'string') return '';
+  if (book.seriesEditions) return book.title;
   const band = volumeLabel(book);
   return band && !book.title.match(volume) ? book.title + ' · Volume ' + band : book.title;
 }
 
-module.exports = { seriesWorks, pageTitle };
+module.exports = { seriesWorks, pageTitle, volumeLabel };

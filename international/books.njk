@@ -20,7 +20,7 @@ description: Explore AETERNUS editions by author, series, and format.
   <p data-shelf-status role="status">{{ site.books.length }} editions</p>
   <div class="books-grid first-view" data-shelf-list>
   {% for item in site.books | shelfBooks %}
-    <div data-shelf-item data-title="{{ item.title | escape }}" data-series="{{ item.series }}" data-formats="{{ item.shelfFormats }}" data-author="{{ item.authorUrl }}" data-date="{{ item.shelfDate }}" data-live="{{ 'true' if item.live else 'false' }}" data-search="{{ item.title | escape }} {{ item.authorName | escape }} {{ item.teaser | escape }} {{ item.searchIsbns }}">
+    <div data-shelf-item data-title="{{ item | volumePageTitle | escape }}" data-series="{{ item.series }}" data-formats="{{ item.shelfFormats }}" data-author="{{ item.authorUrl }}" data-date="{{ item.shelfDate }}" data-live="{{ 'true' if item.live else 'false' }}" data-search="{{ item | volumePageTitle | escape }} {{ item.authorName | escape }} {{ item.teaser | escape }} {{ item.searchIsbns }}">
       {% include 'book-card.njk' %}
     </div>
   {% endfor %}

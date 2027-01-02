@@ -15,3 +15,5 @@
 
 /* Readable book-to-book connections, including the map view. */
 .library-edge{stroke:#bba878;stroke-width:1.25;vector-effect:non-scaling-stroke}.library-edge.is-active{stroke:#ffe2a0;stroke-width:2.5;filter:drop-shadow(0 0 3px #ebc36c88)}.atlas-anchor{display:none}.has-selection .atlas-land{fill:#28382c;stroke-opacity:.3}.has-selection .atlas-graticule{stroke-opacity:.06}.edge-label{font:8px system-ui;fill:#ffe6ad;paint-order:stroke;stroke:#111714;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+
+.atlas-legal{display:flex;flex-wrap:wrap;gap:8px 24px;padding:18px 28px 24px;background:#111714;color:var(--muted);font:11px system-ui;letter-spacing:.04em}.atlas-legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}

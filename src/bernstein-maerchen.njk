@@ -1,14 +1,23 @@
 ---
 permalink: /bernstein-maerchen/index.html
-layout: base.njk
+layout: editorial-base.njk
 lang: de
 title: Die Märchen der Bernstein-Reihe · AETERNUS Verlag
 description: "Die Märchen der Bernstein-Reihe: die Schreckensmärchen der Brüder Grimm (Band I und II) und die slawischen Schreckensmärchen (Band III)."
 ---
 
-<main>
+<main id="main" class="fairy-page">
   <style>
-    .fairy-hero { position: relative; overflow: hidden; isolation: isolate; padding: 176px 0 104px; background: #11100e; }
+    .fairy-page { --gold: #d4af37; --font-display: "Fraunces", "Times New Roman", serif; --font-serif: "Spectral", Georgia, serif; --font-sans: "Inter", system-ui, sans-serif; background: #161311; color: #f3e7cf; font-family: var(--font-serif); }
+    .fairy-page .wrap { width: min(1280px, calc(100% - 112px)); margin: 0 auto; }
+    @media (max-width: 1100px) { .fairy-page .wrap { width: calc(100% - 64px); } }
+    @media (max-width: 800px) { .fairy-page .wrap { width: calc(100% - 40px); } }
+    .fairy-page .gold-grad { background: linear-gradient(180deg,#e9c97a 0%,#9a7b2e 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .fairy-page .paper-grain { background-image: radial-gradient(rgba(255,255,255,.025) 1px,transparent 1px),radial-gradient(rgba(255,255,255,.018) 1px,transparent 1px); background-size: 3px 3px,7px 7px; background-position: 0 0,1px 2px; }
+    .fairy-page .series-crumb { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 22px; font-family: var(--font-sans); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: rgba(243,231,207,.7); text-decoration: none; }
+    .fairy-page .series-crumb:hover { color: var(--gold); }
+    .fairy-page a { text-decoration: none; }
+    .fairy-hero { position: relative; overflow: hidden; isolation: isolate; padding: 96px 0 104px; background: #11100e; }
     .fairy-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 58%; opacity: .36; z-index: -3; filter: saturate(.82); }
     .fairy-hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(12,11,10,.98) 0%, rgba(12,11,10,.82) 45%, rgba(12,11,10,.48) 100%); }
     .fairy-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(18,15,10,.1), #161311 100%); }
@@ -27,7 +36,7 @@ description: "Die Märchen der Bernstein-Reihe: die Schreckensmärchen der Brüd
     .fairy-meta dd { margin-top: 6px; color: #f3e7cf; font-family: var(--font-serif); font-size: 16px; }
     .fairy-back { display: inline-block; margin-top: 34px; color: var(--gold); font-family: var(--font-sans); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
     @media (max-width: 900px) {
-      .fairy-hero { padding: 142px 0 76px; }
+      .fairy-hero { padding: 64px 0 76px; }
       .fairy-book { padding: 72px 0 88px; }
       .fairy-book-grid { grid-template-columns: 1fr; }
       .fairy-cover-wrap { width: min(72vw, 330px); }

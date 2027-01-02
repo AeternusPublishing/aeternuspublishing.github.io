@@ -36,7 +36,7 @@ const books = subtitles.map((subtitle, i) => {
     url: `/books/${id}/`, authorUrl: `/authors/${slug}/`, seriesName: 'GREEN SERIES', seriesColor: '#2d4a22',
     brandOnly: true, forthcoming_label: 'Forthcoming · planned publication 31 October 2026',
     cardStatus: `Volume ${volume} · forthcoming in paperback and hardcover`,
-    publisherDescriptionHTML: `<p>${summaries[i]}</p><p>${scope[i]} The edition gives the complete text of the London edition of 1897, with portraits, plates, plans, and an editorial apparatus.</p><p><a href="/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-${i ? 'i' : 'ii'}/">Explore Volume ${i ? 'I' : 'II'} →</a></p>`,
+    publisherDescriptionHTML: `<p>${summaries[i]}</p><p>${scope[i]} The two volumes together give the complete text of the London edition of 1897, with portraits, plates, plans, and an editorial apparatus.</p><p><a href="/books/en-frederick-sleigh-roberts-forty-one-years-in-india-volume-${i ? 'i' : 'ii'}/">Explore Volume ${i ? 'I' : 'II'} →</a></p>`,
     legacy: { modal: { metadata: `GREEN SERIES · AETERNUS · Volume ${volume}`, sample: summaries[i] } },
     provenance: 'FSR_001/07_EXPORT/UPLOADPAKET_BD' + (i + 1) + '_V5_20261023/METADATEN/'
   };

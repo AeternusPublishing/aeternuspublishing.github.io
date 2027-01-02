@@ -4,13 +4,17 @@
 {% set worldBioId = labels.bioId %}
 <body class="editorial-site international-site">
 <a class="skip-link" href="#main">{{ labels.skip }}</a>
-<header class="masthead"><div class="shell masthead-inner">
+{% set localNav %}<a href="#{{ labels.worksId }}">{{ labels.works }}</a>{% if a.blocks.length or a.bioLede %}<a href="#{{ labels.bioId }}">{{ labels.bio }}</a>{% endif %}{% endset %}
+{% set versions = authorLangs.versions(a.slug, authorLocale) %}
+{% if authorLocale == "de" %}{% set lang = "de" %}{% include "site-header.njk" %}
+<div class="author-local-bar"><nav class="shell author-local-nav" aria-label="Auf dieser Seite">{{ localNav | safe }}{% if versions.length > 1 %}{% for v in versions %}{% if not v.current %}<a href="{{ v.url }}" hreflang="{{ v.lang }}">{{ v.label }}</a>{% endif %}{% endfor %}{% endif %}</nav></div>
+{% else %}<header class="masthead"><div class="shell masthead-inner">
   <a class="international-brand" href="{{ labels.home }}"><img src="/assets/images/logo.svg" alt="AETERNUS Verlag" width="832" height="50"></a>
   <nav class="main-navigation author-local-nav" aria-label="{{ labels.navigation }}">
-    <a href="/buecher/">{{ labels.catalogue }}</a><a href="#{{ labels.worksId }}">{{ labels.works }}</a>{% if a.blocks.length or a.bioLede %}<a href="#{{ labels.bioId }}">{{ labels.bio }}</a>{% endif %}
-    {% for v in authorLangs.versions(a.slug, authorLocale) %}<a href="{{ v.url }}" hreflang="{{ v.lang }}"{% if v.current %} aria-current="page"{% endif %}>{{ v.label }}</a>{% endfor %}
+    <a href="/buecher/">{{ labels.catalogue }}</a>{{ localNav | safe }}
+    {% for v in versions %}<a href="{{ v.url }}" hreflang="{{ v.lang }}"{% if v.current %} aria-current="page"{% endif %}>{{ v.label }}</a>{% endfor %}
   </nav>
-</div></header>
+</div></header>{% endif %}
 {% if a.preview %}<p class="author-preview-note">{{ a.previewBanner or a.previewStatus or labels.preview }}</p>{% endif %}
 <main id="main" class="author-page">
 {% if world.jubilee %}{% include "editorial/author-worlds/components/jubilee-hero.njk" %}{% endif %}
@@ -73,6 +77,6 @@
 </div></details></section>{% endif %}
 {% if world and authorLocale == 'en' %}{% include "editorial/author-worlds/components/further-editions.njk" %}{% endif %}
 </main>
-<footer class="colophon"><div class="shell footer-bottom"><span>© AETERNUS Verlag</span><a href="/impressum/">{{ labels.legal }}</a><a href="/datenschutz/">{{ labels.privacy }}</a><a href="mailto:kontakt@aeternus-verlag.de">kontakt@aeternus-verlag.de</a></div></footer>
+{% if authorLocale == "de" %}{% include "site-footer.njk" %}<script src="/assets/js/editorial.js?v=20260916" defer></script>{% else %}<footer class="colophon"><div class="shell footer-bottom"><span>© AETERNUS Verlag</span><a href="/impressum/">{{ labels.legal }}</a><a href="/datenschutz/">{{ labels.privacy }}</a><a href="mailto:kontakt@aeternus-verlag.de">kontakt@aeternus-verlag.de</a></div></footer>{% endif %}
 <script>document.addEventListener('click',function(event){var link=event.target.closest('a[href^="#details-"]');if(link){var detail=document.getElementById(link.getAttribute('href').slice(1));if(detail)detail.open=true;}});</script>
 </body></html>

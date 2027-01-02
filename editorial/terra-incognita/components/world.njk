@@ -29,7 +29,7 @@
     <p>{{ g.text }}</p>
     <ul class="ti-books">
     {%- for b in g.books %}
-      <li>{% if b.url %}<a href="{{ b.url }}">{% endif %}{% if b.cover %}<img src="{{ b.cover }}" width="400" height="600" loading="lazy" decoding="async" alt="">{% else %}<span class="ti-blank" aria-hidden="true">{{ b.title }}</span>{% endif %}<span class="ti-book"><strong>{{ b.title }}</strong><small>{{ b.author }}, {{ b.year }}</small><span>{{ b.text }}</span>{% if b.prep %}<em>{{ b.status or t.ui.prep }}</em>{% endif %}</span>{% if b.url %}</a>{% endif %}</li>
+      <li>{% if b.url %}<a href="{{ b.url }}">{% endif %}{% if b.cover %}<img src="{{ b.cover }}" width="400" height="600" loading="lazy" decoding="async" alt="">{% else %}<span class="ti-blank" aria-hidden="true">{{ b | volumePageTitle }}</span>{% endif %}<span class="ti-book"><strong>{{ b | volumePageTitle }}</strong><small>{{ b.author }}, {{ b.year }}</small><span>{{ b.text }}</span>{% if b.prep %}<em>{{ b.status or t.ui.prep }}</em>{% endif %}</span>{% if b.url %}</a>{% endif %}</li>
     {%- endfor %}
     </ul>
   </div>

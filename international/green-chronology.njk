@@ -29,7 +29,7 @@ description: A chronology of British campaigns from Afghanistan to Mesopotamia, 
       <li id="{{ item.id }}" class="chronology-item">
         <div class="chronology-date"><span>{{ item.start }}–{{ item.end }}</span><small>{{ item.region }}</small></div>
         <article aria-labelledby="title-{{ item.id }}">
-          <h3 id="title-{{ item.id }}">{{ item.title }}</h3>
+          <h3 id="title-{{ item.id }}">{{ item | volumePageTitle }}</h3>
           <p class="chronology-account">{{ item.account }}</p>
           <dl>
             <dt>Key figures</dt><dd>{{ item.people }}</dd>
