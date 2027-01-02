@@ -4,13 +4,13 @@ import releasePlan from './release-plan.json' with {type:'json'};
 import {providers} from './providers.mjs';
 import {productFindings} from './product-check.mjs';
 import {renderMessage} from './messages.mjs';
+import {markets as configuredMarkets,marketFindings,publicMarket} from './country-config.mjs';
 import {CANCEL_WINDOW_MINUTES} from './public/checkout-notice.js';
 
 const now = () => new Date().toISOString();
 const uuid = () => crypto.randomUUID();
 const assert = (condition, message, status = 400) => {if (!condition) throw Object.assign(new Error(message), {status});};
 const statuses = ['QUOTED','PAYMENT_PENDING','PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION','SHIPPED','DELIVERED','CANCELLED','REFUND_PENDING','REFUNDED'];
-const usStates = new Set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' '));
 const MINUTE = 60*1000, DAY = 24*60*MINUTE;
 const fulfillmentRank = {PRINT_SUBMITTED:0, IN_PRODUCTION:1, SHIPPED:2, DELIVERED:3};
 const fromLulu = {CREATED:'PRINT_SUBMITTED', UNPAID:'PRINT_SUBMITTED', PAYMENT_IN_PROGRESS:'PRINT_SUBMITTED', PRODUCTION_DELAY:'PRINT_SUBMITTED', PRODUCTION_DELAYED:'PRINT_SUBMITTED', PRODUCTION_READY:'PRINT_SUBMITTED', IN_PRODUCTION:'IN_PRODUCTION', SHIPPED:'SHIPPED', DELIVERED:'DELIVERED', CANCELED:'CANCELLED', CANCELLED:'CANCELLED', REJECTED:'CANCELLED', ERROR:'CANCELLED'};
@@ -31,7 +31,7 @@ export async function stripeSignature(raw, header, secret, timestamp = Date.now(
   const expected = Array.from(new Uint8Array(bytes), x => x.toString(16).padStart(2,'0')).join('');
   assert(signatures.some(s => safeEqual(s,expected)), 'Webhook signature invalid', 401);
 }
-export function createService(env, suppliedProvider, suppliedCatalog = catalog) {
+export function createService(env, suppliedProvider, suppliedCatalog = catalog, markets = configuredMarkets) {
   const db = env.DB;
   const simulation = env.MODE === 'simulation';
   const live = env.MODE === 'production';
@@ -48,22 +48,22 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   const holdMinutes = Number(env.CANCEL_HOLD_MINUTES ?? (simulation ? 0 : CANCEL_WINDOW_MINUTES));
   assert(Number.isInteger(holdMinutes) && holdMinutes >= 0 && holdMinutes <= 1440, 'Cancellation window invalid', 503);
   const offeredItems = pilot ? suppliedCatalog.items.filter(item => releasePlan.pilot_skus.includes(item.sku)) : suppliedCatalog.items;
-  // The pilot requires both a released plan and the publisher's matching market setting.
+  // Three locks per live market: a complete entry with both decisions (country-config), LIVE_COUNTRIES, and for the pilot a released plan.
   const openMarkets = () => live ? String(env.LIVE_COUNTRIES || '').split(',').map(x => x.trim().toUpperCase())
-    .filter(x => readiness.countries[x] && (!pilot || (releasePlan.live_enabled && x === releasePlan.pilot_market))) : Object.keys(readiness.countries);
+    .filter(x => marketFindings(x,markets[x]).length === 0 && (!pilot || releasePlan.live_enabled)) : Object.keys(markets);
   const counted = ['PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION','SHIPPED','DELIVERED','REFUND_PENDING'];
-  // Sales limits per market (tax thresholds): SALES_LIMIT_<CC> gross cents in market currency over a rolling 365 days,
-  // optional SALES_LIMIT_COUNT_<CC>. For US the limit applies per state (economic nexus).
-  function marketKey(address) {return address.country_code === 'US' ? `US-${address.state_code}` : address.country_code;}
+  // Sales limits per market (tax thresholds), gross cents and optionally orders over a rolling 365 days; in the US per state (economic nexus).
+  const perRegion = address => markets[address.country_code]?.regions?.limit_per_region === true;
+  function marketKey(address) {return perRegion(address) ? `${address.country_code}-${address.state_code}` : address.country_code;}
   function limits(address) {
-    const gross = env[`SALES_LIMIT_${address.country_code}`], count = env[`SALES_LIMIT_COUNT_${address.country_code}`];
-    return {gross:gross === undefined ? null : Number(gross), count:count === undefined ? null : Number(count)};
+    const tax = markets[address.country_code]?.tax;
+    return {gross:tax?.sales_limit_cents ?? null, count:tax?.sales_limit_orders ?? null};
   }
   async function marketVolume(address) {
     // Rolling 365 days: never less strict than calendar-year (US states) or 12-month/4-quarter rules (AU, CA).
     const since = new Date(Date.now() - 365*24*3600*1000).toISOString();
     const row = await query(`SELECT COALESCE(SUM(json_extract(data,'$.total')),0) AS gross, COUNT(*) AS n FROM orders WHERE status IN (${counted.map(() => '?').join(',')}) AND json_extract(data,'$.address.country_code')=? AND (?='' OR json_extract(data,'$.address.state_code')=?) AND created>=?`,
-      ...counted, address.country_code, address.country_code === 'US' ? address.state_code : '', address.state_code || '', since).first();
+      ...counted, address.country_code, perRegion(address) ? address.state_code : '', address.state_code || '', since).first();
     return {gross:Number(row?.gross || 0), count:Number(row?.n || 0), since};
   }
   const query = (sql, ...args) => db.prepare(sql).bind(...args);
@@ -92,12 +92,14 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       assert(value.length <= length && (!required || value.length > 0) && !/[\u0000-\u001f]/.test(value), `Invalid address: ${name}`);
       result[name] = value;
     }
-    assert(readiness.countries[result.country_code], 'Country not enabled for testing');
+    const market = markets[result.country_code];
+    assert(market, 'We do not deliver to this country');
     assert(openMarkets().includes(result.country_code), 'Direct sales are not open for this country', 409);
     assert(/^\+?[\d\s\-./()]{8,20}$/.test(result.phone_number), 'Phone number required by Lulu');
-    assert(!['US','CA','AU'].includes(result.country_code) || /^[A-Z]{2,3}$/.test(result.state_code), 'State/province code required');
-    // The sales limit counts per state, so an invented code must never open a fresh one.
-    assert(result.country_code !== 'US' || usStates.has(result.state_code), 'Please choose a US state');
+    // Only regions we deliver to. Sales limits may count per region, so an invented code must never open a fresh one.
+    assert(!market.regions || market.regions.allowed.includes(result.state_code), `Please choose a ${(market.regions?.label.en || 'state').toLowerCase()} we deliver to`);
+    if (!market.regions) result.state_code = '';
+    assert(simulation || !market.postcode?.pattern || new RegExp(market.postcode.pattern).test(result.postcode), `Please check the ${market.postcode?.label.en || 'postal code'}`);
     return result;
   }
   async function quote(body) {
@@ -105,12 +107,13 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     assert(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email || '') && body.email.length <= 254, 'Valid email required');
     if (simulation) assert(body.email.endsWith('.invalid'), 'Use a fictional .invalid email in simulation');
     const shipping = address(body.address);
-    const currency = readiness.countries[shipping.country_code];
+    const market = markets[shipping.country_code], currency = market.currency;
     const seen = new Set();
     const items = body.items.map(line => {
       assert(!seen.has(line.sku), 'Duplicate cart line'); seen.add(line.sku);
       const book = offeredItems.find(i => i.sku === line.sku);
       assert(book && Number.isInteger(line.quantity) && line.quantity >= 1 && line.quantity <= 10, 'Invalid product or quantity');
+      assert(market.formats.includes(book.format), 'This format is not available in your country', 409);
       if (!simulation) {
         assert(productFindings(book,currency).length===0,'Product print evidence or approval missing',409);
         assert(book.approved && book.print_assets && Number.isSafeInteger(book.prices[currency]) && book.prices[currency] > 0, 'Product not approved for sandbox', 409);
@@ -126,20 +129,21 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     let costs = {cost_cents:items.reduce((sum,i) => sum+(i.format === 'Hardcover' ? 1500 : 900)*i.quantity,0)+650};
     if (!simulation) costs = await provider.quote(items,shipping,currency,shipping_level);
     if (costs.cost_currency && costs.cost_currency !== currency) {
-      // Reviewed rate FX_<FROM>_<TO> (units of TO per FROM) plus a safety buffer (default 5 %), always rounded up.
-      const rate = Number(env[`FX_${costs.cost_currency}_${currency}`]), buffer = Number(env.FX_BUFFER_BPS ?? 500);
+      // Reviewed rate fx_eur (market currency per euro; Lulu bills in euros) plus a safety buffer (default 5 %), always rounded up.
+      const rate = costs.cost_currency === 'EUR' ? market.fx_eur : NaN, buffer = Number(env.FX_BUFFER_BPS ?? 500);
       assert(Number.isFinite(rate) && rate > 0 && Number.isInteger(buffer) && buffer >= 0 && buffer <= 5000, 'Reviewed exchange rate missing', 409);
       costs = {...costs, supplier_cents:costs.cost_cents, cost_cents:Math.ceil(costs.cost_cents * rate * (10000 + buffer) / 10000)};
     }
     if (live) assert(env.MAIL_READY === 'true', 'Order confirmation mail not configured', 503);
     // Tax policy must supply explicit reviewed gross shipping/retail prices. Lulu tax is a supplier cost, never retail tax.
     assert(simulation || env.TAX_POLICY_APPROVED === 'true', 'Destination tax policy not approved', 409);
-    const delivery = simulation ? 650 : Number(env[`SHIPPING_GROSS_${currency}`]);
+    // One shipping price per order: that of the dearest format in the cart.
+    const delivery = simulation ? 650 : Math.max(...items.map(i => market.shipping_cents?.[i.format] ?? NaN));
     assert(Number.isSafeInteger(delivery) && delivery >= 0, 'Reviewed shipping price missing', 409);
     const total = merchandise + delivery;
-    const tax_bps = simulation ? 0 : Number(env[`RETAIL_TAX_BPS_${shipping.country_code}`]);
+    const tax_bps = simulation ? 0 : market.tax?.retail_bps ?? NaN;
     const fee_bps = simulation ? 350 : Number(env.PAYMENT_FEE_BPS);
-    const fee_fixed = simulation ? 30 : Number(env[`PAYMENT_FEE_FIXED_${currency}`]);
+    const fee_fixed = simulation ? 30 : market.payment_fixed_cents ?? NaN;
     assert(Number.isInteger(tax_bps) && tax_bps >= 0 && tax_bps <= 10000 && Number.isInteger(fee_bps) && fee_bps >= 0 && fee_bps <= 10000 && Number.isInteger(fee_fixed) && fee_fixed >= 0,'Reviewed tax/payment cost missing',409);
     const retail_net = Math.floor(total*10000/(10000+tax_bps));
     const payment_fee = Math.ceil(total * fee_bps / 10000) + fee_fixed;
@@ -153,7 +157,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       assert(limit.count === null || volume.count + 1 <= limit.count, 'Market order count limit reached; tax registration review required', 409);
     }
     const id = uuid(); const token = uuid()+uuid();
-    const data = {email:body.email, language:body.language==='en'?'en':'de', address:shipping, currency, items, shipping_level, merchandise, delivery, total,
+    const data = {returns_policy:market.returns_policy, returns_url:market.pages?.withdrawal || env.WITHDRAWAL_URL || null, email:body.email, language:body.language==='en'?'en':'de', address:shipping, currency, items, shipping_level, merchandise, delivery, total,
       retail_net, tax_bps, cost:costs.cost_cents, supplier_cost:costs.supplier_cents ?? null, payment_fee, margin, simulation, live, expires:Date.now()+15*60*1000, provider_quote:costs.raw || null};
     await db.batch([query('INSERT INTO orders (id,token,created,updated,status,data) VALUES (?,?,?,?,?,?)',id,token,now(),now(),'QUOTED',JSON.stringify(data)), event(id,'QUOTED')]);
     return {id,token,currency,merchandise,delivery,total,expires:data.expires,simulation};
@@ -310,7 +314,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     if (raised.meta.changes === 1) await mail(order,'REFUND_RECEIPT',{amount:charge.amount_refunded-before.refunded,currency:order.data.currency,provider_status:'succeeded'}).run();
     return {received:true};
   }
-  const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,cancellation_requested:requested,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
+  const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,returns_policy:o.data.returns_policy || null,cancellation_requested:requested,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
     items:o.data.items.map(i=>({sku:i.sku,title:i.title,format:i.format,quantity:i.quantity,unit:i.unit})),tracking:o.data.tracking || []});
   // print:false (AUTO_FULFILLMENT off): the publisher releases every print by hand and is told when one is due;
   // status checks, shipping emails and warnings run all the same.
@@ -370,8 +374,8 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
       if (path.startsWith('/api/admin/')) {
         assert(safeEqual(request.headers.get('Authorization') || '',`Bearer ${env.ADMIN_TOKEN}`),'Administrative login required',401);
       }
-      if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,readiness.countries[c]])),
-        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
+      if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,markets[c].currency])),markets:Object.fromEntries(openMarkets().map(c=>[c,publicMarket(markets[c])])),
+        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(markets).map(m=>[m.currency,i.demo_cents])):i.prices}))});
       if (path === '/api/quote' && request.method === 'POST') return json(await quote(await request.json()),201);
       if (path === '/api/webhooks/stripe' && request.method === 'POST') {
         assert(!simulation,'External webhooks disabled in simulation',403);
@@ -397,7 +401,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
         }
         if (request.method === 'POST' && customer[2] === 'withdrawal') return json(await withdrawal(order,await request.json()),201);
       }
-      if (path === '/api/admin/readiness' && request.method === 'GET') return json({...readiness,mode:env.MODE,open_markets:openMarkets(),mail_ready:env.MAIL_READY === 'true',
+      if (path === '/api/admin/readiness' && request.method === 'GET') return json({...readiness,markets:Object.fromEntries(Object.entries(markets).map(([c,m])=>[c,{status:m.status,findings:marketFindings(c,m)}])),mode:env.MODE,open_markets:openMarkets(),mail_ready:env.MAIL_READY === 'true',
         credentials:{stripe:keyPattern.test(env.STRIPE_KEY || ''),lulu:!!env.LULU_CLIENT_KEY,webhook:!!env.STRIPE_WEBHOOK_SECRET}});
       if (path === '/api/admin/orders' && request.method === 'GET') return json((await query("SELECT orders.*, EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id AND kind='WITHDRAWAL') AS withdrawal_pending FROM orders ORDER BY created DESC LIMIT 500").all()).results.map(o=>({...o,token:undefined,data:JSON.parse(o.data)})));
       if (path === '/api/admin/outbox' && request.method === 'GET') return json((await query('SELECT * FROM outbox ORDER BY created DESC LIMIT 500').all()).results);

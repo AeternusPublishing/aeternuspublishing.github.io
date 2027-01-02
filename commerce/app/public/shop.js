@@ -18,27 +18,33 @@ async function api(path,body) {
   const data=await response.json(); if(!response.ok)throw new Error(data.error);return data;
 }
 const message=error=>{$('#message').textContent=error.message || error;};
-const states='AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ');
-const countryNames={DE:['Deutschland','Germany'],US:['USA','United States'],GB:['Großbritannien','United Kingdom'],CA:['Kanada','Canada'],AU:['Australien','Australia']};
+const market=code=>catalog.markets?.[code||$('#country').value];
+const returnsUrl=()=>market()?.pages.withdrawal||catalog.legal.withdrawal;
+// A link from a book page (?isbn=) opens the shop at that edition.
+const wanted=(new URL(location.href).searchParams.get('isbn')||'').replace(/\D/g,'');
 // Only countries the shop really delivers to, from the server; one country needs no choice.
 function countries(){const select=$('#country'),codes=Object.keys(catalog.countries),before=select.value;
-  select.replaceChildren(...codes.map(code=>{const o=node('option',`${countryNames[code]?.[lang==='de'?0:1]||code} · ${catalog.countries[code]}`);o.value=code;return o;}));
+  select.replaceChildren(...codes.map(code=>{const o=node('option',`${market(code).name[lang]} · ${catalog.countries[code]}`);o.value=code;return o;}));
   if(codes.includes(before))select.value=before;select.disabled=codes.length<2;
-  const old=$('[name=state_code]'),us=select.value==='US';
-  if(us!==(old.tagName==='SELECT')){const field=node(us?'select':'input');field.name='state_code';
-    if(us){field.required=true;field.append(node('option',''),...states.map(code=>node('option',code)));}else field.maxLength=3;old.replaceWith(field);}
+  const old=$('[name=state_code]'),here=market(),regions=here?.regions,us=select.value==='US';
+  old.parentElement.hidden=!!here&&!regions;
+  if((regions?.allowed.join()||'')!==(old.dataset.regions||'')){const field=node(regions?'select':'input');field.name='state_code';field.dataset.regions=regions?.allowed.join()||'';
+    if(regions){field.required=true;field.append(node('option',''),...regions.allowed.map(code=>node('option',code)));}else field.maxLength=3;old.replaceWith(field);}
+  const label=(name,text)=>{$(`[name=${name}]`).parentElement.firstChild.nodeValue=text;};
+  if(regions)label('state_code',regions.label[lang]);
+  if(here?.postcode)label('postcode',here.postcode.label[lang]);
   // Labels as the country knows them; translate() has just set the general ones.
-  if(us&&lang==='en'){for(const [name,text] of [['state_code','State'],['postcode','ZIP code'],['street1','Street address'],['street2','Apartment, suite (optional)']])$(`[name=${name}]`).parentElement.firstChild.nodeValue=text;}
+  if(us&&lang==='en'){for(const [name,text] of [['street1','Street address'],['street2','Apartment, suite (optional)']])label(name,text);}
   $('.brand span').hidden=lang==='en';
 }
 function prepare(){
   if(catalog.live)document.querySelectorAll('[data-test]').forEach(n=>n.remove());
   else document.querySelectorAll('[data-test-value]').forEach(n=>{n.value=n.dataset.testValue;});
   const single=new Set(catalog.items.map(i=>i.language)).size<2;
-  $('#filters').hidden=single&&catalog.items.length<=limit;
+  $('#filters').hidden=single&&catalog.items.length<=limit&&!wanted;
   if(!Object.keys(catalog.countries).length){$('#address').hidden=true;message(tr('Der Direktverkauf ist noch nicht geöffnet.','Direct sales are not open yet.'));}
 }
-function legalLinks(){if(!catalog.live)return;$('#legal-links').replaceChildren(...[[catalog.legal.terms,tr('AGB','Terms of sale')],[catalog.legal.withdrawal,tr('Storno und Rückgabe','Cancellations and returns')],[catalog.legal.shipping,tr('Versand und Zahlung','Shipping and payment')],[catalog.legal.privacy,tr('Datenschutz','Privacy')],[catalog.legal.imprint,tr('Impressum','Legal notice')]]
+function legalLinks(){if(!catalog.live)return;$('#legal-links').replaceChildren(...[[catalog.legal.terms,tr('AGB','Terms of sale')],[returnsUrl(),tr('Storno und Rückgabe','Cancellations and returns')],[catalog.legal.shipping,tr('Versand und Zahlung','Shipping and payment')],[catalog.legal.privacy,tr('Datenschutz','Privacy')],[catalog.legal.imprint,tr('Impressum','Legal notice')]]
   .filter(([href])=>href).flatMap(([href,text])=>{const a=node('a',text);a.href=href;return [a,document.createTextNode(' ')];}));}
 function translate(){document.documentElement.lang=lang;document.querySelectorAll('[data-de]').forEach(n=>{
   const text=n.dataset[lang]; if(n.firstChild?.nodeType===Node.TEXT_NODE)n.firstChild.nodeValue=text; else n.textContent=text;
@@ -53,12 +59,12 @@ function render(){
     const card=node('article',undefined,'book'); let art=node('div',undefined,'book-art');
     art.append(node('span',b.author,'small'),node('strong',b.title),node('span','AETERNUS','small'));
     if(b.cover){art=node('img');art.src=b.cover;art.alt=b.title;art.className='book-image';art.loading='lazy';}
-    const available=(catalog.simulation||b.approved)&&Number.isSafeInteger(b.prices[currency])&&b.prices[currency]>0;
+    const available=(catalog.simulation||b.approved)&&(!market()||market().formats.includes(b.format))&&Number.isSafeInteger(b.prices[currency])&&b.prices[currency]>0;
     const copy=node('div');copy.append(node('span',b.language==='en'?tr('ENGLISCHE AUSGABE','ENGLISH EDITION'):tr('DEUTSCHE AUSGABE','GERMAN EDITION'),'eyebrow'),node('h3',b.title),node('p',b.author),node('p',`${b.format} · ISBN ${b.isbn}`,'format'),node('p',available?money(b.prices[currency],currency):tr('Noch nicht freigegeben','Not yet approved'),'price'));
     const add=node('button',available?tr('In den Warenkorb','Add to cart'):tr('Noch nicht bestellbar','Not available yet'),'primary'); add.disabled=!available;add.onclick=()=>{cart[b.sku]=Math.min(10,(cart[b.sku]||0)+1);changed();};copy.append(add);card.append(art,copy);list.append(card);
   }
   $('#cart-items').replaceChildren();let sum=0,count=0;
-  for(const [sku,quantity] of Object.entries(cart)){const b=catalog.items.find(i=>i.sku===sku);if(!b||(!catalog.simulation&&!b.approved)||!Number.isSafeInteger(b.prices[currency])||b.prices[currency]<=0){delete cart[sku];continue;}
+  for(const [sku,quantity] of Object.entries(cart)){const b=catalog.items.find(i=>i.sku===sku);if(!b||(!catalog.simulation&&!b.approved)||(market()&&!market().formats.includes(b.format))||!Number.isSafeInteger(b.prices[currency])||b.prices[currency]<=0){delete cart[sku];continue;}
     const row=node('div',undefined,'cart-row');row.append(node('strong',`${b.title} · ${b.format}`));
     const input=node('input');input.type='number';input.min='1';input.max='10';input.value=quantity;input.setAttribute('aria-label',tr('Anzahl','Quantity'));input.onchange=()=>{cart[sku]=Math.max(1,Math.min(10,Number(input.value)||1));changed();};
     const remove=node('button',tr('Entfernen','Remove'));remove.onclick=()=>{delete cart[sku];changed();};
@@ -80,7 +86,7 @@ $('#address').onsubmit=async event=>{event.preventDefault();try{
   const notice=checkoutNotice($('#country').value,lang);if(notice){const box=node('div',undefined,'checkout-notice');box.append(node('strong',notice.title),...notice.lines.map(line=>node('p',line)));area.append(box);}
   const label=node('label');const check=node('input');check.type='checkbox';label.append(check);
   if(catalog.live){const link=(href,text)=>{const a=node('a',text);a.href=href;a.target='_blank';a.rel='noopener';return a;};
-    label.append(document.createTextNode(tr(' Ich habe die ',' I have read the ')),link(catalog.legal.terms,tr('AGB','terms of sale')),document.createTextNode(tr(' und die ',' and the ')),link(catalog.legal.withdrawal,$('#country').value==='US'?tr('Stornobedingungen','cancellation policy'):tr('Widerrufsbelehrung','cancellation policy')),document.createTextNode(tr(' gelesen und akzeptiere die AGB.',' and accept the terms of sale.')));}
+    label.append(document.createTextNode(tr(' Ich habe die ',' I have read the ')),link(catalog.legal.terms,tr('AGB','terms of sale')),document.createTextNode(tr(' und die ',' and the ')),link(returnsUrl(),market()?.returns_policy==='CANCELLATION'?tr('Stornobedingungen','cancellation policy'):tr('Widerrufsbelehrung','cancellation policy')),document.createTextNode(tr(' gelesen und akzeptiere die AGB.',' and accept the terms of sale.')));}
   else label.append(document.createTextNode(tr(' Ich habe verstanden: ausschließlich Testbestellung, keine echte Zahlung.',' I understand: test order only, no real payment.')));
   const pay=node('button',catalog.live?tr('Zahlungspflichtig bestellen','Order and pay'):tr('Testbestellung fortsetzen','Continue test order'),'primary');pay.disabled=true;check.onchange=()=>pay.disabled=!check.checked;
   pay.onclick=async()=>{pay.disabled=true;try{const result=await api(`/api/orders/${active}/checkout`,catalog.live?{accepted_terms:true}:{accepted_test:true});location.assign(result.url);}catch(error){message(error);pay.disabled=false;}};
@@ -95,8 +101,8 @@ async function refresh(){if(!active)return;const data=await api(`/api/orders/${a
   const area=$('#order-status');area.replaceChildren();area.append(node('p',`${tr('Bestellung','Order')} ${data.id.slice(0,8)}`),node('p',stage(data),'badge'),node('p',tr('Gesamt: ','Total: ')+money(data.total,data.currency)));
   for(const i of data.items)area.append(node('p',`${i.quantity} × ${i.title} · ${i.format}`));
   if(data.status==='PAYMENT_PENDING')area.append(node('p',catalog.live?tr('Die Zahlung wird bestätigt. Bitte diese Seite gleich neu laden.','Your payment is being confirmed. Please refresh this page shortly.'):tr('Die Zahlung wartet. In der lokalen Verwaltung kann sie simuliert werden.','Payment is pending. It can be simulated in local administration.')));
-  // US customers can cancel until the order goes to the printer; a statutory right of withdrawal stays open longer.
-  const us=data.country==='US',early=data.status==='PAID';
+  // Under the cancellation policy customers can cancel until the order goes to the printer; a statutory right of withdrawal stays open longer.
+  const us=data.returns_policy?data.returns_policy==='CANCELLATION':data.country==='US',early=data.status==='PAID';
   $('#withdrawal').hidden=data.cancellation_requested||['QUOTED','PAYMENT_PENDING','REFUNDED'].includes(data.status)||(us&&!early);
   $('#withdrawal-title').textContent=us?tr('Bestellung stornieren','Cancel this order'):tr('Vertrag hier widerrufen','Withdraw from your contract');
   $('#withdrawal-text').textContent=us?tr('Ihre Bestellung ist noch nicht im Druck. Wenn Sie jetzt stornieren, wird sie nicht gedruckt, und wir erstatten den vollen Betrag samt Versand.','Your order has not gone to print yet. If you cancel now, it will not be printed and we refund the full amount, including shipping.')
@@ -108,4 +114,4 @@ $('#refresh').onclick=()=>refresh().catch(message);
 $('#withdrawal').onsubmit=async event=>{event.preventDefault();try{const result=await api(`/api/orders/${active}/withdrawal`,{note:new FormData(event.target).get('note')});await refresh();
   $('#order-status').append(node('p',result.stopped?tr('Ihre Bestellung wird nicht gedruckt. Wir erstatten den vollen Betrag und haben Ihnen eine Bestätigung geschickt.','Your order will not be printed. We will refund the full amount and have emailed you a confirmation.')
     :tr('Ihre Nachricht ist eingegangen. Wir prüfen sie und schreiben Ihnen.','We have received your request and will email you.')));}catch(error){message(error);}};
-try{catalog=await api('/api/catalog');if(catalog.live)$('#testbar').hidden=true;else if(!catalog.simulation)$('#testbar').textContent=tr('SANDBOX · Testzahlungen / Testdruckaufträge','SANDBOX · test payments and test print orders only');prepare();render();await refresh();}catch(error){message(error);}
+try{catalog=await api('/api/catalog');if(catalog.live)$('#testbar').hidden=true;else if(!catalog.simulation)$('#testbar').textContent=tr('SANDBOX · Testzahlungen / Testdruckaufträge','SANDBOX · test payments and test print orders only');prepare();const linked=wanted&&catalog.items.find(b=>b.isbn===wanted);if(linked)$('#search').value=linked.title;render();if(linked&&!active)$('#books').scrollIntoView();await refresh();}catch(error){message(error);}

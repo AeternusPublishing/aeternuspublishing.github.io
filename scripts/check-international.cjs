@@ -39,6 +39,16 @@ check('Shopify checkout stays gated until activation', () => {
   assert.equal(markets.enabled,false);assert.equal(markets.product_population,true);
   assert.equal(require('../commerce/shopify-theme/config/settings_data.json').current.commerce_enabled,false);
 });
+check('the link to our own shop appears only for a released edition in a released country', () => {
+  const {directBuy}=require('../catalog/direct-shop.cjs');
+  const item={isbn:'9780000000002',format:'Paperback',approved:true,prices:{USD:1899}},yes={decision:'decision_fixture',date:'2027-01-01'};
+  const us={order:1,name:{en:'United States'},currency:'USD',formats:['Paperback'],blocked:null,tax_approval:yes,sale_approval:yes};
+  const gb={...us,order:6,name:{en:'United Kingdom'},blocked:'VAT open'};
+  const ask=(change={})=>directBuy('978-0-00-000000-2',{items:[item],release:{live_enabled:true},markets:{US:us,GB:gb},...change});
+  assert.deepEqual(ask(),{url:'https://shop.aeternuspublishing.com/shop/?lang=en&isbn=9780000000002',price:'$18.99',countries:['United States']});
+  for(const change of [{items:[{...item,approved:false}]},{release:{live_enabled:false}},{markets:{GB:gb}},{markets:{US:{...us,sale_approval:null}}},{markets:{US:{...us,formats:['Hardcover']}}}])assert.equal(ask(change),null);
+  for(const b of catalog.englishBooks)for(const f of b.retailer_formats||[])assert.equal(directBuy(f.isbn),require('../commerce/app/release-plan.json').live_enabled?directBuy(f.isbn):null);
+});
 check('direct-buy gating requires availability and valid product mapping', () => {
   const settings={enabled:true,domains:{de:'shop.aeternus-verlag.de',en:'shop.aeternuspublishing.com'}};
   const book={availability:'AVAILABLE',commerce:{shopify_product_id:'fixture-only',shopify_handle:'fixture-only'}};

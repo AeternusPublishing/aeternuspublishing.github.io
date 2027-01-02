@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "how_to": "One entry per delivery country; prices per book live in catalog.json under the market currency. A live market opens only when country-config.mjs reports no findings, the code is listed in LIVE_COUNTRIES and the publisher's two decisions (tax_approval, sale_approval) are entered. 'proposal' values are calculated, not decided, and never used for orders.",
+  "US": {
+    "order": 1, "name": {"en": "United States", "de": "USA"}, "currency": "USD", "status": "PILOT",
+    "formats": ["Paperback", "Hardcover"],
+    "shipping_cents": {"Paperback": 599, "Hardcover": 599},
+    "delivery_business_days": [10, 18],
+    "regions": {"label": {"en": "State", "de": "Bundesstaat"}, "limit_per_region": true,
+      "allowed": ["AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"]},
+    "postcode": {"label": {"en": "ZIP code", "de": "ZIP Code"}, "pattern": "^\\d{5}(-\\d{4})?$"},
+    "returns_policy": "CANCELLATION", "pages": {},
+    "tax": {"retail_bps": 0, "sales_limit_cents": 10000000, "sales_limit_orders": 150,
+      "note": "No sales tax collected below the state thresholds. 150 instead of 200 orders because sales through other retailers are not visible here."},
+    "fx_eur": 1.0880, "payment_fixed_cents": 28,
+    "tax_approval": null, "sale_approval": null,
+    "blocked": null
+  },
+  "AU": {
+    "order": 2, "name": {"en": "Australia", "de": "Australien"}, "currency": "AUD", "status": "PREPARING",
+    "formats": ["Paperback"],
+    "delivery_business_days": [11, 12],
+    "regions": {"label": {"en": "State or territory", "de": "Bundesstaat"}, "limit_per_region": false, "allowed": ["ACT","NSW","NT","QLD","SA","TAS","VIC","WA"]},
+    "postcode": {"label": {"en": "Postcode", "de": "Postleitzahl"}, "pattern": "^\\d{4}$"},
+    "returns_policy": "CANCELLATION", "pages": {"withdrawal": null},
+    "tax": {"retail_bps": 0, "sales_limit_cents": 7500000, "sales_limit_orders": null, "note": "GST registration from 75,000 AUD."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": null
+  },
+  "CA": {
+    "order": 3, "name": {"en": "Canada", "de": "Kanada"}, "currency": "CAD", "status": "PREPARING",
+    "formats": ["Paperback", "Hardcover"],
+    "delivery_business_days": [7, 10],
+    "regions": {"label": {"en": "Province or territory", "de": "Provinz"}, "limit_per_region": false, "allowed": ["AB","BC","MB","NB","NL","NS","NT","NU","ON","PE","SK","YT"]},
+    "postcode": {"label": {"en": "Postal code", "de": "Postleitzahl"}, "pattern": "^[A-Za-z]\\d[A-Za-z] ?\\d[A-Za-z]\\d$"},
+    "returns_policy": "CANCELLATION", "pages": {"withdrawal": null},
+    "tax": {"retail_bps": 0, "sales_limit_cents": 3000000, "sales_limit_orders": null, "note": "GST/HST small-supplier limit of 30,000 CAD counts worldwide turnover, not only Canada (review 02.01.2027)."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": "GST/HST duty depends on the publisher's worldwide turnover; to be settled first."
+  },
+  "NZ": {
+    "order": 4, "name": {"en": "New Zealand", "de": "Neuseeland"}, "currency": "NZD", "status": "PREPARING",
+    "formats": ["Paperback"],
+    "delivery_business_days": [15, 16],
+    "regions": null,
+    "postcode": {"label": {"en": "Postcode", "de": "Postleitzahl"}, "pattern": "^\\d{4}$"},
+    "returns_policy": "CANCELLATION", "pages": {"withdrawal": null},
+    "tax": {"retail_bps": 0, "sales_limit_cents": 6000000, "sales_limit_orders": null, "note": "GST registration from 60,000 NZD."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": null
+  },
+  "IE": {
+    "order": 5, "name": {"en": "Ireland", "de": "Irland"}, "currency": "EUR", "status": "UNDER_REVIEW",
+    "formats": ["Paperback", "Hardcover"],
+    "delivery_business_days": [14, 16],
+    "regions": null,
+    "postcode": {"label": {"en": "Eircode", "de": "Eircode"}, "pattern": "^[A-Za-z]\\d[\\dWw] ?[A-Za-z\\d]{4}$"},
+    "returns_policy": "WITHDRAWAL", "pages": {"withdrawal": null},
+    "tax": {"note": "Books 0 % in Ireland. Since 01.01.2027 the 10,000 EUR threshold needs dispatch from the home country; who supplies cross-border in the chain Lulu-publisher-reader is open."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": "EU distance-selling VAT is not settled."
+  },
+  "GB": {
+    "order": 6, "name": {"en": "United Kingdom", "de": "Großbritannien"}, "currency": "GBP", "status": "BLOCKED",
+    "formats": ["Paperback", "Hardcover"],
+    "delivery_business_days": [5, 8],
+    "regions": null,
+    "postcode": {"label": {"en": "Postcode", "de": "Postleitzahl"}, "pattern": "^[A-Za-z]{1,2}\\d[A-Za-z\\d]? ?\\d[A-Za-z]{2}$"},
+    "returns_policy": "WITHDRAWAL", "pages": {"withdrawal": null},
+    "tax": {"note": "UK VAT registration refused on 2026-12-06; new application needed."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": "UK VAT registration open. Publisher's instruction: no delivery to the United Kingdom until this is settled."
+  },
+  "SG": {
+    "order": 7, "name": {"en": "Singapore", "de": "Singapur"}, "currency": "SGD", "status": "UNDER_REVIEW",
+    "formats": ["Paperback"], "delivery_business_days": [14, 17],
+    "regions": null, "postcode": {"label": {"en": "Postal code", "de": "Postleitzahl"}, "pattern": "^\\d{6}$"},
+    "returns_policy": "CANCELLATION", "pages": {"withdrawal": null},
+    "tax": {"note": "Registration only above 1m SGD worldwide and 100,000 SGD in Singapore; parcels up to 400 SGD free of charges."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": "Shipping costs as much as the book; not decided."
+  },
+  "ZA": {
+    "order": 8, "name": {"en": "South Africa", "de": "Südafrika"}, "currency": "ZAR", "status": "UNDER_REVIEW",
+    "formats": ["Paperback"], "delivery_business_days": [14, 17],
+    "regions": null, "postcode": {"label": {"en": "Postal code", "de": "Postleitzahl"}, "pattern": "^\\d{4}$"},
+    "returns_policy": "WITHDRAWAL", "pages": {"withdrawal": null},
+    "tax": {"note": "Reader pays 15 % import VAT; fees and delivery not verified."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": "Not recommended for now."
+  },
+  "DE": {
+    "order": 9, "name": {"en": "Germany", "de": "Deutschland"}, "currency": "EUR", "status": "NOT_PLANNED",
+    "formats": ["Paperback", "Hardcover"],
+    "regions": null, "postcode": {"label": {"en": "Postal code", "de": "Postleitzahl"}, "pattern": "^\\d{5}$"},
+    "returns_policy": "WITHDRAWAL", "pages": {"withdrawal": null},
+    "tax": {"note": "German book prices are fixed by law; not part of the international shop."},
+    "tax_approval": null, "sale_approval": null,
+    "blocked": "Not part of the international shop."
+  }
+}
