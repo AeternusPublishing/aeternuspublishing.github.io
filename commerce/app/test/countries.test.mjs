@@ -46,3 +46,14 @@ test('a second country sells in its own currency, formats, shipping price and re
   const paperbackOnly=shop(list,'AU',{AU:{...au,formats:['Paperback']}});
   await assert.rejects(()=>paperbackOnly.svc.quote({email:'a@example.com',language:'en',address:sydney,items:[{sku:'FIX_Hardcover',quantity:1}]}),/format is not available/);paperbackOnly.db.close();
 });
+test('a title excluded from one country is refused there and sold elsewhere',async()=>{
+  const list=[{...book('Paperback',{AUD:3299,USD:2500}),excluded_countries:['US']}];
+  const {svc,db}=shop(list,'US,AU',{...openMarkets(),AU:au});
+  const quote=address=>svc.quote({email:'a@example.com',language:'en',address,items:[{sku:'FIX_Paperback',quantity:1}]});
+  await assert.rejects(()=>quote({...sydney,country_code:'US',state_code:'NY',postcode:'12207'}),/title is not available/);
+  assert.equal((await quote(sydney)).currency,'AUD');
+  const c=await (await svc.route(new Request('https://shop.example.com/api/catalog'))).json();assert.deepEqual(c.items[0].excluded_countries,['US']);db.close();
+});
+test('calculated proposals never complete a market',()=>{
+  for(const code of ['AU','CA','NZ','IE']){assert.ok(markets[code].proposal.prices_cents.Paperback>0,code);assert.ok(marketFindings(code,markets[code]).includes('SHIPPING_PRICE_MISSING:Paperback'),code);}
+});

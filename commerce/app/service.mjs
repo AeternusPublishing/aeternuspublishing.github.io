@@ -114,6 +114,8 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
       const book = offeredItems.find(i => i.sku === line.sku);
       assert(book && Number.isInteger(line.quantity) && line.quantity >= 1 && line.quantity <= 10, 'Invalid product or quantity');
       assert(market.formats.includes(book.format), 'This format is not available in your country', 409);
+      // Copyright terms differ by country; a title may be free in one and protected in another.
+      assert(!book.excluded_countries?.includes(shipping.country_code), 'This title is not available in your country', 409);
       if (!simulation) {
         assert(productFindings(book,currency).length===0,'Product print evidence or approval missing',409);
         assert(book.approved && book.print_assets && Number.isSafeInteger(book.prices[currency]) && book.prices[currency] > 0, 'Product not approved for sandbox', 409);
@@ -375,7 +377,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
         assert(safeEqual(request.headers.get('Authorization') || '',`Bearer ${env.ADMIN_TOKEN}`),'Administrative login required',401);
       }
       if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,markets[c].currency])),markets:Object.fromEntries(openMarkets().map(c=>[c,publicMarket(markets[c])])),
-        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(markets).map(m=>[m.currency,i.demo_cents])):i.prices}))});
+        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,excluded_countries:i.excluded_countries||[],prices:simulation?Object.fromEntries(Object.values(markets).map(m=>[m.currency,i.demo_cents])):i.prices}))});
       if (path === '/api/quote' && request.method === 'POST') return json(await quote(await request.json()),201);
       if (path === '/api/webhooks/stripe' && request.method === 'POST') {
         assert(!simulation,'External webhooks disabled in simulation',403);
