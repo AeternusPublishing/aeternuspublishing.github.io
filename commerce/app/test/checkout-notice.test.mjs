@@ -5,8 +5,8 @@ import {checkoutNotice,CANCEL_WINDOW_MINUTES} from '../public/checkout-notice.js
 
 test('US checkout states returns rule, remedy and delivery time in both shop languages',()=>{
   const en=checkoutNotice('US','en');const text=[en.title,...en.lines].join(' ');
-  assert.match(text,/no change-of-mind returns/i);assert.match(text,/full refund/);
-  assert.match(text,/replaced or refunded in full/);assert.match(text,/two to three weeks/);
+  assert.match(text,/no returns for refunds, merchandise credits or exchanges/);assert.match(text,/full refund/);
+  assert.match(text,/free replacement or a full refund, including shipping/);assert.match(text,/reduced price/);assert.match(text,/original payment method/);assert.match(text,/no fees/);assert.match(text,/two to three weeks/);
   const de=checkoutNotice('US','de');assert.equal(de.lines.length,en.lines.length);
   assert.match(de.lines.join(' '),/zwei bis drei Wochen/);
 });

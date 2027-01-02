@@ -26,7 +26,7 @@ async function call(svc,path,data,token) {
 }
 async function payFor(svc,address) {
   const q=await svc.quote(order(address));
-  assert.equal((await call(svc,`/api/orders/${q.id}/checkout`,{accepted_terms:true},q.token)).status,200);
+  assert.equal((await call(svc,`/api/orders/${q.id}/checkout`,{accepted_terms:true,resident:true},q.token)).status,200);
   const o=await svc.get(q.id);
   await svc.paid(o.id,{id:o.session_id,client_reference_id:o.id,amount_total:o.data.total,currency:'usd',livemode:true,payment_status:'paid',payment_intent:`pi_${o.id}`},`evt_${o.id}`);
   return q;
@@ -74,8 +74,8 @@ test('production prerequisites: mail ready and a sales limit per market',async()
 test('live checkout needs accepted terms, a live session and a live payment; invoice and confirmation are final',async()=>{
   const {service:svc,db}=service();
   const q=await svc.quote(order());
-  assert.equal((await call(svc,`/api/orders/${q.id}/checkout`,{accepted_test:true},q.token)).status,400);
-  assert.equal((await call(svc,`/api/orders/${q.id}/checkout`,{accepted_terms:true},q.token)).status,200);
+  assert.equal((await call(svc,`/api/orders/${q.id}/checkout`,{accepted_test:true,resident:true},q.token)).status,400);
+  assert.equal((await call(svc,`/api/orders/${q.id}/checkout`,{accepted_terms:true,resident:true},q.token)).status,200);
   const o=await svc.get(q.id);
   assert.ok(o.session_id.startsWith('cs_live_'));
   const session={id:o.session_id,client_reference_id:o.id,amount_total:o.data.total,currency:'usd',livemode:true,payment_status:'paid',payment_intent:'pi_live'};

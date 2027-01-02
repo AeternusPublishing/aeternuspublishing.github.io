@@ -9,6 +9,7 @@
     "regions": {"label": {"en": "State", "de": "Bundesstaat"}, "limit_per_region": true,
       "allowed": ["AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"]},
     "postcode": {"label": {"en": "ZIP code", "de": "ZIP Code"}, "pattern": "^\\d{5}(-\\d{4})?$"},
+    "residence": {"en": "I normally live in the United States.", "de": "Ich lebe gewöhnlich in den Vereinigten Staaten."},
     "returns_policy": "CANCELLATION", "pages": {},
     "tax": {"retail_bps": 0, "sales_limit_cents": 10000000, "sales_limit_orders": 150,
       "note": "No sales tax collected below the state thresholds. 150 instead of 200 orders because sales through other retailers are not visible here."},

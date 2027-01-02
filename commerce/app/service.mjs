@@ -5,13 +5,19 @@ import {providers} from './providers.mjs';
 import {productFindings} from './product-check.mjs';
 import {renderMessage} from './messages.mjs';
 import {markets as configuredMarkets,marketFindings,publicMarket} from './country-config.mjs';
-import {CANCEL_WINDOW_MINUTES} from './public/checkout-notice.js';
+import {CANCEL_WINDOW_MINUTES,checkoutNotice} from './public/checkout-notice.js';
 
 const now = () => new Date().toISOString();
 const uuid = () => crypto.randomUUID();
 const assert = (condition, message, status = 400) => {if (!condition) throw Object.assign(new Error(message), {status});};
 const statuses = ['QUOTED','PAYMENT_PENDING','PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION','SHIPPED','DELIVERED','CANCELLED','REFUND_PENDING','REFUNDED'];
 const MINUTE = 60*1000, DAY = 24*60*MINUTE;
+// Promised shipping time; the FTC rule (16 CFR 435) and California (BPC 17538) both count 30 days from the paid order.
+const SHIP_DAYS = 30;
+const unshipped = ['PAID','SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION'];
+const shipBy = data => data.delay ? Date.parse(data.delay.until)+DAY : Date.parse(data.paid_at)+SHIP_DAYS*DAY;
+// Once shipping is late or announced late, the customer may cancel for a full refund until the book has shipped.
+const lateCancel = order => unshipped.includes(order.status) && !!order.data.paid_at && (!!order.data.delay || shipBy(order.data) < Date.now());
 const fulfillmentRank = {PRINT_SUBMITTED:0, IN_PRODUCTION:1, SHIPPED:2, DELIVERED:3};
 const fromLulu = {CREATED:'PRINT_SUBMITTED', UNPAID:'PRINT_SUBMITTED', PAYMENT_IN_PROGRESS:'PRINT_SUBMITTED', PRODUCTION_DELAY:'PRINT_SUBMITTED', PRODUCTION_DELAYED:'PRINT_SUBMITTED', PRODUCTION_READY:'PRINT_SUBMITTED', IN_PRODUCTION:'IN_PRODUCTION', SHIPPED:'SHIPPED', DELIVERED:'DELIVERED', CANCELED:'CANCELLED', CANCELLED:'CANCELLED', REJECTED:'CANCELLED', ERROR:'CANCELLED'};
 const json = (data, status = 200) => new Response(JSON.stringify(data), {status, headers:{'Content-Type':'application/json; charset=utf-8'}});
@@ -76,7 +82,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
   const mail = (order, kind, body) => query('INSERT INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)', uuid(), order.id, now(), kind, order.data.email, JSON.stringify(renderMessage(order,kind,body,env)));
   // One message to the publisher per order and cause; the fixed id makes repeated runs harmless.
   const alert = (order, code, details = {}) => query('INSERT OR IGNORE INTO outbox (id,order_id,created,kind,recipient,body) VALUES (?,?,?,?,?,?)',
-    `alert-${order.id}-${code}`, order.id, now(), 'OPERATOR_ALERT', env.OPERATOR_EMAIL || readiness.operator_email, JSON.stringify(renderMessage(order,'OPERATOR_ALERT',{code,...details},env)));
+    `alert-${order.id}-${code}${details.round?`-${details.round}`:''}`, order.id, now(), 'OPERATOR_ALERT', env.OPERATOR_EMAIL || readiness.operator_email, JSON.stringify(renderMessage(order,'OPERATOR_ALERT',{code,...details},env)));
   const withdrawalOf = id => query("SELECT id FROM requests WHERE order_id=? AND kind='WITHDRAWAL'",id).first();
   async function transition(order, status, extra = {}, message = {}) {
     assert(statuses.includes(status), 'Invalid status');
@@ -164,12 +170,14 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
     await db.batch([query('INSERT INTO orders (id,token,created,updated,status,data) VALUES (?,?,?,?,?,?)',id,token,now(),now(),'QUOTED',JSON.stringify(data)), event(id,'QUOTED')]);
     return {id,token,currency,merchandise,delivery,total,expires:data.expires,simulation};
   }
-  async function checkout(order, origin) {
+  async function checkout(order, origin, body = {}) {
     assert(order.data.expires > Date.now(), 'Quote expired', 409);
     if (order.status === 'PAYMENT_PENDING' && order.data.checkout_url) return {url:order.data.checkout_url};
     assert(order.status === 'QUOTED', 'Order is already being processed',409);
     // Claim before network I/O. Uncertain Stripe replies can safely retry with the same provider idempotency key.
-    order = await transition(order,'PAYMENT_PENDING');
+    // Kept as evidence: where the customer says they live and which policy they saw before paying.
+    const country = order.data.address.country_code;
+    order = await transition(order,'PAYMENT_PENDING',{accepted:{at:now(),residence:body.resident === true ? markets[country]?.residence?.[order.data.language] || null : null,notice:checkoutNotice(country,order.data.language)}});
     return completeCheckout(order,origin);
   }
   async function completeCheckout(order, origin) {
@@ -198,6 +206,8 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
       if ((await get(id)).status !== 'PAYMENT_PENDING') return {duplicate:true};
       throw error;
     }
+    const billing = session.customer_details?.address?.country;
+    if (billing && billing !== order.data.address?.country_code && markets[order.data.address?.country_code]?.residence) await alert(order,'BILLING_COUNTRY_DIFFERS',{billing}).run();
     if (before) {
       // One operator warning when this payment carries the market across 80 % of its sales limit.
       const after = await marketVolume(order.data.address), mark = limit.gross * 0.8;
@@ -269,10 +279,34 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
     await db.batch([query('INSERT INTO requests VALUES (?,?,?,?,?)',id,order.id,now(),'WITHDRAWAL',JSON.stringify({email:order.data.email,note:String(body.note || '').slice(0,2000)})),
       event(order.id,'WITHDRAWAL_RECEIVED',{request_id:id})]);
     // Read again after the request is stored: from here on submit() can no longer start the print.
-    const current = await get(order.id), stopped = current.status === 'PAID';
-    await db.batch([mail(order,'WITHDRAWAL_RECEIPT',{request_id:id,received:now(),stopped}),
-      alert(current,'CANCELLATION_REQUEST',{stopped,job_id:current.job_id})]);
-    return {request_id:id,received:true,stopped};
+    const current = await get(order.id), stopped = current.status === 'PAID', late = !stopped && lateCancel(current);
+    if (stopped || late) await query("UPDATE requests SET data=json_set(data,'$.refund_due',json('true')) WHERE id=?",id).run();
+    await db.batch([mail(order,'WITHDRAWAL_RECEIPT',{request_id:id,received:now(),stopped,late,lapsed:body.lapsed === true}),
+      alert(current,'CANCELLATION_REQUEST',{stopped,late,job_id:current.job_id})]);
+    return {request_id:id,received:true,stopped,late};
+  }
+  // Shipping will be late: tell the customer before the promised date passes, with a new date and a free cancellation (16 CFR 435.2(b)).
+  async function announceDelay(order, body) {
+    assert(unshipped.includes(order.status) && order.data.paid_at && !order.refunded && !await withdrawalOf(order.id),'Keine offene Bestellung, die noch versandt wird',409);
+    const until = String(body.until || ''), reason = String(body.reason || '').trim(), current = shipBy(order.data);
+    assert(/^\d{4}-\d{2}-\d{2}$/.test(until) && Number.isFinite(Date.parse(until)) && Date.parse(until) > current-DAY,'Neues Versanddatum nach der bisherigen Frist angeben');
+    assert(reason.length >= 5 && reason.length <= 300 && !/[\u0000-\u001f]/.test(reason),'Grund in der Sprache des Kunden angeben');
+    assert(current > Date.now(),'Die Frist ist schon abgelaufen: Bestellung stornieren und voll erstatten',409);
+    assert(!order.data.delay?.consent_required || order.data.delay.consented_at,'Der Kunde hat der letzten Verzögerung noch nicht zugestimmt',409);
+    // First delay of at most 30 days: silence counts as consent. Anything longer, and every further delay, needs an express yes.
+    const original = Date.parse(order.data.paid_at)+SHIP_DAYS*DAY;
+    const consent_required = !!order.data.delay || Date.parse(until) > original+SHIP_DAYS*DAY;
+    const respond_by = new Date(Math.min(current,Date.parse(until))).toISOString();
+    const delay = {until,reason,noticed_at:now(),round:(order.data.delay?.round || 0)+1,consent_required,respond_by,consented_at:null};
+    order = await transition(order,order.status,{delay},{delay});
+    await mail(order,'DELAY_NOTICE',delay).run();
+    return order;
+  }
+  async function acceptDelay(order) {
+    assert(order.data.delay && unshipped.includes(order.status) && !await withdrawalOf(order.id),'No delay to accept',409);
+    if (order.data.delay.consented_at) return order;
+    assert(!order.data.delay.consent_required || Date.parse(order.data.delay.respond_by) > Date.now(),'The time to accept has passed; your order will be refunded',409);
+    return transition(order,order.status,{delay:{...order.data.delay,consented_at:now()}},{delay_accepted:order.data.delay.until});
   }
   async function refund(order, body) {
     assert(!live,'Production refunds are handled in the Stripe dashboard',409);
@@ -311,12 +345,12 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
     let order = await get(row.id);
     const full = order.refunded === order.data.total, dead = fromLulu[order.data.lulu_status] === 'CANCELLED';
     if (full && (order.status === 'PAID' || (order.status === 'PRINT_SUBMITTED' && dead))) order = await transition(order,'REFUNDED');
-    else if (full && ['SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED'].includes(order.status)) await alert(order,'REFUNDED_STILL_PRINTING',{job_id:order.job_id}).run();
+    else if (full && ['SUBMITTING','SUBMISSION_UNKNOWN','PRINT_SUBMITTED','IN_PRODUCTION'].includes(order.status)) await alert(order,'REFUNDED_STILL_PRINTING',{job_id:order.job_id}).run();
     else if (order.status === 'PAID') await alert(order,'PARTIAL_REFUND_BEFORE_PRINT').run();
     if (raised.meta.changes === 1) await mail(order,'REFUND_RECEIPT',{amount:charge.amount_refunded-before.refunded,currency:order.data.currency,provider_status:'succeeded'}).run();
     return {received:true};
   }
-  const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,returns_policy:o.data.returns_policy || null,cancellation_requested:requested,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
+  const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,returns_policy:o.data.returns_policy || null,cancellation_requested:requested,late_cancel:lateCancel(o),delay:o.data.delay?{until:o.data.delay.until,reason:o.data.delay.reason,consent_required:o.data.delay.consent_required,respond_by:o.data.delay.respond_by,accepted:!!o.data.delay.consented_at}:null,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
     items:o.data.items.map(i=>({sku:i.sku,title:i.title,format:i.format,quantity:i.quantity,unit:i.unit})),tracking:o.data.tracking || []});
   // print:false (AUTO_FULFILLMENT off): the publisher releases every print by hand and is told when one is due;
   // status checks, shipping emails and warnings run all the same.
@@ -351,8 +385,19 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
     for(const row of rows) {
       const order=await get(row.id);
       if(row.status==='SUBMITTING')await alert(order,'PRINT_SUBMISSION_UNKNOWN').run();
-      if((order.data.paid_at||'9')<before(14*DAY)&&!await withdrawalOf(row.id))await alert(order,'DISPATCH_DEADLINE',{job_id:order.job_id,paid:order.data.paid_at?.slice(0,10)}).run();
+      if((order.data.paid_at||'9')>=before(14*DAY)||await withdrawalOf(row.id))continue;
+      await alert(order,'DISPATCH_DEADLINE',{job_id:order.job_id,paid:order.data.paid_at?.slice(0,10)}).run();
+      const {delay}=order.data,due=shipBy(order.data),round=delay?.round||0,date=new Date(due-(delay?DAY:0)).toISOString().slice(0,10);
+      const fresh=order.status==='PAID'||Date.now()-Date.parse(order.data.last_provider_check||0)<DAY;
+      // No yes to a delay that needs one: the order is cancelled and refunded, unless we cannot see whether it has just shipped.
+      if(delay?.consent_required&&!delay.consented_at&&Date.parse(delay.respond_by)<Date.now()&&fresh)await withdrawal(order,{note:'Keine Zustimmung zur Verzögerung, automatisch storniert',lapsed:true});
+      else if(due<Date.now()||(delay?.consent_required&&!delay.consented_at&&Date.parse(delay.respond_by)<Date.now()))await alert(order,'DISPATCH_OVERDUE',{job_id:order.job_id,date,round}).run();
+      else if(due-Date.now()<7*DAY)await alert(order,'DISPATCH_NOTICE_DUE',{job_id:order.job_id,date,round}).run();
     }
+    // Refunds are promised within seven calendar days and issued by hand in Stripe: remind in time.
+    const open=(await query(`SELECT order_id FROM requests JOIN orders ON orders.id=requests.order_id WHERE requests.kind='WITHDRAWAL' AND json_extract(requests.data,'$.refund_due')=1
+      AND requests.created<? AND orders.refunded<json_extract(orders.data,'$.total')`,before(3*DAY)).all()).results;
+    for(const row of open)await alert(await get(row.order_id),'REFUND_DUE').run();
   }
   // Address data of orders that were never paid is not kept: gone 30 days after the last change.
   async function purgeUnpaid() {
@@ -377,7 +422,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
         assert(safeEqual(request.headers.get('Authorization') || '',`Bearer ${env.ADMIN_TOKEN}`),'Administrative login required',401);
       }
       if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,markets[c].currency])),markets:Object.fromEntries(openMarkets().map(c=>[c,publicMarket(markets[c])])),
-        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,excluded_countries:i.excluded_countries||[],prices:simulation?Object.fromEntries(Object.values(markets).map(m=>[m.currency,i.demo_cents])):i.prices}))});
+        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,seller:env.SELLER_NAME?{name:env.SELLER_NAME,address:env.SELLER_ADDRESS,phone:env.SELLER_PHONE||null,email:env.CUSTOMER_EMAIL||env.OPERATOR_EMAIL}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,excluded_countries:i.excluded_countries||[],prices:simulation?Object.fromEntries(Object.values(markets).map(m=>[m.currency,i.demo_cents])):i.prices}))});
       if (path === '/api/quote' && request.method === 'POST') return json(await quote(await request.json()),201);
       if (path === '/api/webhooks/stripe' && request.method === 'POST') {
         assert(!simulation,'External webhooks disabled in simulation',403);
@@ -390,7 +435,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
         if (payload.data.object.payment_status !== 'paid') return json({awaiting_payment:true});
         return json(await paid(payload.data.object.client_reference_id,payload.data.object,payload.id));
       }
-      const customer = path.match(/^\/api\/orders\/([a-f0-9-]+)(?:\/(checkout|withdrawal))?$/);
+      const customer = path.match(/^\/api\/orders\/([a-f0-9-]+)(?:\/(checkout|withdrawal|delay))?$/);
       if (customer) {
         const order = await get(customer[1]);
         assert(safeEqual(request.headers.get('X-Order-Token') || '',order.token),'Order access denied',403);
@@ -398,10 +443,13 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
         if (request.method === 'POST' && customer[2] === 'checkout') {
           const body = await request.json();
           assert(live ? body.accepted_terms === true : body.accepted_test === true, live ? 'Acceptance of the terms required' : 'Test acknowledgement required');
+          // The delivery address alone does not show which consumer law applies. Nobody waives a right by answering.
+          assert(!markets[order.data.address?.country_code]?.residence || body.resident === true,'Please email us before you order if you normally live in another country',409);
           // Recovery only for Stripe's safely idempotent session creation.
-          return json(order.status === 'PAYMENT_PENDING' && !order.data.checkout_url ? await completeCheckout(order,url.origin) : await checkout(order,url.origin));
+          return json(order.status === 'PAYMENT_PENDING' && !order.data.checkout_url ? await completeCheckout(order,url.origin) : await checkout(order,url.origin,body));
         }
-        if (request.method === 'POST' && customer[2] === 'withdrawal') return json(await withdrawal(order,await request.json()),201);
+        if (request.method === 'POST' && customer[2] === 'withdrawal') {const body = await request.json();return json(await withdrawal(order,{note:body.note}),201);}
+        if (request.method === 'POST' && customer[2] === 'delay') return json(publicOrder(await acceptDelay(order)));
       }
       if (path === '/api/admin/readiness' && request.method === 'GET') return json({...readiness,markets:Object.fromEntries(Object.entries(markets).map(([c,m])=>[c,{status:m.status,findings:marketFindings(c,m)}])),mode:env.MODE,open_markets:openMarkets(),mail_ready:env.MAIL_READY === 'true',
         credentials:{stripe:keyPattern.test(env.STRIPE_KEY || ''),lulu:!!env.LULU_CLIENT_KEY,webhook:!!env.STRIPE_WEBHOOK_SECRET}});
@@ -409,7 +457,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
       if (path === '/api/admin/outbox' && request.method === 'GET') return json((await query('SELECT * FROM outbox ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/requests' && request.method === 'GET') return json((await query('SELECT * FROM requests ORDER BY created DESC LIMIT 500').all()).results);
       if (path === '/api/admin/documents' && request.method === 'GET') return json((await query('SELECT * FROM documents ORDER BY created DESC LIMIT 500').all()).results);
-      const admin = path.match(/^\/api\/admin\/orders\/([a-f0-9-]+)\/(pay|submit|poll|refund|reconcile|cancel|events)$/);
+      const admin = path.match(/^\/api\/admin\/orders\/([a-f0-9-]+)\/(pay|submit|poll|refund|reconcile|cancel|delay|events)$/);
       if (admin) {
         const order = await get(admin[1]); const action = admin[2];
         if (action === 'events' && request.method === 'GET') return json((await query('SELECT * FROM events WHERE order_id=? ORDER BY created',order.id).all()).results);
@@ -423,6 +471,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog, 
           if (action === 'poll') return json(publicOrder(await poll(order.id,body.status)));
           // Cancellations that arrive by email: same lock and same confirmation as the customer's own form.
           if (action === 'cancel') return json(await withdrawal(order,{note:'Per E-Mail eingegangen, vom Verlag erfasst'}),201);
+          if (action === 'delay') return json(publicOrder(await announceDelay(order,body)),201);
           if (action === 'reconcile') return json(publicOrder(await reconcile(order.id,body.job_id)));
           if (action === 'refund') return json(await refund(order,body));
         }
