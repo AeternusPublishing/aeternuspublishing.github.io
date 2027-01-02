@@ -1,0 +1,32 @@
+/* Startseite: vier gleichrangige Themenwelten (02.01.2027) */
+.vw{margin:56px 0 24px}
+.vw-head{padding-bottom:28px}
+.vw-head h2{margin:0 0 8px}
+.vw-head p{max-width:62ch;margin:0;font-family:'Fraunces',Georgia,serif;font-size:clamp(1.1rem,1.6vw,1.35rem);line-height:1.45}
+.vw-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.vw-gate{position:relative;display:grid;min-height:clamp(720px,58vw,960px);isolation:isolate;overflow:hidden;background:#14160f;color:#fbf4e2}
+.vw-gate>img{position:absolute;inset:0 0 auto;width:100%;height:60%;object-fit:cover;z-index:-2;transform-origin:50% 100%;transition:transform .9s ease}
+.vw-gate:hover>img{transform:scale(1.025)}
+.vw-gate:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,22,15,0) 0%,rgba(20,22,15,0) 38%,rgba(20,22,15,.42) 49%,rgba(20,22,15,.88) 57%,#14160f 60%)}
+.vw-in{align-self:end;padding:40px clamp(24px,4vw,64px) 36px}
+.vw-eyebrow{margin:0;color:#f2dfae;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.vw-gate h3{margin:10px 0 12px;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:clamp(2rem,3.5vw,3.5rem);line-height:1.05;text-wrap:balance;text-shadow:0 2px 26px rgba(0,0,0,.6)}
+.vw-gate h3 a{color:#fbf4e2;text-decoration:none}
+.vw-gate h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+.vw-text{max-width:54ch;min-height:4.6em;margin:0 0 20px;font-family:'Fraunces',Georgia,serif;font-size:clamp(1.02rem,1.25vw,1.2rem);line-height:1.5;text-shadow:0 1px 12px rgba(0,0,0,.75)}
+.vw-btn{display:inline-block;padding:13px 22px;background:#c9a75a;color:#17271e;font-weight:600;text-decoration:none;border-radius:2px}
+.vw-btn:hover,.vw-btn:focus-visible{background:#e2c27a;color:#17271e}
+.vw-links{display:flex;flex-wrap:wrap;gap:6px 24px;list-style:none;margin:20px 0 0;padding:14px 0 0;border-top:1px solid rgba(242,223,174,.35)}
+.vw-links a{display:inline-block;padding:4px 0;color:#f2e6c8;font-size:15px;text-decoration:none}
+.vw-links a:hover,.vw-links a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+.vw a:focus-visible{outline:2px solid #f2dfae;outline-offset:3px}
+.vw-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:900px){
+  .vw-grid{grid-template-columns:1fr;gap:0}
+  .vw-gate{display:block;min-height:0}
+  .vw-gate>img{position:static;display:block;height:clamp(240px,58vw,420px)}
+  .vw-gate:after{display:none}
+  .vw-in{padding:26px 20px 34px}
+  .vw-text{min-height:0}
+}
+@media (prefers-reduced-motion:reduce){.vw-gate>img{transition:none}.vw-gate:hover>img{transform:none}}

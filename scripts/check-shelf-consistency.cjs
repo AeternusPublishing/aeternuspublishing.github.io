@@ -56,6 +56,15 @@ const sites = [
     ownFrame: /^(?:kosmos|es|pl)\// },
   { dir: enDir, label: 'EN', volumeWord: /\bVolume\b/, legal: ['/legal/', '/privacy/'], menu: nav.map(([, url]) => url), other: 'https://aeternus-verlag.de/', ownFrame: /^(?:book-universe|es)\// }
 ];
+// The home page opens all four worlds, and each of them exists.
+for (const site of sites) {
+  const home = fs.readFileSync(path.join(site.dir, 'index.html'), 'utf8'), { worlds } = require(`../editorial/vier-welten/${site.label.toLowerCase()}.json`);
+  if (worlds.length !== 4) fail('navigation', `${site.label} index.html`, `${worlds.length} worlds instead of four`);
+  for (const world of worlds) {
+    if (!hrefs(home).includes(world.url)) fail('navigation', `${site.label} index.html`, `world missing: ${world.title}`);
+    if (!fs.existsSync(path.join(site.dir, world.url, 'index.html'))) fail('navigation', `${site.label} index.html`, `world without a page: ${world.url}`);
+  }
+}
 for (const site of sites) for (const { name, html } of pages(site.dir)) {
   const where = `${site.label} ${name}`, links = hrefs(html), head = html.match(/<header\b[\s\S]*?<\/header>/)?.[0] || '';
   // 3. One header and one footer per language.
@@ -63,7 +72,9 @@ for (const site of sites) for (const { name, html } of pages(site.dir)) {
   if (!site.ownFrame.test(name)) {
     const top = hrefs(head);
     for (const url of site.menu) if (!top.includes(url)) fail('navigation', where, `header without ${url}`);
-    if (!links.includes(site.other)) fail('navigation', where, `no link to ${site.other}`);
+    // The language switch leads to the other home page, or to the counterpart the page itself names as its hreflang alternate.
+    const alternates = (html.match(/<link\b[^>]*rel=["']?alternate[^>]*>/g) || []).map(tag => tag.match(/href=["']?([^"'\s>]+)/)?.[1]).filter(url => url?.startsWith(site.other) && url !== site.other);
+    if (!links.includes(site.other) && !(alternates[0] && top.includes(alternates[0]))) fail('navigation', where, `no language switch to ${alternates[0] || site.other}`);
   }
   // 4. Two different books never carry the same name on one page.
   const named = new Map();

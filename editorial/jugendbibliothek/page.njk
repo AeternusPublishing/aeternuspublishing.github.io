@@ -1,0 +1,116 @@
+<link rel="stylesheet" href="/assets/css/jugendbibliothek.css?v=20270102">
+{% set c = jb.copy %}
+{% macro cover(book, eager) %}{% if book.cover %}<img src="{{ book.cover }}" width="400" height="600" alt="" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">{% else %}<span class="jb-typecover" aria-hidden="true"><small>AETERNUS</small><strong>{{ book.title }}</strong><span>{{ book.author }}</span></span>{% endif %}{% endmacro %}
+{% macro bookCard(book, links, ui, large) %}
+<article class="jb-book{% if large %} jb-book-large{% endif %}">
+  <div class="jb-cover">{{ cover(book, large) }}</div>
+  <div class="jb-book-copy">
+    <p class="jb-author">{{ book.author }}{% if book.note %} · {{ book.note }}{% endif %}</p>
+    <h3>{% if book.url %}<a href="{{ book.url }}"><em>{{ book.title }}</em></a>{% else %}<em>{{ book.title }}</em>{% endif %}</h3>
+    {% if book.text %}<p>{{ book.text }}</p>{% endif %}
+    {% if book.forthcoming %}<p class="jb-status">{{ ui.forthcoming }}</p>{% endif %}
+    <p class="jb-actions">{% if book.url %}<a class="text-link" href="{{ book.url }}">{{ links.book }} →<span class="jb-sr">: {{ book.title }}</span></a>{% endif %}{% if book.available and book.buy %}<a class="text-link" href="{{ book.buy }}">{{ links.buy }} →<span class="jb-sr">: {{ book.title }}</span></a>{% endif %}</p>
+  </div>
+</article>
+{% endmacro %}
+{% macro door(door) %}
+<article class="jb-door">
+  <a class="jb-door-art" href="{{ door.url }}" tabindex="-1" aria-hidden="true"><img class="jb-art-{{ door.key }}" src="{{ door.picture.src }}" width="{{ door.picture.width }}" height="{{ door.picture.height }}" alt="" loading="lazy" decoding="async"></a>
+  <h3><a href="{{ door.url }}">{{ door.title }}</a></h3>
+  <p>{{ door.text }}</p>
+</article>
+{% endmacro %}
+{% macro pairBlock(pair, links) %}
+<aside class="jb-pair">
+  <div class="jb-pair-covers"><div class="jb-cover">{{ cover(pair.from) }}</div><div class="jb-cover">{{ cover(pair.to) }}</div></div>
+  <div>
+    <h2>{{ pair.title }}</h2>
+    <p>{{ pair.text }}</p>
+    {% if pair.to.forthcoming %}<p class="jb-status">{{ jb.copy.ui.forthcoming }}</p>{% endif %}
+    {% if pair.to.url %}<p><a class="text-link" href="{{ pair.to.url }}">{{ pair.link }} →</a></p>{% endif %}
+  </div>
+</aside>
+{% endmacro %}
+<div class="jb">
+{% if jb.type == 'entrance' %}
+  <header class="jb-hero">
+    <img class="jb-hero-img" src="/assets/images/themen/hirzel-2400.webp" srcset="/assets/images/themen/hirzel-1200.webp 1200w, /assets/images/themen/hirzel-2400.webp 2400w" sizes="100vw" width="2400" height="1345" alt="{{ jb.heroAlt }}" fetchpriority="high">
+    <div class="shell jb-hero-in">
+      <p class="jb-eyebrow">{{ c.entrance.eyebrow }}</p>
+      <h1>{{ c.entrance.h1 }}</h1>
+      <p class="jb-motto">{{ c.entrance.motto }}</p>
+      <p class="jb-lead">{{ c.entrance.lead }}</p>
+      <p><a class="jb-btn" href="#buecher">{{ c.entrance.jump }} ↓</a></p>
+    </div>
+  </header>
+  <section class="shell jb-intro">
+    <h2>{{ c.intro.title }}</h2>
+    {% for paragraph in c.intro.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+  </section>
+  <section class="shell jb-doors" id="buecher">
+    {% for entry in jb.doors %}{{ door(entry) }}{% endfor %}
+  </section>
+  {% for s in jb.shelves %}
+  <section class="jb-shelf{% if loop.index is even %} jb-shelf-flip{% endif %}" id="{{ s.key }}">
+    <figure><img src="{{ s.picture.src }}" width="{{ s.picture.width }}" height="{{ s.picture.height }}" alt="{{ s.picture.alt }}" loading="lazy" decoding="async" style="object-position:{{ s.picture.position }}"></figure>
+    <div class="jb-shelf-text">
+      <p class="jb-eyebrow">{{ s.kicker }}</p>
+      <h2>{{ s.h2 | safe }}</h2>
+      <p>{{ s.text }}</p>
+      <ul class="jb-row">{% for book in s.books %}<li>{% if book.url %}<a href="{{ book.url }}">{% endif %}<span class="jb-cover">{{ cover(book) }}</span><strong>{{ book.title }}</strong><small>{{ book.author }}</small>{% if book.forthcoming %}<small class="jb-soon">{{ c.ui.soon }}</small>{% endif %}{% if book.url %}</a>{% endif %}</li>{% endfor %}</ul>
+      <p><a class="text-link" href="{{ s.url }}">{{ s.link }} →</a></p>
+    </div>
+  </section>
+  {% endfor %}
+  <section class="shell jb-section jb-authors">
+    <h2 class="jb-section-title">{{ c.authors.title }}</h2>
+    <ul>{% for a in c.authors.items %}<li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}<span>{{ a.name }}</span>{% endif %}<small>{{ a.dates }}{% if not a.url %} · {{ c.ui.soon }}{% endif %}</small><p>{{ a.text }}</p></li>{% endfor %}</ul>
+  </section>
+  <section class="jb-letter-wrap">
+    <div class="jb-letter">
+      <h2>{{ jb.letter.title }}</h2>
+      {% for paragraph in jb.letter.paragraphs %}<p>{{ paragraph | safe }}</p>{% endfor %}
+      <p class="jb-signature"><em>{{ jb.letter.signature }}</em></p>
+    </div>
+  </section>
+  <section class="shell jb-section"><p class="jb-end"><a class="button ink-button" href="{{ jb.allUrl }}">{{ c.links.series }} →</a></p></section>
+{% else %}
+  <div class="shell jb-back"><a class="text-link" href="{{ jb.libraryUrl }}">← {{ c.links.back }}</a></div>
+  <header class="shell jb-rubric-head">
+    <figure class="jb-figure"><img class="jb-art-{{ jb.key }}" src="{{ jb.picture.src }}" width="{{ jb.picture.width }}" height="{{ jb.picture.height }}" alt="{{ jb.picture.alt }}" fetchpriority="high"></figure>
+    <div>
+      <p class="jb-eyebrow">{{ c.entrance.eyebrow }}</p>
+      <h1>{{ jb.page.h1 }}</h1>
+      <p class="jb-kicker"><em>{{ jb.page.kicker }}</em></p>
+      {% for paragraph in jb.page.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
+    </div>
+  </header>
+  {% if jb.featured %}
+  <section class="shell jb-section">
+    {{ bookCard(jb.featured, c.links, c.ui, true) }}
+  </section>
+  {% endif %}
+  {% if jb.more.length %}
+  <section class="shell jb-section">
+    <h2 class="jb-section-title">{{ c.ui.more }}</h2>
+    <div class="jb-grid">{% for book in jb.more %}{{ bookCard(book, c.links, c.ui, false) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+  {% for pair in jb.pairs %}<section class="shell jb-section">{{ pairBlock(pair, c.links) }}</section>{% endfor %}
+  {% if jb.inner %}<figure class="shell jb-inner"><img src="{{ jb.inner.src }}" width="{{ jb.inner.width }}" height="{{ jb.inner.height }}" alt="{{ jb.inner.alt }}" loading="lazy" decoding="async"></figure>{% endif %}
+  {% if jb.outlook.length %}
+  <section class="shell jb-section jb-outlook">
+    <h2 class="jb-section-title">{{ c.ui.outlook }}</h2>
+    <div class="jb-grid">{% for book in jb.outlook %}{{ bookCard(book, c.links, c.ui, false) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+  <section class="jb-question">
+    <div class="shell"><p class="jb-eyebrow">{{ jb.question.label }}</p><p class="jb-question-text">{{ jb.question.text }}</p></div>
+  </section>
+  <nav class="shell jb-neighbours" aria-label="{{ c.ui.neighbours }}">
+    {% for door in jb.neighbours %}<a class="text-link" href="{{ door.url }}">{{ door.title }} →</a>{% endfor %}
+    <a class="text-link" href="{{ jb.allUrl }}">{{ c.links.series }} →</a>
+    <a class="text-link" href="{{ jb.libraryUrl }}">← {{ c.links.back }}</a>
+  </nav>
+{% endif %}
+</div>

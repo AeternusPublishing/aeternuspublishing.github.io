@@ -1,0 +1,14 @@
+---
+layout: editorial-base.njk
+lang: de
+pagination:
+  data: jugendbib.pages
+  size: 1
+  alias: jb
+  addAllPagesToCollections: true
+permalink: "{{ jb.url }}index.html"
+eleventyComputed:
+  title: "{{ jb.meta[0] }} · AETERNUS Verlag"
+  description: "{{ jb.meta[1] }}"
+---
+<main id="main">{% include "editorial/jugendbibliothek/page.njk" %}</main>

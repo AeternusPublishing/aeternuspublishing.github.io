@@ -28,14 +28,14 @@ eleventyComputed:
   </div>
   <div class="gl-doors">
   {%- for line in [
-    { id: 'to-command-and-to-conquer', name: 'To Command and to Conquer', img: 'empire', h: 1424, sub: 'Das britische Weltreich', text: 'Von den Pässen Afghanistans bis an den Nil, von der Goldküste bis ins ewige Eis: Feldzüge, Expeditionen und Grenzkriege des Empire.', alt: 'Rorke’s Drift in der Abenddämmerung des 22. Januar 1879: die Missionsstation brennt unter dem Hügel, während die Regimenter der Zulu heranrücken' },
+    { id: 'to-command-and-to-conquer', name: 'To Command and to Conquer', img: 'empire', h: 1424, sub: 'Das Britische Weltreich', url: '/das-britische-weltreich/', text: 'Von den Pässen Afghanistans bis an den Nil, von der Goldküste bis ins ewige Eis: Feldzüge, Expeditionen und Grenzkriege des Empire.', alt: 'Rorke’s Drift in der Abenddämmerung des 22. Januar 1879: die Missionsstation brennt unter dem Hügel, während die Regimenter der Zulu heranrücken' },
     { id: 'north-american-theatre', name: 'The North American Theatre', img: 'north-america', h: 1424, sub: 'Die Kriege um Nordamerika', text: 'Vom Ringen um den Kontinent über die Grenze der Ranger bis in den Bürgerkrieg: wie Nordamerika erkämpft wurde.', alt: 'Gettysburg, 3. Juli 1863: die langen Linien der Konföderierten rücken unter einem gewaltigen Himmel über offene Sommerfelder vor' }
   ] %}
     <article class="gl-door">
       <img src="/assets/images/{{ line.img }}/hero-1200.webp" srcset="/assets/images/{{ line.img }}/hero-1200.webp 1200w, /assets/images/{{ line.img }}/hero-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 50vw" width="1200" height="712" loading="lazy" decoding="async" alt="{{ line.alt }}">
       <div class="gl-door-in">
         <p class="gl-door-sub">{{ line.sub }}</p>
-        <h3>{{ line.name }}</h3>
+        <h3>{% if line.url %}<a href="{{ line.url }}">{{ line.name }}</a>{% else %}{{ line.name }}{% endif %}</h3>
         <p>{{ line.text }}</p>
         <ul>{% for collection in editionCollections.seriesLines %}{% if collection.line == line.id %}<li><a href="{{ collection.link }}">{{ collection.nr }} · {{ collection.title }}</a> <span>{{ collection.titleCount }} Titel</span></li>{% endif %}{% endfor %}</ul>
       </div>

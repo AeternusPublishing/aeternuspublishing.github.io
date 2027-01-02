@@ -1,0 +1,204 @@
+{
+  "works": {
+    "heidi": {
+      "id": "heidi"
+    },
+    "cornelli": {
+      "announced": {
+        "title": "Cornelli wird erzogen",
+        "author": "Johanna Spyri",
+        "url": "/autoren/johanna-spyri/",
+        "cover": "/assets/images/cover-cornelli-spyri.webp"
+      }
+    },
+    "goblin": {
+      "announced": {
+        "title": "Die Prinzessin und die Kobolde",
+        "author": "George MacDonald",
+        "url": "/autoren/george-macdonald/",
+        "cover": "/assets/images/cover-gmd001-de.webp"
+      }
+    },
+    "curdie": {
+      "announced": {
+        "title": "Die Prinzessin und Curdie",
+        "author": "George MacDonald",
+        "url": "/autoren/george-macdonald/",
+        "cover": "/assets/images/cover-gmd002-de.webp"
+      }
+    },
+    "north-wind": {
+      "announced": {
+        "title": "Hinter dem Nordwind",
+        "author": "George MacDonald",
+        "url": "/autoren/george-macdonald/",
+        "cover": "/assets/images/cover-gmd003-de.webp"
+      }
+    },
+    "jessica": {
+      "announced": {
+        "title": "Jessica’s First Prayer",
+        "author": "Hesba Stretton",
+        "url": "/autoren/johanna-spyri/"
+      }
+    },
+    "pfaeffling": {
+      "announced": {
+        "title": "Die Familie Pfäffling",
+        "author": "Agnes Sapper",
+        "url": "/autoren/johanna-spyri/"
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "faith",
+      "tone": "gold",
+      "url": "/jugendbibliothek/christliches-erbe/",
+      "alternates": {
+        "de": "/jugendbibliothek/christliches-erbe/",
+        "en": "/childrens-library/christian-heritage/"
+      },
+      "meta": [
+        "Christliches Erbe · Glaube, Familie, Heimat · AETERNUS Verlag",
+        "Christliche Kinderklassiker im AETERNUS Verlag: Johanna Spyri, George MacDonald, Hesba Stretton und Agnes Sapper. Bücher, in denen noch gebetet wird."
+      ],
+      "eyebrow": "Glaube, Familie, Heimat",
+      "h1": "Christliches Erbe",
+      "claim": "Bücher, in denen noch gebetet wird",
+      "lead": "Ein Straßenkind fragt, was Beten ist und wer Gott ist, und bringt einen Kapellendiener in Verlegenheit. Eine Prinzessin folgt in der Gefahr einem Faden, den sie nur fühlen kann.",
+      "intro": [
+        "In diesen Büchern wird gebetet, gestritten und verziehen. Der Glaube gehört zum Alltag ihrer Menschen wie das Brot und die Arbeit.",
+        "Er gibt den Kindern Halt, wenn sie allein sind, und Mut, wenn ihnen Unrecht geschieht."
+      ],
+      "hero": {
+        "src": "/assets/images/themen/hirzel-2400.webp",
+        "width": 2400,
+        "height": 1345,
+        "alt": "Ein altes Holzhaus auf sonnigen Wiesen über einem See, dahinter die Alpen im Abendlicht",
+        "position": "45% 70%"
+      },
+      "stations": [
+        {
+          "id": "old",
+          "kicker": "Aus der Schweiz",
+          "h2": "Von der Alm aus gesehen",
+          "books": [
+            "heidi",
+            "cornelli"
+          ],
+          "text": "Johanna Spyri erzählt von Kindern, die von zu Hause fort müssen, und davon, wie ihnen das Beten hilft.",
+          "image": {
+            "src": "/assets/images/jugendbibliothek/cornelli.webp",
+            "width": 1400,
+            "height": 2100,
+            "alt": "Ein Mädchen auf einer Bank unter herbstlichem Laub",
+            "position": "50% 30%"
+          }
+        },
+        {
+          "id": "castle",
+          "kicker": "Aus Schottland, London und Schwaben",
+          "h2": "Schloss, Kaffeestand und Mittagstisch",
+          "books": [
+            "goblin",
+            "curdie",
+            "north-wind",
+            "jessica",
+            "pfaeffling"
+          ],
+          "text": "Von der Schweizer Alm führt der Weg zu George MacDonald aus Schottland und zu Hesba Strettons Londoner Kaffeestand. Bei Agnes Sapper wird es nach allem Stühlerücken für einen Augenblick still, während die Mutter das Tischgebet spricht.",
+          "image": {
+            "src": "/assets/images/jugendbibliothek/jessica.webp",
+            "width": 1600,
+            "height": 1729,
+            "alt": "Ein Mann schließt beim Schein einer Petroleumlampe ein Mädchen in die Arme",
+            "position": "50% 45%"
+          }
+        }
+      ],
+      "scenesTitle": "Wo der Glaube in die Geschichte tritt",
+      "scenes": {
+        "heidi": {
+          "text": "In Frankfurt trägt Heidi ein Heimweh mit sich, von dem sie keinem Menschen erzählen kann. Klaras Großmama sagt ihr, dass man solchen Kummer dem lieben Gott klagen darf, und Heidi läuft in ihr Zimmer, faltet die Hände und erzählt ihm alles.",
+          "badge": "Christliches Literaturerbe",
+          "age": "etwa 6 Jahren",
+          "chapters": "23",
+          "words": "rund 88.000"
+        },
+        "cornelli": {
+          "text": "Als Cornelli aus dem Haus soll, läuft sie in ihrer Angst zu Marthe, die ihr von eigenem großem Leid erzählt und davon, wie das Beten ihr half. Am Abend kniet Cornelli an ihrem Bett und legt alles, was sie drückt, dem Vater im Himmel hin.",
+          "badge": "Christliches Literaturerbe",
+          "age": "etwa 8 Jahren",
+          "chapters": "10",
+          "words": "rund 49.000"
+        },
+        "jessica": {
+          "text": "Die barfüßige Jessica darf sich an Daniel Standrings Kaffeestand unter einer Londoner Eisenbahnbrücke die Füße am Kohlenfeuer wärmen. Als sie ihn später in der Kapelle wiederfindet, wo er Kapellendiener ist, fragt sie ihn, was beten sei und wer Gott ist, und er schickt sie erst einmal fort.",
+          "badge": "Christliches Literaturerbe",
+          "age": "etwa 6 Jahren",
+          "chapters": "10",
+          "words": "rund 10.900 (englisch)"
+        },
+        "north-wind": {
+          "text": "Der kleine Diamond schläft in einer Kammer über dem Kutschenschuppen, durch deren Bretterwand der Nordwind hereinpfeift. Unterwegs erzählt ihm der Nordwind von einem fernen Lied, das sagt, dass am Ende alles gut ist.",
+          "badge": "Zum Vorlesen in der Familie",
+          "age": "etwa 8 Jahren",
+          "chapters": "38",
+          "words": "rund 89.000 (englisch)"
+        },
+        "goblin": {
+          "text": "Von ihrer Ururgroßmutter bekommt Prinzessin Irene einen Faden, so fein, dass man ihn nur fühlen kann. Sie soll ihm in der Gefahr folgen, auch wenn der Weg seltsam scheint, denn solange sie ihn hält, hält ihn auch die alte Dame.",
+          "badge": "Zum Vorlesen in der Familie",
+          "age": "etwa 7 Jahren",
+          "chapters": "32",
+          "words": "rund 51.600 (englisch)"
+        },
+        "curdie": {
+          "text": "Aus Übermut schießt der Bergmannssohn Curdie eine weiße Taube und trägt sie erschrocken zu der alten Prinzessin. Sie schickt ihn nicht fort, sondern sagt ihm, dass er erst jetzt weiß, was eine Taube ist, und dass es ihm deshalb leid tut.",
+          "badge": "Zum Vorlesen in der Familie",
+          "age": "etwa 9 Jahren",
+          "chapters": "35",
+          "words": "rund 56.000 (englisch)"
+        },
+        "pfaeffling": {
+          "text": "Am Mittagstisch wird es nach allem Stühlerücken für einen Augenblick ganz still, während die Mutter das Tischgebet spricht. Sie kennt viele davon und fragt manchmal die Kinder, welches sie gern hören.",
+          "badge": "Christliches Literaturerbe",
+          "age": "etwa 8 Jahren",
+          "chapters": "14",
+          "words": "rund 64.000"
+        }
+      },
+      "familiesTitle": "Für Familien und Hausunterricht",
+      "familiesIntro": "Lebendige Bücher zum Vorlesen, wie Familien sie beim Lernen zu Hause schätzen.",
+      "endLinks": [
+        {
+          "url": "/jugendbibliothek/",
+          "label": "Bücher für Mädchen und Jungen"
+        },
+        {
+          "url": "/jugendbibliothek/vorlesen/",
+          "label": "Bücher für das ganze Haus"
+        }
+      ],
+      "credits": [
+        [
+          "Panoramen und Bilder",
+          "Alle Bilder dieser Seite wurden für den Verlag neu geschaffen: für die Autorenseite Johanna Spyris und für die Umschläge unserer Ausgaben. Sie zeigen keine wirklichen Personen."
+        ]
+      ]
+    }
+  ],
+  "ui": {
+    "toBooks": "Zu den Büchern",
+    "motto": "Bücher, die man weitergibt",
+    "forthcoming": "In Vorbereitung",
+    "book": "Buch",
+    "age": "Vorlesen ab",
+    "chapters": "Kapitel",
+    "words": "Wörter",
+    "ageNote": "Das Vorlesealter ist unsere Einschätzung.",
+    "closing": "Geschichten bewahren. Das Erbe achten. Die Nächsten begeistern.",
+    "credits": "Bildnachweis"
+  }
+}

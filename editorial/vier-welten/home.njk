@@ -1,0 +1,19 @@
+{# Die vier Themenwelten der Startseite, gleichrangig nebeneinander. Texte: editorial/vier-welten/<sprache>.json #}
+<link rel="stylesheet" href="/assets/css/vier-welten.css?v=20270102">
+<section class="vw" aria-labelledby="vier-welten">
+  <div class="shell vw-head"><h2 id="vier-welten">{{ vierWelten.title }}</h2><p>{{ vierWelten.intro }}</p></div>
+  <div class="vw-grid">
+  {% for w in vierWelten.worlds %}
+    <article class="vw-gate" id="welt-{{ w.id }}">
+      <img src="{{ w.img }}-1200.webp" srcset="{{ w.img }}-1200.webp 1200w, {{ w.img }}-2400.webp 2400w" sizes="(max-width: 900px) 100vw, 50vw" width="2400" height="{{ w.h }}" {% if loop.index > 2 %}loading="lazy" {% endif %}decoding="async" alt="{{ w.alt }}" style="object-position:{{ w.pos }}">
+      <div class="vw-in">
+        <p class="vw-eyebrow">{{ w.eyebrow }}</p>
+        <h3><a href="{{ w.url }}">{{ w.title }}</a></h3>
+        <p class="vw-text">{{ w.text }}</p>
+        <p><a class="vw-btn" href="{{ w.url }}">{{ w.cta }}&nbsp;→<span class="vw-sr">: {{ w.title }}</span></a></p>
+        <ul class="vw-links">{% for l in w.links %}<li><a href="{{ l[1] }}">{{ l[0] }}</a></li>{% endfor %}</ul>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>

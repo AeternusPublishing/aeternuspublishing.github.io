@@ -1,0 +1,242 @@
+{
+  "lang": "de",
+  "entrance": {
+    "eyebrow": "Die Jugendbibliothek von AETERNUS",
+    "h1": "Bücher für Mädchen und Jungen",
+    "lead": "Manches Buch, das ein Vater seinem Sohn schenkt, wird noch zu ihm sprechen, wenn der Vater selbst längst verstummt ist.",
+    "jump": "Zu den Büchern",
+    "motto": "Was wir unseren Kindern hinterlassen"
+  },
+  "doors": {
+    "girls": {
+      "title": "Bücher für Mädchen",
+      "text": "Cornelli hat ein Geheimnis. Bevor sie es Dino anvertrauen kann, muss er ihr zweimal die Hand geben.",
+      "replacement": "Warum hebt Heidi in Frankfurt die weißen Brötchen auf? Die Antwort liegt weit oben in den Bergen."
+    },
+    "boys": {
+      "title": "Bücher für Jungen",
+      "text": "Zwei Jungen bauen sich ein Lager im Wald. Weit draußen auf See hört Jim Hawkins aus seinem Versteck, was die Männer an Deck im Schilde führen.",
+      "needs": [
+        "treasure-island"
+      ],
+      "sonst": "Zwei Jungen wollen draußen leben. Im Wald stellt sich heraus, was von ihren Plänen den ersten Regen übersteht."
+    },
+    "readaloud": {
+      "title": "Bücher für das ganze Haus",
+      "text": "Die Uhr hat längst geschlagen. Aus dem Bett am Fenster kommt noch einmal die Bitte, wenigstens bis zum Ende dieses Kapitels zu lesen."
+    },
+    "faith": {
+      "title": "Christliches Erbe",
+      "text": "Ein Kind in Frankfurt lernt, seinen Kummer im Gebet auszusprechen. Ein Straßenkind in London fragt, wer Gott ist. Hier stehen die Bücher, in denen noch gebetet wird."
+    }
+  },
+  "letter": {
+    "title": "Zum Geleit",
+    "paragraphs": [
+      "In manchen alten Kinderbüchern steht auf dem Vorsatzblatt ein Name, darunter ein Datum und, in einer anderen Hand, ein zweiter Name, dreißig Jahre später.",
+      "Zwischen den beiden Einträgen liegt eine ganze Kindheit. Der erste Besitzer hat das Haus verlassen, in dem ihm vorgelesen wurde. Er hat die Stimme, die damals dem Großvater auf der Alm gehörte, so gut im Ohr behalten, dass er sie eines Abends zu seiner eigenen Verwunderung wiederhört, als er seinem Kind aus demselben Buche vorliest.",
+      "Für solche Abende haben wir diese Bibliothek zusammengetragen.",
+      {
+        "needs": [
+          "treasure-island"
+        ],
+        "text": "Wir haben Bücher aufgenommen, die seit Generationen in den Familien zu Hause sind, und andere, deren Namen selbst den Großeltern kaum noch vertraut sein dürften. {cornelli} Wer mit Jim Hawkins zur See gefahren ist, kann mit zwei Jungen in die Wälder Nordamerikas aufbrechen und erfahren, wie viel Arbeit in einer einzigen trockenen Nacht unter freiem Himmel steckt.",
+        "sonst": "Wir haben Bücher aufgenommen, die seit Generationen in den Familien zu Hause sind, und andere, deren Namen selbst den Großeltern kaum noch vertraut sein dürften. {cornelli} Auch mit zwei Jungen kann man in die Wälder Nordamerikas aufbrechen und erfahren, wie viel Arbeit in einer einzigen trockenen Nacht unter freiem Himmel steckt."
+      },
+      "In diesen Geschichten wird gebetet und gesungen. Ein gegebenes Wort kann einem Menschen noch nach Jahren den Weg weisen. Zuweilen hängt das Glück eines ganzen Hauses davon ab, dass einer den Mut findet, um Verzeihung zu bitten.",
+      "Bei der Auswahl haben wir auch an die Jahre gedacht, in denen ein Buch unberührt im Regal steht. Es soll dann noch da sein, wenn eines Tages ein Kind den Namen auf dem Vorsatzblatt entziffert und fragt, ob seine Mutter wirklich einmal so klein gewesen sei."
+    ],
+    "cornelli": "Neben Heidi sitzt nun auch Cornelli auf ihrer Bank unter dem Haselnussbaum.",
+    "cornelliReplacement": "Ein Kind hört in Frankfurt im Traum die Tannen rauschen. Wer ihm bis auf die Alm folgt, wird auch die alte Großmutter nie vergessen.",
+    "signature": "Der Verlag"
+  },
+  "pages": {
+    "girls": {
+      "kicker": "Vom Verlag empfohlen",
+      "h1": "Bücher für Mädchen",
+      "paragraphs": [
+        "Der Verlag empfiehlt diese Bücher für Mädchen. Er empfiehlt sie den Eltern, den Großeltern und den Paten, zum Vorlesen, zum Schenken und zum Bewahren.",
+        "Sie erzählen von Güte, Treue, Geduld und Dankbarkeit. Sie erzählen vom Beten. Der christliche Glaube gibt den Kindern in diesen Geschichten Halt, wenn sie allein sind, Mut, wenn ihnen Unrecht geschieht, und die Kraft zu verzeihen. Darin liegt ihr besonderer Wert. Auch die Gebete, die Lieder und die Worte der Bibel gehören zu dieser Welt.",
+        "Manche dieser Mädchen wachsen ohne Mutter auf. Manche finden ein Zuhause, wo sie keines erwartet hätten. Andere entdecken, dass ihnen eine Kraft innewohnt, von der sie selbst noch nichts wussten.",
+        "Wir wünschen diesen Büchern einen Platz in den Kinderzimmern und, wenn die Jahre darüber hingegangen sind, eines Tages in den Kinderzimmern ihrer Töchter."
+      ],
+      "question": {
+        "label": "Frage nach der letzten Seite",
+        "book": "Cornelli",
+        "needs": "cornelli",
+        "text": "Warum muss Dino sein Versprechen geben, bevor er weiß, was Cornelli ihm erzählen wird?"
+      }
+    },
+    "boys": {
+      "kicker": "Vom Verlag empfohlen",
+      "h1": "Bücher für Jungen",
+      "paragraphs": [
+        "Der Verlag empfiehlt diese Bücher für Jungen. Er empfiehlt sie den Vätern und Müttern, den Großeltern und den Paten, zum Vorlesen, zum Schenken und zum Bewahren.",
+        "Sie erzählen von Mut, Wahrhaftigkeit, Selbstbeherrschung und Kameradschaft. Vom gegebenen Wort und von der Verpflichtung, die daraus erwächst. Vom Beistand für den Schwächeren, von der Ehrfurcht vor der Schöpfung und von der Freude, eine schwierige Aufgabe aus eigener Kraft zu bewältigen.",
+        "Sie führen hinaus in die Wälder und auf die großen Ströme, über die Meere und an die alten Grenzen der bewohnten Welt. Dort begegnen ihre jungen Leser Männern, an denen sie Maß nehmen können, und Jungen, die erst lernen müssen, was es heißt, ein Mann zu werden.",
+        "Auch von Niederlagen ist die Rede, von Furcht und Verfehlung, von Reue und der Möglichkeit, es ein zweites Mal besser zu machen.",
+        "Wir wünschen diesen Büchern einen Platz im Gepäck eines Jungen, einen Platz neben seinem Bett und eines Tages einen Platz in den Händen seines Sohnes."
+      ],
+      "question": {
+        "label": "Frage nach der letzten Seite",
+        "book": "Die Schatzinsel",
+        "needs": "treasure-island",
+        "text": "Wann hättest du Long John Silver zum ersten Mal misstraut? Und wann hättest du ihm beinahe wieder geglaubt?"
+      }
+    },
+    "readaloud": {
+      "kicker": "Zum gemeinsamen Lesen",
+      "h1": "Bücher für das ganze Haus",
+      "paragraphs": [
+        "In einem Hause, in dem abends vorgelesen wird, haben die Jüngsten ein altes Vorrecht. Sie dürfen um eine Geschichte bitten, deren Ausgang sie längst kennen. Und wehe dem Vorleser, der unterwegs auch nur einen Satz auslässt.",
+        {
+          "needs": [
+            "goblin"
+          ],
+          "text": "Für diese Stunden haben wir Märchen, Wintergeschichten und wunderbare Reisen ausgesucht. Manches davon lässt sich zwischen dem Abendessen und dem Schlafengehen zu Ende lesen. Anderes wird die Familie durch einen ganzen Winter begleiten.",
+          "sonst": null
+        },
+        {
+          "needs": [
+            "nutcracker",
+            "goblin"
+          ],
+          "text": "Am Weihnachtsbaum steht ein kleiner hölzerner Soldat. Oben im alten Hause spinnt eine geheimnisvolle Frau an einem feinen Faden. Und hinter der Tür, an der wir alle Tage vorübergehen, könnte heute Nacht der Eingang in ein anderes Reich liegen.",
+          "sonst": {
+            "needs": [
+              "nutcracker"
+            ],
+            "text": "Am Weihnachtsbaum steht ein kleiner hölzerner Soldat.",
+            "sonst": null
+          }
+        },
+        {
+          "needs": [
+            "goblin"
+          ],
+          "text": "Wir empfehlen diese Bücher auch denen, die vorlesen. Ihnen fällt der schöne Teil zu, an einer besonders spannenden Stelle das Buch zu schließen und am nächsten Abend bereits erwartet zu werden.",
+          "sonst": null
+        }
+      ],
+      "question": {
+        "label": "Frage nach der letzten Seite",
+        "book": "Nussknacker und Mausekönig",
+        "needs": "nutcracker",
+        "text": "Welches von deinen Spielsachen würdest du heute Nacht gern einmal beobachten, wenn es sich ganz allein glaubt?"
+      }
+    }
+  },
+  "openQuestion": "Wem aus diesem Buch würdest du gern einen Platz an eurem Tisch anbieten?",
+  "links": {
+    "book": "Zum Buch",
+    "back": "Bücher für Mädchen und Jungen",
+    "buy": "Wo Sie das Buch erhalten",
+    "series": "Die Reihe Bernstein"
+  },
+  "ui": {
+    "outlook": "Ausblick",
+    "forthcoming": "Noch nicht erschienen · In Vorbereitung",
+    "more": "Weitere Bände",
+    "featured": "Der erste Band",
+    "neighbours": "Nebenan",
+    "soon": "In Vorbereitung"
+  },
+  "meta": {
+    "entrance": [
+      "Bücher für Mädchen und Jungen – Die Jugendbibliothek",
+      "Klassische Kinder- und Jugendbücher im AETERNUS Verlag: Bücher für Mädchen, Bücher für Jungen, christliches Erbe, Märchen, Abenteuer in der Natur und Familiengeschichten."
+    ],
+    "girls": [
+      "Bücher für Mädchen – Vom Verlag empfohlen",
+      "Von Kindheit, Freundschaft und Gottvertrauen. Die Bücher, die wir Töchtern, Enkelinnen und Patenkindern schenken würden."
+    ],
+    "boys": [
+      "Bücher für Jungen – Vom Verlag empfohlen",
+      "Geschichten von Mut und Kameradschaft, von Bewährung und dem gegebenen Wort. Eine Auswahl für junge Leser und ihre Familien."
+    ],
+    "readaloud": [
+      "Bücher für das ganze Haus – Zum Vorlesen",
+      "Märchen und Abenteuer für einen Abend oder einen ganzen Winter. Unsere Empfehlungen zum gemeinsamen Lesen."
+    ]
+  },
+  "alt": {
+    "cornelli": "Cornelli sitzt mit gefalteten Händen auf einer Bank unter dem Haselstrauch und blickt nach oben. Neben ihr liegt der Strohhut.",
+    "woods": "Cornelli läuft durch den Buchenwald.",
+    "nutcracker": "Ein Mädchen hält im warmen Kerzenlicht den Nussknacker in den Händen.",
+    "lake": "Ein kleines Segelboot liegt im Schilf am Ufer eines Sees, dahinter eine bewaldete Insel unter Sommerwolken.",
+    "wolf": "Ein Wolf und ein Fuchs stehen im goldenen Morgennebel auf einem Hang vor dunklen Fichten.",
+    "hero": "Ein altes Holzhaus auf sonnigen Wiesen über einem See, dahinter die Alpen im Abendlicht",
+    "northwind": "Eine junge Frau mit dunklem Haar beugt sich lächelnd über einen blonden Jungen im Bett",
+    "orchard": "Ein Großvater und ein Junge fahren im Pferdewagen unter blühenden Apfelbäumen"
+  },
+  "paths": {
+    "base": "/jugendbibliothek/",
+    "girls": "maedchen/",
+    "boys": "jungen/",
+    "readaloud": "vorlesen/",
+    "faith": "christliches-erbe/"
+  },
+  "intro": {
+    "title": "Das literarische Erbe der Kindheit",
+    "paragraphs": [
+      "Heidi kommt von der Alm, Pinocchio aus der Werkstatt des alten Geppetto, Mowgli aus dem indischen Dschungel. Yan und Sam schlagen ihr Lager in den kanadischen Wäldern auf. Sie gehören in dieselbe Bibliothek, denn die Menschen, die von ihnen erzählten, nahmen Kinder ernst.",
+      "In ihren Büchern geht es um Mut und Heimweh, um Freundschaft und Gottvertrauen, um die erste Nacht im Freien und die letzte Seite vor dem Schlafengehen. Viele Familien haben sie von einer Generation an die nächste weitergegeben. Bei uns stehen sie nun beieinander, zum Vorlesen, zum Verschenken und zum Selberlesen."
+    ]
+  },
+  "shelves": {
+    "fairy": {
+      "kicker": "Am Abend",
+      "h2": "Märchen, Phantastik und klassische Kindheits&shy;literatur",
+      "text": "Ein Stück Holz beginnt zu sprechen. Der Nordwind kommt durch die Bretterwand in eine Kammer, und eine Prinzessin folgt einem Faden, den sie nur fühlen kann. Solche Geschichten darf man zehnmal hören.",
+      "link": "Bücher für das ganze Haus",
+      "to": "readaloud"
+    },
+    "nature": {
+      "kicker": "Draußen",
+      "h2": "Natur, Abenteuer und Entdeckung",
+      "text": "Ernest Thompson Seton hatte die Fährten selbst gelesen, von denen er erzählt. Bei ihm lernen Jungen, ein Tipi aufzurichten und eine Spur im Schnee zu deuten. Bei Felix Salten wächst ein Rehkitz im Wald heran, und George Washington Sears verrät, wie man mit leichtem Gepäck durch die Wälder kommt.",
+      "link": "Ernest Thompson Seton",
+      "url": "/autoren/ernest-thompson-seton/"
+    },
+    "family": {
+      "kicker": "Zu Hause",
+      "h2": "Familie, Heimat und Heranwachsen",
+      "text": "Heidi findet auf der Alm einen Großvater. In Maine nehmen die alten Leute nach dem Bürgerkrieg sechs Enkelkinder auf ihre Farm. Und bei den Pfäfflings sitzen sieben Kinder um den Tisch: wenig Geld, viel Musik.",
+      "link": "Johanna Spyri",
+      "url": "/autoren/johanna-spyri/"
+    }
+  },
+  "authors": {
+    "title": "Erzähler der Kindheit",
+    "items": [
+      {
+        "name": "Johanna Spyri",
+        "dates": "1827–1901",
+        "text": "Schweizer Berge, Heimweh und Gottvertrauen",
+        "url": "/autoren/johanna-spyri/"
+      },
+      {
+        "name": "George MacDonald",
+        "dates": "1824–1905",
+        "text": "Schottische Märchen von Bergleuten, Prinzessinnen und dem Nordwind",
+        "url": "/autoren/george-macdonald/"
+      },
+      {
+        "name": "Edith Nesbit",
+        "dates": "1858–1924",
+        "text": "Englische Ferientage, in die der Zauber hereinbricht"
+      },
+      {
+        "name": "Charles Asbury Stephens",
+        "dates": "1844–1931",
+        "text": "Kindheit auf einer alten Farm in Maine",
+        "url": "/autoren/charles-asbury-stephens/"
+      },
+      {
+        "name": "Gene Stratton-Porter",
+        "dates": "1863–1924",
+        "text": "Die Sumpfwälder Indianas mit ihren Vögeln und Faltern"
+      }
+    ]
+  }
+}

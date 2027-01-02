@@ -1,0 +1,63 @@
+/* Christliches Erbe / Christian Heritage · wie „Westwärts“, mit wärmerem Licht */
+.tw{--tw-bg:#f8f0df;--tw-card:#f1e4c9;--tw-ink:#241c12;--tw-deep:#2a1a0c;--tw-accent:#8a5a14;--tw-gold:#d8a94a;background:var(--tw-bg);color:var(--tw-ink)}
+.tw h1,.tw h2,.tw h3{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}
+.tw p{line-height:1.7}
+.tw-hero{position:relative;display:grid;min-height:min(84vh,780px);isolation:isolate;overflow:hidden;background:var(--tw-deep);color:#fdf3dc}
+.tw-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.tw-hero:after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(42,24,8,.86) 0%,rgba(42,24,8,.58) 36%,rgba(42,24,8,.05) 68%,rgba(42,24,8,0) 100%)}
+.tw-hero-in{align-self:center;padding-block:80px 64px}
+.tw-eyebrow{margin:0;color:#f6dfa4;font:600 .85rem/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.9)}
+.tw-hero h1{font-size:clamp(2.6rem,6.4vw,5.6rem);margin:14px 0 14px;max-width:12ch;color:#fdf3dc;text-shadow:0 2px 26px rgba(0,0,0,.6)}
+.tw-claim{margin:0 0 14px;font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:clamp(1.2rem,2.2vw,1.6rem);color:#f6dfa4;max-width:30ch;text-shadow:0 1px 14px rgba(0,0,0,.8)}
+.tw-lead{max-width:46ch;margin:0 0 26px;font-size:1.08rem;text-shadow:0 1px 14px rgba(0,0,0,.85)}
+.tw-btn{display:inline-block;padding:13px 24px;background:var(--tw-gold);color:#24150a;font:600 1rem system-ui,sans-serif;text-decoration:none;border-radius:2px}
+.tw-intro{max-width:48rem;padding-block:64px 16px;text-align:center;font-size:1.14rem}
+.tw-motto{margin:0 0 22px;font-family:'Fraunces',Georgia,serif;font-size:clamp(1.6rem,3vw,2.3rem);color:var(--tw-accent)}
+.tw-station{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:stretch;margin:56px 0;background:var(--tw-card)}
+.tw-flip{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.tw-flip .tw-pic{order:2}
+.tw-pic{margin:0;position:relative;min-height:460px}
+.tw-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tw-text{padding:48px clamp(24px,4vw,64px);align-self:center}
+.tw-kicker{margin:0 0 6px;font:600 .8rem system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--tw-accent)}
+.tw-text h2{font-size:clamp(1.8rem,3.2vw,2.6rem);margin:0 0 18px}
+.tw-books{display:flex;flex-wrap:wrap;gap:18px;list-style:none;margin:24px 0 0;padding:0}
+.tw-books li{width:124px}
+.tw-books a{display:block;color:inherit;text-decoration:none}
+.tw-books img,.tw-typecover{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;box-shadow:0 8px 20px rgba(46,26,8,.32)}
+.tw-typecover{box-sizing:border-box;padding:10px;background:var(--tw-deep);color:#fdf3dc;border:4px double var(--tw-gold);display:flex!important;flex-direction:column;justify-content:space-between;text-align:center}
+.tw-books li span:not(.tw-typecover){display:block;margin-top:9px;font-family:'Fraunces',Georgia,serif;font-size:.96rem;line-height:1.25}
+.tw-books li small{display:block;margin-top:3px;font:.76rem system-ui,sans-serif;color:#5f5140}
+.tw-typecover small{margin:0;color:var(--tw-gold)!important;letter-spacing:.14em}
+.tw-typecover strong{font:400 .95rem/1.2 'Fraunces',Georgia,serif}
+.tw-books li small.tw-status{color:var(--tw-accent);font-weight:600}
+.tw-scenes,.tw-families{padding-block:40px}
+.tw-scenes h2,.tw-families h2{font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 24px;padding-bottom:12px;border-bottom:1px solid var(--tw-gold)}
+.tw-scene-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:36px 40px}
+.tw-scene h3{font-size:1.4rem;margin:0}
+.tw-scene-author{margin:4px 0 10px;font:600 .76rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6c5a42}
+.tw-badge{display:inline-block;margin:0 0 10px;padding:2px 10px;border:1px solid var(--tw-gold);font:600 .72rem/1.6 system-ui,sans-serif;letter-spacing:.06em;color:var(--tw-accent)}
+.tw-families table{width:100%;border-collapse:collapse;font-size:1rem}
+.tw-families th,.tw-families td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid rgba(36,28,18,.15);vertical-align:top}
+.tw-families thead th{font:600 .76rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--tw-accent)}
+.tw-families tbody th{font-weight:400;font-family:'Fraunces',Georgia,serif}
+.tw-note{font-size:.9rem;color:#6b5c48}
+.tw-end{max-width:52rem;padding-block:32px 88px;text-align:center}
+.tw-closing{font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:1.35rem;color:var(--tw-accent)}
+.tw-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px}
+.tw-credits{margin-top:36px;text-align:left;font-size:.9rem;color:#6b5c48}
+.tw-credits dt{font-weight:600;margin-top:10px}
+.tw-credits dd{margin:0}
+@media (max-width:900px){
+  .tw-hero{display:block;min-height:0}
+  .tw-hero>img{position:static;display:block;height:300px}
+  .tw-hero:after{display:none}
+  .tw-hero-in{padding-block:28px 40px}
+  .tw-intro{padding-block:40px 8px}
+  .tw-station,.tw-flip{grid-template-columns:1fr;margin:32px 0}
+  .tw-flip .tw-pic{order:0}
+  .tw-pic{min-height:300px}
+  .tw-text{padding:28px 20px 36px}
+  .tw-books li{width:104px}
+  .tw-families table{font-size:.88rem}
+}

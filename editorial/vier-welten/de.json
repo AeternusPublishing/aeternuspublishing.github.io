@@ -1,0 +1,110 @@
+{
+  "title": "Vier Welten",
+  "intro": "Die Entdeckung der Erde, der Weg nach Westen, die Geschichte des Britischen Weltreichs und das literarische Erbe der Kindheit.",
+  "worlds": [
+    {
+      "id": "terra",
+      "title": "Terra Incognita",
+      "eyebrow": "Die Welt war noch voller Geheimnisse",
+      "text": "Verlorene Reiche, versunkene Städte, ein Mond in greifbarer Ferne: die großen Abenteuer der Weltliteratur und die Träumer, die sie ersannen.",
+      "cta": "Die Reise beginnen",
+      "url": "/terra-incognita/",
+      "img": "/assets/images/terra-incognita/hero",
+      "alt": "Drei Reisende auf einer hohen Klippe blicken im Morgenlicht über eine unbekannte Küste",
+      "pos": "62% 40%",
+      "links": [
+        [
+          "Jules Verne",
+          "/autoren/jules-verne/"
+        ],
+        [
+          "Henry Rider Haggard",
+          "/autoren/henry-rider-haggard/"
+        ],
+        [
+          "Arthur Conan Doyle",
+          "/autoren/arthur-conan-doyle/"
+        ]
+      ],
+      "h": 1345
+    },
+    {
+      "id": "westwaerts",
+      "title": "Westwärts",
+      "eyebrow": "Vom Atlantik zum Pazifik",
+      "text": "Einen Kontinent durchqueren: durch die endlosen Wälder, die großen Ströme hinab, über Ebenen und Gebirge bis an den Pazifik. Die Geschichte des Westens, erzählt von denen, die den Weg gegangen sind.",
+      "cta": "Die Reise beginnen",
+      "url": "/westwaerts/",
+      "img": "/assets/images/westward/hero",
+      "alt": "Drei Trapper auf einer Anhöhe sehen einem Wagenzug nach, der unter einer gewaltigen Sommerwolke über die Ebene nach Westen zieht",
+      "pos": "45% 75%",
+      "links": [
+        [
+          "Francis Parkman",
+          "/autoren/francis-parkman/"
+        ],
+        [
+          "Theodore Roosevelt",
+          "/autoren/theodore-roosevelt/"
+        ],
+        [
+          "James Fenimore Cooper",
+          "/autoren/james-fenimore-cooper/"
+        ]
+      ],
+      "h": 1495
+    },
+    {
+      "id": "weltreich",
+      "title": "Das Britische Weltreich",
+      "eyebrow": "Feldzüge und Grenzräume",
+      "text": "Von den Pässen Afghanistans bis an den Nil, von der Goldküste bis ins ewige Eis: die Feldzüge, Expeditionen und Grenzkriege des Empire, erzählt von denen, die dabei waren.",
+      "cta": "Die Geschichte beginnen",
+      "url": "/das-britische-weltreich/",
+      "img": "/assets/images/empire/hero",
+      "alt": "Rorke’s Drift in der Abenddämmerung des 22. Januar 1879: die Missionsstation brennt unter dem Hügel, während die Regimenter der Zulu heranrücken",
+      "pos": "50% 55%",
+      "links": [
+        [
+          "Die sechs Unterreihen",
+          "/das-britische-weltreich/#unterreihen"
+        ],
+        [
+          "Historischer Hintergrund",
+          "/reihen/gruen/historischer-hintergrund/"
+        ],
+        [
+          "Zeittafel",
+          "/reihen/gruen/zeittafel/"
+        ]
+      ],
+      "h": 1424
+    },
+    {
+      "id": "jugend",
+      "title": "Bücher für Mädchen und Jungen",
+      "eyebrow": "Was wir unseren Kindern hinterlassen",
+      "text": "Heidi auf der Alm, Pinocchio auf Abwegen, die Wälder Ernest Thompson Setons: Bücher von Mut, Glauben und Heimat, wie Familien sie seit Generationen weitergeben.",
+      "cta": "Die Bibliothek öffnen",
+      "url": "/jugendbibliothek/",
+      "img": "/assets/images/themen/hirzel",
+      "alt": "Ein altes Holzhaus auf sonnigen Wiesen über einem See, dahinter die Alpen im Abendlicht",
+      "pos": "42% 70%",
+      "links": [
+        [
+          "Bücher für Mädchen",
+          "/jugendbibliothek/maedchen/"
+        ],
+        [
+          "Bücher für Jungen",
+          "/jugendbibliothek/jungen/"
+        ],
+        [
+          "Christliches Erbe",
+          "/jugendbibliothek/christliches-erbe/"
+        ]
+      ],
+      "h": 1345
+    }
+  ]
+}

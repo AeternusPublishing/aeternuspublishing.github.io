@@ -1,0 +1,92 @@
+{
+  "_pflege": "Neue Empfehlung: hier einen Eintrag ergänzen. Ausgabe, Titel, Cover und Status kommen aus dem Katalog (id je Sprache). „rubrics“ sind die Empfehlungsseiten, „shelves“ die Bücherreihen auf der Einstiegsseite; Rang = Reihenfolge in der Liste. Titel, die noch nicht öffentlich angekündigt sind, gehören NICHT in diese Datei (Repo ist öffentlich).",
+  "works": {
+    "heidi": {"de": {"id": "heidi", "text": "Ein Kind hört in Frankfurt im Traum die Tannen rauschen. Wer ihm bis auf die Alm folgt, wird auch die alte Großmutter nie vergessen."}, "en": {"announced": {"title": "Heidi", "author": "Johanna Spyri", "url": "/authors/johanna-spyri/", "cover": "/assets/images/jugendbibliothek/cover-heidi-en.webp"}, "text": "There is a place in the hayloft from which you can see the stars. Heidi will show you where to put your bed."}},
+    "cornelli": {"de": {"announced": {"title": "Cornelli wird erzogen", "author": "Johanna Spyri", "url": "/autoren/johanna-spyri/", "cover": "/assets/images/cover-cornelli-spyri.webp"}, "text": "Zwei Damen wollen Cornelli erziehen. Bald erkennt der Vater sein fröhliches Mädchen kaum wieder."}},
+    "nutcracker": {"de": {"id": "nussknacker-und-mausekoenig", "text": "Der Weihnachtsabend ist vorüber. Im Schrank rückt einer die Truppen zurecht."}},
+    "savages": {"de": {"id": "zwei-kleine-wilde", "text": "Zwei Jungen wollen draußen leben. Im Wald stellt sich heraus, was von ihren Plänen den ersten Regen übersteht."}, "en": {"id": "en-ernest-thompson-seton-edition-two-little-savages", "text": "The boys have read a good deal about living in the woods. Now they have to make the roof hold."}},
+    "scouting": {"de": {"id": "scouting-for-boys-uebersetzt", "note": "Handbuch", "text": "Ein Handbuch für Jungen, die auf dem Heimweg mehr bemerken möchten als auf dem Hinweg."}, "en": {"id": "en-robert-baden-powell-scouting-for-boys", "note": "Handbook", "text": "A handbook to take out of doors. Start by seeing how much you missed on a road you thought you knew."}},
+    "treasure-island": {"en": {"id": "en-robert-louis-stevenson-treasure-island-annotated", "text": "If Jim had picked another moment to go looking for an apple, it might have been a very short voyage."}, "de": {"announced": {"title": "Die Schatzinsel", "author": "Robert Louis Stevenson", "url": "/terra-incognita/", "cover": "/assets/images/terra-incognita/cover-schatzinsel-de.webp"}, "text": "Jim Hawkins sitzt in einem Apfelfass und hört, wem er sein Leben anvertraut hat."}},
+    "solomon": {"de": {"id": "koenig-salomos-schatzkammer", "text": "Eine alte Karte führt drei Männer über das Gebirge. Für den Rückweg gibt sie wenig Auskunft."}, "en": {"id": "en-h-rider-haggard-king-solomons-mines", "text": "Allan Quatermain has a map and grave doubts about living long enough to make the return journey."}},
+    "deerslayer": {"en": {"id": "en-james-fenimore-cooper-the-deerslayer", "text": "A young hunter comes to a lake of extraordinary beauty. Before he leaves, he will have to decide what his word is worth."}, "de": {"announced": {"title": "Der Wildtöter", "author": "James Fenimore Cooper", "url": "/autoren/james-fenimore-cooper/", "cover": "/assets/images/cover-coo001-de.webp"}, "text": "Auf dem stillen See suchen zwei Männer nach einem Boot. Für den jungen Jäger beginnt die Zeit der Bewährung."}},
+    "kim": {"de": {"id": "kim", "text": "Auf der großen Straße durch Indien begleitet ein Junge einen alten Lama. Jeder von ihnen ist auf einer anderen Suche."}},
+    "rolf": {"de": {"id": "rolf-in-der-wildnis", "text": "Rolf lernt bei Quonab, wie viel ein aufmerksamer Mensch im Schnee lesen kann."}, "en": {"id": "en-ernest-thompson-seton-edition-rolf", "text": "For Rolf, a line of tracks in fresh snow is the beginning of an education."}},
+    "goblin": {"de": {"announced": {"title": "Die Prinzessin und die Kobolde", "author": "George MacDonald", "url": "/autoren/george-macdonald/", "cover": "/assets/images/cover-gmd001-de.webp"}, "text": "Irene folgt im Dunkeln einem Faden, den ihr Freund nicht fühlen kann."}, "en": {"id": "en-george-macdonald-the-princess-and-the-goblin", "text": "Irene can feel the thread beneath her fingers. How can she persuade Curdie to follow it?"}},
+    "curdie": {"de": {"announced": {"title": "Die Prinzessin und Curdie", "author": "George MacDonald", "url": "/autoren/george-macdonald/", "cover": "/assets/images/cover-gmd002-de.webp"}, "text": "Unter den Straßen der Königsstadt kennt sich ein Bergmannssohn besser aus als mancher Herr im Palast."}, "en": {"id": "en-george-macdonald-the-princess-and-curdie", "text": "A miner’s son arrives in a royal city where something is badly wrong with the foundations."}},
+    "north-wind": {"de": {"announced": {"title": "Hinter dem Nordwind", "author": "George MacDonald", "url": "/autoren/george-macdonald/", "cover": "/assets/images/cover-gmd003-de.webp"}, "text": "Der kleine Diamond schläft über dem Kutschenschuppen. Durch die Bretterwand pfeift der Nordwind herein, und er hat eine Stimme."}, "en": {"id": "en-george-macdonald-at-the-back-of-the-north-wind", "text": "Little Diamond sleeps in a loft above the coach-house. One night the wind that whistles through the boards begins to speak to him."}},
+    "maine": {"de": {"announced": {"title": "Eine Kindheit in Maine", "author": "Charles Asbury Stephens", "url": "/autoren/charles-asbury-stephens/", "cover": "/assets/images/cover-cas001-de.webp"}, "text": "Nach dem Bürgerkrieg nehmen die Großeltern sechs Enkelkinder auf ihre Farm in Maine. Am Sonntag schneien im Obstgarten die Blüten herab."}, "en": {"announced": {"title": "When Life Was Young", "author": "Charles Asbury Stephens", "url": "/authors/charles-asbury-stephens/", "cover": "/assets/images/cover-cas001-en.webp"}, "text": "After the Civil War two grandparents take their grandchildren in at the old farm in Maine. One Sunday in spring the orchard is a wilderness of pink and white blossom."}},
+    "pinocchio": {"de": {"id": "pinocchio", "text": "Kaum ist die Nase geschnitzt, wächst sie dem alten Geppetto schon davon."}},
+    "jungle": {"de": {"id": "das-dschungelbuch-illustriert", "text": "Ein nacktes Menschenkind kommt in die Höhle der Wölfe und drängt sich zwischen die Jungen."}},
+    "maja": {"de": {"id": "die-biene-maja-und-ihre-abenteuer", "text": "Eine junge Biene fliegt zum ersten Mal aus und mag nicht mehr in den Stock zurück."}},
+    "wood-magic": {"en": {"id": "en-richard-jefferies-wood-magic", "text": "King Kapchack the magpie rules the wood. Little Bevis, who can talk with the animals, hears what they really think of him."}},
+    "bevis": {"en": {"id": "en-richard-jefferies-edition-bevis", "text": "Two boys, an unexplored sea and an island of their own. The sea is a lake a few fields from home."}},
+    "colonel": {"en": {"announced": {"title": "The Little Colonel", "author": "Annie Fellows Johnston"}, "text": "In old Kentucky a small girl meets her grandfather. Neither of them is used to being contradicted."}},
+    "girlhood": {"en": {"announced": {"title": "A New England Girlhood", "author": "Lucy Larcom"}, "text": "Lucy Larcom went to work among the spindles as a girl. She remembers the hymn-book of her childhood and the verses that came back to her at the mill."}},
+    "boy": {"en": {"announced": {"title": "Being a Boy", "author": "Charles Dudley Warner"}, "text": "There is a yoke of oxen to drive, and on Sunday the horse has to be caught before anyone can go to meeting."}},
+    "wild-animals": {"de": {"id": "wilde-tiere-die-ich-kannte"}, "en": {"id": "en-ernest-thompson-seton-wild-animals-i-have-known-annotated"}},
+    "wahb": {"de": {"id": "wahb-lebensgeschichte-eines-grizzlybaeren"}, "en": {"id": "en-ernest-thompson-seton-the-biography-of-a-grizzly-annotated"}},
+    "woodcraft": {"de": {"id": "waldhandwerk"}, "en": {"id": "en-george-washington-sears-woodcraft-illustrated"}},
+    "bambi": {"de": {"id": "bambi"}},
+    "bambis-kinder": {"de": {"id": "bambis-kinder"}},
+    "handy": {"en": {"id": "en-daniel-carter-beard-the-american-boys-handy-book"}},
+    "gamekeeper": {"en": {"id": "en-richard-jefferies-the-gamekeeper-at-home"}},
+    "pfaeffling": {"de": {"announced": {"title": "Die Familie Pfäffling", "author": "Agnes Sapper", "url": "/autoren/johanna-spyri/"}, "text": ""}}
+  },
+  "rubrics": {
+    "girls": {"de": ["heidi", "cornelli"], "en": ["heidi", "colonel", "girlhood"]},
+    "boys": {"de": ["savages", "scouting", "treasure-island", "solomon", "deerslayer", "kim", "rolf", "curdie", "maine"], "en": ["savages", "scouting", "solomon", "deerslayer", "bevis", "rolf", "treasure-island", "curdie", "boy", "maine"]},
+    "readaloud": {"de": ["pinocchio", "jungle", "nutcracker", "maja", "goblin", "north-wind"], "en": ["wood-magic", "goblin", "curdie", "north-wind"]}
+  },
+  "shelves": {
+    "fairy": {"de": ["pinocchio", "jungle", "nutcracker", "maja", "goblin", "curdie", "north-wind"], "en": ["wood-magic", "goblin", "curdie", "north-wind"]},
+    "nature": {"de": ["wild-animals", "wahb", "savages", "rolf", "bambi", "bambis-kinder", "woodcraft"], "en": ["wild-animals", "savages", "rolf", "bevis", "woodcraft", "gamekeeper", "treasure-island", "handy"]},
+    "family": {"de": ["heidi", "cornelli", "maine", "pfaeffling"], "en": ["heidi", "maine", "colonel", "boy", "girlhood"]}
+  },
+  "pairs": [
+    {
+      "from": "heidi",
+      "to": "cornelli",
+      "page": "girls",
+      "de": {
+        "title": "Zwei Mädchen aus der Welt Johanna Spyris",
+        "text": "Heidi öffnet in Frankfurt nachts die Haustür. In ihrem Traum ist sie schon beim Großvater und möchte nach den Sternen sehen. Cornelli braucht nur ins Nebenzimmer zu gehen, um den heimgekehrten Vater zu begrüßen. Noch vor wenigen Wochen wäre sie ihm entgegengelaufen. Was ist geschehen, dass ihr die paar Schritte heute so schwerfallen?",
+        "link": "Cornelli kennenlernen"
+      },
+      "en": {
+        "title": "The other girl in Johanna Spyri’s house",
+        "text": "We know how far Heidi has to travel to get home. Cornelli has only to cross the hall. Her father is in the next room, home at last, and for the first time in her life she is afraid to run to him.",
+        "link": "Meet Cornelli"
+      }
+    },
+    {
+      "from": "savages",
+      "to": "scouting",
+      "page": "boys",
+      "de": {
+        "title": "Am Morgen nach dem ersten Regen",
+        "text": "Wer den beiden Jungen beim Lagerbau zugesehen hat, wird manches selbst versuchen wollen. Baden-Powells Handbuch lässt sich am besten mit einem freien Nachmittag vor sich lesen.",
+        "link": "Das Handbuch aufschlagen"
+      },
+      "en": {
+        "title": "Take the next chapter outdoors",
+        "text": "Seton’s boys have had their turn. Put a pencil in the handbook, choose a stretch of country you know well and see how much of it you can bring home on a single page.",
+        "link": "Open the handbook"
+      }
+    },
+    {
+      "from": "goblin",
+      "to": "curdie",
+      "page": "readaloud",
+      "de": {
+        "title": "Unter der Königsstadt",
+        "text": "Curdie kennt das Gestein im Berg. Auf seiner zweiten Reise wird er goldhaltiges Gestein unter der Königsstadt entdecken.",
+        "link": "Curdie in die Königsstadt folgen"
+      },
+      "en": {
+        "title": "What holds up a kingdom?",
+        "text": "When we first met Curdie he could find his way through a mountain in the dark. He will need every bit of that knowledge in a city whose troubles go deeper than the palace cellars.",
+        "link": "Follow Curdie to the city"
+      }
+    }
+  ]
+}

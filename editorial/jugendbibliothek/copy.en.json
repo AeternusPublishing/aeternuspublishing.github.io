@@ -1,0 +1,240 @@
+{
+  "lang": "en",
+  "entrance": {
+    "eyebrow": "The AETERNUS Children’s Library",
+    "h1": "Books for Girls and Boys",
+    "lead": "Years after a father has closed the book for the last time, his son may still hear him reading it.",
+    "jump": "To the books",
+    "motto": "The Books We Hand On"
+  },
+  "doors": {
+    "girls": {
+      "title": "Books for Girls",
+      "text": "There is one thing Cornelli has to know before she tells Dino her secret. Will he still be her friend afterwards?",
+      "replacement": "Why is Heidi saving the white rolls in Frankfurt? The answer lies high up in the mountains."
+    },
+    "boys": {
+      "title": "Books for Boys",
+      "text": "What would you take into the woods if you meant to stay a fortnight? What would you leave behind? Two boys are about to find out."
+    },
+    "readaloud": {
+      "title": "Books to Read Aloud",
+      "text": "Some stories last until the fire burns low. Others will see a family through the winter, a chapter at a time."
+    },
+    "faith": {
+      "title": "Christian Heritage",
+      "text": "A child in Frankfurt learns that she may tell God the trouble she can tell to nobody else. A barefoot girl in London asks who God is. Stories rooted in faith and rich in heritage."
+    }
+  },
+  "letter": {
+    "title": "The name on the flyleaf",
+    "paragraphs": [
+      "Somewhere in the house there may still be a copy of <em>Treasure Island</em> with a child’s name written in it three times. Once in pencil, once in ink, and once, in a rather grander hand, with the full address of the house, the country, the hemisphere and the universe.",
+      "We have a good deal of affection for that last address. It gives you some idea of the ground a child expects to cover in the course of a book.",
+      {
+        "needs": [
+          "goblin"
+        ],
+        "text": "In putting this library together we have tried to remember two people. One is the child who takes a book away to a window seat on a wet afternoon and has to be called twice to supper. The other is the grown reader standing in a bookshop, trying to remember the name of the story in which a little girl follows a thread that nobody else can see.",
+        "sonst": "In putting this library together we have tried to remember two people. One is the child who takes a book away to a window seat on a wet afternoon and has to be called twice to supper. The other is the grown reader standing in a bookshop, trying to remember the name of a story read long ago."
+      },
+      "We have brought back some old friends and made room for a few of their less celebrated relations. {cornelli} If you once drew a map of an island, there are two boys in the Canadian woods who could use a hand with their camp.",
+      "There are prayers in these books, and hymns, and considerable differences of opinion between children and their elders about how long an answer to a prayer ought to take. We think the children deserve a hearing.",
+      "One day you may find a second name on the flyleaf, just below the first. That is about as good a review as a publisher could wish for."
+    ],
+    "cornelli": "If you grew up with Heidi, we should particularly like you to meet Cornelli.",
+    "cornelliReplacement": "There is a place in the hayloft from which you can see the stars. Heidi will show you where to put your bed.",
+    "signature": "The Publishers at AETERNUS"
+  },
+  "pages": {
+    "girls": {
+      "kicker": "The Publisher’s Choice",
+      "h1": "Books for Girls",
+      "paragraphs": [
+        "For a daughter, a granddaughter or a goddaughter, we would begin with a girl whose company you will enjoy as much as she does. You may be spending a good many evenings together.",
+        {
+          "needs": [
+            "cornelli"
+          ],
+          "text": "Here is Heidi, putting away the soft white rolls in Frankfurt because she knows an old woman in the mountains who can scarcely manage the hard, dark bread. Here is Cornelli, quite prepared to write an advertisement for a friend and quite unable to tell her own father what has frightened her.",
+          "sonst": "Here is Heidi, putting away the soft white rolls in Frankfurt because she knows an old woman in the mountains who can scarcely manage the hard, dark bread."
+        },
+        "The girls in these stories have a great capacity for friendship. They can be headstrong, wonderfully resourceful and very slow indeed to forgive an injury. When at last one of them does forgive, we generally know what it has cost her.",
+        "For many of them the Christian faith is as much a part of daily life as the walk home from school. A remembered hymn can keep an old woman company. A prayer can be the first place a child dares to tell the whole truth.",
+        "We hope that some of these books will stay with their first owners long enough to acquire a second inscription, in a daughter’s hand."
+      ],
+      "question": {
+        "label": "A question to take upstairs",
+        "book": "Heidi",
+        "needs": "heidi",
+        "text": "If you could have put one thing in Heidi’s trunk for the journey home, what would it have been, and who would it have been for?"
+      }
+    },
+    "boys": {
+      "kicker": "The Publisher’s Choice",
+      "h1": "Books for Boys",
+      "paragraphs": [
+        "There comes an age when a boy would like to know whether he could manage a night in the woods. He may have the tent up in the garden already. He may be conducting the whole expedition from the top bunk.",
+        "We commend these books to him, and to the fathers, mothers, grandparents and godparents who have the happy business of choosing a book for him.",
+        "He will find good company here. Boys who can follow a trail and lose it again. Men worth looking up to. A few magnificent rogues whom he would be wise to watch very closely indeed.",
+        "On a long march it matters who carries the extra load. A promise made in fine weather has a way of falling due in a storm. And sometimes the hardest thing a boy has to do is go back in the morning and own up to what he did the night before.",
+        "These are stories of courage, self-command, loyalty and reverence for the living world. They give a boy plenty to think about as he makes up his mind what sort of man he wants to be.",
+        "May he wear out a copy or two, and keep the best of them for his son."
+      ],
+      "question": {
+        "label": "A question for the way home",
+        "book": "Two Little Savages",
+        "needs": "savages",
+        "text": "If you and a friend had just enough daylight left for one job in camp, which job would you do first?"
+      }
+    },
+    "readaloud": {
+      "kicker": "For the whole household",
+      "h1": "Books to Read Aloud",
+      "paragraphs": [
+        "The youngest person in the room is often the best authority on the text. Leave out so much as a mouse on the stairs and a voice from under the blankets will put you right.",
+        {
+          "needs": [
+            "goblin"
+          ],
+          "text": "Here are stories worth learning that well.",
+          "sonst": null
+        },
+        {
+          "needs": [
+            "goblin"
+          ],
+          "text": "Some will fit into the twenty minutes before lights out. Others call for a bookmark and a standing engagement. There are tales for Christmas Eve, tales for a long journey and tales for a perfectly ordinary Tuesday when somebody has had a bad day at school.",
+          "sonst": null
+        },
+        {
+          "needs": [
+            "goblin"
+          ],
+          "text": "We have kept a particular place for books that give the reader a good part to play. There are kings to be pompous about, animals with strong opinions and quite a few doors that ought to be opened very slowly.",
+          "sonst": null
+        },
+        "If you have forgotten how the story ends, so much the better. You can find out together."
+      ],
+      "question": {
+        "label": "Before you turn out the light",
+        "book": "The Nutcracker and the Mouse King",
+        "needs": "nutcracker",
+        "text": "If you could stay awake until midnight, which toy would you keep your eye on?"
+      }
+    }
+  },
+  "openQuestion": "If one person from the story could stay for supper, who would you ask?",
+  "links": {
+    "book": "About the book",
+    "back": "Books for Girls and Boys",
+    "buy": "Where to buy",
+    "series": "The Amber Series"
+  },
+  "ui": {
+    "outlook": "Looking ahead",
+    "forthcoming": "Not yet published · Forthcoming",
+    "more": "More from the shelf",
+    "featured": "The first book",
+    "neighbours": "Next door",
+    "soon": "Forthcoming"
+  },
+  "meta": {
+    "entrance": [
+      "Books for Girls and Boys – The Children’s Library",
+      "Classic books for children and young readers from AETERNUS: books for girls, books for boys, Christian heritage, fairy tales, adventures in nature and stories of family and home."
+    ],
+    "girls": [
+      "Books for Girls – The Publisher’s Choice",
+      "Meet girls with secrets, strong opinions and a gift for friendship. Stories to share with a daughter, granddaughter or goddaughter."
+    ],
+    "boys": [
+      "Books for Boys – The Publisher’s Choice",
+      "From a first night in the woods to a voyage in doubtful company, here are books for a boy to make his own."
+    ],
+    "readaloud": [
+      "Books to Read Aloud – For the Whole Household",
+      "A story before lights out or a chapter every evening through the winter. Books for children and the people who read to them."
+    ]
+  },
+  "alt": {
+    "cornelli": "Cornelli sits on a wooden bench beneath the hazel, looking up, her straw hat beside her.",
+    "woods": "Cornelli runs through the beech wood.",
+    "nutcracker": "A girl holds the nutcracker in warm candlelight.",
+    "lake": "A small sailing boat lies among the reeds at the edge of a lake, a wooded island beyond it under summer clouds.",
+    "wolf": "A wolf and a fox stand in golden morning mist on a slope below dark spruces.",
+    "hero": "An old timber house on sunlit meadows above a lake, the Alps beyond in evening light",
+    "northwind": "A young woman with dark hair bends smiling over a fair-haired boy in bed",
+    "orchard": "A grandfather and a boy drive a horse and wagon beneath apple trees in blossom"
+  },
+  "paths": {
+    "base": "/childrens-library/",
+    "girls": "girls/",
+    "boys": "boys/",
+    "readaloud": "read-aloud/",
+    "faith": "christian-heritage/"
+  },
+  "intro": {
+    "title": "The literary heritage of childhood",
+    "paragraphs": [
+      "Heidi carries her mountain with her all the way to Frankfurt. Bevis has a lake to explore, and Yan and Sam are at work on a camp in the Canadian woods. They belong in one library because the people who told their stories took children seriously.",
+      "These are books about courage and homesickness, friendship and faith, the first night out of doors and the last page before sleep. Families have been handing them on for generations. Here they stand together, to be read aloud, given away and read alone under the covers."
+    ]
+  },
+  "shelves": {
+    "fairy": {
+      "kicker": "By lamplight",
+      "h2": "Fairy Tales, Fantasy and the Classics of Childhood",
+      "text": "A princess follows a thread that can only be felt. The North Wind comes in through the boards of a loft, and in Richard Jefferies’s wood the magpie is king. These are stories a child will ask for again.",
+      "link": "Books to read aloud",
+      "to": "readaloud"
+    },
+    "nature": {
+      "kicker": "Out of doors",
+      "h2": "Nature, Adventure and Discovery",
+      "text": "Ernest Thompson Seton had read the tracks he wrote about. His boys raise a teepee by the creek; Bevis and Mark claim an island; Jim Hawkins goes to sea in doubtful company. George Washington Sears, meanwhile, will tell you how to travel light.",
+      "link": "Ernest Thompson Seton",
+      "url": "/authors/ernest-thompson-seton/"
+    },
+    "family": {
+      "kicker": "At home",
+      "h2": "Family, Home and Growing Up",
+      "text": "Heidi finds a grandfather on the mountain. On a farm in Maine two old people take in their grandchildren after the Civil War. And in Kentucky a proud old gentleman meets a little girl every bit as stubborn as he is.",
+      "link": "Johanna Spyri",
+      "url": "/authors/johanna-spyri/"
+    }
+  },
+  "authors": {
+    "title": "Storytellers of childhood",
+    "items": [
+      {
+        "name": "Johanna Spyri",
+        "dates": "1827–1901",
+        "text": "The Swiss mountains, homesickness and trust in God",
+        "url": "/authors/johanna-spyri/"
+      },
+      {
+        "name": "George MacDonald",
+        "dates": "1824–1905",
+        "text": "Scottish tales of miners, princesses and the North Wind",
+        "url": "/authors/george-macdonald/"
+      },
+      {
+        "name": "Edith Nesbit",
+        "dates": "1858–1924",
+        "text": "English summer holidays, interrupted by magic"
+      },
+      {
+        "name": "Charles Asbury Stephens",
+        "dates": "1844–1931",
+        "text": "A childhood on an old farm in Maine",
+        "url": "/authors/charles-asbury-stephens/"
+      },
+      {
+        "name": "Gene Stratton-Porter",
+        "dates": "1863–1924",
+        "text": "The swamp woods of Indiana, their birds and their moths"
+      }
+    ]
+  }
+}
