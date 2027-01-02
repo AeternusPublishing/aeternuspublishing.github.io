@@ -1,0 +1,61 @@
+<link rel="stylesheet" href="/assets/css/christliches-erbe.css?v=20270102">
+{% set t = tw %}{% set ui = t.ui %}
+<div class="tw tw-{{ t.tone }}">
+<header class="tw-hero">
+  <img src="{{ t.hero.src }}" width="{{ t.hero.width }}" height="{{ t.hero.height }}" alt="{{ t.hero.alt }}" fetchpriority="high" style="object-position:{{ t.hero.position }}">
+  <div class="shell tw-hero-in">
+    <p class="tw-eyebrow">{{ t.eyebrow }}</p>
+    <h1>{{ t.h1 }}</h1>
+    <p class="tw-claim">{{ t.claim }}</p>
+    <p class="tw-lead">{{ t.lead }}</p>
+    <p><a class="tw-btn" href="#buecher">{{ ui.toBooks }} ↓</a></p>
+  </div>
+</header>
+<section class="shell tw-intro">
+  <p class="tw-motto">{{ ui.motto }}</p>
+  {% for p in t.intro %}<p>{{ p }}</p>{% endfor %}
+</section>
+<div id="buecher">
+{% for s in t.stations %}
+<section class="tw-station{% if loop.index0 % 2 %} tw-flip{% endif %}">
+  <figure class="tw-pic">{% if s.image %}<img src="{{ s.image.src }}" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.image.alt }}" loading="lazy" decoding="async" style="object-position:{{ s.image.position }}">{% endif %}</figure>
+  <div class="tw-text">
+    <p class="tw-kicker">{{ s.kicker }}</p>
+    <h2>{{ s.h2 }}</h2>
+    <p>{{ s.text }}</p>
+    {% if s.books.length %}<ul class="tw-books">{% for b in s.books %}<li>{% if b.url %}<a href="{{ b.url }}">{% endif %}{% if b.cover %}<img src="{{ b.cover }}" width="300" height="450" alt="" loading="lazy">{% else %}<span class="tw-typecover"><small>AETERNUS</small><strong>{{ b.title }}</strong></span>{% endif %}<span>{{ b.title }}</span><small>{{ b.author }}</small>{% if not b.available %}<small class="tw-status">{{ ui.forthcoming }}</small>{% endif %}{% if b.url %}</a>{% endif %}</li>{% endfor %}</ul>{% endif %}
+    {% for l in s.links %}<p><a class="text-link" href="{{ l.url }}">{{ l.label }} →</a></p>{% endfor %}
+  </div>
+</section>
+{% endfor %}
+</div>
+{% if t.scenes.length %}
+<section class="shell tw-scenes">
+  <h2>{{ t.scenesTitle }}</h2>
+  <div class="tw-scene-grid">
+  {% for s in t.scenes %}
+    <article class="tw-scene">
+      <h3><em>{{ s.book.title }}</em></h3>
+      <p class="tw-scene-author">{{ s.book.author }}</p>
+      {% if s.badge %}<p class="tw-badge">{{ s.badge }}</p>{% endif %}
+      <p>{{ s.text }}</p>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% if t.families.length and t.familiesTitle %}
+<section class="shell tw-families">
+  <h2>{{ t.familiesTitle }}</h2>
+  <p>{{ t.familiesIntro }}</p>
+  <table><thead><tr><th>{{ ui.book }}</th><th>{{ ui.age }}</th><th>{{ ui.chapters }}</th><th>{{ ui.words }}</th></tr></thead>
+  <tbody>{% for s in t.families %}<tr><th scope="row">{{ s.book.title }}</th><td>{{ s.age }}</td><td>{{ s.chapters }}</td><td>{{ s.words }}</td></tr>{% endfor %}</tbody></table>
+  <p class="tw-note">{{ ui.ageNote }}</p>
+</section>
+{% endif %}
+<section class="shell tw-end">
+  <p class="tw-closing">{{ ui.closing }}</p>
+  <p class="tw-links">{% for l in t.endLinks %}<a class="text-link" href="{{ l.url }}">{{ l.label }} →</a>{% endfor %}</p>
+  <details class="tw-credits"><summary>{{ ui.credits }}</summary><dl>{% for c in t.credits %}<div><dt>{{ c[0] }}</dt><dd>{{ c[1] }}</dd></div>{% endfor %}</dl></details>
+</section>
+</div>

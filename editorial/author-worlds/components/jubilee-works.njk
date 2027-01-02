@@ -4,12 +4,12 @@
     <h2 id="lost-title">{{ world.jubilee.lostTitle }}</h2>
     <p class="jubilee-intro">{{ world.jubilee.lostIntro }}</p>
     {% set lead = world.jubilee.lead %}<article class="jubilee-lead">
-      <img src="{{ lead.cover }}" alt="Umschlag: {{ lead.title }}" width="720" height="1080" loading="lazy">
-      <div><span class="jubilee-year">{{ lead.year }}</span><h3>{{ lead.title }}</h3>{% for paragraph in lead.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}<span class="jubilee-status">{{ world.jubilee.status }}</span></div>
+      <img src="{{ lead.cover }}" alt="Umschlag: {{ lead | volumePageTitle }}" width="720" height="1080" loading="lazy">
+      <div><span class="jubilee-year">{{ lead.year }}</span><h3>{{ lead | volumePageTitle }}</h3>{% for paragraph in lead.paragraphs %}<p>{{ paragraph }}</p>{% endfor %}<span class="jubilee-status">{{ world.jubilee.status }}</span></div>
     </article>
     <ul>{% for w in world.jubilee.lost %}
-      <li><span class="jubilee-year">{{ w.year }}</span><h3>{{ w.title }}</h3><p>{{ w.text }}</p><span class="jubilee-status">{{ world.jubilee.status }}</span></li>{% endfor %}
-      {% set h = world.jubilee.heidi %}<li class="jubilee-heidi"><span class="jubilee-year">{{ h.year }}</span><h3>{{ h.title }}</h3><p>{{ h.text }}</p><a href="{{ h.url }}">{{ h.link }}</a><span class="jubilee-status">{{ h.status }}</span></li>
+      <li><span class="jubilee-year">{{ w.year }}</span><h3>{{ w | volumePageTitle }}</h3><p>{{ w.text }}</p><span class="jubilee-status">{{ world.jubilee.status }}</span></li>{% endfor %}
+      {% set h = world.jubilee.heidi %}<li class="jubilee-heidi"><span class="jubilee-year">{{ h.year }}</span><h3>{{ h | volumePageTitle }}</h3><p>{{ h.text }}</p><a href="{{ h.url }}">{{ h.link }}</a><span class="jubilee-status">{{ h.status }}</span></li>
     </ul>
   </div>
 </section>

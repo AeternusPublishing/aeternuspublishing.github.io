@@ -174,7 +174,7 @@ module.exports = [
           "img": "cover-waldhandwerk-band-i"
         },
         "meta": "Handbuch · Band I · 352 Seiten",
-        "title": "Das Buch des Waldhandwerks und der Indianerweisheit",
+        "title": "Das Buch des Waldhandwerks und der Indianerweisheit · Band I",
         "subtitle": "Erster Band: Die Weisheit des Stammes",
         "modal": {
           "metadata": "352 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover 27,99 €",
@@ -188,10 +188,10 @@ module.exports = [
           "img": "cover-waldhandwerk-band-ii"
         },
         "meta": "Handbuch · Band II · 406 Seiten",
-        "title": "Das Buch des Waldhandwerks und der Indianerweisheit",
+        "title": "Das Buch des Waldhandwerks und der Indianerweisheit · Band II",
         "subtitle": "Zweiter Band: Das Handwerk des Waldläufers",
         "modal": {
-          "metadata": "406 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover",
+          "metadata": "406 Seiten · E-Book 10,99 € · Taschenbuch 19,00 € · Hardcover 29,99 €",
           "summary": "Band II führt von Feuer ohne Streichholz über Fährtenlesen, Botanik und Sternkunde bis zum Bau von Unterständen und Holzkanus.",
           "sample": "Jede Kunst beginnt mit genauer Beobachtung und wird durch Übung zu verlässlichem Können.",
           "amazon": "https://www.amazon.de/dp/3676050126"
@@ -2496,3 +2496,23 @@ module.exports.push({
     }
   ]
 });
+
+// Prices on the author pages come from the same price sheet as catalogue, book pages and shop.
+// Records and sentences below keep their wording; only the amount is replaced.
+const listPrices = require("../../catalog/list-prices.cjs");
+const programmeBooks = new Map(require("./i18n").seriesItems.flatMap(s => s.authors.flatMap(a => a.books)).map(b => [b.cover, b]));
+const bindings = { "E-Book": "ebook", Taschenbuch: "paperback", Hardcover: "hardcover" };
+for (const author of module.exports) {
+  for (const book of author.books) {
+    const programme = programmeBooks.get(book.cover?.img);
+    const editions = Object.fromEntries(Object.entries(bindings).map(([name, key]) => {
+      const format = book.formats?.find(f => f.name === name);
+      return [key, format?.isbn || format?.links?.[0]?.url?.match(/\/dp\/([A-Z0-9]{10})/)?.[1] || programme?.isbns?.[key] || programme?.asin?.[key]];
+    }));
+    for (const format of book.formats || []) if (/\d/.test(format.price || "")) format.price = listPrices.euro(editions[bindings[format.name]]) || format.price;
+    const same = text => listPrices.inText(text, editions);
+    for (const key of ["meta", "subtitle", "status", "availabilityNote"]) if (book[key]) book[key] = same(book[key]);
+    for (const key of ["metadata", "summary", "sample", "status"]) if (book.modal?.[key]) book.modal[key] = same(book.modal[key]);
+    if (author.books.length === 1) for (const key of ["worksIntro", "editionsNote"]) if (author[key]) author[key] = same(author[key]);
+  }
+}

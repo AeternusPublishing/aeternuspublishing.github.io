@@ -28,6 +28,11 @@ module.exports = function(config) {
   config.addFilter('newest', shelf.newest);
   config.addFilter('firstItems', (items, count) => items.slice(0, count));
   config.addFilter('volumePageTitle', pageTitle);
+  config.addFilter('listPriceEuro', isbn => {
+    const price = require('./catalog/list-prices.cjs').euro(isbn);
+    if (!price) throw new Error('No list price for ' + isbn);
+    return price;
+  });
   config.addFilter('authorRoute', authorRoute);
   config.addTransform('canonical-author-links', function(html) {
     return typeof this.page.outputPath === 'string' && this.page.outputPath.endsWith('.html')

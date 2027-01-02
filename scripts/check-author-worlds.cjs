@@ -64,7 +64,7 @@ for(const p of profiles){
    const src=n.attribs?.src;if(n.name==='img'&&src?.startsWith('/'))assert(fs.existsSync(path.join(root,src)),route+': missing image '+src);
    const href=n.attribs?.href;
    if(n.name==='a'&&href?.startsWith('#')&&href.length>1)assert(ids.includes(href.slice(1)),route+': anchor '+href);
-   if(n.name==='a'&&/^\/(?:books|buecher)\//.test(href||'')){assert(fs.existsSync(path.join(root,href,'index.html')),route+': book route '+href);bookLinks++;}
+   if(n.name==='a'&&/^\/(?:books|buecher)\//.test(href||'')){assert(fs.existsSync(path.join(root,href.split('#')[0],'index.html')),route+': book route '+href);bookLinks++;}
   }
   const portrait=nodes.find(n=>n.name==='img'&&n.attribs?.alt===(p.image.personName||p.name));
   assert.equal(Boolean(portrait),Boolean(world.portrait),route+': portrait visibility mismatch');

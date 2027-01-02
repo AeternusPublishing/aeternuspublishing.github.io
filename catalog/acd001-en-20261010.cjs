@@ -53,7 +53,7 @@ module.exports = volumes.map(v => {
       { label: 'Paperback', isbn: v.paperback, links: [], status: 'EINGEREICHT' },
       { label: 'Hardcover', isbn: v.hardcover, links: [], status: 'EINGEREICHT' }
     ],
-    publisherDescriptionHTML: `<ul><li>Complete, unmodernized text of the London first edition of 1891</li><li>Volume ${v.roman} of three: chapters ${v.chapters}</li><li>Frontispiece and four plates made for this edition</li><li>${v.apparatus}</li></ul><p>${v.description}</p><p>Submitted to IngramSpark. The eProof and retail release are pending.</p>`,
+    publisherDescriptionHTML: `<ul><li>Unabridged, unmodernized text of the corresponding chapters of the London first edition of 1891</li><li>Volume ${v.roman} of three: chapters ${v.chapters}</li><li>Frontispiece and four plates made for this edition</li><li>${v.apparatus}</li></ul><p>${v.description}</p><p>Submitted to IngramSpark. The eProof and retail release are pending.</p>`,
     provenance: `ACD_001 English Ingram V5 volume ${v.roman}, publisher decision 2026-10-09; submitted 2026-10-10`
   };
 });

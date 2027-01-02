@@ -8,6 +8,7 @@
   <meta name="description" content="{{ description }}">
 {% if historicalPage %}{% set alternates = history.alternates %}{% if theme %}{% set alternates = theme.alternates %}{% endif %}<link rel="alternate" hreflang="de" href="{{ alternates.de }}"><link rel="alternate" hreflang="en" href="{{ alternates.en }}"><link rel="alternate" hreflang="x-default" href="{{ alternates.en }}">{% endif %}
 {% if terraPage %}<link rel="alternate" hreflang="de" href="https://aeternus-verlag.de/terra-incognita/"><link rel="alternate" hreflang="en" href="https://aeternuspublishing.com/collections/terra-incognita/"><link rel="alternate" hreflang="x-default" href="https://aeternuspublishing.com/collections/terra-incognita/">{% endif %}
+{% if jb %}{% set sprachpaar = jb.alternates %}{% elif tw %}{% set sprachpaar = tw.alternates %}{% endif %}{% if sprachpaar %}<link rel="alternate" hreflang="de" href="{{ sprachpaar.de }}"><link rel="alternate" hreflang="en" href="{{ sprachpaar.en }}"><link rel="alternate" hreflang="x-default" href="{{ sprachpaar.en }}">{% endif %}
 {% if timelinePage %}<link rel="alternate" hreflang="de" href="https://aeternus-verlag.de/reihen/gruen/zeittafel/"><link rel="alternate" hreflang="en" href="https://aeternuspublishing.com/series/gruen/chronology/"><link rel="alternate" hreflang="x-default" href="https://aeternuspublishing.com/series/gruen/chronology/">{% endif %}
 <link rel="stylesheet" href="/assets/css/history.css?v=20261010-chronology">
   {% if whiteCompanyPage %}<link rel="alternate" hreflang="de" href="https://aeternus-verlag.de/autoren/arthur-conan-doyle/"><link rel="alternate" hreflang="en" href="https://aeternuspublishing.com/authors/arthur-conan-doyle/"><link rel="alternate" hreflang="x-default" href="https://aeternuspublishing.com/authors/arthur-conan-doyle/"><link rel="stylesheet" href="/assets/css/white-company.css">{% endif %}
@@ -32,28 +33,8 @@
 {% if libraryPage %}<link rel="alternate" hreflang="de" href="https://aeternus-verlag.de/kosmos/netzwerk/"><link rel="alternate" hreflang="en" href="https://aeternuspublishing.com/book-universe/"><link rel="alternate" hreflang="x-default" href="https://aeternuspublishing.com/book-universe/">{% endif %}</head>
 <body class="editorial-site">
   <a class="skip-link" href="#main">{% if lang == 'en' %}Skip to content{% else %}Zum Inhalt{% endif %}</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="wordmark" href="{% if lang == 'en' %}/en/{% else %}/{% endif %}"><img src="/assets/images/logo.svg" alt="AETERNUS Verlag" width="832" height="50"></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="main-navigation" hidden>{% if lang == 'en' %}Menu{% else %}Menü{% endif %} <span aria-hidden="true">☰</span></button>
-      <nav class="main-navigation" id="main-navigation" aria-label="{% if lang == 'en' %}Main navigation{% else %}Hauptnavigation{% endif %}">
-        <a href="/buecher/"{% if section == 'books' %} aria-current="page"{% endif %}>{% if lang == 'en' %}Books (DE){% else %}Bücher{% endif %}</a>
-        <a href="{% if lang == 'en' %}/en/series/{% else %}/reihen/{% endif %}">{% if lang == 'en' %}Series{% else %}Reihen{% endif %}</a>
-        {% if lang != 'en' %}<a href="/autoren/"{% if page.url == '/autoren/' %} aria-current="page"{% endif %}>Autoren</a>{% endif %}
-        <a href="{% if lang == 'en' %}/en/house/{% else %}/verlag/{% endif %}">{% if lang == 'en' %}The house{% else %}Verlag{% endif %}</a>
-        {% if lang != 'en' %}<a href="/shop/"{% if section == 'shop' %} aria-current="page"{% endif %}>Shop</a>{% endif %}
-        <span class="language-links">{% if lang == 'en' %}<a href="/" lang="de"{% if lang != 'en' %} aria-current="true"{% endif %}>DE</a><span aria-hidden="true">/</span>{% endif %}<a href="https://aeternuspublishing.com/" lang="en" hreflang="en">EN</a></span>
-      </nav>
-    </div>
-  </header>
+{% include "site-header.njk" %}
   {{ content | safe }}
-  <footer class="colophon">
-    <div class="shell footer-top">
-      <div><a class="wordmark" href="/"><img src="/assets/images/logo.svg" alt="AETERNUS Verlag" width="832" height="50" loading="lazy"></a><p>{% if lang == 'en' %}Historical texts. New editions.<br>Literature to return to.{% else %}Historische Texte. Neue Ausgaben.<br>Literatur, zu der man zurückkehrt.{% endif %}</p></div>
-      <div><h2>{% if lang == 'en' %}Discover{% else %}Entdecken{% endif %}</h2><a href="/buecher/">{% if lang == 'en' %}German book catalogue{% else %}Alle Bücher{% endif %}</a><a href="/reihen/">{% if lang == 'en' %}Our six series{% else %}Unsere sechs Reihen{% endif %}</a>{% if lang != 'en' %}<a href="/terra-incognita/">Terra Incognita</a><a href="/westwaerts/">Westwärts</a>{% endif %}<a href="/buecher/wilde-tiere-die-ich-kannte/#leseprobe">{% if lang == 'en' %}Reading room (DE){% else %}Leseraum{% endif %}</a></div>
-      <div><h2>{% if lang == 'en' %}The publishing house{% else %}Das Verlagshaus{% endif %}</h2>{% if lang != 'en' %}<a href="/warum-aeternus/">Warum AETERNUS?</a>{% endif %}<a href="/verlag/">{% if lang == 'en' %}About AETERNUS{% else %}Über AETERNUS{% endif %}</a><a href="/presse/">{% if lang == 'en' %}Press & booksellers{% else %}Presse & Buchhandel{% endif %}</a><a href="mailto:kontakt@aeternus-verlag.de">kontakt@aeternus-verlag.de</a><a href="https://www.instagram.com/aeternus.verlag/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
-    </div>
-    <div class="shell footer-bottom"><span>© AETERNUS Verlag</span><div><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></div></div>
-  </footer>
+{% include "site-footer.njk" %}
 </body>
 </html>

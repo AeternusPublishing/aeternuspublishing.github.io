@@ -1,7 +1,8 @@
 module.exports = function(eleventyConfig){
     const { legacyEnglish, replaceLinks } = require('./catalog/site-routes.cjs');
     const moved = { ...legacyEnglish, '/sammlungen/gruen/': '/reihen/gruen/' };
-    const { seriesWorks } = require('./catalog/series-works.cjs');
+    const { seriesWorks, pageTitle } = require('./catalog/series-works.cjs');
+    eleventyConfig.addFilter('volumePageTitle', pageTitle); // shared author-world components
     const shelf = require('./catalog/shelf.cjs');
     eleventyConfig.addFilter('shelfBooks', shelf.recent);
     eleventyConfig.addFilter('shelfAuthors', shelf.authors);
@@ -57,6 +58,10 @@ module.exports = function(eleventyConfig){
     });
     eleventyConfig.addPassthroughCopy('./src/css/style.css')
     eleventyConfig.addPassthroughCopy('./src/assets')
+    // Das Britische Weltreich teilt Gestaltung und Bilder mit dem englischen Panorama.
+    eleventyConfig.addPassthroughCopy({ './international/assets/css/empire.css': 'assets/css/empire.css' })
+    for (const name of ['indiamen-960', 'indiamen-1920', 'retreat-960', 'retreat-1920', 'samarkand-960', 'lancers-800', 'terranova-color-960', 'sydney-960', 'kangchenjunga-960'])
+        eleventyConfig.addPassthroughCopy({ [`./international/assets/images/empire/${name}.webp`]: `assets/images/empire/${name}.webp` })
 
     // Minify HTML output (conservative: collapse indentation whitespace but keep
     // inline spacing, strip HTML comments; inline JS/CSS left untouched to be safe).

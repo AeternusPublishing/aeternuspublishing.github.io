@@ -1,0 +1,110 @@
+{
+  "title": "Four Worlds",
+  "intro": "The discovery of the earth, the opening of the American West, the history of the British Empire, and the literary heritage of childhood.",
+  "worlds": [
+    {
+      "id": "terra",
+      "title": "Terra Incognita",
+      "eyebrow": "The world still kept its secrets",
+      "text": "Lost realms, drowned cities, a moon almost near enough to touch: the great adventures of literature, and the dreamers who first set out on them.",
+      "cta": "Begin the journey",
+      "url": "/collections/terra-incognita/",
+      "img": "/assets/images/terra-incognita/hero",
+      "alt": "Three travelers on a high cliff look out at dawn over an unknown coast",
+      "pos": "62% 40%",
+      "links": [
+        [
+          "Jules Verne",
+          "/authors/jules-verne/"
+        ],
+        [
+          "Henry Rider Haggard",
+          "/authors/henry-rider-haggard/"
+        ],
+        [
+          "Arthur Conan Doyle",
+          "/authors/arthur-conan-doyle/"
+        ]
+      ],
+      "h": 1345
+    },
+    {
+      "id": "westward",
+      "title": "Westward",
+      "eyebrow": "From the Atlantic to the Pacific",
+      "text": "Crossing a continent: through the endless forest, down the great rivers, over the plains and the mountains to the Pacific and the far north. The story of the West, told by those who made the journey.",
+      "cta": "Begin the journey",
+      "url": "/collections/westward/",
+      "img": "/assets/images/westward/hero",
+      "alt": "Three trappers on a rise watch a wagon caravan wind across the plains toward the west under a towering summer cloud",
+      "pos": "45% 75%",
+      "links": [
+        [
+          "Francis Parkman",
+          "/authors/francis-parkman/"
+        ],
+        [
+          "Theodore Roosevelt",
+          "/authors/theodore-roosevelt/"
+        ],
+        [
+          "James Fenimore Cooper",
+          "/authors/james-fenimore-cooper/"
+        ]
+      ],
+      "h": 1495
+    },
+    {
+      "id": "empire",
+      "title": "To Command and to Conquer",
+      "eyebrow": "The British Empire",
+      "text": "From the passes of Afghanistan to the Nile, from the Gold Coast to the polar ice: the campaigns, expeditions, and frontier wars of an empire, in the words of those who were there.",
+      "cta": "Enter the story",
+      "url": "/collections/green-series/to-command-and-to-conquer/",
+      "img": "/assets/images/empire/hero",
+      "alt": "Rorke’s Drift at dusk on January 22, 1879: the mission station burns beneath the hill as the Zulu regiments close in",
+      "pos": "50% 55%",
+      "links": [
+        [
+          "The six subseries",
+          "/collections/green-series/to-command-and-to-conquer/#subseries"
+        ],
+        [
+          "Historical background",
+          "/series/gruen/historical-background/"
+        ],
+        [
+          "Chronology",
+          "/series/gruen/chronology/"
+        ]
+      ],
+      "h": 1424
+    },
+    {
+      "id": "children",
+      "title": "Books for Girls and Boys",
+      "eyebrow": "The Books We Hand On",
+      "text": "Heidi on her mountain, Bevis on his island, the animals Ernest Thompson Seton had known: books of courage, faith, and home, handed down in families for generations.",
+      "cta": "Open the library",
+      "url": "/childrens-library/",
+      "img": "/assets/images/themen/hirzel",
+      "alt": "An old timber house on sunlit meadows above a lake, the Alps beyond in evening light",
+      "pos": "42% 70%",
+      "links": [
+        [
+          "Books for Girls",
+          "/childrens-library/girls/"
+        ],
+        [
+          "Books for Boys",
+          "/childrens-library/boys/"
+        ],
+        [
+          "Christian Heritage",
+          "/childrens-library/christian-heritage/"
+        ]
+      ],
+      "h": 1345
+    }
+  ]
+}

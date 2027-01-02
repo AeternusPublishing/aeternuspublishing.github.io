@@ -1,0 +1,14 @@
+---
+layout: editorial-base.njk
+lang: de
+pagination:
+  data: christlichesErbe.pages
+  size: 1
+  alias: tw
+  addAllPagesToCollections: true
+permalink: "{{ tw.url }}index.html"
+eleventyComputed:
+  title: "{{ tw.meta[0] }}"
+  description: "{{ tw.meta[1] }}"
+---
+<main id="main">{% include "editorial/christliches-erbe/page.njk" %}</main>

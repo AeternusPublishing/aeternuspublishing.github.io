@@ -1,0 +1,14 @@
+---
+layout: layout.njk
+lang: en
+pagination:
+  data: christianHeritage.pages
+  size: 1
+  alias: tw
+  addAllPagesToCollections: true
+permalink: "{{ tw.url }}index.html"
+eleventyComputed:
+  title: "{{ tw.meta[0] }}"
+  description: "{{ tw.meta[1] }}"
+---
+{% include "editorial/christliches-erbe/page.njk" %}

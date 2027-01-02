@@ -1,0 +1,205 @@
+{
+  "works": {
+    "heidi": {
+      "announced": {
+        "title": "Heidi",
+        "author": "Johanna Spyri",
+        "url": "/authors/johanna-spyri/",
+        "cover": "/assets/images/jugendbibliothek/cover-heidi-en.webp"
+      }
+    },
+    "goblin": {
+      "id": "en-george-macdonald-the-princess-and-the-goblin"
+    },
+    "curdie": {
+      "id": "en-george-macdonald-the-princess-and-curdie"
+    },
+    "north-wind": {
+      "id": "en-george-macdonald-at-the-back-of-the-north-wind"
+    },
+    "jessica": {
+      "announced": {
+        "title": "Jessica’s First Prayer",
+        "author": "Hesba Stretton"
+      }
+    },
+    "girlhood": {
+      "announced": {
+        "title": "A New England Girlhood",
+        "author": "Lucy Larcom"
+      }
+    },
+    "boy": {
+      "announced": {
+        "title": "Being a Boy",
+        "author": "Charles Dudley Warner"
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "faith",
+      "tone": "gold",
+      "url": "/childrens-library/christian-heritage/",
+      "alternates": {
+        "de": "/jugendbibliothek/christliches-erbe/",
+        "en": "/childrens-library/christian-heritage/"
+      },
+      "meta": [
+        "Christian Heritage · Faith, Family & Home",
+        "Christian children’s classics from AETERNUS: Johanna Spyri, George MacDonald, Hesba Stretton and others. Stories of childhood, family, faith and character."
+      ],
+      "eyebrow": "Faith, Family & Home",
+      "h1": "Christian Heritage",
+      "claim": "Rooted in Faith. Rich in Heritage.",
+      "lead": "A barefoot child asks what praying is and who God is. A girl in New England carries the hymns of her childhood with her into the cotton mill.",
+      "intro": [
+        "People pray in these books, and quarrel, and are forgiven. Faith is as much a part of their day as bread and work.",
+        "It gives the children something to hold to when they are alone, and courage when they are wronged."
+      ],
+      "hero": {
+        "src": "/assets/images/themen/hirzel-2400.webp",
+        "width": 2400,
+        "height": 1345,
+        "alt": "An old timber house on sunlit meadows above a lake, the Alps beyond in evening light",
+        "position": "45% 70%"
+      },
+      "stations": [
+        {
+          "id": "old",
+          "kicker": "From Switzerland",
+          "h2": "From a mountain hut",
+          "books": [
+            "heidi"
+          ],
+          "text": "Johanna Spyri writes of a child taken from her mountain home, and of the longing that teaches her to pray.",
+          "image": {
+            "src": "/assets/images/jugendbibliothek/buchenwald.webp",
+            "width": 896,
+            "height": 1344,
+            "alt": "A girl runs through bright woods beside a brook",
+            "position": "50% 45%"
+          }
+        },
+        {
+          "id": "castle",
+          "kicker": "From Scotland and London",
+          "h2": "Castle and coffee stall",
+          "books": [
+            "goblin",
+            "curdie",
+            "north-wind",
+            "jessica"
+          ],
+          "text": "From the Swiss Alp the way leads to the Scotsman George MacDonald and to Hesba Stretton’s coffee stall in London.",
+          "image": {
+            "src": "/assets/images/jugendbibliothek/jessica.webp",
+            "width": 1600,
+            "height": 1729,
+            "alt": "By the light of an oil lamp a man takes a girl into his arms",
+            "position": "50% 45%"
+          }
+        },
+        {
+          "id": "new",
+          "kicker": "From the New World",
+          "h2": "Mill town and farm",
+          "books": [
+            "girlhood",
+            "boy"
+          ],
+          "text": "Lucy Larcom and Charles Dudley Warner look back on a New England childhood: the hymn-book and the cotton mill, the farm and its long Sundays.",
+          "image": {
+            "src": "/assets/images/jugendbibliothek/muehle.webp",
+            "width": 1600,
+            "height": 1584,
+            "alt": "A young woman reads at the window of a cotton mill above the river",
+            "position": "50% 40%"
+          }
+        }
+      ],
+      "scenesTitle": "Where faith enters the story",
+      "scenes": {
+        "heidi": {
+          "text": "In Frankfurt Heidi carries a homesickness that she cannot tell to anyone. Clara’s grandmamma tells her that such trouble may be poured out to God, and Heidi runs to her room, folds her hands and tells him everything.",
+          "badge": "Christian Literary Heritage",
+          "age": "about 6",
+          "chapters": "23",
+          "words": "about 94,000"
+        },
+        "jessica": {
+          "text": "A barefoot girl is allowed to warm her feet by the charcoal fire of Daniel Standring’s coffee stall under a London railway bridge. When she later finds him again in the chapel where he is caretaker, she asks what praying is and who God is, and at first he only sends her away.",
+          "badge": "Christian Literary Heritage",
+          "age": "about 6",
+          "chapters": "10",
+          "words": "about 10,900"
+        },
+        "north-wind": {
+          "text": "Little Diamond sleeps in a loft above a coach-house, where the north wind whistles in through the boards. Out on their journey, North Wind tells him of a far-off song which tells her that all is right.",
+          "badge": "Recommended for Family Reading",
+          "age": "about 8",
+          "chapters": "38",
+          "words": "about 89,000"
+        },
+        "goblin": {
+          "text": "Princess Irene’s great-great-grandmother gives her a thread so fine that it can only be felt. She is to follow it in danger, however roundabout the way may seem, for while she holds it, the old lady holds it too.",
+          "badge": "Recommended for Family Reading",
+          "age": "about 7",
+          "chapters": "32",
+          "words": "about 51,600"
+        },
+        "curdie": {
+          "text": "The miner’s son Curdie shoots a white pigeon out of pride in his aim and carries it, stricken, to the old princess. She does not turn him away, but tells him that only now does he know what a pigeon is, and so he is sorry.",
+          "badge": "Recommended for Family Reading",
+          "age": "about 9",
+          "chapters": "35",
+          "words": "about 56,000"
+        },
+        "girlhood": {
+          "text": "As a small child Lucy Larcom followed her mother about with the hymn-book while there was baking and ironing to do, reading hymns to her. Later, changing bobbins in the cotton mill, she finds that the movement of the wheels brings back a verse from a favourite hymn.",
+          "badge": "Christian Literary Heritage",
+          "age": "about 12",
+          "chapters": "12",
+          "words": "about 61,500"
+        },
+        "boy": {
+          "text": "Sunday on the farm begins with milking, longer family prayers and the verses for Sunday school. Then the horse has to be caught in the pasture and the hymn-book found before the family drives off to meeting.",
+          "badge": "American Rural Heritage",
+          "age": "about 9",
+          "chapters": "19",
+          "words": "about 34,700"
+        }
+      },
+      "familiesTitle": "For families and home education",
+      "familiesIntro": "Living books to read aloud, in the spirit Charlotte Mason families look for.",
+      "endLinks": [
+        {
+          "url": "/childrens-library/",
+          "label": "Books for Girls and Boys"
+        },
+        {
+          "url": "/childrens-library/read-aloud/",
+          "label": "Books to Read Aloud"
+        }
+      ],
+      "credits": [
+        [
+          "Panorama and pictures",
+          "All pictures on this page were newly produced for the publisher, for our Johanna Spyri author page and for the covers of our editions. They show no real persons."
+        ]
+      ]
+    }
+  ],
+  "ui": {
+    "toBooks": "To the books",
+    "motto": "Books Worth Passing Down",
+    "forthcoming": "Forthcoming",
+    "book": "Book",
+    "age": "Read aloud from",
+    "chapters": "Chapters",
+    "words": "Words",
+    "ageNote": "The reading age is our own estimate.",
+    "closing": "Preserving the Stories. Honoring the Heritage. Inspiring the Next Generation.",
+    "credits": "Pictures"
+  }
+}

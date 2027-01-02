@@ -3,6 +3,7 @@
 const fs = require('fs');
 const snapshotFile = fs.readdirSync(__dirname).filter(f => /^retail-state-\d{8}\.json$/.test(f)).sort().pop();
 const snapshot = require('./' + snapshotFile);
+const { dollar, amount } = require('./list-prices.cjs');
 const isbn = value => String(value || '').replace(/[^0-9X]/g, '');
 const token = url => String(url || '').match(/\/(?:dp|gp\/product)\/([A-Z0-9]+)/)?.[1];
 const hyphenate = d => d.length === 13 ? `${d.slice(0, 3)}-${d.slice(3, 4)}-${d.slice(4, 9)}-${d.slice(9, 12)}-${d.slice(12)}` : d;
@@ -112,13 +113,20 @@ function applyOne(book) {
     const available = [];
     let amazonLive = false, ingramLive = false;
     for (const format of book.retailer_formats || []) {
-      if (!format.isbn) continue;
+      // A Kindle edition may have no ISBN of its own; its observed Amazon listing identifies it.
+      const ownAsin = !format.isbn && token((format.links || []).find(link => link.url.startsWith('https://www.amazon.com/'))?.url);
+      if (!format.isbn && !(ownAsin && snapshot.verified_asins.includes(ownAsin))) continue;
       if (/^\d{13}$/.test(isbn(format.isbn))) format.isbn = hyphenate(isbn(format.isbn));
       // One price style everywhere ("US$24.99"), whatever wording the legacy record used.
-      const legacyPrice = String(format.price_display || '').match(/\$\s?(\d+(?:\.\d{2})?)/);
-      if (legacyPrice) format.price_display = `US$${Number(legacyPrice[1]).toFixed(2)}`;
+      const legacyPrice = String(format.price_display || '').match(/(?:\$|\bUSD)\s?(\d+(?:\.\d{2})?)/);
+      const listed = dollar(format.isbn) || (format.links || []).map(link => dollar(token(link.url))).find(Boolean);
+      // An edition sold outside the United States only shows pounds and euros; the euro price includes VAT, as in the sheet.
+      const euros = amount(format.isbn, 'EUR');
+      if (!legacyPrice && euros) format.price_display = format.price_display?.replace(/€\d+\.\d{2}/, '€' + euros.toFixed(2));
+      if (legacyPrice || ownAsin) format.price_display = listed || (legacyPrice ? `US$${Number(legacyPrice[1]).toFixed(2)}` : format.price_display);
       const platform = /Ingram/i.test(format.platform || format.label) ? 'INGRAM' : /(?:KDP|Amazon)/i.test(format.platform || format.label) ? 'KDP' : null;
-      const observations = snapshot.records.filter(row => isbn(row.isbn13) === isbn(format.isbn) && row.status === 'LIVE' && (!platform || row.plattform === platform));
+      const observations = ownAsin ? [snapshot.records.find(row => row.asin === ownAsin && row.status === 'LIVE') || { plattform: 'KDP', asin: ownAsin }]
+        : snapshot.records.filter(row => isbn(row.isbn13) === isbn(format.isbn) && row.status === 'LIVE' && (!platform || row.plattform === platform));
       if (!observations.length) continue;
       const kdp = observations.find(row => row.plattform === 'KDP');
       const ingram = observations.find(row => row.plattform === 'INGRAM');
@@ -134,7 +142,8 @@ function applyOne(book) {
       }
       const row = format.links.length && kdp ? kdp : (ingram || kdp);
       if (row.seitenzahl && row.produktform !== 'ebook') format.pages = row.seitenzahl;
-      const price = usd(ingram) || usd(kdp);
+      // The publisher's price sheet knows price changes made in the retailer accounts; the register does not.
+      const price = listed || usd(ingram) || usd(kdp);
       if (price) format.price_display = price;
       format.buy = buyRoutes(format, kdp, ingram);
       if (format.buy || format.links.length) delete format.availability_note;

@@ -2,7 +2,10 @@
 
 Reports list prices, ISBNs and availability that differ, and German editions in the
 register that have no book page. Register paperback and hardcover prices from KDP may be
-net prices; a net price times 1.07 that equals the site price is not reported.
+net prices; a net price times 1.07 that equals the site price is not reported. Price changes made in
+the retailer accounts never reach the register: the amounts shown on the sites come from
+catalog/list-prices-<date>.json (scripts/export-list-prices.py), so a price difference reported here
+points to a missing register entry, not to a wrong page.
 Usage: python scripts/compare-register-de.py
 """
 import os,subprocess
@@ -27,7 +30,7 @@ for b in B:
         p=[e for e in h if 'EUR' in str(e.get('preis'))]
         out=[]
         reg=pr(p[-1]['preis']) if p else None
-        if reg and f.get('price') and abs(float(reg)-float(pr(f['price'])))>.011 and abs(float(reg)*1.07-float(pr(f['price'])))>.011: out.append(f"Preis Seite {f['price']} | Register {[(e['plattform'],e['status'],e['preis'],e['utc'][:10]) for e in p[-3:]]}")
+        if reg and pr(f.get('price')) and abs(float(reg)-float(pr(f['price'])))>.011 and abs(float(reg)*1.07-float(pr(f['price'])))>.011: out.append(f"Preis Seite {f['price']} | Register {[(e['plattform'],e['status'],e['preis'],e['utc'][:10]) for e in p[-3:]]}")
         if i and not L: out.append('ISBN nicht im Register')
         live=any(e['status']=='LIVE' for e in L); off=L and L[-1]['status'] in('ZURUECKGEZOGEN','BLOCKIERT')
         if live and not off and b['status']!='Im Programm': out.append('LIVE im Register, Seite: '+b['status'])

@@ -1,0 +1,77 @@
+---
+layout: editorial-base.njk
+title: "Das Britische Weltreich · Feldzüge, Grenzräume und Expeditionen · AETERNUS Verlag"
+description: "Die Geschichte des Britischen Weltreichs, erzählt von denen, die dabei waren: Feldzüge und Grenzkriege, Polarfahrten und Expeditionen in der Grünen Reihe des AETERNUS Verlags."
+lang: de
+permalink: /das-britische-weltreich/index.html
+sprachpaar:
+  de: https://aeternus-verlag.de/das-britische-weltreich/
+  en: https://aeternuspublishing.com/collections/green-series/to-command-and-to-conquer/
+---
+{% macro pano(img, w, h, alt) %}<img src="/assets/images/empire/{{ img }}-1920.webp" srcset="/assets/images/empire/{{ img }}-960.webp 960w, /assets/images/empire/{{ img }}-1920.webp 1920w" sizes="100vw" width="{{ w }}" height="{{ h }}" loading="lazy" decoding="async" alt="{{ alt }}">{% endmacro %}
+<link rel="stylesheet" href="/assets/css/empire.css?v=20261222-vx"><link rel="stylesheet" href="/assets/css/weltreich.css?v=20270102">
+<main id="main" class="em">
+<header class="em-hero em-hero-de">
+  <img class="em-hero-img" src="/assets/images/empire/hero-2400.webp" srcset="/assets/images/empire/hero-1200.webp 1200w, /assets/images/empire/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1424" fetchpriority="high" alt="Rorke’s Drift in der Abenddämmerung des 22. Januar 1879: die Missionsstation brennt unter dem Hügel, während die Regimenter der Zulu heranrücken">
+  <div class="shell em-hero-in">
+    <nav class="collection-crumbs" aria-label="Brotkrumen"><a href="/reihen/">Reihen</a><span aria-hidden="true">/</span><a href="/reihen/gruen/">Die Grüne Reihe</a><span aria-hidden="true">/</span><span aria-current="page">Das Britische Weltreich</span></nav>
+    <p class="em-eyebrow">To Command and to Conquer</p>
+    <h1>Das Britische <span>Weltreich</span></h1>
+    <p class="em-hero-lead">Die Geschichte des Empire in den Worten derer, die es erobert, verwaltet und vermessen haben.</p>
+    <p class="em-actions"><a class="em-btn" href="#der-name">Die Geschichte beginnen</a><a class="em-btn em-btn-line" href="#unterreihen">Die sechs Unterreihen</a></p>
+  </div>
+</header>
+
+<section class="em-name" id="der-name"><div class="shell">
+  <h2 class="em-center">Befehlen und erobern</h2>
+  <div class="em-duo">
+    <div><h3>To command</h3><p>Ein Weltreich lebt von Menschen, die Befehle geben und für sie einstehen: vom Vizekönig am Schreibtisch, vom Obersten auf dem Pass, vom Beamten, der allein über einen ganzen Bezirk gesetzt ist. Sie vermaßen und bauten, sprachen Recht, erhoben Steuern und schrieben alles auf.</p></div>
+    <div><h3>and to conquer</h3><p>Der Verwaltung ging oft ein Feldzug voraus, über Gebirgspässe oder durch die Wüste. Wie es dort zuging, berichten in unseren Büchern die Beteiligten selbst: Feldherren und Regimentsärzte, Kundschafter und Offiziere und eine Generalsfrau mit ihrem Tagebuch.</p></div>
+  </div>
+</div></section>
+
+<section class="em-band">
+  {{ pano('indiamen', 1920, 1280, 'Eine Flotte der East India Company unter vollen Segeln auf dem offenen Ozean') }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">1600</p><h2>Am Anfang standen Schiffe und Rechnungsbücher</h2><p>Londoner Kaufleute wollten Pfeffer, Baumwolle und Tee. Am letzten Tag des Jahres 1600 gab ihnen Königin Elisabeth I. einen Freibrief für den Handel mit Ostindien. Andere Schiffe brachten Siedler nach Virginia, und den Kaufleuten folgten Soldaten, um die Lagerhäuser zu bewachen. So wuchs aus Segeltuch und Kontorbüchern das größte Reich der Geschichte.</p></div></div></div>
+</section>
+
+<section class="em-world" id="karte"><div class="shell">
+  <div class="em-head"><h2>Die Karte im Klassenzimmer</h2><p>Das Empire im Jahr 1921 mit seinen Protektoraten und Mandatsgebieten. Jede Nummer ist ein Schauplatz aus unseren Büchern.</p><p class="em-swipe">Wischen Sie über die Karte, um nach Osten zu reisen.</p></div>
+</div>
+<div class="em-map-wrap">{{ weltreich.map | safe }}</div>
+<div class="shell">
+  <ol class="em-places">{% for p in weltreich.places %}<li id="place-{{ loop.index }}"><h3>{{ p.name }}</h3><p class="em-when">{{ p.when }}</p><p>{{ p.text }}</p><a href="{{ p.url }}"{% if p.english %} lang="en" hreflang="en"{% endif %}>{{ p.book }}&nbsp;{% if p.english %}↗{% else %}→{% endif %}</a></li>{% endfor %}</ol>
+  <p class="em-mapnote">Vereinfachte Darstellung auf heutigen Küstenlinien und Grenzen. Küstenlinien: Natural Earth. Verweise mit ↗ führen zu den englischen Ausgaben.</p>
+</div></section>
+
+<section class="em-band em-band-left">
+  {{ pano('retreat', 1920, 1076, 'Die Armee aus Kabul kämpft sich im Januar 1842 durch den Schnee der afghanischen Pässe') }}
+  <div class="em-over"><div class="shell"><div class="em-text"><p class="em-date">Januar 1842</p><h2>Der Rückzug aus Kabul</h2><p>Rund 4.500 Soldaten und 12.000 Begleiter verließen Kabul und zogen in den Schnee der Pässe. Eine Woche später erreichte ein einzelner, völlig erschöpfter Reiter das Fort von Dschalalabad: der Wundarzt William Brydon. Unter den Gefangenen, die überlebten, war Lady Florentia Sale, die Frau des Kommandanten von Dschalalabad.</p><p><a class="em-link" href="/buecher/tagebuch-der-katastrophe/">Ihr Tagebuch der Katastrophe&nbsp;→</a></p></div></div></div>
+</section>
+
+<section class="em-subs" id="unterreihen"><div class="shell">
+  <div class="em-head"><h2>Sechs Wege durch das Weltreich</h2><p>Sechs Unterreihen folgen dem Empire vom Great Game und der indischen Grenze zu den Feldzügen in Afrika und im Nahen Osten, in die Polarmeere, in die Dominions und auf die großen Expeditionen.</p></div>
+  <div class="th-grid">{% for s in weltreich.subseries %}<article class="th-card">
+    <a class="th-picture" href="{{ s.link }}" tabindex="-1" aria-hidden="true"><img src="/assets/images/empire/{{ s.picture.img }}-{{ s.picture.s or 960 }}.webp" width="{{ s.picture.w }}" height="{{ s.picture.h }}" loading="lazy" decoding="async" alt=""></a>
+    <div class="th-body">
+      <p class="th-nr"><span>{{ s.nr }}</span></p>
+      <h3><a href="{{ s.link }}"{% if s.english %} hreflang="en"{% endif %}>{{ s.title }}</a></h3>
+      <p class="th-line">{{ s.text }}</p>
+      <p class="th-region">{{ s.region }}</p>
+      <p><a class="text-link" href="{{ s.link }}"{% if s.english %} hreflang="en"{% endif %}>{{ s.titleCount }} Titel{% if s.english %}, englische Seite ↗{% else %} →{% endif %}</a></p>
+    </div>
+  </article>{% endfor %}</div>
+</div></section>
+
+<section class="em-time"><div class="shell">
+  <div class="em-head"><h2>Zum Nachlesen</h2><p>Sechs Kapitel zum historischen Hintergrund und eine Zeittafel der Feldzüge von 1839 bis 1918.</p></div>
+  <ol>{% for t in history.themes %}<li><h3><a href="{{ t.url }}">{{ t.title }}</a></h3><p class="em-when">{{ t.period }}</p><p>{{ t.subtitle }}</p></li>{% endfor %}<li><h3><a href="/reihen/gruen/zeittafel/">Die Zeittafel</a></h3><p class="em-when">1839–1918</p><p>Die Feldzüge Jahr für Jahr, mit Orten, Personen und Quellen</p></li></ol>
+</div></section>
+
+<section class="em-dom"><div class="shell">
+  <div class="em-head"><h2>Deutsche Ausgaben</h2></div>
+  <ul class="em-editions">{% for b in weltreich.editions %}<li><a href="{{ b.url }}"><img src="/assets/images/{{ b.cover }}-fallback.jpg" width="400" height="600" loading="lazy" decoding="async" alt=""><strong>{{ b.title }}</strong><small>{{ b.author }}</small></a></li>{% endfor %}</ul>
+  <p class="em-more"><a class="em-link" href="/reihen/gruen/">Die ganze Grüne Reihe&nbsp;→</a><a class="em-link" href="https://aeternuspublishing.com/collections/green-series/to-command-and-to-conquer/" hreflang="en">Die englischen Ausgaben: To Command and to Conquer&nbsp;↗</a></p>
+  <details class="em-credits"><summary>Bilder und Karte</summary><dl><div><dt>Szenen</dt><dd>Die Szenen von Rorke’s Drift, der Ostindienflotte, dem Rückzug aus Kabul, von Samarkand, Omdurman, Sydney Cove und dem Kangchendzönga wurden für AETERNUS neu geschaffen und sind keine zeitgenössischen Bilder.</dd></div><div><dt>Die Terra Nova</dt><dd>Herbert George Ponting, um 1911. Neu koloriert.</dd></div><div><dt>Weltkarte</dt><dd>Für diese Seite gezeichnet. Küstenlinien: Natural Earth.</dd></div></dl></details>
+</div></section>
+</main>

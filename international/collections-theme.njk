@@ -22,7 +22,7 @@ eleventyComputed:
 <section class="cl-subs" id="collections">{% if theme.id == 'westward' %}<div class="shell"><div class="em-head ww-head"><h2>The six collections</h2><p>{{ theme.intro }}</p></div></div>{% endif %}<div class="shell"><div class="cl-grid">
 {% for item in theme.items %}
   <article class="cl-card">
-    <div class="cl-card-head"><p class="cl-nr"><span class="series-dot" style="--series-color:{{ item.series.color }}"></span> {{ item.series.name.en }} Series{% if item.kind == 'line' %} · line{% endif %}</p><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p class="cl-intro">{{ item.intro }}</p></div>
+    <div class="cl-card-head"><p class="cl-nr"><span class="series-dot" style="--series-color:{{ item.series.color }}"></span> {{ item.series.name.en }} Series{% if item.kind == 'line' %} · line{% endif %}</p><h3><a href="{{ item.url }}">{{ item | volumePageTitle }}</a></h3><p class="cl-intro">{{ item.intro }}</p></div>
     {% set coverBooks = item.books %}{% set coverMax = 4 %}{% include 'collection-covers.njk' %}
     <a class="cl-go" href="{{ item.url }}">Explore → <span>{{ item.count }} title{% if item.count != 1 %}s{% endif %}</span></a>
   </article>

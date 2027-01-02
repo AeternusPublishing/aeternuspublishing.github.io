@@ -1,0 +1,14 @@
+---
+layout: layout.njk
+lang: en
+pagination:
+  data: jugendbib.pages
+  size: 1
+  alias: jb
+  addAllPagesToCollections: true
+permalink: "{{ jb.url }}index.html"
+eleventyComputed:
+  title: "{{ jb.meta[0] }}"
+  description: "{{ jb.meta[1] }}"
+---
+{% include "editorial/jugendbibliothek/page.njk" %}

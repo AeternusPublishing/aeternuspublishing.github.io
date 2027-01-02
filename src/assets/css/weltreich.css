@@ -1,0 +1,11 @@
+/* Das Britische Weltreich: Ergänzungen zu empire.css für die deutsche Seite */
+.em .collection-crumbs{display:flex;gap:12px;flex-wrap:wrap;font-size:12px}
+.em .collection-crumbs a{color:#e2ca93;text-underline-offset:5px}
+.em-editions{display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:36px;list-style:none;margin:8px 0 44px;padding:0}
+.em-editions a{display:block;color:#17271e;text-decoration:none}
+.em-editions img{display:block;width:100%;height:auto;margin-bottom:14px;box-shadow:0 10px 26px rgba(38,40,31,.28)}
+.em-editions strong{display:block;font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:1.2rem;line-height:1.25}
+.em-editions small{display:block;margin-top:4px;color:#4d5245;font-size:.9rem}
+.em-editions a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.em-more{display:flex;flex-wrap:wrap;gap:12px 32px}
+@media (max-width:700px){.em-editions{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}

@@ -23,7 +23,8 @@ for (const file of pages) {
     const biography = html.indexOf('author-biography');
     assert(hero >= 0 && works > hero, route + ': books must follow the author introduction');
     if (biography >= 0) assert(biography > works, route + ': biography must follow books');
-    const nav = html.match(/<nav\b[\s\S]*?<\/nav>/)[0];
+    // The author's own menu; the publisher's menu stands before it on German pages.
+    const nav = [...html.matchAll(/<nav\b[\s\S]*?<\/nav>/g)].map(m => m[0]).find(n => /href="#(?:werke|works)"/.test(n)) || '';
     const worksLink = nav.search(/href="#(?:werke|works)"/);
     const bioLink = nav.search(/href="#bio/);
     assert(worksLink >= 0 && (bioLink < 0 || bioLink > worksLink), route + ': navigation order');

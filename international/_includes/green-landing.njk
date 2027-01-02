@@ -14,5 +14,5 @@
   <div class="gl-line-head"><div><p class="gl-chain">Green Series{% if line.id == 'to-command-and-to-conquer' %} · {{ line.kicker }}{% endif %}</p><h2><a href="{{ line.url }}">{{ line.title }}</a></h2></div><div><p>{{ line.intro }}</p><a class="em-btn" href="{{ line.url }}">{% if line.id == 'to-command-and-to-conquer' %}The story of the Empire{% else %}Open this line{% endif %}</a></div></div>
   <div class="th-grid">{% for card in line.collections %}{% include 'theatre-card.njk' %}{% endfor %}</div>
 </div></section>{% endif %}{% endfor %}
-{% if collections.looseCollections.length %}<section class="gl-line"><div class="shell compact-grid">{% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item.title }}</a></h3><p>{{ item.books.length }} titles</p></article>{% endfor %}</div></section>{% endif %}
+{% if collections.looseCollections.length %}<section class="gl-line"><div class="shell compact-grid">{% for item in collections.looseCollections %}<article class="compact-card"><h3><a href="{{ item.url }}">{{ item | volumePageTitle }}</a></h3><p>{{ item.books.length }} titles</p></article>{% endfor %}</div></section>{% endif %}
 </div>

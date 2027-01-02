@@ -7,7 +7,7 @@ section: shop
 permalink: /shop/index.html
 ---
 {%- set lieferbar = [] -%}
-{%- for book in catalogue.books -%}{%- if not book.pending and (book.amazon or (book.formats | selectattr("url") | list | length)) -%}{%- set _gesetzt = lieferbar.push(book) -%}{%- endif -%}{%- endfor -%}
+{%- for book in catalogue.books -%}{%- if not book.pending and (book.amazon or (book.formats | selectattr("url") | list | length) or (book.formats | selectattr("note") | list | length)) -%}{%- set _gesetzt = lieferbar.push(book) -%}{%- endif -%}{%- endfor -%}
 <link rel="stylesheet" href="/assets/css/shelf.css">
 <script src="/assets/js/shelf.js" defer></script>
 <style>
@@ -37,7 +37,7 @@ permalink: /shop/index.html
     <article class="shop-card" data-shelf-item data-series="{{ book.series }}" id="{{ book.id }}">
       <a class="shop-cover" href="{{ book.url }}" aria-label="{{ book.title }} – {{ book.author }}"><picture><source type="image/avif" srcset="/assets/editorial/{{ book.cover }}-240.avif 240w" sizes="96px"><source type="image/webp" srcset="/assets/editorial/{{ book.cover }}-240.webp 240w" sizes="96px"><img src="/assets/images/{{ book.cover }}-fallback.jpg" alt="{{ book.title }}" width="400" height="600" loading="lazy" decoding="async"></picture></a>
       <div><p class="kicker"><span class="series-dot" style="--series-color:{{ book.seriesColor }}"></span>{{ book.seriesName }}{% if book.language == 'en' %} · Englische Ausgabe{% endif %}</p><h2><a href="{{ book.url }}">{{ book.title }}</a></h2><p class="book-author">{{ book.author }}</p>
-      <ul class="shop-formats">{% for format in book.formats %}{% if format.url %}<li><strong>{{ format.name }}</strong>{% if format.price %}<span class="preis">{{ format.price }}</span>{% endif %}<a class="text-link" href="{{ format.url }}" target="_blank" rel="noopener noreferrer">Bei Amazon ↗</a>{% if format.isbn %}<span class="isbn">ISBN {{ format.isbn }}</span>{% endif %}</li>{% endif %}{% endfor %}{% if book.amazon and not (book.formats | selectattr("url") | list | length) %}<li><a class="text-link" href="{{ book.amazon }}" target="_blank" rel="noopener noreferrer">{{ book.amazonLabel }} ↗</a></li>{% endif %}</ul></div>
+      <ul class="shop-formats">{% for format in book.formats %}{% if format.url or format.note %}<li><strong>{{ format.name }}</strong>{% if format.price %}<span class="preis">{{ format.price }}</span>{% endif %}{% if format.url %}<a class="text-link" href="{{ format.url }}" target="_blank" rel="noopener noreferrer">Bei Amazon ↗</a>{% else %}<span>{{ format.note }}</span>{% endif %}{% if format.isbn %}<span class="isbn">ISBN {{ format.isbn }}</span>{% endif %}</li>{% endif %}{% endfor %}{% if book.amazon and not (book.formats | selectattr("url") | list | length) %}<li><a class="text-link" href="{{ book.amazon }}" target="_blank" rel="noopener noreferrer">{{ book.amazonLabel }} ↗</a></li>{% endif %}</ul></div>
     </article>
   {%- endfor %}
   </div>

@@ -1851,6 +1851,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       language: "en",
       isbn: "978-3-67605-144-6",
       isbns: { paperback: "978-3-67605-144-6", hardcover: "978-3-67605-145-3" },
+      bookshop: ["paperback", "hardcover"],
       pages: 216,
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band I", en: "The White Company · Volume I" },
@@ -1866,6 +1867,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       language: "en",
       isbn: "978-3-67605-147-7",
       isbns: { paperback: "978-3-67605-147-7", hardcover: "978-3-67605-148-4" },
+      bookshop: ["paperback", "hardcover"],
       pages: 186,
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band II", en: "The White Company · Volume II" },
@@ -1881,6 +1883,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       language: "en",
       isbn: "978-3-67605-150-7",
       isbns: { paperback: "978-3-67605-150-7", hardcover: "978-3-67605-151-4" },
+      bookshop: ["paperback", "hardcover"],
       pages: 200,
       originalTitle: "The White Company, 1891",
       title: { de: "The White Company · Band III", en: "The White Company · Volume III" },
@@ -1910,6 +1913,7 @@ module.exports.seriesItems.find(series => series.slug === "blau").authors.push({
               summary: { de: "James Jerome Hill, der Erbauer der Great Northern Railway, zieht 1910 Bilanz. Er schreibt über Landwirtschaft, Handel, Bewässerung, Wasserstraßen und den Umgang mit den Bodenschätzen und fragt, wovon ein Land leben soll, dessen Boden erschöpft wird. Ein grundlegendes Buch zur amerikanischen Wirtschaftsgeschichte, für Leser, die wissen wollen, wie Schiene, Farm und Hafen zusammenhängen." },
       isbn: "978-3-67605-122-4",
       isbns: { paperback: "978-3-67605-121-7", hardcover: "978-3-67605-122-4" },
+      bookshop: ["paperback"],
       asin: { hardcover: "367605122X" },
       pricesEur: { paperback: "19,99", hardcover: "27,99" },
       pages: 364,
@@ -1925,7 +1929,7 @@ module.exports.seriesItems.find(series => series.slug === "blau").authors.push({
 });
 
 // RK_S001 DE, Nachtrag 21.12.2026 (Buchregister: Kindle-E-Book LIVE seit 05.12.2026, ASIN B0HS4LBBCH).
-// Das farbige Ingram-Hardcover (978-3-67605-061-6) ist eingereicht und noch ohne Kaufweg.
+// Das farbige Ingram-Hardcover (978-3-67605-061-6) ist eingereicht, aber noch nicht erschienen: angekündigt.
 module.exports.seriesItems.find(series => series.slug === "bernstein").authors.push({
   name: "Rudyard Kipling",
   slug: "rudyard-kipling",
@@ -1939,6 +1943,7 @@ module.exports.seriesItems.find(series => series.slug === "bernstein").authors.p
       cover: "cover-dschungelbuch-kipling",
       isbn: "978-3-67605-061-6",
       isbns: { hardcover: "978-3-67605-061-6" },
+      announced: ["hardcover"],
       asin: { ebook: "B0HS4LBBCH" },
       pricesEur: { ebook: "10,99" },
       pages: 378,

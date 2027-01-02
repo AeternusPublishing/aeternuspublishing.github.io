@@ -21,6 +21,7 @@ const BLOCKING = [
   ['clean output', node, ['--test', 'tests/clean-output.test.cjs']],
   ['text', node, ['scripts/check-text.cjs']],
   ['public wording', node, ['scripts/check-public-wording.cjs']],
+  ['shelf consistency DE+EN (prices, availability, volumes, navigation)', node, ['scripts/check-shelf-consistency.cjs'], prod],
   ['author order', node, ['scripts/check-author-order.cjs']],
   ['author worlds (DE+EN)', node, ['scripts/check-author-worlds.cjs']],
   ['edition languages', node, ['scripts/check-edition-languages.cjs']],
