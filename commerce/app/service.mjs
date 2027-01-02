@@ -204,6 +204,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
     let order = await get(id);
     assert(order.status === 'PAID','Only confirmed payments can enter fulfillment',409);
     assert(!await withdrawalOf(id) && !order.refunded,'Refund or withdrawal requires resolution before printing',409);
+    assert((order.data.paid_at || '') <= new Date(Date.now()-holdMinutes*MINUTE).toISOString(),'Die Stornofrist des Kunden läuft noch; Druck erst danach starten',409);
     if (!simulation) {
       assert(!order.data.integration_fixture && Array.isArray(order.data.items) && order.data.items.length > 0,'Integration fixtures cannot print',409);
       for (const item of order.data.items) {
@@ -311,11 +312,16 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
   }
   const publicOrder = (o, requested = false) => ({id:o.id,status:o.status,country:o.data.address?.country_code || null,cancellation_requested:requested,created:o.created,currency:o.data.currency,total:o.data.total,refunded:o.refunded,simulation:o.data.simulation,
     items:o.data.items.map(i=>({sku:i.sku,title:i.title,format:i.format,quantity:i.quantity,unit:i.unit})),tracking:o.data.tracking || []});
-  async function processQueue() {
+  // print:false (AUTO_FULFILLMENT off): the publisher releases every print by hand and is told when one is due;
+  // status checks, shipping emails and warnings run all the same.
+  async function processQueue({print = true} = {}) {
+    const due = `status='PAID' AND refunded=0 AND COALESCE(json_extract(data,'$.paid_at'),'')<=? AND NOT EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id AND kind='WITHDRAWAL')`;
+    const cutoff = new Date(Date.now()-holdMinutes*MINUTE).toISOString();
+    if (!print) for (const row of (await query(`SELECT id FROM orders WHERE ${due} AND NOT EXISTS(SELECT 1 FROM outbox WHERE id='alert-'||orders.id||'-PRINT_RELEASE_NEEDED') LIMIT 50`,cutoff).all()).results)
+      await alert(await get(row.id),'PRINT_RELEASE_NEEDED').run();
     // New prints first, then the jobs not looked at for longest; cancelled and still-held orders take no slot.
-    const candidates=(await query(`SELECT id,status FROM orders WHERE status IN ('PRINT_SUBMITTED','IN_PRODUCTION') OR (status='PAID' AND refunded=0
-      AND COALESCE(json_extract(data,'$.paid_at'),'')<=? AND NOT EXISTS(SELECT 1 FROM requests WHERE order_id=orders.id AND kind='WITHDRAWAL'))
-      ORDER BY status='PAID' DESC, updated LIMIT 10`,new Date(Date.now()-holdMinutes*MINUTE).toISOString()).all()).results;
+    const candidates=(await query(`SELECT id,status FROM orders WHERE status IN ('PRINT_SUBMITTED','IN_PRODUCTION') OR (${print ? 1 : 0}=1 AND ${due})
+      ORDER BY status='PAID' DESC, updated LIMIT 10`,cutoff).all()).results;
     const result=[];
     for(const order of candidates) {
       try {const updated=order.status==='PAID'?await submit(order.id):await poll(order.id);result.push({id:order.id,status:updated.status});}
@@ -365,7 +371,7 @@ export function createService(env, suppliedProvider, suppliedCatalog = catalog) 
         assert(safeEqual(request.headers.get('Authorization') || '',`Bearer ${env.ADMIN_TOKEN}`),'Administrative login required',401);
       }
       if (path === '/api/catalog' && request.method === 'GET') return json({simulation,live,live_enabled:live && openMarkets().length > 0,countries:Object.fromEntries(openMarkets().map(c=>[c,readiness.countries[c]])),
-        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
+        legal:live?{terms:env.TERMS_URL,withdrawal:env.WITHDRAWAL_URL,privacy:env.PRIVACY_URL||null,shipping:env.SHIPPING_URL||null,imprint:env.IMPRINT_URL||null}:null,items:offeredItems.map(i=>({sku:i.sku,title:i.title,author:i.author,format:i.format,isbn:i.isbn,language:i.language,cover:i.cover||null,approved:i.approved,prices:simulation?Object.fromEntries(Object.values(readiness.countries).map(c=>[c,i.demo_cents])):i.prices}))});
       if (path === '/api/quote' && request.method === 'POST') return json(await quote(await request.json()),201);
       if (path === '/api/webhooks/stripe' && request.method === 'POST') {
         assert(!simulation,'External webhooks disabled in simulation',403);

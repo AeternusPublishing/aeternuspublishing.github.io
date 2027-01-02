@@ -55,13 +55,13 @@ test('a cancellation received by email can be entered by the publisher and stops
   assert.equal((await r.json()).stopped,true);await assert.rejects(()=>s.svc.submit(q.id));s.db.close();
 });
 test('a cancellation that lands while the order is being claimed still wins over the printer',async()=>{
-  const s=shop(), q=await s.buy();
+  const s=shop(), q=await s.buy();await s.change(q.id,{paid_at:ago(300)});
   const real=s.db.prepare.bind(s.db);let raced=false;
   s.db.prepare=sql=>{if(!raced&&sql.startsWith("UPDATE orders SET status='SUBMITTING'")){raced=true;real('INSERT INTO requests VALUES (?,?,?,?,?)').bind('race',q.id,ago(0),'WITHDRAWAL','{}').run();}return real(sql);};
   await assert.rejects(()=>s.svc.submit(q.id));assert.equal(raced,true);assert.equal(s.calls.length,0);assert.equal((await s.svc.get(q.id)).status,'PAID');s.db.close();
 });
 test('a cancellation after the hand-over never claims that printing stopped',async()=>{
-  const s=shop(), q=await s.buy();await s.svc.submit(q.id);
+  const s=shop(), q=await s.buy();await s.change(q.id,{paid_at:ago(300)});await s.svc.submit(q.id);
   const answer=await (await s.call(`/api/orders/${q.id}/withdrawal`,q.token,{})).json();assert.equal(answer.stopped,false);
   assert.match((await s.mails('WITHDRAWAL_RECEIPT'))[0],/already been passed to the printer/);
   assert.match((await s.alerts())[0].subject,/nach Übergabe/);s.db.close();
@@ -75,7 +75,7 @@ test('uncertain and failed print jobs each send the publisher exactly one messag
   }
 });
 test('an unpaid Lulu job is reported after an hour, not before',async()=>{
-  const s=shop({getJob:async()=>({status:{name:'UNPAID'}})}), q=await s.buy();await s.svc.submit(q.id);
+  const s=shop({getJob:async()=>({status:{name:'UNPAID'}})}), q=await s.buy();await s.change(q.id,{paid_at:ago(300)});await s.svc.submit(q.id);
   await s.svc.poll(q.id);assert.equal((await s.alerts()).length,0);
   await s.change(q.id,{submitted_at:ago(61)});await s.svc.poll(q.id);assert.match((await s.alerts())[0].subject,/nicht bezahlt/);s.db.close();
 });
@@ -159,4 +159,31 @@ test('refund notices for other payments or impossible amounts change nothing',as
   assert.equal((await (await refundEvent(s,q.id,q.total,{pi:'pi_other'})).json()).ignored,true);
   assert.equal((await refundEvent(s,q.id,q.total+1)).status,409);
   assert.equal((await s.svc.get(q.id)).refunded,0);s.db.close();
+});
+test('release by hand: no print on its own, one notice to the publisher, status and shipping mails keep running',async()=>{
+  const s=shop({getJob:async()=>({status:{name:'SHIPPED'},line_items:[]})}), q=await s.buy(), hand={print:false};
+  await s.svc.processQueue(hand);assert.deepEqual(await s.alerts(),[]);
+  await assert.rejects(()=>s.svc.submit(q.id),/Stornofrist/);assert.equal(s.calls.length,0);
+  await s.change(q.id,{paid_at:ago(CANCEL_WINDOW_MINUTES+1)});
+  await s.svc.processQueue(hand);await s.svc.processQueue(hand);assert.equal(s.calls.length,0);
+  const alerts=await s.alerts();assert.equal(alerts.length,1);assert.match(alerts[0].subject,/Druckfreigabe/);
+  await s.svc.submit(q.id);await s.svc.processQueue(hand);
+  assert.equal((await s.svc.get(q.id)).status,'SHIPPED');assert.match((await s.mails('FULFILLMENT_UPDATE'))[0],/has been shipped/);s.db.close();
+});
+test('release by hand: cancelled orders ask for no release, late orders are still reported',async()=>{
+  const s=shop(), q=await s.buy(), late=await s.buy('CA');
+  await s.call(`/api/orders/${q.id}/withdrawal`,q.token,{});await s.change(q.id,{paid_at:ago(300)});await s.change(late.id,{paid_at:ago(15*1440)});
+  await s.svc.processQueue({print:false});
+  const subjects=(await s.alerts()).map(a=>a.subject.replace(/^.*?: | \(.*$/g,'')).sort();
+  assert.deepEqual(subjects,['Bestellung nach 14 Tagen noch nicht versandt','Bestellung storniert, Druck angehalten','Bezahlte Bestellung wartet auf die Druckfreigabe']);s.db.close();
+});
+test('the worker schedule looks after production orders even while prints are released by hand',()=>{
+  const code=readFileSync(new URL('../worker.mjs',import.meta.url),'utf8');
+  assert.match(code,/productionReady \|\| \(sandboxReady && print\)\)ctx\.waitUntil\(createService\(env\)\.processQueue\(\{print\}\)\)/);
+});
+test('messages to US customers never speak of an EU right of withdrawal',()=>{
+  for(const live of [true,false])for(const language of ['en','de'])for(const [kind,details] of [['ORDER_RECEIPT',{}],['WITHDRAWAL_RECEIPT',{stopped:true,received:'x',request_id:'y'}]]) {
+    const m=renderMessage({id:'0123456789',token:'t',data:{live,language,currency:'USD',address:{country_code:'US'},items:[],delivery:0,total:0}},kind,details,settings);
+    assert.ok(!/withdrawal|widerruf/i.test(m.subject+m.text.replaceAll(settings.WITHDRAWAL_URL,'')));
+  }
 });
