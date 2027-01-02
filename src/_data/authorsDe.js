@@ -1984,6 +1984,20 @@ for (const { slug, series, englishEditions } of require('../../catalog/author-wa
   });
 }
 
+// HM_001: Ziel des gedruckten Kurzwegs /qr/melville/. Das Buch ist noch nicht erschienen: keine Ausgabe, kein Kaufweg.
+{
+  const profile = require('../../editorial/author-worlds/authors/herman-melville.json');
+  const { slug, name, dates, locales: { de } } = profile;
+  module.exports.push({
+    slug, name, dates, eyebrow: 'AETERNUS',
+    tagline: de.tagline, intro: de.intro, metaDescription: de.description, ogDescription: de.tagline,
+    preview: false, portrait: { modern: false }, books: [],
+    sisterUrl: 'https://aeternuspublishing.com/authors/herman-melville/',
+    sisterLabel: 'Zur englischsprachigen Autorenseite',
+    schema: { birthDate: '1819-08-01', deathDate: '1891-09-28', description: de.description },
+  });
+}
+
 // CVDG_001: Ziel des gedruckten Kurzwegs /qr/goltz/. Kein Kaufweg, solange nicht LIVE beobachtet.
 module.exports.push({
   "slug": "colmar-von-der-goltz",

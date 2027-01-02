@@ -27,6 +27,8 @@ const AVAILABLE = {
   "waldemar-bonsels": ["de"],
   "jules-verne": ["de"],
   "arthur-whitten-brown": ["en"],
+  // German page only on this site; the English page lives on aeternuspublishing.com.
+  "herman-melville": ["de"],
   "paul-d-ivoi": ["de"],
   "george-macdonald": ["de"],
   "ernst-theodor-amadeus-hoffmann": ["de"],
